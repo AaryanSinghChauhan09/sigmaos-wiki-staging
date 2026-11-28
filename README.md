@@ -220,5 +220,15 @@ from that component's actual repository contents.
 GitHub requires a repository's wiki to be initialized once via the web
 UI (Wiki → "Create the first page") before `.wiki.git` accepts pushes.
 Until that one-time step is done per repo, the canonical wiki content
-for every component lives here. A sync script can push these pages to
-`<repo>.wiki.git` afterwards.
+for every component lives here. A sync script (`sync_wikis.py`) can push
+these pages to `<repo>.wiki.git` afterwards — it skips and reports repos
+whose wikis are not yet initialized.
+
+### Repository coverage
+
+- ~400 `SigmaOS-*` repositories exist on GitHub (all public).
+- Wiki pages are staged here for every component directory.
+- Newly created component repos get wikis enabled automatically; run
+  `sync_wikis.py` after their first-page init to populate them.
+- Pending GitHub repo-creation rate limit: `ultralight`, `wails`,
+  `waydroid`, `webview`, `wxpython`, `wxwidgets` (staged pages ready).
