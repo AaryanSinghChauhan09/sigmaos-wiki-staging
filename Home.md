@@ -89,11 +89,12 @@
 - [SigmaOS-filesystem-manager](./SigmaOS-filesystem-manager)
 - [SigmaOS-snapshot-scheduler](./SigmaOS-snapshot-scheduler)
 
-### System (14)
+### System (15)
 - [SigmaOS-bootctl](./SigmaOS-bootctl/Home)
 - [SigmaOS-cgroup-manager](./SigmaOS-cgroup-manager)
 - [SigmaOS-dbus-broker](./SigmaOS-dbus-broker)
 - [SigmaOS-init-openrc](./SigmaOS-init-openrc/Home)
+- [SigmaOS-init-systemd](./SigmaOS-init-systemd/Home)
 - [SigmaOS-live-patch](./SigmaOS-live-patch)
 - [SigmaOS-locale-manager](./SigmaOS-locale-manager)
 - [SigmaOS-power-manager](./SigmaOS-power-manager)
