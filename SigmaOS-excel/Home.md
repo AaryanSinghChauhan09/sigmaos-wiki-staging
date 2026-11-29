@@ -1,37 +1,19 @@
-# SigmaOS Excel
+# SigmaOS-excel
 
-Excel integration for SigmaOS - spreadsheet application.
+> Spreadsheet application launcher (libreoffice/localc/gnumeric)
+
+## Status
+
+- **Component**: sigmaos-excel
+- **State**: Implemented — bash launcher component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-excel
 
 ## Overview
 
-SigmaOS Excel provides a spreadsheet application for data analysis and visualization. Integration with SigmaOS office and data analysis systems.
+Spreadsheet application launcher (libreoffice/localc/gnumeric)
 
-## Features
+## See Also
 
-- **Spreadsheet**: Spreadsheet application
-- **Formulas**: Formula support
-- **Charts**: Chart creation
-- **Pivot tables**: Pivot table support
-- **Data analysis**: Data analysis tools
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Community**: Large community and ecosystem
-
-## Installation
-
-```bash
-sudo pacman -S sigmaos-excel
-```
-
-## Usage
-
-```bash
-# Start Excel
-sigmaos-excel
-```
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-excel)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

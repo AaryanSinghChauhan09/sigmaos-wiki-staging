@@ -1,41 +1,19 @@
-# SigmaOS Heroic
+# SigmaOS-heroic
 
-Heroic integration for SigmaOS - Epic Games launcher.
+> Heroic Games Launcher launcher
+
+## Status
+
+- **Component**: sigmaos-heroic
+- **State**: Implemented — bash launcher component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-heroic
 
 ## Overview
 
-SigmaOS Heroic provides an Epic Games launcher for Linux. Integration with SigmaOS gaming and entertainment systems.
+Heroic Games Launcher launcher
 
-## Features
+## See Also
 
-- **Epic Games**: Access Epic Games Store
-- **Game library**: Manage game library
-- **Cloud saves**: Cloud save synchronization
-- **Proton**: Proton compatibility layer
-- **Themes**: SigmaOS theme integration
-- **Performance**: Optimized for performance
-- **Community**: Community features
-- **Documentation**: Comprehensive documentation
-
-## Installation
-
-```bash
-sudo pacman -S sigmaos-heroic
-```
-
-## Configuration
-
-Heroic is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/heroic/`.
-
-## Usage
-
-```bash
-# Start Heroic
-sigmaos-heroic
-```
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-heroic)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

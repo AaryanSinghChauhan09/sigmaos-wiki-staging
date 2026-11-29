@@ -1,41 +1,19 @@
-# SigmaOS Kdenlive
+# SigmaOS-kdenlive
 
-Kdenlive integration for SigmaOS - video editor.
+> Kdenlive video editor launcher
+
+## Status
+
+- **Component**: sigmaos-kdenlive
+- **State**: Implemented — bash launcher component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-kdenlive
 
 ## Overview
 
-SigmaOS Kdenlive provides a video editor for creating and editing videos. Integration with SigmaOS media and video editing systems.
+Kdenlive video editor launcher
 
-## Features
+## See Also
 
-- **Video editing**: Non-linear video editing
-- **Timeline**: Timeline-based editing
-- **Effects**: Video effects and transitions
-- **Audio**: Audio editing and mixing
-- **Export**: Export to various formats
-- **Themes**: SigmaOS theme integration
-- **Plugins**: Plugin support
-- **Documentation**: Comprehensive documentation
-
-## Installation
-
-```bash
-sudo pacman -S sigmaos-kdenlive
-```
-
-## Configuration
-
-Kdenlive is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/kdenlive/`.
-
-## Usage
-
-```bash
-# Start Kdenlive
-sigmaos-kdenlive
-```
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-kdenlive)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

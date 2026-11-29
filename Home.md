@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (417)
+## Implemented Component Repositories (432)
 
 ### Desktop (9)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -39,11 +39,26 @@
 - [SigmaOS-omaview](./SigmaOS-omaview/Home)
 - [SigmaOS-omawrite](./SigmaOS-omawrite/Home)
 
-### Applications (4)
+### Applications (19)
+- [SigmaOS-battlenet](./SigmaOS-battlenet/Home)
+- [SigmaOS-darktable](./SigmaOS-darktable/Home)
+- [SigmaOS-epic-games](./SigmaOS-epic-games/Home)
+- [SigmaOS-excel](./SigmaOS-excel/Home)
+- [SigmaOS-gog](./SigmaOS-gog/Home)
+- [SigmaOS-handbrake](./SigmaOS-handbrake/Home)
+- [SigmaOS-heroic](./SigmaOS-heroic/Home)
+- [SigmaOS-idea](./SigmaOS-idea/Home)
+- [SigmaOS-inkscape](./SigmaOS-inkscape/Home)
+- [SigmaOS-kdenlive](./SigmaOS-kdenlive/Home)
 - [SigmaOS-neovim](./SigmaOS-neovim/Home)
+- [SigmaOS-playnite](./SigmaOS-playnite/Home)
+- [SigmaOS-powerbi](./SigmaOS-powerbi/Home)
 - [SigmaOS-retroarch](./SigmaOS-retroarch/Home)
 - [SigmaOS-steam](./SigmaOS-steam/Home)
+- [SigmaOS-vmware](./SigmaOS-vmware/Home)
 - [SigmaOS-vscode](./SigmaOS-vscode/Home)
+- [SigmaOS-web-developer-tools](./SigmaOS-web-developer-tools/Home)
+- [SigmaOS-zen](./SigmaOS-zen/Home)
 
 ### Hardware (1)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)

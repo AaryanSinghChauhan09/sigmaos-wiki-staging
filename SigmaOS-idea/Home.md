@@ -1,41 +1,19 @@
-# SigmaOS IntelliJ IDEA
+# SigmaOS-idea
 
-IntelliJ IDEA integration for SigmaOS - IDE for Java development.
+> JetBrains IDE launcher
+
+## Status
+
+- **Component**: sigmaos-idea
+- **State**: Implemented — bash launcher component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-idea
 
 ## Overview
 
-SigmaOS IntelliJ IDEA provides a comprehensive IDE for Java development with SigmaOS theme integration.
+JetBrains IDE launcher
 
-## Features
+## See Also
 
-- **Java development**: Full Java development support
-- **Smart completion**: Intelligent code completion
-- **Refactoring**: Powerful refactoring tools
-- **Debugging**: Advanced debugger
-- **Version control**: Git, SVN, and Mercurial integration
-- **Build tools**: Maven and Gradle support
-- **Themes**: SigmaOS theme integration
-- **Plugins**: Extensive plugin ecosystem
-
-## Installation
-
-```bash
-sudo pacman -S sigmaos-idea
-```
-
-## Configuration
-
-IntelliJ IDEA is configured to use the SigmaOS theme system. Settings are stored in `~/.config/JetBrains/IntelliJIdea/`.
-
-## Usage
-
-```bash
-# Start IntelliJ IDEA
-sigmaos-idea
-```
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-idea)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

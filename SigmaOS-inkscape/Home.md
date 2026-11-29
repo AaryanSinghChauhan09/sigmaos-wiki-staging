@@ -1,41 +1,19 @@
-# SigmaOS Inkscape
+# SigmaOS-inkscape
 
-Inkscape integration for SigmaOS - vector graphics editor.
+> Inkscape vector editor launcher
+
+## Status
+
+- **Component**: sigmaos-inkscape
+- **State**: Implemented — bash launcher component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-inkscape
 
 ## Overview
 
-SigmaOS Inkscape provides a vector graphics editor for creating SVG graphics. Integration with SigmaOS creative and design systems.
+Inkscape vector editor launcher
 
-## Features
+## See Also
 
-- **Vector graphics**: Create vector graphics
-- **SVG support**: SVG format support
-- **Drawing tools**: Various drawing tools
-- **Text tools**: Text editing tools
-- **Export**: Export to various formats
-- **Themes**: SigmaOS theme integration
-- **Plugins**: Plugin support
-- **Documentation**: Comprehensive documentation
-
-## Installation
-
-```bash
-sudo pacman -S sigmaos-inkscape
-```
-
-## Configuration
-
-Inkscape is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/inkscape/`.
-
-## Usage
-
-```bash
-# Start Inkscape
-sigmaos-inkscape
-```
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-inkscape)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

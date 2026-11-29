@@ -1,41 +1,19 @@
-# SigmaOS Battle.net
+# SigmaOS-battlenet
 
-Battle.net integration for SigmaOS - Blizzard game launcher.
+> Battle.net client launcher
+
+## Status
+
+- **Component**: sigmaos-battlenet
+- **State**: Implemented — bash launcher component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-battlenet
 
 ## Overview
 
-SigmaOS Battle.net provides a Blizzard game launcher for Linux. Integration with SigmaOS gaming and entertainment systems.
+Battle.net client launcher
 
-## Features
+## See Also
 
-- **Blizzard games**: Access Blizzard games
-- **Game library**: Manage game library
-- **Cloud saves**: Cloud save synchronization
-- **Proton**: Proton compatibility layer
-- **Themes**: SigmaOS theme integration
-- **Performance**: Optimized for performance
-- **Community**: Community features
-- **Documentation**: Comprehensive documentation
-
-## Installation
-
-```bash
-sudo pacman -S sigmaos-battlenet
-```
-
-## Configuration
-
-Battle.net is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/battlenet/`.
-
-## Usage
-
-```bash
-# Start Battle.net
-sigmaos-battlenet
-```
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-battlenet)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

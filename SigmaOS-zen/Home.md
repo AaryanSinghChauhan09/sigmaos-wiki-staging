@@ -1,38 +1,19 @@
-# SigmaOS Zen
+# SigmaOS-zen
 
-Zen web browser configured for SigmaOS with focus on simplicity and privacy.
+> Zen Browser launcher
+
+## Status
+
+- **Component**: sigmaos-zen
+- **State**: Implemented — bash launcher component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-zen
 
 ## Overview
 
-SigmaOS Zen provides Zen browser (Firefox fork) with a focus on simplicity, privacy, and modern design with SigmaOS integration.
+Zen Browser launcher
 
-## Features
+## See Also
 
-- Zen browser (Firefox fork)
-- Minimalist design
-- Privacy-focused
-- SigmaOS theme integration
-- Modern UI
-- Performance optimizations
-
-## Installation
-
-Install via SigmaOS package manager:
-
-```bash
-sigmaos install zen
-```
-
-## Configuration
-
-Zen is pre-configured with:
-- SigmaOS theme support
-- Minimalist interface
-- Privacy settings
-- Custom tab design
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-zen)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)
