@@ -11,9 +11,9 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (393)
+## Implemented Component Repositories (398)
 
-### Desktop (8)
+### Desktop (9)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
 - [SigmaOS-display-manager](./SigmaOS-display-manager)
 - [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu)
@@ -23,6 +23,7 @@
 - [SigmaOS-session-manager](./SigmaOS-session-manager)
 - [SigmaOS-theme-engine](./SigmaOS-theme-engine)
 - [SigmaOS-theme](./SigmaOS-theme)
+- [SigmaOS-welcome](./SigmaOS-welcome/Home)
 
 ### Hardware (1)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)
@@ -64,8 +65,9 @@
 - [SigmaOS-update](./SigmaOS-update)
 - [SigmaOS-xtask](./SigmaOS-xtask/Home)
 
-### Packaging (34)
+### Packaging (35)
 - [SigmaOS-apt](./SigmaOS-apt/Home)
+- [SigmaOS-aur](./SigmaOS-aur/Home)
 - [SigmaOS-bin-cache](./SigmaOS-bin-cache)
 - [SigmaOS-dnf](./SigmaOS-dnf/Home)
 - [SigmaOS-downgrade](./SigmaOS-downgrade)
@@ -101,8 +103,9 @@
 - [SigmaOS-pkgstats](./SigmaOS-pkgstats)
 - [SigmaOS-timeshift](./SigmaOS-timeshift)
 
-### Security (8)
+### Security (9)
 - [SigmaOS-app-sandbox](./SigmaOS-app-sandbox)
+- [SigmaOS-secureboot](./SigmaOS-secureboot/Home)
 - [SigmaOS-boot-verify](./SigmaOS-boot-verify)
 - [SigmaOS-luks](./SigmaOS-luks/Home)
 - [SigmaOS-mount-namespace](./SigmaOS-mount-namespace)
@@ -120,7 +123,7 @@
 - [SigmaOS-zfs-progs](./SigmaOS-zfs-progs/Home)
 - [SigmaOS-zfs-snapshots](./SigmaOS-zfs-snapshots)
 
-### System (20)
+### System (22)
 - [SigmaOS-ab-boot](./SigmaOS-ab-boot)
 - [SigmaOS-bootctl](./SigmaOS-bootctl/Home)
 - [SigmaOS-cgroup-manager](./SigmaOS-cgroup-manager)
@@ -130,11 +133,13 @@
 - [SigmaOS-init-openrc](./SigmaOS-init-openrc/Home)
 - [SigmaOS-init-runit](./SigmaOS-init-runit/Home)
 - [SigmaOS-init-systemd](./SigmaOS-init-systemd/Home)
+- [SigmaOS-install](./SigmaOS-install/Home)
 - [SigmaOS-live-patch](./SigmaOS-live-patch)
 - [SigmaOS-locale-manager](./SigmaOS-locale-manager)
 - [SigmaOS-pipewire-studio](./SigmaOS-pipewire-studio)
 - [SigmaOS-power-manager](./SigmaOS-power-manager)
 - [SigmaOS-profile-spec](./SigmaOS-profile-spec/Home)
+- [SigmaOS-provision-owner](./SigmaOS-provision-owner/Home)
 - [SigmaOS-service-supervisor](./SigmaOS-service-supervisor)
 - [SigmaOS-sleep-inhibitor](./SigmaOS-sleep-inhibitor)
 - [SigmaOS-sysctl-manager](./SigmaOS-sysctl-manager)
