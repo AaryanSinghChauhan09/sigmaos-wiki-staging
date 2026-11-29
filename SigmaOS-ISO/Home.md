@@ -36,5 +36,24 @@ cargo test
 cargo clippy --all-targets -- -D warnings
 ```
 
+## sigmaos-install — interactive component selection
+
+The shipped installer (`iso/archiso/airootfs/usr/local/bin/sigmaos-install`)
+offers single-select menus on a real VT for each subsystem that has
+real package-backed alternatives:
+
+| Subsystem | Options | Notes |
+|---|---|---|
+| Session / DE + WM + display server | Hyprland (Wayland), Sway (Wayland), i3 (X11), KDE Plasma (Wayland) | each maps to its own package set |
+| Bootloader | GRUB, systemd-boot | systemd-boot writes ESP fallback loader + entries |
+| Login shell / dotfiles | bash, zsh, fish | all shipped in the base package set |
+| Color theme | tokyo-night, catppuccin, gruvbox | applied to waybar/hyprland configs (waybar sessions only) |
+
+Init system (`systemd`) and package manager (`pacman`) are fixed by
+design. Serial consoles, pipes, `--dry-run`, and
+`SIGMAOS_NONINTERACTIVE=1` never block on menus — they use env overrides
+(`SIGMAOS_SESSION`, `SIGMAOS_BOOTLOADER`, `SIGMAOS_SHELL`, `SIGMAOS_THEME`)
+or defaults, keeping CI/e2e automation deterministic.
+
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
