@@ -1,47 +1,24 @@
-# SigmaOS Free File Sync
+# SigmaOS-free-file-sync
 
-Free File Sync integration for SigmaOS - file synchronization tool.
+file sync for SigmaOS.
 
 ## Overview
 
-SigmaOS Free File Sync provides a file synchronization tool for keeping files in sync across devices. Integration with SigmaOS file management and sync systems.
+`sigmaos-free-file-sync` — file sync.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **File synchronization**: Synchronize files across devices
-- **Real-time sync**: Real-time synchronization
-- **Selective sync**: Choose which files to sync
-- **Conflict resolution**: Conflict resolution
-- **Bandwidth control**: Limit sync bandwidth
-- **Themes**: SigmaOS theme integration
-- **Security**: SigmaOS security integration
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-free-file-sync
-```
-
-## Configuration
-
-Free File Sync is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/free-file-sync/`.
-
-## Usage
-
-```bash
-# Start Free File Sync
-sigmaos-free-file-sync
-
-# Create sync pair
-free-file-sync create-pair
-
-# Sync files
-free-file-sync sync
-```
+Candidates: freefilesync
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-free-file-sync)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-free-file-sync](https://github.com/AaryanSinghChauhan09/SigmaOS-free-file-sync)

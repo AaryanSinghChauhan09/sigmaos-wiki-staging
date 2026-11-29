@@ -1,15 +1,24 @@
 # SigmaOS-flet
 
-Flet Python Flutter UI framework integration for SigmaOS
+Flet Python UI for SigmaOS.
 
 ## Overview
-- **Category**: `platform`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-flet](https://github.com/AaryanSinghChauhan09/SigmaOS-flet)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
 
-## Architecture & Principles
-- `#![forbid(unsafe_code)]` enforced
-- Structured error handling via `thiserror`
-- Deterministic Arrange-Act-Assert unit tests
-- Environment-variable configuration only (no hardcoded credentials)
+`sigmaos-flet` — Flet Python UI.
+
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
+
+Candidates: flet
+
+## Links
+
+- Repository: [AaryanSinghChauhan09/SigmaOS-flet](https://github.com/AaryanSinghChauhan09/SigmaOS-flet)

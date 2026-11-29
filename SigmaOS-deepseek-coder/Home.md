@@ -1,47 +1,24 @@
-# SigmaOS DeepSeek Coder
+# SigmaOS-deepseek-coder
 
-DeepSeek Coder integration for SigmaOS - AI code generation model.
+DeepSeek Coder for SigmaOS.
 
 ## Overview
 
-SigmaOS DeepSeek Coder provides an AI code generation model. Integration with SigmaOS AI and code generation systems.
+`sigmaos-deepseek-coder` — DeepSeek Coder.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **AI code generation**: AI-powered code generation
-- **Code completion**: Code completion suggestions
-- **Multiple languages**: Support for multiple programming languages
-- **Local inference**: Local model inference
-- **Fine-tuning**: Model fine-tuning support
-- **Themes**: SigmaOS theme integration
-- **Security**: SigmaOS security integration
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-deepseek-coder
-```
-
-## Configuration
-
-DeepSeek Coder is configured to use SigmaOS security policies. Models are stored in `~/.local/share/deepseek-coder/`.
-
-## Usage
-
-```bash
-# Start DeepSeek Coder
-sigmaos-deepseek-coder
-
-# Generate code
-deepseek-coder generate "function to sort array"
-
-# Complete code
-deepseek-coder complete file.py
-```
+Candidates: deepseek-coder
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-deepseek-coder)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-deepseek-coder](https://github.com/AaryanSinghChauhan09/SigmaOS-deepseek-coder)

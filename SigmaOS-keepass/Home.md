@@ -1,47 +1,24 @@
-# SigmaOS KeePass
+# SigmaOS-keepass
 
-KeePass integration for SigmaOS - password manager.
+KeePassXC for SigmaOS.
 
 ## Overview
 
-SigmaOS KeePass provides a password manager for secure password storage. Integration with SigmaOS security and password management systems.
+`sigmaos-keepass` — KeePassXC.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Password storage**: Secure password storage
-- **Encryption**: Strong encryption
-- **Auto-type**: Auto-type support
-- **Browser integration**: Browser integration
-- **Import/export**: Import and export passwords
-- **Themes**: SigmaOS theme integration
-- **Security**: SigmaOS security integration
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-keepass
-```
-
-## Configuration
-
-KeePass is configured to use SigmaOS security policies. Databases are stored in `~/KeePass/`.
-
-## Usage
-
-```bash
-# Start KeePass
-sigmaos-keepass
-
-# Create a database
-keepassxc --create database.kdbx
-
-# Open a database
-keepassxc database.kdbx
-```
+Candidates: keepassxc
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-keepass)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-keepass](https://github.com/AaryanSinghChauhan09/SigmaOS-keepass)

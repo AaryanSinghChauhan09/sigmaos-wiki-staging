@@ -1,47 +1,24 @@
-# SigmaOS KDE Connect
+# SigmaOS-kde-connect
 
-KDE Connect integration for SigmaOS - device integration and file sharing.
+KDE Connect for SigmaOS.
 
 ## Overview
 
-SigmaOS KDE Connect provides device integration and file sharing between devices. Integration with SigmaOS communication and file sharing systems.
+`sigmaos-kde-connect` — KDE Connect.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Device pairing**: Pair devices
-- **File sharing**: Share files between devices
-- **Clipboard sync**: Sync clipboard
-- **Notifications**: Notification sync
-- **Media control**: Media playback control
-- **Themes**: SigmaOS theme integration
-- **Security**: SigmaOS security integration
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-kde-connect
-```
-
-## Configuration
-
-KDE Connect is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/kdeconnect/`.
-
-## Usage
-
-```bash
-# Start KDE Connect
-sigmaos-kde-connect
-
-# Pair a device
-kdeconnect-cli --pair device-id
-
-# Share a file
-kdeconnect-cli --share-file file.txt device-id
-```
+Candidates: kdeconnect
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-kde-connect)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-kde-connect](https://github.com/AaryanSinghChauhan09/SigmaOS-kde-connect)

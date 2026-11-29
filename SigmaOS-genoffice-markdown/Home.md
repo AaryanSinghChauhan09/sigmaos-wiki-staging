@@ -1,20 +1,24 @@
 # SigmaOS-genoffice-markdown
 
-> SigmaOS-genoffice-markdown
-
-## Status
-
-- **Component**: SigmaOS-genoffice-markdown
-- **State**: Implemented — source code present
-- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-markdown
+GenOffice Markdown for SigmaOS.
 
 ## Overview
 
-**SigmaOS GenOffice — Markdown editor component**
+`sigmaos-genoffice-markdown` — GenOffice Markdown.
 
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-## See Also
+## Commands
 
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
-- [sigmaos-wiki-staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging) — centralized wiki planning repository
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
+
+Candidates: genoffice-markdown
+
+## Links
+
+- Repository: [AaryanSinghChauhan09/SigmaOS-genoffice-markdown](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-markdown)

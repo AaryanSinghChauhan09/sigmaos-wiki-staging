@@ -1,47 +1,24 @@
-# SigmaOS OpenClaw
+# SigmaOS-openclaw
 
-OpenClaw integration for SigmaOS - AI agent framework.
+OpenClaw for SigmaOS.
 
 ## Overview
 
-SigmaOS OpenClaw provides an AI agent framework for building intelligent agents. Integration with SigmaOS AI and agent systems.
+`sigmaos-openclaw` — OpenClaw.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **AI agents**: Build intelligent AI agents
-- **Task automation**: Task automation
-- **Tool integration**: Tool integration
-- **Memory**: Agent memory and context
-- **Multi-agent**: Multi-agent collaboration
-- **Themes**: SigmaOS theme integration
-- **Security**: SigmaOS security integration
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-openclaw
-```
-
-## Configuration
-
-OpenClaw is configured to use SigmaOS security policies. Configuration is stored in `~/.config/openclaw/`.
-
-## Usage
-
-```python
-from openclaw import Agent, Task
-
-# Create an agent
-agent = Agent(name='Assistant', capabilities=['chat', 'search'])
-
-# Create a task
-task = Task(description='Answer user question', agent=agent)
-result = task.execute()
-```
+Candidates: openclaw
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-openclaw)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-openclaw](https://github.com/AaryanSinghChauhan09/SigmaOS-openclaw)

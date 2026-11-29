@@ -1,47 +1,24 @@
-# SigmaOS Altair
+# SigmaOS-altair
 
-Altair integration for SigmaOS - declarative visualization library for Python.
+Altair GUI framework for SigmaOS.
 
 ## Overview
 
-SigmaOS Altair provides a declarative visualization library for Python. Integration with SigmaOS data science and visualization systems.
+`sigmaos-altair` — Altair GUI framework.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Declarative**: Describe visualizations declaratively
-- **Grammar of graphics**: Based on grammar of graphics
-- **Interactive**: Interactive visualizations with Vega-Lite
-- **Python**: Python API
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Examples**: Example visualizations
-- **Performance**: Optimized for performance
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-altair
-```
-
-## Usage
-
-```python
-import altair as alt
-import pandas as pd
-
-# Create a visualization
-chart = alt.Chart(data).mark_point().encode(
-    x='x:Q',
-    y='y:Q',
-    color='category:N'
-)
-
-# Display the chart
-chart.show()
-```
+Candidates: altair
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-altair)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-altair](https://github.com/AaryanSinghChauhan09/SigmaOS-altair)

@@ -1,20 +1,24 @@
 # SigmaOS-GTK
 
-> GTK build patches & theming glue
-
-## Status
-
-- **Component**: SigmaOS-gtk
-- **State**: Implemented — source code present
-- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-GTK
+GTK toolkit for SigmaOS.
 
 ## Overview
 
-**GTK native toolkit integration for SigmaOS**
+`sigmaos-gtk` — GTK toolkit.
 
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-## See Also
+## Commands
 
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
-- [sigmaos-wiki-staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging) — centralized wiki planning repository
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
+
+Candidates: gtk3 gtk4
+
+## Links
+
+- Repository: [AaryanSinghChauhan09/SigmaOS-GTK](https://github.com/AaryanSinghChauhan09/SigmaOS-GTK)

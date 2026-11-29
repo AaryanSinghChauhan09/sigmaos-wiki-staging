@@ -1,47 +1,24 @@
-# SigmaOS Local Send
+# SigmaOS-local-send
 
-Local Send integration for SigmaOS - local file sharing.
+LocalSend for SigmaOS.
 
 ## Overview
 
-SigmaOS Local Send provides local file sharing between devices on the same network. Integration with SigmaOS file sharing and communication systems.
+`sigmaos-local-send` — LocalSend.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Local sharing**: Share files locally
-- **No internet**: No internet required
-- **Cross-platform**: Works across platforms
-- **File transfer**: File transfer between devices
-- **Security**: Encrypted file transfer
-- **Themes**: SigmaOS theme integration
-- **Security**: SigmaOS security integration
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-local-send
-```
-
-## Configuration
-
-Local Send is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/local-send/`.
-
-## Usage
-
-```bash
-# Start Local Send
-sigmaos-local-send
-
-# Share a file
-local-send share file.txt
-
-# Receive files
-local-send receive
-```
+Candidates: localsend
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-local-send)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-local-send](https://github.com/AaryanSinghChauhan09/SigmaOS-local-send)

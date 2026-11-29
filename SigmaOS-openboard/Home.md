@@ -1,41 +1,24 @@
-# SigmaOS OpenBoard
+# SigmaOS-openboard
 
-OpenBoard integration for SigmaOS - interactive whiteboard.
+OpenBoard for SigmaOS.
 
 ## Overview
 
-SigmaOS OpenBoard provides an interactive whiteboard for education and presentations. Integration with SigmaOS education and presentation systems.
+`sigmaos-openboard` — OpenBoard.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Interactive whiteboard**: Interactive whiteboard
-- **Drawing tools**: Various drawing tools
-- **Presentation mode**: Presentation mode
-- **Collaboration**: Real-time collaboration
-- **Export**: Export to various formats
-- **Themes**: SigmaOS theme integration
-- **Education**: Education-focused features
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-openboard
-```
-
-## Configuration
-
-OpenBoard is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/openboard/`.
-
-## Usage
-
-```bash
-# Start OpenBoard
-sigmaos-openboard
-```
+Candidates: openboard
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-openboard)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-openboard](https://github.com/AaryanSinghChauhan09/SigmaOS-openboard)

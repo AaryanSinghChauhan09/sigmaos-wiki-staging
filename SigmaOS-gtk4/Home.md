@@ -1,20 +1,24 @@
 # SigmaOS-gtk4
 
-> SigmaOS-gtk4
-
-## Status
-
-- **Component**: SigmaOS-gtk4
-- **State**: Implemented — source code present
-- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-gtk4
+GTK4 toolkit for SigmaOS.
 
 ## Overview
 
-**SigmaOS GTK4 — modern GTK4 UI toolkit integration**
+`sigmaos-gtk4` — GTK4 toolkit.
 
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-## See Also
+## Commands
 
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
-- [sigmaos-wiki-staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging) — centralized wiki planning repository
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
+
+Candidates: gtk4
+
+## Links
+
+- Repository: [AaryanSinghChauhan09/SigmaOS-gtk4](https://github.com/AaryanSinghChauhan09/SigmaOS-gtk4)

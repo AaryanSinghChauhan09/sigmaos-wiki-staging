@@ -1,41 +1,24 @@
-# SigmaOS ggplot2
+# SigmaOS-ggplot2
 
-ggplot2 integration for SigmaOS - R visualization library.
+ggplot2 plotting for SigmaOS.
 
 ## Overview
 
-SigmaOS ggplot2 provides a powerful visualization library for R. Integration with SigmaOS data science and visualization systems.
+`sigmaos-ggplot2` — ggplot2 plotting.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Grammar of graphics**: Based on grammar of graphics
-- **R**: R API
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Examples**: Example visualizations
-- **Performance**: Optimized for performance
-- **Extension**: Extensible with packages
-- **Community**: Large community and ecosystem
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-ggplot2
-```
-
-## Usage
-
-```r
-library(ggplot2)
-
-# Create a visualization
-ggplot(mtcars, aes(x = wt, y = mpg, color = factor(cyl))) +
-  geom_point() +
-  labs(title = "MPG vs Weight")
-```
+Candidates: ggplot2
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-ggplot2)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-ggplot2](https://github.com/AaryanSinghChauhan09/SigmaOS-ggplot2)

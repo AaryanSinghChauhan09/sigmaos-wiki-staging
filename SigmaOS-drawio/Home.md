@@ -1,41 +1,24 @@
-# SigmaOS Draw.io
+# SigmaOS-drawio
 
-draw.io integration for SigmaOS - diagramming tool.
+diagrams tool for SigmaOS.
 
 ## Overview
 
-SigmaOS Draw.io provides a diagramming tool for creating flowcharts, diagrams, and visualizations. Integration with SigmaOS productivity and design systems.
+`sigmaos-drawio` — diagrams tool.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Diagramming**: Create various types of diagrams
-- **Flowcharts**: Flowchart creation
-- **UML**: UML diagram support
-- **Network diagrams**: Network diagram support
-- **Export**: Export to various formats
-- **Themes**: SigmaOS theme integration
-- **Collaboration**: Real-time collaboration
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-drawio
-```
-
-## Configuration
-
-Draw.io is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/drawio/`.
-
-## Usage
-
-```bash
-# Start Draw.io
-sigmaos-drawio
-```
+Candidates: drawio
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-drawio)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-drawio](https://github.com/AaryanSinghChauhan09/SigmaOS-drawio)
