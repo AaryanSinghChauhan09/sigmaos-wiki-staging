@@ -1,0 +1,15 @@
+# SigmaOS-reflector
+
+Mirrorlist optimization tool for SigmaOS.
+
+## Features
+- `update` — Update mirrorlist with fastest mirrors
+- `status` — Show current mirrorlist status
+- `test` — Test mirror speeds
+- `backup` — Backup current mirrorlist
+- `restore` — Restore backed up mirrorlist
+
+## See Also
+- [[SigmaOS-apt]]
+- [[SigmaOS-pacman]]
+- [[SigmaOS-dnf]]
