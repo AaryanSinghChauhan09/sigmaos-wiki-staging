@@ -57,6 +57,17 @@ sigmaos-pkg-solver --repo repo.json remove <package> [--recursive] [--dry-run]
 
 The command checks for reverse dependencies and refuses to remove a package if other installed packages depend on it (unless `--recursive` is used).
 
+### check
+Check system consistency (like `pacman -Qk`).
+```bash
+sigmaos-pkg-solver --repo repo.json check [package] [--deps] [--files]
+```
+- `package`: Check specific package only (optional)
+- `--deps`: Check for missing dependencies only
+- `--files`: Check for file conflicts (placeholder)
+
+Reports missing dependencies and other consistency issues.
+
 ## Repository Format
 
 JSON file with structure:
