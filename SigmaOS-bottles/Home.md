@@ -10,3 +10,15 @@ Wine-bottle manager for running Windows applications and games on SigmaOS.
 
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-bottles)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+
+## Commands
+
+```sh
+sigmaos-bottles create <name> <gaming|application|custom> <prefix-path>
+sigmaos-bottles list
+sigmaos-bottles get <name>
+sigmaos-bottles env <name>
+sigmaos-bottles remove <name>
+sigmaos-bottles export
+sigmaos-bottles path
+```

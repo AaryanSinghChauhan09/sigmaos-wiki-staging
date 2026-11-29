@@ -15,14 +15,18 @@ SigmaOS security hardening system with compliance checking and audit capabilitie
 - **SOLID & Clean Code:** Follows DRY, KISS, YAGNI, defensive programming, and secure defaults.
 - **Rolling Release:** Continuously integrated with no static version release tags.
 
-## CLI Reference
-- **Binary:** `sigmaos-security-hardening`
-- **Subcommands / Actions:** `compliancechecker`
+## Commands
 
 ```sh
-sigmaos-security audit --audit-type all
-sigmaos-security audit --audit-type network --format json
-sigmaos-security audit --audit-type filesystem
+usage: sigmaos-security-hardening <command> [args]
+commands:
+  harden
+  audit
+  audit-json
+  cis
+  stig
+  all
+  config
 ```
 
 ## Configuration

@@ -10,3 +10,20 @@ Element/Matrix client config manager (rooms, servers, env-var tokens) in Rust fo
 
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-element)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+
+## Commands
+
+```sh
+usage: sigmaos-element <command> [args]
+commands:
+  init <server-url> <username>
+  show
+  api-url
+  room add <id> [alias] [enc]
+  room remove <id>
+  rooms
+  encrypted
+  token
+  validate-alias <alias>
+  path
+```
