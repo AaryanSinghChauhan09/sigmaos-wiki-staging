@@ -44,10 +44,18 @@ real package-backed alternatives:
 
 | Subsystem | Options | Notes |
 |---|---|---|
-| Session / DE + WM + display server | Hyprland (Wayland), Sway (Wayland), i3 (X11), KDE Plasma (Wayland) | each maps to its own package set |
+| Session / DE + WM + display server | Hyprland (Wayland), Sway (Wayland), i3 (X11), KDE Plasma (Wayland) | each maps to its own package set + config |
 | Bootloader | GRUB, systemd-boot | systemd-boot writes ESP fallback loader + entries |
 | Login shell / dotfiles | bash, zsh, fish | all shipped in the base package set |
-| Color theme | tokyo-night, catppuccin, gruvbox | applied to waybar/hyprland configs (waybar sessions only) |
+| Color theme | tokyo-night, catppuccin, gruvbox | Hyprland+waybar stylesheet; Sway gets waybar stylesheet |
+
+Each console session (Hyprland/Sway/i3) gets a generated `.bash_profile`
+carrying starship, editor/terminal env, and software-rendering fallbacks
+(`WLR_RENDERER=pixman`, `LIBGL_ALWAYS_SOFTWARE`, `GALLIUM_DRIVER=llvmpipe`)
+so it boots on VMs/llvmpipe the same way the live ISO does. Sway ships a
+real config (`include /etc/sway/config` + waybar bar) under
+`/usr/share/sigmaos/sessions/sway/`; i3 uses its packaged default (i3bar);
+Plasma launches via SDDM with no tty autologin.
 
 Init system (`systemd`) and package manager (`pacman`) are fixed by
 design. Serial consoles, pipes, `--dry-run`, and
