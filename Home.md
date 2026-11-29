@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (382)
+## Implemented Component Repositories (384)
 
 ### Desktop (8)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -62,7 +62,7 @@
 - [SigmaOS-update-system](./SigmaOS-update-system/Home)
 - [SigmaOS-xtask](./SigmaOS-xtask/Home)
 
-### Packaging (23)
+### Packaging (25)
 - [SigmaOS-apt](./SigmaOS-apt/Home)
 - [SigmaOS-bin-cache](./SigmaOS-bin-cache)
 - [SigmaOS-dnf](./SigmaOS-dnf/Home)
@@ -71,6 +71,7 @@
 - [SigmaOS-flatpak](./SigmaOS-flatpak/Home)
 - [SigmaOS-makepkg](./SigmaOS-makepkg)
 - [SigmaOS-pacman](./SigmaOS-pacman/Home)
+- [SigmaOS-pacman-key](./SigmaOS-pacman-key)
 - [SigmaOS-pkg-mirror](./SigmaOS-pkg-mirror)
 - [SigmaOS-pkg-solver](./SigmaOS-pkg-solver)
 - [SigmaOS-pkgfile](./SigmaOS-pkgfile)
@@ -79,6 +80,8 @@
 - [SigmaOS-aurutils](./SigmaOS-aurutils)
 - [SigmaOS-namcap](./SigmaOS-namcap)
 - [SigmaOS-expac](./SigmaOS-expac)
+- [SigmaOS-repo-add](./SigmaOS-repo-add)
+- [SigmaOS-repo-remove](./SigmaOS-repo-remove)
 - [SigmaOS-pm](./SigmaOS-pm/Home)
 - [SigmaOS-pockets](./SigmaOS-pockets)
 - [SigmaOS-ports-tree](./SigmaOS-ports-tree)
