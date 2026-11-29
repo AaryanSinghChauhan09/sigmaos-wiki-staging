@@ -18,3 +18,14 @@ Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
 - [sigmaos-wiki-staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging) — centralized wiki planning repository
+
+## Commands
+
+Launcher CLI that detects the best available backing application
+(candidates: libreoffice, gnumeric, onlyoffice-desktopeditors) and runs it.
+
+| Command | Description |
+|---|---|
+| `betteroffice-sheets list` | List candidate applications and install status |
+| `betteroffice-sheets status` | Detection status (exit 1 if none found) |
+| `betteroffice-sheets launch [app]` | Launch first available app, or a named one; args after `--` pass through |

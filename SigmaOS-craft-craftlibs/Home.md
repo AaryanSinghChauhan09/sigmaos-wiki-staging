@@ -13,3 +13,11 @@ Craft shared media and geometry libraries for SigmaOS
 - Structured error handling via `thiserror`
 - Deterministic Arrange-Act-Assert unit tests
 - Environment-variable configuration only (no hardcoded credentials)
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `list` | List registered craft components |
+| `status` | Show registry status |
+| `info <id>` | Show details for one component |

@@ -13,3 +13,14 @@ Craft presentation deck builder for SigmaOS
 - Structured error handling via `thiserror`
 - Deterministic Arrange-Act-Assert unit tests
 - Environment-variable configuration only (no hardcoded credentials)
+
+## Commands
+
+Launcher CLI that detects the best available backing application
+(candidates: libreoffice, onlyoffice-desktopeditors) and runs it.
+
+| Command | Description |
+|---|---|
+| `sigmaos-craft-deck list` | List candidate applications and install status |
+| `sigmaos-craft-deck status` | Detection status (exit 1 if none found) |
+| `sigmaos-craft-deck launch [app]` | Launch first available app, or a named one; args after `--` pass through |
