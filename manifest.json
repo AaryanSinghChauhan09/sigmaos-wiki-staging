@@ -350,6 +350,8 @@
       "webview",
       "wxpython",
       "wxwidgets"
-    ]
+    ],
+    "secureboot_e2e_blocker": "OVMF *.secboot.fd enforces SB, no setup mode/serial/debugcon/input \u2014 unsigned media rejected to static screen. Fix needs pre-enrolled OVMF_VARS.fd (offline UEFI var-store writer) or custom OVMF build. Auth-var blob format already verified vs go-uefi.",
+    "installer_selection": "COMPLETE: session(4)/bootloader(2)/shell(3)/theme(3) single-select + env overrides + VT-only prompting + package parity + apparmor"
   }
 }
