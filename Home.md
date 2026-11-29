@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (384)
+## Implemented Component Repositories (393)
 
 ### Desktop (8)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -62,7 +62,7 @@
 - [SigmaOS-update-system](./SigmaOS-update-system/Home)
 - [SigmaOS-xtask](./SigmaOS-xtask/Home)
 
-### Packaging (25)
+### Packaging (34)
 - [SigmaOS-apt](./SigmaOS-apt/Home)
 - [SigmaOS-bin-cache](./SigmaOS-bin-cache)
 - [SigmaOS-dnf](./SigmaOS-dnf/Home)
@@ -89,6 +89,15 @@
 - [SigmaOS-xbps](./SigmaOS-xbps/Home)
 - [SigmaOS-yay](./SigmaOS-yay/Home)
 - [SigmaOS-zypper](./SigmaOS-zypper/Home)
+- [SigmaOS-arch-update](./SigmaOS-arch-update)
+- [SigmaOS-checkupdates](./SigmaOS-checkupdates)
+- [SigmaOS-debtap](./SigmaOS-debtap)
+- [SigmaOS-paccache](./SigmaOS-paccache)
+- [SigmaOS-pacdiff](./SigmaOS-pacdiff)
+- [SigmaOS-paclist](./SigmaOS-paclist)
+- [SigmaOS-pacsearch](./SigmaOS-pacsearch)
+- [SigmaOS-pkgstats](./SigmaOS-pkgstats)
+- [SigmaOS-timeshift](./SigmaOS-timeshift)
 
 ### Security (8)
 - [SigmaOS-app-sandbox](./SigmaOS-app-sandbox)
