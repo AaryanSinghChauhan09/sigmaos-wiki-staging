@@ -340,6 +340,16 @@
     "batch_14_repos": 30,
     "version_fixes": 4,
     "skills_expanded_to": 72,
-    "total_pushed_this_session": 89
+    "total_pushed_this_session": 89,
+    "installer_single_select": "sigmaos-install: session(4)/bootloader(2)/shell(3) single-select, env overrides, non-interactive safe",
+    "secureboot_e2e": "auth-var blobs (EFI_VARIABLE_AUTHENTICATION_2) + secboot OVMF + sendkey/marker flow; CI iterating",
+    "repos_pending_rate_limit": [
+      "ultralight",
+      "wails",
+      "waydroid",
+      "webview",
+      "wxpython",
+      "wxwidgets"
+    ]
   }
 }
