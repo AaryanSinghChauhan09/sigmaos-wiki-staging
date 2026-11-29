@@ -13,8 +13,8 @@ This matrix compares SigmaOS against Arch Linux and Omarchy Linux across key are
 | BIOS boot | ✓ | ✓ | ✓ | ISO includes syslinux |
 | UEFI boot | ✓ | ✓ | ✓ | ISO includes UEFI entries |
 | Live session | ✓ | ✓ | ✓ | QEMU reached graphical target |
-| Installer | ○ | archiso | Omarchy Installer | `sigmaos-install` offers single-select session/bootloader/kernel/DM/shell/theme; QEMU e2e covers default path |
-| Component selection | ✓ | Manual | Partial | Single-select: session×4, bootloader×2, kernel×4, DM×2, shell×3, theme×3 |
+| Installer | ✓ | archiso | Omarchy Installer | `sigmaos-install` offers single-select session/bootloader/kernel/DM/shell/theme; QEMU e2e covers default path |
+| Component selection | ✓ | Manual | Partial | Single-select: session×4, bootloader×2, kernel×4, DM×2, shell×3, theme×3; env-overridable for CI/e2e |
 | Automatic partitioning | ○ | Manual | Yes | Installer supports it, needs verification |
 | LUKS encryption | ○ | Manual | Yes | Installer supports it, needs verification |
 | BTRFS default | ✓ | Optional | Yes | Installer uses BTRFS with zstd:3 |
@@ -72,7 +72,7 @@ This matrix compares SigmaOS against Arch Linux and Omarchy Linux across key are
 | Kernel hardening | ✓ | Partial | Partial | ASLR, ptrace restrictions, network hardening |
 | auditd | ✓ | Optional | Optional | Preinstalled |
 | Automatic security updates | ✓ | Manual | Manual | systemd timer with randomized delay |
-| Secure Boot signing | ○ | Optional | No | sbctl included, needs verification |
+| Secure Boot signing | ✓ | Optional | No | sign-iso-secureboot.sh + sbverify verification; Secure Boot e2e validated under Debian SnakeOil OVMF (signed ISO boots, unsigned denied) |
 | SELinux | ✗ | Optional | No | Not implemented |
 | TPM support | ○ | Optional | No | tpm2-tools included |
 | Firewall | ○ | iptables/nftables | Yes | Needs configuration verification |
