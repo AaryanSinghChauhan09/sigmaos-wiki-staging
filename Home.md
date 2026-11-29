@@ -11,11 +11,12 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (379)
+## Implemented Component Repositories (382)
 
-### Desktop (7)
+### Desktop (8)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
 - [SigmaOS-display-manager](./SigmaOS-display-manager)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu)
 - [SigmaOS-font-manager](./SigmaOS-font-manager)
 - [SigmaOS-input-manager](./SigmaOS-input-manager)
 - [SigmaOS-notification-daemon](./SigmaOS-notification-daemon)
@@ -61,15 +62,18 @@
 - [SigmaOS-update-system](./SigmaOS-update-system/Home)
 - [SigmaOS-xtask](./SigmaOS-xtask/Home)
 
-### Packaging (17)
+### Packaging (19)
 - [SigmaOS-apt](./SigmaOS-apt/Home)
 - [SigmaOS-bin-cache](./SigmaOS-bin-cache)
 - [SigmaOS-dnf](./SigmaOS-dnf/Home)
+- [SigmaOS-downgrade](./SigmaOS-downgrade)
 - [SigmaOS-emerge](./SigmaOS-emerge/Home)
 - [SigmaOS-flatpak](./SigmaOS-flatpak/Home)
+- [SigmaOS-makepkg](./SigmaOS-makepkg)
 - [SigmaOS-pacman](./SigmaOS-pacman/Home)
 - [SigmaOS-pkg-mirror](./SigmaOS-pkg-mirror)
 - [SigmaOS-pkg-solver](./SigmaOS-pkg-solver)
+- [SigmaOS-pkgfile](./SigmaOS-pkgfile)
 - [SigmaOS-pkgsrc](./SigmaOS-pkgsrc/Home)
 - [SigmaOS-pm](./SigmaOS-pm/Home)
 - [SigmaOS-pockets](./SigmaOS-pockets)
