@@ -29,9 +29,20 @@ Backtracking dependency solver for SigmaOS, split from `sigmaos-pkg-core` per th
 ```sh
 sigmaos-pkg-solver --repo repo.json solve firefox 'kernel>=6.0' [--json]
 sigmaos-pkg-solver --repo repo.json explain firefox
+sigmaos-pkg-solver --repo repo.json why libssl3
+sigmaos-pkg-solver --repo repo.json list
+sigmaos-pkg-solver --repo repo.json info firefox
 ```
 
 Repo JSON: `{ "candidates": [...], "installed": [...] }` of pkg-core `Package` records.
+
+| Command | Description |
+|---|---|
+| `solve` | Compute install/upgrade/keep plan for roots |
+| `explain` | Show candidates a root could pick |
+| `why` | Explain reverse dependencies (why a package is installed) |
+| `list` | List all installed packages |
+| `info` | Show package metadata (name, version, deps, provides, conflicts) |
 
 ## Tests
 
