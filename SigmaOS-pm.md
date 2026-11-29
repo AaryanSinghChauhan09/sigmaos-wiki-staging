@@ -1,30 +1,43 @@
 # SigmaOS-pm
 
-**Category:** Packaging | **Language:** Bash | **License:** GPL-3.0-or-later | **Status:** Stable
-
-## Purpose
-
-Universal package manager dispatcher for SigmaOS. Detects the host package manager and delegates commands while tracking installs in the SigmaOS solver database.
+Universal package manager dispatcher for SigmaOS.
 
 ## Features
 
-- **Auto-detection** — Detects pacman, apt-get, dnf, zypper, xbps-install, pkg_add, emerge
-- **Unified commands** — `install`, `remove`, `update`, `search`, `info`, `list`
-- **Solver integration** — Tracks installs in SigmaOS package solver DB
-- **Health check** — `doctor` command verifies package manager availability
+Auto-detects the host package manager and delegates commands:
+- pacman (Arch Linux)
+- apt-get (Debian/Ubuntu)
+- dnf (Fedora/RHEL)
+- zypper (openSUSE)
+- xbps-install (Void Linux)
+- pkg_add (OpenBSD/FreeBSD)
+- emerge (Gentoo)
 
-## Usage
+## Commands
 
 ```bash
-sigmaos-pm install firefox
-sigmaos-pm update
-sigmaos-pm search kernel
-sigmaos-pm which
-sigmaos-pm doctor
+sigmaos-pm install <pkg>...    # Install packages
+sigmaos-pm remove <pkg>...     # Remove packages
+sigmaos-pm update              # Update package lists and upgrade
+sigmaos-pm search <query>      # Search for packages
+sigmaos-pm info <pkg>          # Show package information
+sigmaos-pm list                # List installed packages
+sigmaos-pm doctor              # Check package manager health
+sigmaos-pm which               # Show detected package manager
 ```
 
-## See Also
+## Package Tracking
 
-- [SigmaOS-pkg-solver](SigmaOS-pkg-solver) — Dependency solver
-- [SigmaOS-pkg-core](SigmaOS-pkg-core) — Package database
-- [SigmaOS-system-profile](SigmaOS-system-profile) — Declarative configuration
+Tracks installed packages in the SigmaOS solver DB at
+`~/.local/share/sigmaos/pm/repo.json` using sigmaos-pkg-solver.
+
+## See Also
+- [[SigmaOS-pkg-solver]]
+- [[SigmaOS-pkg-core]]
+- [[SigmaOS-pacman]]
+- [[SigmaOS-apt]]
+- [[SigmaOS-dnf]]
+- [[SigmaOS-emerge]]
+- [[SigmaOS-xbps]]
+- [[SigmaOS-zypper]]
+- [[SigmaOS-pkgsrc]]

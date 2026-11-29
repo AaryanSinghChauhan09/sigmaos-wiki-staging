@@ -1,56 +1,79 @@
 # SigmaOS-pkg-solver
 
-**Category:** Package Management | **Language:** Rust | **License:** GPL-3.0-or-later | **Status:** Stable
+Dependency solver for SigmaOS package management.
 
-## Purpose
+## CLI Commands
 
-Backtracking dependency solver for SigmaOS, split from `sigmaos-pkg-core` per the Distro Inspiration Plan. Where pkg-core walks a single-candidate-per-name graph, pkg-solver performs real version selection across multi-version repositories — the apt/edsp/alpm-style layer.
-
-## Features
-
-- **Version selection** — newest-satisfying-first candidate ordering
-- **Virtual `provides`** — dependency names resolve to any real package offering them (installed or candidate)
-- **Two-way conflicts** — enforced against selections, candidates, and the installed set
-- **Unit propagation + MRV branching** — forced picks first, then branch on the requirement with fewest viable candidates
-- **Minimal-change rules** — installed packages satisfy deps in place; roots prefer the best candidate (upgrade path)
-- **Apt-style error reporting** — unsatisfiable requirements name the constraining sources
-- **Node budget guard** — `DEFAULT_NODE_BUDGET` prevents exponential blowup
-
-## API
-
-| Item | Description |
-|---|---|
-| `Universe` | candidates + installed `Package` records (pkg-core types) |
-| `Solver::solve(roots)` | returns `Solution { install, upgrade, keep }` |
-| `SolveError` | `Unsatisfiable`, `Conflict`, `InstalledConflict`, `InstalledUnsatisfied`, `BudgetExceeded`, `SelfConflict` |
-
-## CLI
-
-```sh
-sigmaos-pkg-solver --repo repo.json solve firefox 'kernel>=6.0' [--json]
-sigmaos-pkg-solver --repo repo.json explain firefox
-sigmaos-pkg-solver --repo repo.json why libssl3
-sigmaos-pkg-solver --repo repo.json list
-sigmaos-pkg-solver --repo repo.json info firefox
+### solve
+Compute an install plan for given roots.
+```bash
+sigmaos-pkg-solver --repo repo.json solve <roots...> [--json] [--held <pkg>]
 ```
 
-Repo JSON: `{ "candidates": [...], "installed": [...] }` of pkg-core `Package` records.
+### explain
+Dry-run explanation of candidate selection.
+```bash
+sigmaos-pkg-solver --repo repo.json explain <root>
+```
 
-| Command | Description |
-|---|---|
-| `solve` | Compute install/upgrade/keep plan for roots |
-| `explain` | Show candidates a root could pick |
-| `why` | Explain reverse dependencies (why a package is installed) |
-| `list` | List all installed packages |
-| `info` | Show package metadata (name, version, deps, provides, conflicts) |
-| `search` | Search packages by name or description (like `pacman -Ss` / `apt-cache search`) |
+### why
+Explain why a package is installed (reverse dependency).
+```bash
+sigmaos-pkg-solver --repo repo.json why <package>
+```
 
-## Tests
+### list
+List all installed packages.
+```bash
+sigmaos-pkg-solver --repo repo.json list
+```
 
-15 AAA unit tests: chains, diamonds, backtracking on conflicts, provides, installed keep/upgrade semantics, root pinning, unsat explanations.
+### info
+Show package metadata.
+```bash
+sigmaos-pkg-solver --repo repo.json info <package>
+```
+
+### search
+Search packages by name or description (like `pacman -Ss` / `apt-cache search`).
+```bash
+sigmaos-pkg-solver --repo repo.json search <query> [--installed] [--repo]
+```
+
+### add
+Add a package to the repository (reads JSON from stdin or file).
+```bash
+echo '{"name":"foo","version":"1.0",...}' | sigmaos-pkg-solver --repo repo.json add --stdin --installed
+sigmaos-pkg-solver --repo repo.json add --file pkg.json [--installed]
+```
+
+## Repository Format
+
+JSON file with structure:
+```json
+{
+  "candidates": [Package...],
+  "installed": [Package...],
+  "held": ["package-name", ...]
+}
+```
+
+Package record:
+```json
+{
+  "name": "package-name",
+  "version": "1.0",
+  "arch": "x86_64",
+  "description": "Package description",
+  "depends": ["dep1", "dep2"],
+  "provides": ["virtual-pkg"],
+  "conflicts": ["conflicting-pkg"],
+  "installed": true
+}
+```
 
 ## See Also
-
-- [SigmaOS-pkg-core](SigmaOS-pkg-core) — package database & records
-- [SigmaOS-pockets](SigmaOS-pockets) — release pocket candidate selection
-- [SigmaOS-update-system](SigmaOS-update-system) — rolling-release update manager
+- [[SigmaOS-pkg-core]]
+- [[SigmaOS-pm]]
+- [[SigmaOS-pacman]]
+- [[SigmaOS-apt]]
