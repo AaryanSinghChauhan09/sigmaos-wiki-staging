@@ -1,12 +1,38 @@
 # SigmaOS-docker
 
-Docker compose file parser and service lister in Rust for SigmaOS.
+> Rootless container engine tooling
+
+## Status
+
+- **Component**: sigmaos-docker
+- **State**: Implemented — Rust CLI over OmarchyDockerRootlessEngine
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-docker
 
 ## Overview
 
-`SigmaOS-docker` is a modular Rust component for SigmaOS.
+SigmaOS-native rootless container tooling inspired by Omarchy's
+docker-no-group approach. Generates the configuration needed to run
+Docker (or Podman) rootless: `daemon.json`, `/etc/subuid`/`subgid`
+entries, a systemd user unit for `dockerd-rootless`, and rootless
+`docker run` commands with user-namespace isolation.
 
-## Links
+## Commands
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-docker)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+```sh
+sigmaos-docker daemon-json [--mode rootless|podman|privileged]
+sigmaos-docker subuid <user>
+sigmaos-docker systemd-unit
+sigmaos-docker run <name> <image>
+sigmaos-docker mode [mode]
+```
+
+## Modes
+
+- `rootless` (default) — userns-remap, no-new-privileges, slirp4netns
+- `podman` — crun + netavark + keep-id
+- `privileged` — traditional docker group mode
+
+## See Also
+
+- [SigmaOS-container-engine](./SigmaOS-container-engine) — container engine component
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
