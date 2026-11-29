@@ -1,44 +1,19 @@
-# SigmaOS Neovim
+# SigmaOS-neovim
 
-Neovim integration for SigmaOS - extensible, modal text editor.
+> Neovim launcher with SigmaOS config-dir support
+
+## Status
+
+- **Component**: sigmaos-neovim
+- **State**: Implemented — bash launcher component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-neovim
 
 ## Overview
 
-SigmaOS Neovim provides a modern, extensible modal text editor with Lua scripting and SigmaOS theme integration.
+Neovim launcher with SigmaOS config-dir support
 
-## Features
+## See Also
 
-- **Modal editing**: Vim-style modal editing
-- **Lua scripting**: Extensible with Lua
-- **LSP support**: Language Server Protocol integration
-- **Treesitter**: Advanced syntax highlighting
-- **Telescope**: Fuzzy finder
-- **Themes**: SigmaOS theme integration
-- **Plugins**: Extensive plugin ecosystem
-- **Remote editing**: Remote file editing
-
-## Installation
-
-```bash
-sudo pacman -S sigmaos-neovim
-```
-
-## Configuration
-
-Neovim is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/nvim/`.
-
-## Usage
-
-```bash
-# Start Neovim
-sigmaos-neovim
-
-# Edit a file
-sigmaos-neovim file.txt
-```
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-neovim)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

@@ -1,41 +1,19 @@
-# SigmaOS RetroArch
+# SigmaOS-retroarch
 
-RetroArch integration for SigmaOS - retro gaming emulator.
+> RetroArch libretro frontend launcher
+
+## Status
+
+- **Component**: sigmaos-retroarch
+- **State**: Implemented — bash launcher component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-retroarch
 
 ## Overview
 
-SigmaOS RetroArch provides a retro gaming emulator for playing classic games. Integration with SigmaOS gaming and entertainment systems.
+RetroArch libretro frontend launcher
 
-## Features
+## See Also
 
-- **Retro gaming**: Play retro games
-- **Multiple systems**: Support for multiple retro systems
-- **Emulation cores**: Various emulation cores
-- **Netplay**: Netplay support
-- **Shaders**: Shader support
-- **Themes**: SigmaOS theme integration
-- **Customization**: Highly customizable
-- **Documentation**: Comprehensive documentation
-
-## Installation
-
-```bash
-sudo pacman -S sigmaos-retroarch
-```
-
-## Configuration
-
-RetroArch is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/retroarch/`.
-
-## Usage
-
-```bash
-# Start RetroArch
-sigmaos-retroarch
-```
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-retroarch)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)
