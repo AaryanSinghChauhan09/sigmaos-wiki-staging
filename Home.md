@@ -11,9 +11,9 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (525)
+## Implemented Component Repositories (531)
 
-### Desktop (9)
+### Desktop (10)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
 - [SigmaOS-display-manager](./SigmaOS-display-manager)
 - [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu)
@@ -24,6 +24,7 @@
 - [SigmaOS-theme-engine](./SigmaOS-theme-engine)
 - [SigmaOS-theme](./SigmaOS-theme)
 - [SigmaOS-welcome](./SigmaOS-welcome/Home)
+- [SigmaOS-window-management-library](./SigmaOS-window-management-library/Home)
 
 ### Omarchy Applications (12)
 - [SigmaOS-omacalc](./SigmaOS-omacalc/Home)
@@ -39,7 +40,7 @@
 - [SigmaOS-omaview](./SigmaOS-omaview/Home)
 - [SigmaOS-omawrite](./SigmaOS-omawrite/Home)
 
-### Applications (19)
+### Applications (20)
 - [SigmaOS-battlenet](./SigmaOS-battlenet/Home)
 - [SigmaOS-darktable](./SigmaOS-darktable/Home)
 - [SigmaOS-epic-games](./SigmaOS-epic-games/Home)
@@ -60,6 +61,7 @@
 - [SigmaOS-vscode](./SigmaOS-vscode/Home)
 - [SigmaOS-web-developer-tools](./SigmaOS-web-developer-tools/Home)
 - [SigmaOS-zen](./SigmaOS-zen/Home)
+- [SigmaOS-webapp-manager](./SigmaOS-webapp-manager/Home)
 
 ### Services (6)
 - [SigmaOS-apache-flink](./SigmaOS-apache-flink/Home)
@@ -95,7 +97,7 @@
 ### Hardware (1)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)
 
-### Networking (8)
+### Networking (9)
 - [SigmaOS-dns-resolver](./SigmaOS-dns-resolver)
 - [SigmaOS-network-filter](./SigmaOS-network-filter)
 - [SigmaOS-vnc](./SigmaOS-vnc/Home)
@@ -103,6 +105,7 @@
 - [SigmaOS-vncserver](./SigmaOS-vncserver/Home)
 - [SigmaOS-wget](./SigmaOS-wget/Home)
 - [SigmaOS-wpa-supplicant](./SigmaOS-wpa-supplicant/Home)
+- [SigmaOS-vpn-pia](./SigmaOS-vpn-pia/Home)
 - [SigmaOS-zipkin](./SigmaOS-zipkin/Home)
 
 ### Other Components (24)
@@ -612,7 +615,7 @@
 - [SigmaOS-xorg-xauth](./SigmaOS-xorg-xauth/Home)
 - [SigmaOS-zabbix](./SigmaOS-zabbix/Home)
 
-### tools (30)
+### tools (33)
 - [SigmaOS-blender](./SigmaOS-blender/Home)
 - [SigmaOS-cline](./SigmaOS-cline/Home)
 - [SigmaOS-codexcli](./SigmaOS-codexcli/Home)
@@ -641,3 +644,6 @@
 - [SigmaOS-workspace](./SigmaOS-workspace/Home)
 - [SigmaOS-zathura](./SigmaOS-zathura/Home)
 - [SigmaOS-zettlr](./SigmaOS-zettlr/Home)
+- [SigmaOS-xapp](./SigmaOS-xapp/Home)
+- [SigmaOS-xapp-python](./SigmaOS-xapp-python/Home)
+- [SigmaOS-xapp-thumbnailers](./SigmaOS-xapp-thumbnailers/Home)
