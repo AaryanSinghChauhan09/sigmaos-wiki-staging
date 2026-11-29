@@ -1,44 +1,24 @@
-# SigmaOS Cline
+# SigmaOS-cline
 
-Cline integration for SigmaOS - AI coding assistant.
+AI code editor for SigmaOS.
 
 ## Overview
 
-SigmaOS Cline provides an AI coding assistant for VSCode. Integration with SigmaOS development tools and AI systems.
+`sigmaos-cline` — AI code editor.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **AI coding**: AI-powered code generation and completion
-- **VSCode extension**: VSCode extension
-- **Code review**: Automated code review
-- **Refactoring**: Code refactoring assistance
-- **Testing**: Test generation
-- **Documentation**: Documentation generation
-- **Themes**: SigmaOS theme integration
-- **Security**: SigmaOS security integration
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-cline
-```
-
-## Configuration
-
-Cline is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/cline/`.
-
-## Usage
-
-```bash
-# Install Cline extension
-code --install-extension sigmaos.cline
-
-# Use Cline
-# Open VSCode and use Cline commands
-```
+Candidates: cline cursor
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-cline)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-cline](https://github.com/AaryanSinghChauhan09/SigmaOS-cline)

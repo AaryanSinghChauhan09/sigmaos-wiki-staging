@@ -1,41 +1,24 @@
-# SigmaOS Thunderbird
+# SigmaOS-thunderbird
 
-Thunderbird integration for SigmaOS - open-source email client.
+Thunderbird email for SigmaOS.
 
 ## Overview
 
-SigmaOS Thunderbird provides a powerful, open-source email client with calendar integration. Built on Mozilla Thunderbird with SigmaOS theme integration.
+`sigmaos-thunderbird` — Thunderbird email.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Email**: Multiple account support (IMAP, POP3, SMTP)
-- **Calendar**: Built-in calendar with CalDAV support
-- **Address book**: Contact management with LDAP support
-- **RSS/Atom**: Feed reader
-- **Chat**: XMPP chat integration
-- **Extensions**: Extensible add-on system
-- **PGP**: OpenPGP encryption support
-- **Search**: Advanced search with indexing
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-thunderbird
-```
-
-## Configuration
-
-Thunderbird is configured to use the SigmaOS theme system. Accounts are configured in the application settings.
-
-## Usage
-
-```bash
-# Start Thunderbird
-sigmaos-thunderbird
-```
+Candidates: thunderbird
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-thunderbird)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-thunderbird](https://github.com/AaryanSinghChauhan09/SigmaOS-thunderbird)

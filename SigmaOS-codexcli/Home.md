@@ -1,47 +1,24 @@
-# SigmaOS CodexCLI
+# SigmaOS-codexcli
 
-CodexCLI integration for SigmaOS - AI coding assistant CLI.
+OpenAI Codex CLI for SigmaOS.
 
 ## Overview
 
-SigmaOS CodexCLI provides an AI coding assistant command-line interface. Integration with SigmaOS development tools and AI systems.
+`sigmaos-codexcli` — OpenAI Codex CLI.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **AI coding**: AI-powered code generation and completion
-- **CLI interface**: Command-line interface
-- **Code review**: Automated code review
-- **Refactoring**: Code refactoring assistance
-- **Testing**: Test generation
-- **Documentation**: Documentation generation
-- **Themes**: SigmaOS theme integration
-- **Security**: SigmaOS security integration
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-codexcli
-```
-
-## Configuration
-
-CodexCLI is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/codexcli/`.
-
-## Usage
-
-```bash
-# Start CodexCLI
-sigmaos-codexcli
-
-# Generate code
-codexcli generate "function to sort array"
-
-# Review code
-codexcli review file.py
-```
+Candidates: codexcli
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-codexcli)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-codexcli](https://github.com/AaryanSinghChauhan09/SigmaOS-codexcli)

@@ -1,51 +1,24 @@
-# SigmaOS dbt
+# SigmaOS-dbt
 
-dbt (data build tool) integration for SigmaOS - transformation framework for data teams.
+dbt data build tool for SigmaOS.
 
 ## Overview
 
-SigmaOS dbt provides a transformation framework that enables data teams to transform data in their warehouse by writing SELECT statements.
+`sigmaos-dbt` — dbt data build tool.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **SQL-based**: Write transformations in SQL
-- **Modular**: Reusable models and macros
-- **Testing**: Data tests and assertions
-- **Documentation**: Auto-generated documentation
-- **Version control**: All code in version control
-- **Incremental models**: Efficient incremental runs
-- **Hooks**: SQL hooks for pre/post processing
-- **Adapters**: Support for multiple warehouses
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-dbt
-```
-
-## Configuration
-
-dbt is configured to use the SigmaOS configuration system. Edit `~/.dbt/profiles.yml` for database connections.
-
-## Usage
-
-```bash
-# Initialize a dbt project
-dbt init
-
-# Run transformations
-dbt run
-
-# Run tests
-dbt test
-
-# Generate documentation
-dbt docs generate
-dbt docs serve
-```
+Candidates: dbt
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-dbt)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-dbt](https://github.com/AaryanSinghChauhan09/SigmaOS-dbt)

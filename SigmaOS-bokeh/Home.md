@@ -1,44 +1,24 @@
-# SigmaOS Bokeh
+# SigmaOS-bokeh
 
-Bokeh integration for SigmaOS - interactive visualization library for Python.
+interactive visualizations for SigmaOS.
 
 ## Overview
 
-SigmaOS Bokeh provides an interactive visualization library for Python. Integration with SigmaOS data science and visualization systems.
+`sigmaos-bokeh` — interactive visualizations.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Interactive**: Interactive visualizations
-- **Python**: Python API
-- **Web-based**: Web-based rendering
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Examples**: Example visualizations
-- **Performance**: Optimized for performance
-- **Integration**: Works with Pandas and other libraries
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-bokeh
-```
-
-## Usage
-
-```python
-from bokeh.plotting import figure, show
-from bokeh.io import output_notebook
-
-# Create a plot
-p = figure(title="My Plot")
-p.line([1, 2, 3, 4, 5], [6, 7, 2, 4, 5])
-
-# Show the plot
-show(p)
-```
+Candidates: bokeh bokeh-server
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-bokeh)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-bokeh](https://github.com/AaryanSinghChauhan09/SigmaOS-bokeh)

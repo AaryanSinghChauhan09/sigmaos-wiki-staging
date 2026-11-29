@@ -1,37 +1,24 @@
-# SigmaOS Airbyte
+# SigmaOS-airbyte
 
-Airbyte integration for SigmaOS - data integration platform.
+Airbyte data integration for SigmaOS.
 
 ## Overview
 
-SigmaOS Airbyte provides a data integration platform for syncing data from various sources. Integration with SigmaOS data pipeline systems.
+`sigmaos-airbyte` — Airbyte data integration.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Data integration**: Connect to various data sources
-- **ETL**: Extract, Transform, Load
-- **Connectors**: Extensive connector ecosystem
-- **Sync**: Automated data synchronization
-- **Monitoring**: Data pipeline monitoring
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Community**: Large community and ecosystem
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-airbyte
-```
-
-## Usage
-
-```bash
-# Start Airbyte
-sigmaos-airbyte
-```
+Candidates: airbyte
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-airbyte)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-airbyte](https://github.com/AaryanSinghChauhan09/SigmaOS-airbyte)

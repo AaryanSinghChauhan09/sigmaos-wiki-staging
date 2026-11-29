@@ -1,37 +1,24 @@
-# SigmaOS SQL
+# SigmaOS-sql
 
-SQL integration for SigmaOS - Structured Query Language tools.
+SQL tools for SigmaOS.
 
 ## Overview
 
-SigmaOS SQL provides Structured Query Language tools and interfaces. Integration with SigmaOS database and data analysis systems.
+`sigmaos-sql` — SQL tools.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **SQL clients**: Multiple SQL clients
-- **Query tools**: Query builders and tools
-- **Database support**: Support for multiple databases
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Examples**: SQL examples
-- **Performance**: Optimized for performance
-- **Community**: Large community and ecosystem
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-sql
-```
-
-## Usage
-
-```sql
--- SQL query
-SELECT * FROM users WHERE age > 18;
-```
+Candidates: sqlcmd mysql-client psql
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-sql)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-sql](https://github.com/AaryanSinghChauhan09/SigmaOS-sql)

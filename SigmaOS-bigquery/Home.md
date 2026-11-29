@@ -1,37 +1,24 @@
-# SigmaOS BigQuery
+# SigmaOS-bigquery
 
-BigQuery integration for SigmaOS - Google Cloud data warehouse.
+BigQuery CLI for SigmaOS.
 
 ## Overview
 
-SigmaOS BigQuery provides a Google Cloud data warehouse for data storage and analytics. Integration with SigmaOS data warehouse and analytics systems.
+`sigmaos-bigquery` — BigQuery CLI.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Data warehouse**: Cloud data warehouse
-- **Scalability**: Automatic scaling
-- **Storage**: Columnar storage
-- **Compute**: Separate compute and storage
-- **Security**: Advanced security features
-- **Integration**: Integration with Google Cloud services
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-bigquery
-```
-
-## Usage
-
-```bash
-# Connect to BigQuery
-bq query 'SELECT * FROM dataset.table'
-```
+Candidates: bq
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-bigquery)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-bigquery](https://github.com/AaryanSinghChauhan09/SigmaOS-bigquery)

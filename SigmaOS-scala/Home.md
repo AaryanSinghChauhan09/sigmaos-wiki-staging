@@ -1,41 +1,24 @@
-# SigmaOS Scala
+# SigmaOS-scala
 
-Scala integration for SigmaOS - JVM language with functional programming.
+Scala language for SigmaOS.
 
 ## Overview
 
-SigmaOS Scala provides a JVM language with functional programming capabilities. Integration with SigmaOS data science and big data systems.
+`sigmaos-scala` — Scala language.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **JVM language**: Runs on Java Virtual Machine
-- **Functional programming**: Functional programming paradigm
-- **Scala Spark**: Apache Spark integration
-- **Type system**: Advanced type system
-- **Concurrency**: Concurrency support
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Community**: Large community and ecosystem
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-scala
-```
-
-## Usage
-
-```scala
-// Scala code
-object Hello {
-  def main(args: Array[String]): Unit = {
-    println("Hello, World!")
-  }
-}
-```
+Candidates: scala scalac
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-scala)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-scala](https://github.com/AaryanSinghChauhan09/SigmaOS-scala)

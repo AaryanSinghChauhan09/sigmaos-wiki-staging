@@ -1,42 +1,24 @@
 # SigmaOS-chromium
 
-> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+Chromium browser for SigmaOS.
 
 ## Overview
-This was a micro-fork of Chromium we needed for live theme switching until upstream improved the policy-based refreshes. But that has now been done, and it's no longer necessary to maintain this fork, so the project has been archived.
 
-## Architecture
-- **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)
-- **Repository Layout:** `LICENSES/`, `scripts/`
+`sigmaos-chromium` — Chromium browser.
 
-## Design Principles
-- **Single Responsibility & Modularity:** Scoped as an independent SigmaOS component repository with explicit contracts.
-- **SOLID & Clean Code:** Follows DRY, KISS, YAGNI, defensive programming, and secure defaults.
-- **Rolling Release:** Continuously integrated with no static version release tags.
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-## CLI Reference
-Library / configuration component (no standalone CLI binary declared; see `src/lib.rs` or repository scripts).
+## Commands
 
-## Configuration
-Component metadata is declared in `COMPONENT.toml`:
-- `component.name` = `chromium`
-- `component.id` = `sigmaos-chromium`
-- `component.kind` = `component`
-- `component.license` = `GPL-3.0-or-later`
-- `component.metadata.category` = `sigmaos`
-- `component.metadata.branch` = `main`
-- `component.metadata.docs` = `github-wiki`
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-## Dependencies
-Standard SigmaOS runtime environment (no external Rust crate dependencies).
+Candidates: chromium chromium-browser
 
-## Testing
-Verify component integrity and scripts in the repository root:
+## Links
 
-```sh
-# Check repository scripts and configuration
-ls -la
-```
-
-## Contributing
-See [SigmaOS Development Guidelines](../Development-Guidelines)
+- Repository: [AaryanSinghChauhan09/SigmaOS-chromium](https://github.com/AaryanSinghChauhan09/SigmaOS-chromium)

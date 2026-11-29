@@ -1,37 +1,24 @@
-# SigmaOS Tableau
+# SigmaOS-tableau
 
-Tableau integration for SigmaOS - business intelligence and data visualization platform.
+Tableau Desktop for SigmaOS.
 
 ## Overview
 
-SigmaOS Tableau provides a business intelligence and data visualization platform. Integration with SigmaOS data analysis and visualization systems.
+`sigmaos-tableau` — Tableau Desktop.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Business intelligence**: Business intelligence platform
-- **Data visualization**: Interactive data visualization
-- **Dashboards**: Dashboard creation and sharing
-- **Data sources**: Connect to multiple data sources
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Community**: Large community and ecosystem
-- **Performance**: Optimized for performance
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-tableau
-```
-
-## Usage
-
-```bash
-# Start Tableau
-sigmaos-tableau
-```
+Candidates: tableau
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-tableau)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-tableau](https://github.com/AaryanSinghChauhan09/SigmaOS-tableau)

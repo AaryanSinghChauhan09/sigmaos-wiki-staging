@@ -1,37 +1,24 @@
-# SigmaOS Databricks
+# SigmaOS-databricks
 
-Databricks integration for SigmaOS - unified analytics platform.
+Databricks CLI for SigmaOS.
 
 ## Overview
 
-SigmaOS Databricks provides a unified analytics platform for data engineering, data science, and machine learning. Integration with SigmaOS big data and analytics systems.
+`sigmaos-databricks` — Databricks CLI.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Unified analytics**: Unified analytics platform
-- **Delta Lake**: Delta Lake storage
-- **Apache Spark**: Apache Spark integration
-- **MLflow**: Machine learning lifecycle management
-- **Notebooks**: Collaborative notebooks
-- **Jobs**: Job scheduling and orchestration
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-databricks
-```
-
-## Usage
-
-```bash
-# Start Databricks
-sigmaos-databricks
-```
+Candidates: databricks
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-databricks)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-databricks](https://github.com/AaryanSinghChauhan09/SigmaOS-databricks)

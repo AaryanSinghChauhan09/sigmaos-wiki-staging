@@ -1,37 +1,24 @@
-# SigmaOS SAS
+# SigmaOS-sas
 
-SAS integration for SigmaOS - statistical analysis software.
+SAS language for SigmaOS.
 
 ## Overview
 
-SigmaOS SAS provides statistical analysis software for data analysis and modeling. Integration with SigmaOS data science and statistics systems.
+`sigmaos-sas` — SAS language.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Statistical analysis**: Statistical analysis software
-- **Data management**: Data management and manipulation
-- **Modeling**: Statistical modeling
-- **Reporting**: Reporting and visualization
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Community**: Large community and ecosystem
-- **Performance**: Optimized for performance
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-sas
-```
-
-## Usage
-
-```bash
-# Start SAS
-sigmaos-sas
-```
+Candidates: sas
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-sas)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-sas](https://github.com/AaryanSinghChauhan09/SigmaOS-sas)

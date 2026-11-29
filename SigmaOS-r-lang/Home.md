@@ -1,41 +1,24 @@
-# SigmaOS R
+# SigmaOS-r-lang
 
-R integration for SigmaOS - statistical programming language.
+R language for SigmaOS.
 
 ## Overview
 
-SigmaOS R provides a statistical programming language for data analysis and visualization. Integration with SigmaOS data science and statistics systems.
+`sigmaos-r-lang` — R language.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Statistical computing**: Statistical computing and graphics
-- **R language**: R programming language
-- **Packages**: Extensive package ecosystem
-- **Data analysis**: Data analysis and modeling
-- **Visualization**: Data visualization with ggplot2
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Community**: Large community and ecosystem
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-r
-```
-
-## Usage
-
-```r
-# R code
-x <- c(1, 2, 3, 4, 5)
-y <- x^2
-
-# Print result
-print(y)
-```
+Candidates: R
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-r)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-r-lang](https://github.com/AaryanSinghChauhan09/SigmaOS-r-lang)

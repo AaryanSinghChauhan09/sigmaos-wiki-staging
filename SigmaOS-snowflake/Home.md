@@ -1,37 +1,24 @@
-# SigmaOS Snowflake
+# SigmaOS-snowflake
 
-Snowflake integration for SigmaOS - cloud data warehouse.
+Snowflake CLI for SigmaOS.
 
 ## Overview
 
-SigmaOS Snowflake provides a cloud data warehouse for data storage and analytics. Integration with SigmaOS data warehouse and analytics systems.
+`sigmaos-snowflake` — Snowflake CLI.
 
-## Features
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Data warehouse**: Cloud data warehouse
-- **Scalability**: Automatic scaling
-- **Storage**: Columnar storage
-- **Compute**: Separate compute and storage
-- **Security**: Advanced security features
-- **Integration**: Integration with various tools
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
+| Command | Description |
+|---|---|
+| `list` | Candidate applications and install status |
+| `launch` | Launch first available app (args after `--` pass through) |
+| `status` | Detection status |
 
-```bash
-sudo pacman -S sigmaos-snowflake
-```
-
-## Usage
-
-```bash
-# Connect to Snowflake
-snow sql -a account -u user
-```
+Candidates: snowsql
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-snowflake)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-snowflake](https://github.com/AaryanSinghChauhan09/SigmaOS-snowflake)
