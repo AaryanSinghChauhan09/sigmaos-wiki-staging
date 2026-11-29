@@ -71,12 +71,17 @@ def main():
                        if d.startswith(("SigmaOS-", "Sigma")) and
                        os.path.isdir(os.path.join(STAGING, d)))
     synced, skipped, failed = [], [], []
-    for repo in repos:
-        if not wiki_exists(repo):
+    # Parallelize the existence probe — ~400 serial ls-remote calls take
+    # minutes; a thread pool finishes in seconds.
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=24) as ex:
+        exists = dict(zip(repos, ex.map(wiki_exists, repos)))
+    for i, repo in enumerate(repos):
+        if not exists[repo]:
             skipped.append(repo)
             continue
         res = sync_repo(repo, args.dry_run)
-        print(f"{repo}: {res}")
+        print(f"{repo}: {res}", flush=True)
         if res.startswith(("pushed", "would-push", "nothing-to-commit")):
             synced.append(repo)
         else:
