@@ -33,3 +33,11 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `sigmaos-vlc list` | Media player candidates |
+| `launch` | Launch first available player |
+| `status` | Detection status |

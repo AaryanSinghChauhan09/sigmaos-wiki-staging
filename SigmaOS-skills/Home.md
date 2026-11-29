@@ -49,3 +49,11 @@ cargo fmt --check
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `sigmaos-skills list` | List installed skills |
+| `install <path>` / `remove <name>` | Manage skill links |
+| `status` | Skills dirs + count |

@@ -40,3 +40,11 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `sigmaos-aether-nvim init` | Create SigmaOS nvim dirs |
+| `link <path> [name]` | Symlink plugin/theme into pack/start |
+| `unlink <name>` / `list` / `status` | Manage and inspect plugins |

@@ -48,3 +48,11 @@ result = chain.run(question="What is SigmaOS?")
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-langchain)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `sigmaos-langchain list` | LLM backend candidates |
+| `sigmaos-langchain run <prompt>` | Run prompt via first available backend |
+| `sigmaos-langchain status` | Detection status |

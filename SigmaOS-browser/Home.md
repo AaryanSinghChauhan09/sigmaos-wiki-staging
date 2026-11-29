@@ -48,3 +48,11 @@ cargo fmt --check
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `sigmaos-browser list` | Candidate browsers + install status |
+| `sigmaos-browser status` | Detection status |
+| `sigmaos-browser launch [url]` | Launch first available browser |

@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (455)
+## Implemented Component Repositories (469)
 
 ### Desktop (9)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -95,10 +95,15 @@
 ### Hardware (1)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)
 
-### Networking (3)
+### Networking (8)
 - [SigmaOS-dns-resolver](./SigmaOS-dns-resolver)
 - [SigmaOS-network-filter](./SigmaOS-network-filter)
+- [SigmaOS-vnc](./SigmaOS-vnc/Home)
+- [SigmaOS-vnc-viewer](./SigmaOS-vnc-viewer/Home)
+- [SigmaOS-vncserver](./SigmaOS-vncserver/Home)
 - [SigmaOS-wget](./SigmaOS-wget/Home)
+- [SigmaOS-wpa-supplicant](./SigmaOS-wpa-supplicant/Home)
+- [SigmaOS-zipkin](./SigmaOS-zipkin/Home)
 
 ### Other Components (24)
 - [SigmaOS-ISO](./SigmaOS-ISO/Home)
@@ -572,12 +577,17 @@
 - [SigmaOS-zfs-integration](./SigmaOS-zfs-integration/Home)
 - [SigmaOS-zsh](./SigmaOS-zsh/Home)
 
-### system (3)
+### system (7)
 - [SigmaOS-generations](./SigmaOS-generations)
 - [SigmaOS-process-manager](./SigmaOS-process-manager)
 - [SigmaOS-user-manager](./SigmaOS-user-manager)
+- [SigmaOS-wiki-integration](./SigmaOS-wiki-integration/Home)
+- [SigmaOS-xfsprogs](./SigmaOS-xfsprogs/Home)
+- [SigmaOS-xkeyboard-config](./SigmaOS-xkeyboard-config/Home)
+- [SigmaOS-xorg-xauth](./SigmaOS-xorg-xauth/Home)
+- [SigmaOS-zabbix](./SigmaOS-zabbix/Home)
 
-### tools (23)
+### tools (28)
 - [SigmaOS-blender](./SigmaOS-blender/Home)
 - [SigmaOS-cline](./SigmaOS-cline/Home)
 - [SigmaOS-codexcli](./SigmaOS-codexcli/Home)
@@ -601,3 +611,8 @@
 - [SigmaOS-rustdesk](./SigmaOS-rustdesk/Home)
 - [SigmaOS-warp](./SigmaOS-warp/Home)
 - [SigmaOS-yazi](./SigmaOS-yazi/Home)
+- [SigmaOS-vokoscreen](./SigmaOS-vokoscreen/Home)
+- [SigmaOS-vulkan-loader](./SigmaOS-vulkan-loader/Home)
+- [SigmaOS-workspace](./SigmaOS-workspace/Home)
+- [SigmaOS-zathura](./SigmaOS-zathura/Home)
+- [SigmaOS-zettlr](./SigmaOS-zettlr/Home)

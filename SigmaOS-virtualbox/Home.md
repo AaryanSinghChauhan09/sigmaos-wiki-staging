@@ -45,3 +45,11 @@ VBoxManage list vms
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-virtualbox)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `list` / `show <vm>` | VMs via VBoxManage |
+| `start <vm> [--gui]` / `stop <vm>` | VM power control |
+| `launch` | Open VirtualBox GUI |
