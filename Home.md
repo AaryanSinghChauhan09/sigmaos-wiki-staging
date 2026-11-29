@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (410)
+## Implemented Component Repositories (413)
 
 ### Desktop (9)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -128,8 +128,9 @@
 - [SigmaOS-secrets-vault](./SigmaOS-secrets-vault)
 - [SigmaOS-tpm](./SigmaOS-tpm/Home)
 
-### Storage (7)
+### Storage (8)
 - [SigmaOS-btrfs-subvols](./SigmaOS-btrfs-subvols)
+- [SigmaOS-state-archive](./SigmaOS-state-archive/Home)
 - [SigmaOS-filesystem-manager](./SigmaOS-filesystem-manager)
 - [SigmaOS-snapshot](./SigmaOS-snapshot)
 - [SigmaOS-snapshot-scheduler](./SigmaOS-snapshot-scheduler)
@@ -165,8 +166,10 @@
 ### System Services (1)
 - [SigmaOS-notifications](./SigmaOS-notifications/Home)
 
-### Virtualization (1)
+### Virtualization (3)
 - [SigmaOS-container-engine](./SigmaOS-container-engine)
+- [SigmaOS-kvm](./SigmaOS-kvm/Home)
+- [SigmaOS-qemu](./SigmaOS-qemu/Home)
 
 ### api-tools (1)
 - [SigmaOS-iloveapi](./SigmaOS-iloveapi/Home)
