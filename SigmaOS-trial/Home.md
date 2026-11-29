@@ -1,22 +1,18 @@
-# SigmaOS Trial
+# SigmaOS-trial
 
-Trial environment for SigmaOS - provides a quick way to try SigmaOS without installation.
+> Trial-period tracker for components/features
+
+## Status
+
+- **Component**: sigmaos-trial
+- **State**: Implemented — bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-trial
 
 ## Overview
 
-SigmaOS Trial provides a trial environment for testing SigmaOS without requiring installation.
+Trial-period tracker for components/features
 
-## Features
+## See Also
 
-- **Live environment**: Run SigmaOS without installation
-- **USB boot**: Boot from USB drive
-- **Quick trial**: Fast trial experience
-- **Persistent option**: Optional persistent storage
-- **Safe testing**: Safe testing environment
-- **Full experience**: Full SigmaOS experience
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-trial)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

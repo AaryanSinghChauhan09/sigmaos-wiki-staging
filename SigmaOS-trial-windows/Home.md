@@ -1,21 +1,18 @@
-# SigmaOS Trial Windows
+# SigmaOS-trial-windows
 
-Windows-based trial environment for SigmaOS - provides a way to try SigmaOS components on Windows.
+> Trial-period tracker (Windows-oriented variant)
+
+## Status
+
+- **Component**: sigmaos-trial
+- **State**: Implemented — bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-trial-windows
 
 ## Overview
 
-SigmaOS Trial Windows provides a Windows-based environment for testing SigmaOS components without requiring Linux installation.
+Trial-period tracker (Windows-oriented variant)
 
-## Features
+## See Also
 
-- **Windows integration**: Run SigmaOS tools on Windows
-- **WSL support**: Windows Subsystem for Linux integration
-- **Virtual environment**: Virtual machine support
-- **Quick trial**: Fast trial experience
-- **Safe testing**: Safe testing environment
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-trial-windows)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

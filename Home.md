@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (442)
+## Implemented Component Repositories (453)
 
 ### Desktop (9)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -72,6 +72,25 @@
 ### Runtimes (2)
 - [SigmaOS-java](./SigmaOS-java/Home)
 - [SigmaOS-nodejs](./SigmaOS-nodejs/Home)
+
+### Suites (3)
+- [SigmaOS-creative-tools-complete](./SigmaOS-creative-tools-complete/Home)
+- [SigmaOS-music-production-complete](./SigmaOS-music-production-complete/Home)
+- [SigmaOS-office-suites-complete](./SigmaOS-office-suites-complete/Home)
+
+### Agent Tooling (2)
+- [SigmaOS-agent-skills](./SigmaOS-agent-skills/Home)
+- [SigmaOS-ai-skills](./SigmaOS-ai-skills/Home)
+
+### GUI Frameworks (3)
+- [SigmaOS-gui-frameworks](./SigmaOS-gui-frameworks/Home)
+- [SigmaOS-gui-frameworks-complete](./SigmaOS-gui-frameworks-complete/Home)
+- [SigmaOS-gui-toolkit](./SigmaOS-gui-toolkit/Home)
+
+### Utilities (3)
+- [SigmaOS-rl-probe-2207](./SigmaOS-rl-probe-2207/Home)
+- [SigmaOS-trial](./SigmaOS-trial/Home)
+- [SigmaOS-trial-windows](./SigmaOS-trial-windows/Home)
 
 ### Hardware (1)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)
