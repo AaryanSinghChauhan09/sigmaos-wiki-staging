@@ -3,11 +3,11 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS ISO Builder Multi-architecture ISO image builder with bootloader integration and live session creation Principles: - ZERO-COPY: Efficient file operations - FAIL-FAST: Early validation - LAYERED DESIGN: Separation of mechanism and policy - KISS: Simple, focused implementation The bootable SigmaOS system: an Linux-based live ISO with a pre-configured SigmaOS-inspired Hyprland desktop, plus the installer and release pipeline. This is the repository that produces the downloadable `.iso`.
+SigmaOS ISO Builder — multi-architecture live ISO image builder with bootloader integration, a live Hyprland session, and the release pipeline. Principles: ZERO-COPY file operations, FAIL-FAST validation, layered design (mechanism vs policy), KISS. This repository produces the downloadable `.iso` and ships the `sigmaos-install` script that turns it into an installed system — with single-select choice of session, bootloader, kernel, display manager, shell, and theme.
 
 ## Architecture
-- **Language / Runtime:** `rust` (Tier: `0`, Stability: `active`)
-- **Modules (`src/lib.rs`):** `installer`, `iso`
+- **Language / Runtime:** `rust` library (`installer`, `iso` modules) + `bash` shipped scripts (Tier: `0`, Stability: `active`)
+- **Two installers:** a Rust installer library under `installer/`/`src/` and the production `sigmaos-install` bash script shipped in the ISO airootfs (`iso/archiso/airootfs/usr/local/bin/`). The bash script is what runs on the live system and supports the single-select component menus below.
 
 ## Design Principles
 - **Single Responsibility & Modularity:** Scoped as an independent SigmaOS component repository with explicit contracts.
