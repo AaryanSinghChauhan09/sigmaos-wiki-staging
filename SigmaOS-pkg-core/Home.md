@@ -20,7 +20,7 @@ SigmaOS pkg-core — package management core. Provides a local package database,
 
 ## CLI Reference
 - **Binary:** `sigmaos-pkg-core`
-- **Subcommands / Actions:** `list`, `search`, `deps`, `add`, `install`, `remove`, `orphans`, `path`
+- **Subcommands / Actions:** `list`, `search`, `deps`, `add`, `install`, `remove`, `orphans`, `whatprovides`, `whatprovides-installed`, `stats`, `check`, `rdepends`, `info`, `path`
 
 ```sh
 sigmaos-pkg-core --help
