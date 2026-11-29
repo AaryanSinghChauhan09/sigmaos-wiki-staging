@@ -17,6 +17,17 @@ SigmaOS component: **pkg-solver** — backtracking dependency solver
 - `src/main.rs` — CLI entry point
 - `docs/` — architecture, principles, testing, security docs
 
+## CLI Commands
+
+- `solve` — Compute an install plan for given roots
+- `explain` — Show which candidates each root could pick
+- `why` — Explain why a package is installed (reverse dependency)
+- `list` — List all installed packages
+- `info` — Show package details
+- `search` — Search packages by name or description
+- `add` — Add a package to the repository
+- `remove` — Remove a package (like `pacman -R`)
+
 ## See Also
 
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
