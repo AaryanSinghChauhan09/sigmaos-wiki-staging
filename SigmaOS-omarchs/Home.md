@@ -1,23 +1,19 @@
-# SigmaOS Omarchs
+# SigmaOS-omarchs
 
-Archive and historical repository preservation for SigmaOS - preserves historical project data and archives.
+> Package browser — fuzzy search and install via sigmaos-pm
+
+## Status
+
+- **Component**: omarchs
+- **State**: Implemented — Omarchy-inspired bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-omarchs
 
 ## Overview
 
-SigmaOS Omarchs provides archival tools and preserves historical project data for SigmaOS, ensuring long-term data preservation.
+Package browser — fuzzy search and install via sigmaos-pm
 
-## Features
+## See Also
 
-- **Archive management**: Manage project archives
-- **Historical preservation**: Preserve historical data
-- **Compression**: Data compression for storage
-- **Integrity verification**: Verify archive integrity
-- **Backup**: Automated backup systems
-- **Recovery**: Data recovery tools
-- **Metadata**: Archive metadata management
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-omarchs)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

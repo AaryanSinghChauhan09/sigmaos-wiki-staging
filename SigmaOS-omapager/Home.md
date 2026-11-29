@@ -1,23 +1,19 @@
-# SigmaOS Omapager
+# SigmaOS-omapager
 
-Terminal pager for SigmaOS - enhanced text pager with search and navigation features.
+> Log/document pager launcher (bat, zathura, okular, xdg-open, less)
+
+## Status
+
+- **Component**: omapager
+- **State**: Implemented — Omarchy-inspired bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-omapager
 
 ## Overview
 
-SigmaOS Omapager provides an enhanced terminal pager for viewing text files and command output with search and navigation features.
+Log/document pager launcher (bat, zathura, okular, xdg-open, less)
 
-## Features
+## See Also
 
-- **Text viewing**: View text files and command output
-- **Search**: Search within text
-- **Navigation**: Easy navigation through large files
-- **Syntax highlighting**: Syntax highlighting for code
-- **Line numbers**: Line number display
-- **Scrolling**: Smooth scrolling
-- **Bookmarks**: Mark and jump to positions
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-omapager)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

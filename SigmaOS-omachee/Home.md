@@ -1,23 +1,19 @@
-# SigmaOS Omachee
+# SigmaOS-omachee
 
-Cheese and camera utilities for SigmaOS - camera management and image capture tools.
+> Cheatsheet/quick-help browser with fuzzy picker and grep filter
+
+## Status
+
+- **Component**: omachee
+- **State**: Implemented — Omarchy-inspired bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-omachee
 
 ## Overview
 
-SigmaOS Omachee provides camera management and image capture utilities for SigmaOS, including webcam support and image processing.
+Cheatsheet/quick-help browser with fuzzy picker and grep filter
 
-## Features
+## See Also
 
-- **Camera management**: Manage camera devices
-- **Image capture**: Capture images from cameras
-- **Video recording**: Record video from cameras
-- **Image processing**: Basic image processing
-- **Effects**: Camera effects and filters
-- **Streaming**: Camera streaming support
-- **Configuration**: Camera configuration tools
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-omachee)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

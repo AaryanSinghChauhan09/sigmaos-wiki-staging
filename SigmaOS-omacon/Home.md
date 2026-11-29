@@ -1,23 +1,19 @@
-# SigmaOS Omacon
+# SigmaOS-omacon
 
-Console and terminal utilities for SigmaOS - enhanced terminal tools and console applications.
+> Network connection manager launcher (nm-connection-editor, iwctl, nmtui)
+
+## Status
+
+- **Component**: omacon
+- **State**: Implemented — Omarchy-inspired bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-omacon
 
 ## Overview
 
-SigmaOS Omacon provides enhanced console and terminal utilities for SigmaOS, improving the command-line experience.
+Network connection manager launcher (nm-connection-editor, iwctl, nmtui)
 
-## Features
+## See Also
 
-- **Terminal tools**: Enhanced terminal utilities
-- **Console applications**: Console-based applications
-- **CLI tools**: Command-line interface tools
-- **Terminal emulation**: Terminal emulation features
-- **Color schemes**: Terminal color schemes
-- **Keyboard shortcuts**: Customizable keyboard shortcuts
-- **Productivity**: Productivity enhancements
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-omacon)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

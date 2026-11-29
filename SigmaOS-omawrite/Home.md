@@ -1,23 +1,19 @@
-# SigmaOS Omawrite
+# SigmaOS-omawrite
 
-Text editor and writing tools for SigmaOS - enhanced text editor with writing assistance.
+> Text/markdown editor launcher (gnome-text-editor, gedit, kate, neovim, nano, vim)
+
+## Status
+
+- **Component**: omawrite
+- **State**: Implemented — Omarchy-inspired bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-omawrite
 
 ## Overview
 
-SigmaOS Omawrite provides a text editor with writing assistance features for SigmaOS.
+Text/markdown editor launcher (gnome-text-editor, gedit, kate, neovim, nano, vim)
 
-## Features
+## See Also
 
-- **Text editing**: Full-featured text editor
-- **Writing assistance**: Grammar and style suggestions
-- **Markdown support**: Markdown editing and preview
-- **Syntax highlighting**: Code syntax highlighting
-- **Auto-save**: Automatic saving
-- **Templates**: Document templates
-- **Export**: Export to various formats
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-omawrite)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

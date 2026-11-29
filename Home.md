@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (398)
+## Implemented Component Repositories (410)
 
 ### Desktop (9)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -24,6 +24,20 @@
 - [SigmaOS-theme-engine](./SigmaOS-theme-engine)
 - [SigmaOS-theme](./SigmaOS-theme)
 - [SigmaOS-welcome](./SigmaOS-welcome/Home)
+
+### Omarchy Applications (12)
+- [SigmaOS-omacalc](./SigmaOS-omacalc/Home)
+- [SigmaOS-omacon](./SigmaOS-omacon/Home)
+- [SigmaOS-omacut](./SigmaOS-omacut/Home)
+- [SigmaOS-omadots](./SigmaOS-omadots/Home)
+- [SigmaOS-omachee](./SigmaOS-omachee/Home)
+- [SigmaOS-omapager](./SigmaOS-omapager/Home)
+- [SigmaOS-omarchs](./SigmaOS-omarchs/Home)
+- [SigmaOS-omareel](./SigmaOS-omareel/Home)
+- [SigmaOS-omasnap](./SigmaOS-omasnap/Home)
+- [SigmaOS-omaterm](./SigmaOS-omaterm/Home)
+- [SigmaOS-omaview](./SigmaOS-omaview/Home)
+- [SigmaOS-omawrite](./SigmaOS-omawrite/Home)
 
 ### Hardware (1)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)

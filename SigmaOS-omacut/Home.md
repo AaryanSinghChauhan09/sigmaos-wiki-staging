@@ -1,23 +1,19 @@
-# SigmaOS Omacut
+# SigmaOS-omacut
 
-Clipboard and cut/copy/paste utilities for SigmaOS - enhanced clipboard management and tools.
+> Media cutter launcher — lossless-cut, openshot-qt, kdenlive, pitivi, flowblade
+
+## Status
+
+- **Component**: omacut
+- **State**: Implemented — Omarchy-inspired bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-omacut
 
 ## Overview
 
-SigmaOS Omacut provides enhanced clipboard management and cut/copy/paste utilities for SigmaOS.
+Media cutter launcher — lossless-cut, openshot-qt, kdenlive, pitivi, flowblade
 
-## Features
+## See Also
 
-- **Clipboard history**: Track clipboard history
-- **Advanced paste**: Paste with formatting options
-- **Clipboard sync**: Sync clipboard across devices
-- **Text processing**: Text processing on clipboard content
-- **Hotkeys**: Customizable clipboard hotkeys
-- **Search**: Search clipboard history
-- **Privacy**: Password protection for sensitive clips
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-omacut)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu) — application launcher
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)
