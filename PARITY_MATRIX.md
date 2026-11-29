@@ -13,7 +13,8 @@ This matrix compares SigmaOS against Arch Linux and Omarchy Linux across key are
 | BIOS boot | ✓ | ✓ | ✓ | ISO includes syslinux |
 | UEFI boot | ✓ | ✓ | ✓ | ISO includes UEFI entries |
 | Live session | ✓ | ✓ | ✓ | QEMU reached graphical target |
-| Installer | ○ | archiso | Omarchy Installer | SigmaOS-ISO has installer scripts, needs full end-to-end test |
+| Installer | ○ | archiso | Omarchy Installer | `sigmaos-install` offers single-select session/bootloader/kernel/DM/shell/theme; QEMU e2e covers default path |
+| Component selection | ✓ | Manual | Partial | Single-select: session×4, bootloader×2, kernel×4, DM×2, shell×3, theme×3 |
 | Automatic partitioning | ○ | Manual | Yes | Installer supports it, needs verification |
 | LUKS encryption | ○ | Manual | Yes | Installer supports it, needs verification |
 | BTRFS default | ✓ | Optional | Yes | Installer uses BTRFS with zstd:3 |
@@ -52,11 +53,11 @@ This matrix compares SigmaOS against Arch Linux and Omarchy Linux across key are
 
 | Feature | SigmaOS | Arch | Omarchy | Evidence |
 |---------|---------|------|---------|----------|
-| Window manager | ✓ (Hyprland) | Optional | Hyprland | Hyprland configured |
-| Display server | ✓ (Wayland) | Xorg/Wayland | Wayland | Wayland primary |
-| Status bar | ✓ (Waybar) | Optional | Waybar | Waybar with app launcher, media player |
-| Launcher | ✓ (Waybar menu) | Optional | Omarchy launcher | Integrated in Waybar |
-| Terminal | ✓ (kitty/zsh) | Optional | kitty | zsh enhanced with starship, aliases |
+| Window manager | ✓ (Hyprland/Sway/i3 selectable; Plasma DE) | Optional | Hyprland | Installer single-select session |
+| Display server | ✓ (Wayland or X11 per session) | Xorg/Wayland | Wayland | i3→X11, others→Wayland |
+| Status bar | ✓ (Waybar/i3bar/plasma panel) | Optional | Waybar | Per-session panel |
+| Launcher | ✓ (rofi/wofi per session) | Optional | Omarchy launcher | Session-appropriate launcher |
+| Terminal | ✓ (foot/alacritty/konsole per session) | Optional | kitty | Session-appropriate terminal + zsh/starship |
 | Theme system | ✓ | Optional | Omarchy themes | SigmaOS UI kit |
 | Wallpaper | ✓ | None | Yes | Configured |
 | Keybindings | ✓ | Custom | Omarchy | Hyprland window rules configured |
