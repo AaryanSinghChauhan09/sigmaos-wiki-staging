@@ -47,6 +47,16 @@ echo '{"name":"foo","version":"1.0",...}' | sigmaos-pkg-solver --repo repo.json 
 sigmaos-pkg-solver --repo repo.json add --file pkg.json [--installed]
 ```
 
+### remove
+Remove a package from the repository (like `pacman -R`).
+```bash
+sigmaos-pkg-solver --repo repo.json remove <package> [--recursive] [--dry-run]
+```
+- `--recursive` / `-r`: Also remove dependencies that are no longer needed (like `pacman -Rs`)
+- `--dry-run`: Show what would be removed without actually removing
+
+The command checks for reverse dependencies and refuses to remove a package if other installed packages depend on it (unless `--recursive` is used).
+
 ## Repository Format
 
 JSON file with structure:
