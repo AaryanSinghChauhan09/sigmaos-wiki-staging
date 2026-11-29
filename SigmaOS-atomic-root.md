@@ -15,6 +15,16 @@ Immutable root filesystem management with A/B boot slots. The inactive slot is u
 
 Active slot is tracked in `SlotManager`. `atomic_switch_root()` flips it safely.
 
+## Commands
+
+`sigma-atomic` persists slot state as JSON under `$XDG_STATE_HOME/sigmaos/atomic-root.json`.
+
+- `sigma-atomic status` — active slot, both slot specs, state path
+- `sigma-atomic register <A|B> <path> <hash>` — populate a slot
+- `sigma-atomic update <A|B> <path> <hash>` — replace a slot's spec
+- `sigma-atomic switch` — atomically switch the active root
+- `sigma-atomic verify <A|B> <actual-hash>` — verify a slot's recorded SHA-256
+
 ## Tests: 6 AAA
 
 ## See Also

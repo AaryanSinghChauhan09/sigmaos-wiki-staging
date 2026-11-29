@@ -1,60 +1,38 @@
 # SigmaOS Apache Superset
 
-Apache Superset integration for SigmaOS - modern data exploration and visualization platform.
+Chart and datasource definition manager for SigmaOS analytics workflows.
 
 ## Overview
 
-SigmaOS Apache Superset provides a modern business intelligence platform for data exploration, visualization, and dashboard creation. Built on Apache Superset with SigmaOS integration.
+`sigmaos-apache-superset` manages chart definitions (id, title, chart type,
+datasource, query) for SigmaOS analytics dashboards. Chart types:
+`bar`, `line`, `pie`, `table`, `bignumber`.
 
-## Features
+State persists as JSON under `$XDG_STATE_HOME/sigmaos/apache-superset.json`
+(default `~/.local/state/sigmaos/apache-superset.json`). Backed by the
+`sigmaos_apache_superset` library (`SupersetManager`, `SupersetChart`,
+`ChartType`), which validates that datasources are non-empty.
 
-- **Data exploration**: Interactive data exploration with SQL Lab
-- **Visualization**: Rich chart types and dashboards
-- **Database support**: Connect to SQL databases, data warehouses, and analytical engines
-- **Security**: Row-level security and role-based access control
-- **API**: REST API for programmatic access
-- **Caching**: Query caching for performance
-- **Scheduling**: Dashboard refresh scheduling
-- **Embedding**: Embed dashboards in applications
+- **Category**: bi-analytics
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-## Databases Supported
+## Commands
 
-- PostgreSQL
-- MySQL
-- SQLite
-- ClickHouse
-- DuckDB
-- Apache Spark
-- Apache Druid
-- Presto/Trino
-- Snowflake
-- BigQuery
+| Command | Description |
+|---|---|
+| `sigmaos-apache-superset list` | List all charts |
+| `sigmaos-apache-superset add <id> <title> <kind> <datasource> <query>` | Add a chart |
+| `sigmaos-apache-superset get <id>` | Show a chart by id |
+| `sigmaos-apache-superset filter <kind>` | Filter charts by type |
+| `sigmaos-apache-superset status` | Chart count and state path |
 
-## Installation
+## Library API
 
-```bash
-sudo pacman -S sigmaos-apache-superset
-```
-
-## Configuration
-
-Superset is configured to use the SigmaOS configuration system. Edit `/etc/sigmaos/superset/config.py` for customization.
-
-## Usage
-
-```bash
-# Start Superset
-sudo systemctl start sigmaos-superset
-
-# Enable on boot
-sudo systemctl enable sigmaos-superset
-
-# Access web interface
-http://localhost:8088
-```
+- `SupersetChart::new(id, title, chart_type, datasource, query)` — validated constructor
+- `SupersetManager::{add_chart, get_chart, list_charts, filter_by_type}`
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-apache-superset)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+- Repository: [AaryanSinghChauhan09/SigmaOS-apache-superset](https://github.com/AaryanSinghChauhan09/SigmaOS-apache-superset)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)

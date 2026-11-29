@@ -1,47 +1,41 @@
 # SigmaOS Cryptomator
 
-Cryptomator integration for SigmaOS - client-side encryption for cloud storage.
+Client-side encrypted vault manager for SigmaOS — vault state tracking,
+lock/unlock lifecycle, and mount-point bookkeeping.
 
 ## Overview
 
-SigmaOS Cryptomator provides client-side encryption for cloud storage. Integration with SigmaOS security and cloud storage systems.
+`sigmaos-cryptomator` manages encrypted vault registrations for SigmaOS.
+Each vault records its storage path, optional mount path, and state
+(`Locked`, `Unlocked`, `Missing`). State persists as JSON under
+`$XDG_STATE_HOME/sigmaos/cryptomator.json` (default
+`~/.local/state/sigmaos/cryptomator.json`).
 
-## Features
+Backed by the `sigmaos_cryptomator` library (`CryptomatorManager`,
+`CryptomatorVault`, `VaultState`), which enforces vault-state transitions:
+double-unlock and locking a locked vault are rejected.
 
-- **Client-side encryption**: Client-side encryption
-- **Cloud storage**: Works with various cloud storage providers
-- **Vaults**: Create encrypted vaults
-- **Transparent encryption**: Transparent file encryption
-- **Mobile support**: Mobile app support
-- **Themes**: SigmaOS theme integration
-- **Security**: SigmaOS security integration
-- **Documentation**: Comprehensive documentation
+- **Category**: tools / security
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-## Installation
+## Commands
 
-```bash
-sudo pacman -S sigmaos-cryptomator
-```
+| Command | Description |
+|---|---|
+| `sigmaos-cryptomator add <name> <path>` | Register a vault at a storage path |
+| `sigmaos-cryptomator unlock <name> <mount>` | Unlock a vault at a mount path |
+| `sigmaos-cryptomator lock <name>` | Lock a vault (clears mount path) |
+| `sigmaos-cryptomator list` | List all vaults with state and mount |
+| `sigmaos-cryptomator status` | Vault/unlocked counts and state path |
 
-## Configuration
+## Library API
 
-Cryptomator is configured to use SigmaOS security policies. Vaults are stored in `~/Cryptomator/`.
-
-## Usage
-
-```bash
-# Start Cryptomator
-sigmaos-cryptomator
-
-# Create a vault
-cryptomator create-vault
-
-# Unlock a vault
-cryptomator unlock-vault
-```
+- `CryptomatorVault::new(name, path)` — create a locked vault
+- `vault.unlock(mount)` / `vault.lock()` — state transitions
+- `CryptomatorManager::{add_vault, get_vault, get_vault_mut, unlocked_vaults, vaults}`
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-cryptomator)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+- Repository: [AaryanSinghChauhan09/SigmaOS-cryptomator](https://github.com/AaryanSinghChauhan09/SigmaOS-cryptomator)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)

@@ -19,9 +19,18 @@
 ## CLI Reference
 - **Binary:** `sigmaos-build-system`
 
+Drives `BuildSystem` from a TOML build manifest (`BuildManifest`:
+name, version, description, packages, build options).
+
 ```sh
-sigmaos-build-system --help
+sigmaos-build-system --manifest <path.toml> info     # manifest summary
+sigmaos-build-system --manifest <path.toml> build    # build all packages + verify
+sigmaos-build-system --manifest <path.toml> verify   # verify without rebuilding
+sigmaos-build-system --manifest <path.toml> clean    # remove build/ and target/
 ```
+
+Modules: `builder` (BuildSystem/BuildManifest), `package` (PackageBuilder,
+PackageFormat: Deb/Rpm/Tarball), `verifier` (BuildVerifier).
 
 ## Configuration
 Component metadata is declared in `COMPONENT.toml`:
