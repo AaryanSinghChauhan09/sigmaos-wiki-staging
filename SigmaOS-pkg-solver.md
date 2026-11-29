@@ -43,6 +43,7 @@ Repo JSON: `{ "candidates": [...], "installed": [...] }` of pkg-core `Package` r
 | `why` | Explain reverse dependencies (why a package is installed) |
 | `list` | List all installed packages |
 | `info` | Show package metadata (name, version, deps, provides, conflicts) |
+| `search` | Search packages by name or description (like `pacman -Ss` / `apt-cache search`) |
 
 ## Tests
 
