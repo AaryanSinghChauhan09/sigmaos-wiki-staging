@@ -111,11 +111,13 @@
 - [SigmaOS-secrets-vault](./SigmaOS-secrets-vault)
 - [SigmaOS-tpm](./SigmaOS-tpm/Home)
 
-### Storage (5)
+### Storage (7)
 - [SigmaOS-btrfs-subvols](./SigmaOS-btrfs-subvols)
 - [SigmaOS-filesystem-manager](./SigmaOS-filesystem-manager)
 - [SigmaOS-snapshot](./SigmaOS-snapshot)
 - [SigmaOS-snapshot-scheduler](./SigmaOS-snapshot-scheduler)
+- [SigmaOS-zfs](./SigmaOS-zfs/Home)
+- [SigmaOS-zfs-progs](./SigmaOS-zfs-progs/Home)
 - [SigmaOS-zfs-snapshots](./SigmaOS-zfs-snapshots)
 
 ### System (20)

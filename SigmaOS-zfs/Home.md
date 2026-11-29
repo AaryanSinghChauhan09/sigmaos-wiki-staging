@@ -1,12 +1,40 @@
 # SigmaOS-zfs
 
-SigmaOS component repository.
+> ZFS dataset and snapshot manager
+
+## Status
+
+- **Component**: sigmaos-zfs
+- **State**: Implemented — Rust CLI wrapping `zfs`/`zpool`
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-zfs
 
 ## Overview
 
-This repository contains the SigmaOS-zfs component for SigmaOS.
+SigmaOS-native ZFS dataset and snapshot manager. Provides commands for
+listing, creating, and destroying datasets; creating and listing
+snapshots (`sigmaos-YYYYMMDD-HHMMSS` names); rollback; snapshot
+deletion; and pool status.
+
+Dataset names are validated before dispatch; requires `zfs-utils` on
+the system.
+
+## Commands
+
+```sh
+sigmaos-zfs list                     List datasets
+sigmaos-zfs create <dataset>         Create a dataset
+sigmaos-zfs destroy <dataset> [-r]   Destroy a dataset
+sigmaos-zfs snap <dataset> [name]    Create a snapshot
+sigmaos-zfs snaps <dataset>          List snapshots
+sigmaos-zfs rollback <ds@snap>       Roll back to a snapshot
+sigmaos-zfs destroy-snap <ds@snap>   Destroy a snapshot
+sigmaos-zfs pools                    List pools
+sigmaos-zfs status                   Pool status
+```
 
 ## See Also
 
-- [SigmaOS Wiki Home](../Home.md)
-- [Component Map](../Component-Map.md)
+- [SigmaOS-zfs-progs](./SigmaOS-zfs-progs) — low-level zfs/zpool wrapper
+- [SigmaOS-zfs-snapshots](./SigmaOS-zfs-snapshots) — snapshot scheduling
+- [SigmaOS-btrfs-subvols](./SigmaOS-btrfs-subvols) — Btrfs alternative
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
