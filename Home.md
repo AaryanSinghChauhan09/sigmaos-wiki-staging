@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (521)
+## Implemented Component Repositories (524)
 
 ### Desktop (9)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -343,6 +343,8 @@
 
 ### desktop (3)
 - [SigmaOS-wayland-portal](./SigmaOS-wayland-portal)
+- [SigmaOS-wallpaper](./SigmaOS-wallpaper)
+- [SigmaOS-welcome-screen](./SigmaOS-welcome-screen)
 
 ### desktop-environment (1)
 - [SigmaOS-deskland](./SigmaOS-deskland/Home)
@@ -414,8 +416,9 @@
 - [SigmaOS-statsmodels](./SigmaOS-statsmodels/Home)
 - [SigmaOS-tensorflow](./SigmaOS-tensorflow/Home)
 
-### multimedia (1)
+### multimedia (2)
 - [SigmaOS-vlc](./SigmaOS-vlc/Home)
+- [SigmaOS-webcam-recorder](./SigmaOS-webcam-recorder)
 
 ### networking (3)
 - [SigmaOS-network-manager](./SigmaOS-network-manager)

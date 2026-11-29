@@ -18,12 +18,20 @@ SigmaOS ports — ports tree manager. Manages a SigmaOS ports collection: catego
 - **SOLID & Clean Code:** Follows DRY, KISS, YAGNI, defensive programming, and secure defaults.
 - **Rolling Release:** Continuously integrated with no static version release tags.
 
-## CLI Reference
-- **Binary:** `sigmaos-ports`
-- **Subcommands / Actions:** `available`, `building`, `installed`, `failed`, `categories`, `list`, `search`, `plan`, `add`, `state`, `bystate`, `path`
+## Commands
 
 ```sh
-sigmaos-ports --help
+usage: sigmaos-ports <command> [args]
+commands:
+  add <name> <category> <version> <description> [dep,dep...] [license]
+  get <name>
+  category <cat>
+  categories
+  plan <name>                   dependency build order
+  state <name> <available|building|installed|failed>
+  by-state <state>
+  search <query>
+  path
 ```
 
 ## Configuration

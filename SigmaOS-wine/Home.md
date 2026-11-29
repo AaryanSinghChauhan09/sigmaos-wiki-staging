@@ -45,3 +45,17 @@ WINEPREFIX=~/.wine-custom wine app.exe
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-wine)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## Commands
+
+```sh
+usage: sigmaos-wine <command> [args]
+commands:
+  add <name> <path> <win32|win64>
+  remove <name>
+  enable <name>
+  disable <name>
+  list
+  get <name>
+  env <name>                  print WINEPREFIX env for prefix
+```

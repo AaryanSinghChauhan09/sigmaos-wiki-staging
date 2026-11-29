@@ -10,3 +10,17 @@ Trino/Presto distributed SQL query federation client in Rust for SigmaOS.
 
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-trino)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+
+## Commands
+
+```sh
+usage: sigmaos-trino <command> [args]
+commands:
+  config set <coordinator-url> <user> [catalog] [schema] [source] [timeout-secs]
+  config show
+  catalog add <name> <connector> [key=value...]
+  catalogs
+  url                                  statement endpoint URL
+  headers \"<sql>\" [catalog] [schema]    build protocol headers for a query
+  validate <catalog.schema.table>      validate a table reference
+```

@@ -21,3 +21,17 @@ Declarative system configuration with diff-and-apply semantics. Describe the des
 - [SigmaOS-rollback](SigmaOS-rollback)
 - [SigmaOS-config-system](SigmaOS-config-system)
 - [SigmaOS-pkg-core](SigmaOS-pkg-core)
+
+## Commands
+
+```sh
+usage: sigma-declare <command> [args]
+commands:
+  add <name> <version> [enabled] [key=value...]
+  remove <name>
+  list
+  get <name>
+  validate <name>
+  diff <desired-spec.json>      show changes needed to reach desired state
+  apply <desired-spec.json>     apply the diff to current state
+```

@@ -45,3 +45,16 @@ Jupyter is pre-configured with:
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-jupyter)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+
+## Commands
+
+```sh
+usage: sigmaos-jupyter <command> [args]
+commands:
+  kernel add <id> <name> <language>
+  kernel exec <id>               execute one cell on a kernel
+  kernel shutdown <id>
+  kernels
+  session add <id> <notebook> <kernel-id>
+  sessions                       active session count
+```

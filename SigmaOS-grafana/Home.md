@@ -45,3 +45,16 @@ http://localhost:3000
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-grafana)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## Commands
+
+```sh
+usage: sigmaos-grafana <command> [args]
+commands:
+  datasource add <name> <type> <url>
+  datasources
+  dashboard add <uid> <title> <folder>
+  panel add <uid> <panel-name>
+  dashboard get <uid>
+  dashboards
+```

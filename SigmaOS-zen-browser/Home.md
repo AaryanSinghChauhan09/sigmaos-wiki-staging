@@ -14,8 +14,21 @@
 - **SOLID & Clean Code:** Follows DRY, KISS, YAGNI, defensive programming, and secure defaults.
 - **Rolling Release:** Continuously integrated with no static version release tags.
 
-## CLI Reference
-Library / configuration component (no standalone CLI binary declared; see `src/lib.rs` or repository scripts).
+## Commands
+
+```sh
+usage: sigmaos-zen-browser <command> [args]
+commands:
+  list                              list profiles
+  show <profile>                    show profile details
+  workspace <profile> <id> <name> <icon> [url...]   add/update a workspace
+  pin <profile> <ws-id> <url>       pin a URL to a workspace
+  theme <profile> <accent> [compact|full] [left|right] [opaque|transparent]
+  split <profile> <on|off>          toggle split view
+  export <profile>                  export workspaces JSON
+  args <profile>                    build launch arguments
+  validate <profile>                validate profile
+```
 
 ## Configuration
 Component metadata is declared in `COMPONENT.toml`:

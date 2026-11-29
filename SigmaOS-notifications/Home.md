@@ -19,8 +19,20 @@ SigmaOS Notifications - unified notification daemon core. In-process notificatio
 - **SOLID & Clean Code:** Follows DRY, KISS, YAGNI, defensive programming, and secure defaults.
 - **Rolling Release:** Continuously integrated with no static version release tags.
 
-## CLI Reference
-Library / configuration component (no standalone CLI binary declared; see `src/lib.rs` or repository scripts).
+## Commands
+
+```sh
+usage: sigmaos-notify <command> [args]
+commands:
+  notify <app> <summary> [body] [priority]   post a notification
+  dismiss <id>                              dismiss by id
+  dismiss-app <app>                         dismiss all from an app
+  list                                      list active notifications
+  history                                   show dismissed history
+  expire <min-seq>                          expire notifications below seq
+  status                                    counts + state path
+priorities: low, normal, high, critical
+```
 
 ## Configuration
 Component metadata is declared in `COMPONENT.toml`:

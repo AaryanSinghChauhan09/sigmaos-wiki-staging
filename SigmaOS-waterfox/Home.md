@@ -10,3 +10,15 @@ Waterfox hardened profile manager in Rust for SigmaOS.
 
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-waterfox)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+
+## Commands
+
+```sh
+usage: sigmaos-waterfox <command> [args]
+commands:
+  list                                     list profiles
+  add <name> <path> <privacy>             add profile (standard|enhanced|strict)
+  pref <profile> <key> <value>            set a preference
+  prefs <profile>                         render user.js
+  ini                                      render profiles.ini
+```

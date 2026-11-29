@@ -18,12 +18,18 @@ SigmaOS zfs-integration — ZFS dataset management helpers. Tracks ZFS datasets,
 - **SOLID & Clean Code:** Follows DRY, KISS, YAGNI, defensive programming, and secure defaults.
 - **Rolling Release:** Continuously integrated with no static version release tags.
 
-## CLI Reference
-- **Binary:** `sigmaos-zfs-integration`
-- **Subcommands / Actions:** `list`, `pool`, `snapshots`, `add`, `remove`, `scrub`, `validate`, `path`
+## Commands
 
 ```sh
-sigmaos-zfs-integration --help
+usage: sigmaos-zfs-integration <command> [args]
+commands:
+  add <name> <kind> [mountpoint] [compression] [snapshots on|off] [retention N]
+  remove <name>
+  list
+  snapshots                datasets with snapshots enabled
+  pool <prefix>            datasets under a pool prefix (e.g. tank/)
+  validate
+  path                     state file path
 ```
 
 ## Configuration

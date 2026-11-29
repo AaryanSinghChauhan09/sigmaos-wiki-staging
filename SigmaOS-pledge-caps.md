@@ -26,3 +26,16 @@ Declarative capability-based privilege reduction. After initialization, a proces
 - [SigmaOS-jails](SigmaOS-jails)
 - [SigmaOS-pf-firewall](SigmaOS-pf-firewall)
 - [SigmaOS-atomic-root](SigmaOS-atomic-root)
+
+## Commands
+
+```sh
+usage: sigma-pledge <command> [args]
+commands:
+  allow <cap> [cap...]     grant capabilities (fails if frozen)
+  drop <cap>               revoke a capability (fails if frozen)
+  check <cap>              verify a capability is held
+  freeze                   irreversibly freeze the pledge
+  status                   frozen state, cap count, state path
+  caps                     list all capability names
+```

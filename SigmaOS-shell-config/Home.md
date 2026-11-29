@@ -17,12 +17,17 @@ SigmaOS shell-config — declarative shell configuration manager. Manages bar, d
 - **SOLID & Clean Code:** Follows DRY, KISS, YAGNI, defensive programming, and secure defaults.
 - **Rolling Release:** Continuously integrated with no static version release tags.
 
-## CLI Reference
-- **Binary:** `sigmaos-shell-config`
-- **Subcommands / Actions:** `validate`, `default`, `apply`, `path`, `module`
+## Commands
 
 ```sh
-sigmaos-shell-config --help
+usage: sigmaos-shell-config <command> [args]
+commands:
+  init                     write the default SigmaOS shell config
+  show [file]              print config as TOML
+  validate [file]          validate a config file
+  module <name> <on|off>   enable/disable a bar module in the default config
+  apply [dir]              apply config to a directory (default: user config dir)
+  path                     show the default config path
 ```
 
 ## Configuration

@@ -45,3 +45,15 @@ lutris run game-name
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-lutris)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## Commands
+
+```sh
+usage: sigmaos-lutris <command> [args]
+commands:
+  add <slug> <name> <runner> <install-dir>
+  remove <slug>
+  playtime <slug> <minutes>
+  list
+  get <slug>
+```

@@ -45,3 +45,17 @@ http://localhost:3000
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-metabase)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## Commands
+
+```sh
+usage: sigmaos-metabase <command> [args]
+commands:
+  collection add <name>
+  collections
+  question add <id> <name> <collection> <sql...>
+  question archive <id>
+  question restore <id>
+  list                            active questions
+  get <id>
+```

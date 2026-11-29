@@ -50,3 +50,18 @@ model = Net()
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-pytorch)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## Commands
+
+```sh
+usage: sigmaos-pytorch <command> [args]
+commands:
+  add <name> <architecture>
+  hparams <name> <lr> <batch> <epochs> <optimizer>
+  train <name>
+  metric <name> <metric> <value>
+  export <name>
+  list
+  get <name>
+  trained
+```

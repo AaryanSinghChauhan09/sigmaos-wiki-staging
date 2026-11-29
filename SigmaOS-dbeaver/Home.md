@@ -10,3 +10,16 @@ DBeaver connection config reader and writer in Rust for SigmaOS.
 
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-dbeaver)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+
+## Commands
+
+```sh
+usage: sigmaos-dbeaver <command> [args]
+commands:
+  add <name> <driver> <host> <database> <user> [port] [readonly]
+  remove <name>
+  list
+  get <name>
+  by-driver <driver>             postgresql|mysql|sqlite|mongodb|redis
+  dsn <name>                     JDBC-style DSN
+```

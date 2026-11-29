@@ -42,3 +42,16 @@ proton run game.exe
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-proton)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## Commands
+
+```sh
+usage: sigmaos-proton <command> [args]
+commands:
+  version add <id> <path>
+  version default <id>
+  versions
+  game add <app-id> <name> <version-id>
+  game get <app-id>
+  games
+```
