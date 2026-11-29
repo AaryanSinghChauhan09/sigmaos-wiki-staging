@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (453)
+## Implemented Component Repositories (455)
 
 ### Desktop (9)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -95,9 +95,10 @@
 ### Hardware (1)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)
 
-### Networking (2)
+### Networking (3)
 - [SigmaOS-dns-resolver](./SigmaOS-dns-resolver)
 - [SigmaOS-network-filter](./SigmaOS-network-filter)
+- [SigmaOS-wget](./SigmaOS-wget/Home)
 
 ### Other Components (24)
 - [SigmaOS-ISO](./SigmaOS-ISO/Home)
@@ -576,7 +577,7 @@
 - [SigmaOS-process-manager](./SigmaOS-process-manager)
 - [SigmaOS-user-manager](./SigmaOS-user-manager)
 
-### tools (22)
+### tools (23)
 - [SigmaOS-blender](./SigmaOS-blender/Home)
 - [SigmaOS-cline](./SigmaOS-cline/Home)
 - [SigmaOS-codexcli](./SigmaOS-codexcli/Home)
@@ -599,3 +600,4 @@
 - [SigmaOS-openclaw](./SigmaOS-openclaw/Home)
 - [SigmaOS-rustdesk](./SigmaOS-rustdesk/Home)
 - [SigmaOS-warp](./SigmaOS-warp/Home)
+- [SigmaOS-yazi](./SigmaOS-yazi/Home)

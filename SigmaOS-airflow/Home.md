@@ -1,47 +1,33 @@
-# SigmaOS Apache Airflow
+# SigmaOS-airflow
 
-Apache Airflow integration for SigmaOS - open-source workflow orchestration platform.
+Minimal DAG runner for SigmaOS — data engineering component.
 
 ## Overview
 
-SigmaOS Apache Airflow provides a workflow orchestration platform for authoring, scheduling, and monitoring data pipelines programmatically.
+`sigmaos-airflow` runs data pipelines defined as DAG directories. Each DAG is a
+directory containing an executable `run.sh`; run state (success/failed +
+timestamp) is recorded per DAG.
 
-## Features
+- **Category**: data-wrangling / data engineering
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **DAGs**: Workflows as code
-- **Scheduler**: Intelligent scheduling
-- **Executor**: Multiple executor types
-- **Web UI**: Monitor and manage pipelines
-- **Hooks**: Integrations with external systems
-- **Operators**: Extensible operator library
-- **XCom**: Cross-task communication
-- **Sensors**: Wait for external events
+## Layout
 
-## Installation
+- DAGs: `$SIGMAOS_AIRFLOW_DAGS` (default `~/.local/share/sigmaos/airflow/dags/<name>/run.sh`)
+- State: `$SIGMAOS_AIRFLOW_STATE` (default `~/.local/state/sigmaos/airflow/<name>.state`)
 
-```bash
-sudo pacman -S sigmaos-airflow
-```
+## Commands
 
-## Configuration
+| Command | Description |
+|---|---|
+| `sigmaos-airflow list` | List available DAGs |
+| `sigmaos-airflow run <name>` | Run a DAG's `run.sh` and record state |
+| `sigmaos-airflow status` | Show recorded run state for all DAGs |
+| `sigmaos-airflow paths` | Show DAG/state directories |
 
-Airflow is configured to use the SigmaOS configuration system. Edit `/etc/sigmaos/airflow/airflow.cfg` for customization.
-
-## Usage
-
-```bash
-# Start Airflow
-sudo systemctl start sigmaos-airflow
-
-# Enable on boot
-sudo systemctl enable sigmaos-airflow
-
-# Access web interface
-http://localhost:8080
-```
+DAG names must match `[a-zA-Z0-9_-]+` (max 64 chars); path traversal is rejected.
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-airflow)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-airflow](https://github.com/AaryanSinghChauhan09/SigmaOS-airflow)

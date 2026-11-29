@@ -1,44 +1,24 @@
-# SigmaOS Notepad++
+# SigmaOS-notepadpp
 
-Notepad++ integration for SigmaOS - text and code editor.
+Launcher for Notepad++ on SigmaOS.
 
 ## Overview
 
-SigmaOS Notepad++ provides a text and code editor with advanced features. Integration with SigmaOS development tools.
+`sigmaos-notepadpp` detects the best available Notepad++ binary
+(`notepad-plus-plus`, `notepadpp`, `notepad++`) and launches it.
 
-## Features
+- **Category**: tools
+- **Language**: Rust (`#![forbid(unsafe_code)]`)
+- **License**: GPL-3.0-or-later
 
-- **Text editing**: Advanced text editing
-- **Syntax highlighting**: Syntax highlighting for many languages
-- **Plugins**: Plugin support
-- **Search/replace**: Advanced search and replace
-- **Macros**: Macro recording and playback
-- **Themes**: SigmaOS theme integration
-- **Multi-language**: Support for many programming languages
-- **Documentation**: Comprehensive documentation
+## Commands
 
-## Installation
-
-```bash
-sudo pacman -S sigmaos-notepadpp
-```
-
-## Configuration
-
-Notepad++ is configured to use the SigmaOS theme system. Configuration is stored in `~/.config/notepadpp/`.
-
-## Usage
-
-```bash
-# Start Notepad++
-sigmaos-notepadpp
-
-# Edit a file
-notepadpp file.py
-```
+| Command | Description |
+|---|---|
+| `sigmaos-notepadpp list` | List candidate applications and install status |
+| `sigmaos-notepadpp status` | Detection status (exit 1 if none found) |
+| `sigmaos-notepadpp launch` | Launch Notepad++; args after `--` pass through |
 
 ## Links
 
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-notepadpp)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- Repository: [AaryanSinghChauhan09/SigmaOS-notepadpp](https://github.com/AaryanSinghChauhan09/SigmaOS-notepadpp)
