@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (432)
+## Implemented Component Repositories (442)
 
 ### Desktop (9)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -50,6 +50,7 @@
 - [SigmaOS-idea](./SigmaOS-idea/Home)
 - [SigmaOS-inkscape](./SigmaOS-inkscape/Home)
 - [SigmaOS-kdenlive](./SigmaOS-kdenlive/Home)
+- [SigmaOS-mongodb-compass](./SigmaOS-mongodb-compass/Home)
 - [SigmaOS-neovim](./SigmaOS-neovim/Home)
 - [SigmaOS-playnite](./SigmaOS-playnite/Home)
 - [SigmaOS-powerbi](./SigmaOS-powerbi/Home)
@@ -59,6 +60,18 @@
 - [SigmaOS-vscode](./SigmaOS-vscode/Home)
 - [SigmaOS-web-developer-tools](./SigmaOS-web-developer-tools/Home)
 - [SigmaOS-zen](./SigmaOS-zen/Home)
+
+### Services (6)
+- [SigmaOS-apache-flink](./SigmaOS-apache-flink/Home)
+- [SigmaOS-elasticsearch](./SigmaOS-elasticsearch/Home)
+- [SigmaOS-grafana-loki](./SigmaOS-grafana-loki/Home)
+- [SigmaOS-mysql](./SigmaOS-mysql/Home)
+- [SigmaOS-prometheus](./SigmaOS-prometheus/Home)
+- [SigmaOS-superset](./SigmaOS-superset/Home)
+
+### Runtimes (2)
+- [SigmaOS-java](./SigmaOS-java/Home)
+- [SigmaOS-nodejs](./SigmaOS-nodejs/Home)
 
 ### Hardware (1)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)
@@ -187,9 +200,10 @@
 ### System Services (1)
 - [SigmaOS-notifications](./SigmaOS-notifications/Home)
 
-### Virtualization (3)
+### Virtualization (4)
 - [SigmaOS-container-engine](./SigmaOS-container-engine)
 - [SigmaOS-kvm](./SigmaOS-kvm/Home)
+- [SigmaOS-kvm-more](./SigmaOS-kvm-more/Home)
 - [SigmaOS-qemu](./SigmaOS-qemu/Home)
 
 ### api-tools (1)

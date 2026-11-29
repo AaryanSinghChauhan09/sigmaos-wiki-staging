@@ -1,12 +1,18 @@
 # SigmaOS-kvm-more
 
-SigmaOS component repository.
+> KVM extended VM management
+
+## Status
+
+- **Component**: sigmaos-kvm-more
+- **State**: Implemented — bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-kvm-more
 
 ## Overview
 
-This repository contains the SigmaOS-kvm-more component for SigmaOS.
+KVM extended VM management
 
 ## See Also
 
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
 - [SigmaOS Wiki Home](../Home.md)
-- [Component Map](../Component-Map.md)

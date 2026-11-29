@@ -1,47 +1,18 @@
-# SigmaOS Prometheus
+# SigmaOS-prometheus
 
-Prometheus integration for SigmaOS - monitoring and alerting system.
+> Prometheus monitoring service manager
+
+## Status
+
+- **Component**: sigmaos-prometheus
+- **State**: Implemented — bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus
 
 ## Overview
 
-SigmaOS Prometheus provides a monitoring and alerting toolkit for collecting metrics and generating alerts. Integration with SigmaOS monitoring and alerting systems.
+Prometheus monitoring service manager
 
-## Features
+## See Also
 
-- **Metrics collection**: Collect metrics from applications
-- **Time-series database**: Store time-series data
-- **Query language**: PromQL for querying
-- **Alerting**: Alert rules and notifications
-- **Service discovery**: Automatic service discovery
-- **Grafana integration**: Native Grafana integration
-- **Recording rules**: Pre-compute metrics
-- **Federation**: Hierarchical monitoring
-
-## Installation
-
-```bash
-sudo pacman -S sigmaos-prometheus
-```
-
-## Configuration
-
-Prometheus is configured to use SigmaOS monitoring standards. Configuration is stored in `/etc/prometheus/`.
-
-## Usage
-
-```bash
-# Start Prometheus
-sudo systemctl start prometheus
-
-# Enable on boot
-sudo systemctl enable prometheus
-
-# Access web interface
-http://localhost:9090
-```
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)

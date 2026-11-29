@@ -1,37 +1,18 @@
-# SigmaOS MongoDB Compass
+# SigmaOS-mongodb-compass
 
-MongoDB Compass integration for SigmaOS - MongoDB GUI.
+> MongoDB Compass GUI launcher
+
+## Status
+
+- **Component**: sigmaos-compass
+- **State**: Implemented — bash component
+- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-mongodb-compass
 
 ## Overview
 
-SigmaOS MongoDB Compass provides a GUI for MongoDB. Integration with SigmaOS database and data analysis systems.
+MongoDB Compass GUI launcher
 
-## Features
+## See Also
 
-- **MongoDB GUI**: MongoDB graphical user interface
-- **Query builder**: Visual query builder
-- **Schema visualization**: Schema visualization
-- **Aggregation pipeline**: Aggregation pipeline builder
-- **Index management**: Index management
-- **Themes**: SigmaOS theme integration
-- **Documentation**: Comprehensive documentation
-- **Community**: Large community and ecosystem
-
-## Installation
-
-```bash
-sudo pacman -S sigmaos-mongodb-compass
-```
-
-## Usage
-
-```bash
-# Start MongoDB Compass
-sigmaos-mongodb-compass
-```
-
-## Links
-
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-mongodb-compass)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
-- [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [SigmaOS Wiki Home](../Home.md)
