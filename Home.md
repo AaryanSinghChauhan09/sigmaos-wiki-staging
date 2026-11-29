@@ -22,6 +22,7 @@
 - [SigmaOS-notification-daemon](./SigmaOS-notification-daemon)
 - [SigmaOS-session-manager](./SigmaOS-session-manager)
 - [SigmaOS-theme-engine](./SigmaOS-theme-engine)
+- [SigmaOS-theme](./SigmaOS-theme)
 
 ### Hardware (1)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)
@@ -60,6 +61,7 @@
 - [SigmaOS-skills](./SigmaOS-skills/Home)
 - [SigmaOS-system-profile](./SigmaOS-system-profile/Home)
 - [SigmaOS-update-system](./SigmaOS-update-system/Home)
+- [SigmaOS-update](./SigmaOS-update)
 - [SigmaOS-xtask](./SigmaOS-xtask/Home)
 
 ### Packaging (34)
@@ -137,6 +139,7 @@
 - [SigmaOS-telemetry-exporter](./SigmaOS-telemetry-exporter)
 - [SigmaOS-telemetry-local](./SigmaOS-telemetry-local)
 - [SigmaOS-time-sync](./SigmaOS-time-sync)
+- [SigmaOS-zoxide](./SigmaOS-zoxide)
 
 ### System Services (1)
 - [SigmaOS-notifications](./SigmaOS-notifications/Home)
