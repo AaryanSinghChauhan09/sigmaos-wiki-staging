@@ -47,6 +47,7 @@ real package-backed alternatives:
 | Session / DE + WM + display server | Hyprland (Wayland), Sway (Wayland), i3 (X11), KDE Plasma (Wayland) | each maps to its own package set + config |
 | Bootloader | GRUB, systemd-boot | systemd-boot writes ESP fallback loader + entries |
 | Kernel | linux, linux-lts, linux-zen, linux-hardened | each maps to its package + `/boot` artifacts + mkinitcpio preset |
+| Login / display manager | tty1 autologin, SDDM greeter | console sessions only; Plasma always uses SDDM |
 | Login shell / dotfiles | bash, zsh, fish | all shipped in the base package set |
 | Color theme | tokyo-night, catppuccin, gruvbox | Hyprland+waybar stylesheet; Sway gets waybar stylesheet |
 
@@ -61,8 +62,8 @@ Plasma launches via SDDM with no tty autologin.
 Init system (`systemd`) and package manager (`pacman`) are fixed by
 design. Serial consoles, pipes, `--dry-run`, and
 `SIGMAOS_NONINTERACTIVE=1` never block on menus — they use env overrides
-(`SIGMAOS_SESSION`, `SIGMAOS_BOOTLOADER`, `SIGMAOS_KERNEL`, `SIGMAOS_SHELL`,
-`SIGMAOS_THEME`)
+(`SIGMAOS_SESSION`, `SIGMAOS_BOOTLOADER`, `SIGMAOS_KERNEL`, `SIGMAOS_DM`,
+`SIGMAOS_SHELL`, `SIGMAOS_THEME`)
 or defaults, keeping CI/e2e automation deterministic.
 
 ## Contributing
