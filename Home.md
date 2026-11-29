@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (469)
+## Implemented Component Repositories (496)
 
 ### Desktop (9)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -255,7 +255,7 @@
 - [SigmaOS-duckdb](./SigmaOS-duckdb/Home)
 - [SigmaOS-trino](./SigmaOS-trino/Home)
 
-### bigdata (2)
+### bigdata (4)
 - [SigmaOS-flink](./SigmaOS-flink)
 - [SigmaOS-spark](./SigmaOS-spark)
 
@@ -263,7 +263,7 @@
 - [SigmaOS-atomic-root](./SigmaOS-atomic-root)
 - [SigmaOS-efi-boot](./SigmaOS-efi-boot)
 
-### browser (6)
+### browser (7)
 - [SigmaOS-brave](./SigmaOS-brave/Home)
 - [SigmaOS-chromium](./SigmaOS-chromium/Home)
 - [SigmaOS-firefox](./SigmaOS-firefox/Home)
@@ -319,18 +319,18 @@
 - [SigmaOS-sql](./SigmaOS-sql/Home)
 - [SigmaOS-tableau](./SigmaOS-tableau/Home)
 
-### data-wrangling (2)
+### data-wrangling (4)
 - [SigmaOS-airflow](./SigmaOS-airflow/Home)
 - [SigmaOS-polars](./SigmaOS-polars/Home)
 
-### database (5)
+### database (9)
 - [SigmaOS-rdbms-apache](./SigmaOS-rdbms-apache)
 - [SigmaOS-rdbms-dbeaver](./SigmaOS-rdbms-dbeaver)
 - [SigmaOS-rdbms-metabase](./SigmaOS-rdbms-metabase)
 - [SigmaOS-rdbms-postgresql](./SigmaOS-rdbms-postgresql)
 - [SigmaOS-rdbms-superset](./SigmaOS-rdbms-superset)
 
-### desktop (1)
+### desktop (2)
 - [SigmaOS-wayland-portal](./SigmaOS-wayland-portal)
 
 ### desktop-environment (1)
@@ -351,17 +351,18 @@
 - [SigmaOS-seaborn](./SigmaOS-seaborn/Home)
 - [SigmaOS-ydata-profiling](./SigmaOS-ydata-profiling/Home)
 
-### email (2)
+### email (3)
 - [SigmaOS-mailspring](./SigmaOS-mailspring/Home)
 - [SigmaOS-thunderbird](./SigmaOS-thunderbird/Home)
 
-### etl (4)
+### etl (6)
+- [SigmaOS-dbt](./SigmaOS-dbt/Home)
 - [SigmaOS-dbt](./SigmaOS-dbt/Home)
 - [SigmaOS-nifi](./SigmaOS-nifi/Home)
 - [SigmaOS-pandas](./SigmaOS-pandas/Home)
 - [SigmaOS-talend](./SigmaOS-talend)
 
-### gui-platform (19)
+### gui-platform (21)
 - [SigmaOS-deskgap](./SigmaOS-deskgap)
 - [SigmaOS-electrobun](./SigmaOS-electrobun)
 - [SigmaOS-fyne](./SigmaOS-fyne/Home)
@@ -393,7 +394,7 @@
 - [SigmaOS-libreoffice-math](./SigmaOS-libreoffice-math/Home)
 - [SigmaOS-libreoffice-writer](./SigmaOS-libreoffice-writer/Home)
 
-### ml-dl (4)
+### ml-dl (5)
 - [SigmaOS-pytorch](./SigmaOS-pytorch/Home)
 - [SigmaOS-scikit-learn](./SigmaOS-scikit-learn/Home)
 - [SigmaOS-statsmodels](./SigmaOS-statsmodels/Home)
@@ -411,7 +412,7 @@
 - [SigmaOS-jupyter](./SigmaOS-jupyter/Home)
 - [SigmaOS-knime](./SigmaOS-knime/Home)
 
-### office (2)
+### office (3)
 - [SigmaOS-libreoffice](./SigmaOS-libreoffice/Home)
 - [SigmaOS-onlyoffice](./SigmaOS-onlyoffice/Home)
 
@@ -450,7 +451,7 @@
 - [SigmaOS-wxpython](./SigmaOS-wxpython/Home)
 - [SigmaOS-wxwidgets](./SigmaOS-wxwidgets/Home)
 
-### productivity (15)
+### productivity (18)
 - [SigmaOS-betteroffice-diagrams](./SigmaOS-betteroffice-diagrams)
 - [SigmaOS-betteroffice-documents](./SigmaOS-betteroffice-documents)
 - [SigmaOS-betteroffice-slides](./SigmaOS-betteroffice-slides)
