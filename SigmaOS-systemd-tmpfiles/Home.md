@@ -1,0 +1,10 @@
+# SigmaOS-systemd-tmpfiles
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Systemd Tmpfiles component for SigmaOS.
+
+## See Also
+
+- [SigmaOS Home](../Home)

@@ -1,0 +1,10 @@
+# SigmaOS-systemd-startup-ordering
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Systemd Startup Ordering component for SigmaOS.
+
+## See Also
+
+- [SigmaOS Home](../Home)
