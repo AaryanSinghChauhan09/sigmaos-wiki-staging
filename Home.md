@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (590)
+## Implemented Component Repositories (620)
 
 ### Desktop (10)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -610,8 +610,9 @@
 - [SigmaOS-zfs-integration](./SigmaOS-zfs-integration/Home)
 - [SigmaOS-zsh](./SigmaOS-zsh/Home)
 
-### system (20)
-- - [SigmaOS-system-services](./SigmaOS-system-services/Home)
+### system (21)
+- - [SigmaOS-ssh-server](./SigmaOS-ssh-server/Home)
+- [SigmaOS-system-services](./SigmaOS-system-services/Home)
 - [SigmaOS-system-service](./SigmaOS-system-service/Home)
 - [SigmaOS-system-monitor](./SigmaOS-system-monitor/Home)
 - [SigmaOS-system-logger](./SigmaOS-system-logger/Home)
