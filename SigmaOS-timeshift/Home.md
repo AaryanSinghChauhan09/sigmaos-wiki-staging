@@ -1,0 +1,15 @@
+# SigmaOS-timeshift
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+System backup tool for SigmaOS.
+
+## Commands
+
+- `sigmaos-timeshift create/restore/list`
+- State persists under `$XDG_STATE_HOME/sigmaos/` or `$XDG_CONFIG_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)

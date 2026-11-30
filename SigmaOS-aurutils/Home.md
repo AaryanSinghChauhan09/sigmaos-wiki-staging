@@ -1,0 +1,15 @@
+# SigmaOS-aurutils
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+AUR helper utilities for SigmaOS.
+
+## Commands
+
+- `sigmaos-aurutils add/list/update/remove`
+- State persists under `$XDG_STATE_HOME/sigmaos/` or `$XDG_CONFIG_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)

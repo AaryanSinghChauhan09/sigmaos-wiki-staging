@@ -1,0 +1,15 @@
+# SigmaOS-postgres
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+PostgreSQL manager for SigmaOS.
+
+## Commands
+
+- `sigmaos-postgres start/stop/status`
+- State persists under `$XDG_STATE_HOME/sigmaos/` or `$XDG_CONFIG_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)

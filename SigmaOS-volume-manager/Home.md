@@ -1,0 +1,15 @@
+# SigmaOS-volume-manager
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Audio volume control for SigmaOS.
+
+## Commands
+
+- `sigmaos-volume-manager set/mute/list`
+- State persists under `$XDG_STATE_HOME/sigmaos/` or `$XDG_CONFIG_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)

@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (539)
+## Implemented Component Repositories (569)
 
 ### Desktop (10)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -620,7 +620,18 @@
 - [SigmaOS-xorg-xauth](./SigmaOS-xorg-xauth/Home)
 - [SigmaOS-zabbix](./SigmaOS-zabbix/Home)
 
-### tools (37)
+### tools (56)- [SigmaOS-doctor](./SigmaOS-doctor/Home)
+- [SigmaOS-snapshot](./SigmaOS-snapshot/Home)
+- [SigmaOS-theme](./SigmaOS-theme/Home)
+- [SigmaOS-timeshift](./SigmaOS-timeshift/Home)
+- [SigmaOS-update](./SigmaOS-update/Home)
+- [SigmaOS-volume-manager](./SigmaOS-volume-manager/Home)
+- [SigmaOS-wallpaper](./SigmaOS-wallpaper/Home)
+- [SigmaOS-wallpaper-engine](./SigmaOS-wallpaper-engine/Home)
+- [SigmaOS-webcam-recorder](./SigmaOS-webcam-recorder/Home)
+- [SigmaOS-welcome-screen](./SigmaOS-welcome-screen/Home)
+- [SigmaOS-westcos](./SigmaOS-westcos/Home)
+
 - [SigmaOS-blender](./SigmaOS-blender/Home)
 - [SigmaOS-cline](./SigmaOS-cline/Home)
 - [SigmaOS-codexcli](./SigmaOS-codexcli/Home)
