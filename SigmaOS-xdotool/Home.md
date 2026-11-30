@@ -1,0 +1,15 @@
+# SigmaOS-xdotool
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+X11 automation tool for SigmaOS.
+
+## Commands
+
+- `sigmaos-xdotool type/move/click`
+- State persists under `$XDG_STATE_HOME/sigmaos/` or `$XDG_CONFIG_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)
