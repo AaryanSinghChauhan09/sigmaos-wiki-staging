@@ -3,12 +3,12 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Package cache cleaner for SigmaOS.
+Package cache manager for SigmaOS.
 
 ## Commands
 
-- `sigmaos-paccache clean/keep`
-- State persists under `$XDG_STATE_HOME/sigmaos/` or `$XDG_CONFIG_HOME/sigmaos/`.
+- `sigmaos-paccache add/list/remove/clear/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
 
 ## See Also
 
