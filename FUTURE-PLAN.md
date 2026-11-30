@@ -14,7 +14,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-container-runtime
 - **Purpose**: Container runtime (Docker-compatible)
 - **Features**: Container lifecycle, image management, networking, volumes
-- **Status**: Planned
+- **Status**: Implemented
 
 ### System Update Manager
 - **Component**: SigmaOS-update-manager
@@ -46,7 +46,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-sensor-manager
 - **Purpose**: Hardware sensor monitoring
 - **Features**: CPU/GPU temps, fan speeds, voltages, power draw
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Storage Manager
 - **Component**: SigmaOS-storage-manager
@@ -73,7 +73,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-firewall-manager
 - **Purpose**: Advanced firewall management
 - **Features**: Rule management, zones, NAT, port forwarding
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Proxy Manager
 - **Component**: SigmaOS-proxy-manager
@@ -99,13 +99,13 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-app-manager
 - **Purpose**: Application installation and management
 - **Features**: App discovery, installation, updates, removal
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Settings Manager
 - **Component**: SigmaOS-settings-manager
 - **Purpose**: System settings management
 - **Features**: GUI settings, configuration profiles, sync
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Accessibility Manager
 - **Component**: SigmaOS-accessibility-manager
@@ -145,7 +145,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-audit-manager
 - **Purpose**: Security audit logging
 - **Features**: Event logging, compliance reporting, forensic analysis
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Key Manager
 - **Component**: SigmaOS-key-manager
