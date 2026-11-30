@@ -1,0 +1,21 @@
+# SigmaOS-workspace
+
+SigmaOS workspace component - Workspace management.
+
+## Features
+
+- Workspace switching
+- Layout persistence
+- App assignment
+- Profile management
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+```
+
+## License
+
+GPL-3.0-or-later

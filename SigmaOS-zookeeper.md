@@ -1,0 +1,21 @@
+# SigmaOS-zookeeper
+
+SigmaOS zookeeper component - ZooKeeper coordination service.
+
+## Features
+
+- Distributed coordination
+- Configuration management
+- Leader election
+- Synchronization
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+```
+
+## License
+
+GPL-3.0-or-later

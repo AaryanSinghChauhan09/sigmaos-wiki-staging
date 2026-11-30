@@ -1,32 +1,21 @@
 # SigmaOS-webcam-recorder
 
-> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+SigmaOS webcam-recorder component - Webcam recording.
 
-## Overview
-SigmaOS webcam recorder — Webcam photo / video recorder. SigmaOS component: **webcam-recorder**.
+## Features
 
-## Architecture
-- **Language / Runtime:** `rust` (Tier: `standard`, Stability: `beta`)
-- **Docs:** see `COMPONENT.toml` and `README.md` in the component repository.
+- Webcam capture
+- Recording controls
+- Format selection
+- Audio sync
 
-## CLI Reference
-- **Binary:** `sigmaos-webcam-recorder`
-
-## Commands
+## Build & Test
 
 ```sh
-usage: sigmaos-webcam-recorder <command> [args]
-commands:
-  attach <device-node> <name>       attach a camera (e.g. /dev/video0 'USB Cam')
-  format <min-fps>                  select best format at >= fps
-  start                              begin recording
-  pause                              pause recording
-  resume                             resume recording
-  stop                               stop recording
-  segment <secs>                     set segment rotation seconds
-  status                             recorder state + elapsed
+cargo build
+cargo test
 ```
 
-## Links
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-webcam-recorder)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+## License
+
+GPL-3.0-or-later
