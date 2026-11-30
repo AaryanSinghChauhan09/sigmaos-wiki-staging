@@ -3,39 +3,13 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-An optional bar widget for reviewing notifications handled by SigmaOS's built-in notification service.
+Notification center for SigmaOS.
 
-## Architecture
-- **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)
+## Commands
 
-## Design Principles
-- **Single Responsibility & Modularity:** Scoped as an independent SigmaOS component repository with explicit contracts.
-- **SOLID & Clean Code:** Follows DRY, KISS, YAGNI, defensive programming, and secure defaults.
-- **Rolling Release:** Continuously integrated with no static version release tags.
+- `sigmaos-notification-center add/list/remove/clear/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
 
-## CLI Reference
-Library / configuration component (no standalone CLI binary declared; see `src/lib.rs` or repository scripts).
+## See Also
 
-## Configuration
-Component metadata is declared in `COMPONENT.toml`:
-- `component.name` = `notification-center`
-- `component.id` = `sigmaos-notification-center`
-- `component.kind` = `component`
-- `component.license` = `GPL-3.0-or-later`
-- `component.metadata.category` = `sigmaos`
-- `component.metadata.branch` = `main`
-- `component.metadata.docs` = `github-wiki`
-
-## Dependencies
-Standard SigmaOS runtime environment (no external Rust crate dependencies).
-
-## Testing
-Verify component integrity and scripts in the repository root:
-
-```sh
-# Check repository scripts and configuration
-ls -la
-```
-
-## Contributing
-See [SigmaOS Development Guidelines](../Development-Guidelines)
+- [SigmaOS Home](../Home)
