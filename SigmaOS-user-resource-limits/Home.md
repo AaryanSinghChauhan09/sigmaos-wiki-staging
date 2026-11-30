@@ -1,0 +1,10 @@
+# SigmaOS-user-resource-limits
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+User resource limits component for SigmaOS.
+
+## See Also
+
+- [SigmaOS Home](../Home)
