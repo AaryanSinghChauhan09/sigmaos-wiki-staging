@@ -1,0 +1,15 @@
+# SigmaOS-privilege-manager
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Privilege manager (sudo/doas replacement) for SigmaOS.
+
+## Commands
+
+- `sigmaos-privilege-manager add/list/remove/check/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)
