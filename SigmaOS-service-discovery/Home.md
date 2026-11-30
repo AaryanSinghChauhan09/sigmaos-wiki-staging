@@ -1,0 +1,15 @@
+# SigmaOS-service-discovery
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Service discovery (mDNS/zeroconf) for SigmaOS.
+
+## Commands
+
+- `sigmaos-service-discovery add/list/remove/browse/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)
