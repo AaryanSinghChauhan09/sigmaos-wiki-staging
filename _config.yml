@@ -1,0 +1,5 @@
+title: SigmaOS Wiki
+description: Master documentation index for SigmaOS
+markdown: kramdown
+exclude:
+  - meta
