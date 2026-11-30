@@ -1,0 +1,28 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-wiki-staging"
+kind = "documentation"
+version = "1.0.0"
+format = "source"
+id = "sigmaos-wiki-staging"
+license = "GPL-3.0-or-later"
+description = "Centralized wiki staging repository for SigmaOS component documentation — 260+ component wiki pages."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["documentation"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "Wiki pages validated against component map"
+next_milestone = "Publish to GitHub Pages"
+
+# ---
