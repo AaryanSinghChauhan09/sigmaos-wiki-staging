@@ -1,0 +1,10 @@
+# SigmaOS-tools-ms-powerbi
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Tools Ms Powerbi component for SigmaOS.
+
+## See Also
+
+- [SigmaOS Home](../Home)

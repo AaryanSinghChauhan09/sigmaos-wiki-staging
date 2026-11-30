@@ -1,0 +1,10 @@
+# SigmaOS-tools-deepseek-coder
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Tools Deepseek Coder component for SigmaOS.
+
+## See Also
+
+- [SigmaOS Home](../Home)
