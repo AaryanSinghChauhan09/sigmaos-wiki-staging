@@ -1,20 +1,31 @@
 # SigmaOS-udevd
 
-Device event daemon and rule engine for SigmaOS.
+Device event daemon and udev management for SigmaOS.
 
 ## Features
 
-## Features
-- Device registry: path, subsystem, driver, attributes
-- Events: add/remove/change/bind/unbind/coldplug
-- Rules match subsystem/kernel/attr/driver/action
-- Actions: mode/owner/group, symlinks, program hooks
-- Priority ordering; bounded event log
-- JSON persistence: `$XDG_STATE_HOME/sigmaos/udevd.json`
+- **Device Rules**: Add/remove udev rules with matching criteria
+- **Device Events**: Track device add/remove/change events
+- **Rule Conditions**: Match by subsystem, kernel name, attributes
+- **Actions**: Set permissions, ownership, run scripts, symlink
+- **Event Log**: Bounded history of device events
+- **Priority**: Rule evaluation order
+- **JSON Persistence**: `$XDG_STATE_HOME/sigmaos/udevd.json`
 
 ## CLI
-`devices` `get` `add-device` `remove-device` `event` `rules` `add-rule` `remove-rule` `start` `stop` `path`
+
+```
+sigmaos-udevd add-rule <id> <subsystem> <action>
+sigmaos-udevd remove-rule <id>
+sigmaos-udevd list-rules
+sigmaos-udevd get-rule <id>
+sigmaos-udevd list-events
+sigmaos-udevd events-by-device <device>
+sigmaos-udevd path
+```
 
 ## See Also
 
-- [SigmaOS Home](./Home)
+- [SigmaOS-device-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-device-manager)
+- [SigmaOS-hardware-detection](https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-detection)
+- [SigmaOS-hotplug](https://github.com/AaryanSinghChauhan09/SigmaOS-hotplug)

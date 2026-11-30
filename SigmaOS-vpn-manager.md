@@ -1,20 +1,35 @@
 # SigmaOS-vpn-manager
 
-VPN profile and connection management for SigmaOS.
+VPN connection management for SigmaOS.
 
 ## Features
 
-## Features
-- Protocols: WireGuard/OpenVPN/IPsec/custom
-- Profiles: endpoint, identity, key_ref (no inline secrets), DNS, split tunnel
-- State machine: disconnected/connecting/connected/failed
-- Session history with traffic counters
-- Per-profile and global kill switch
-- JSON persistence: `$XDG_STATE_HOME/sigmaos/vpn-manager.json`
+- **VPN Profiles**: Add/remove VPN connection profiles
+- **Protocols**: WireGuard, OpenVPN, IPSec, L2TP
+- **Server Configuration**: Host, port, protocol, authentication
+- **Connection Status**: Connected, disconnected, connecting
+- **Auto-Connect**: Enable/disable auto-connect on network change
+- **Split Tunneling**: Configure VPN vs direct routing
+- **Statistics**: Bytes transferred, connection duration
+- **JSON Persistence**: `$XDG_STATE_HOME/sigmaos/vpn-manager.json`
 
 ## CLI
-`status` `profiles` `add` `remove` `connect` `disconnect` `traffic` `fail` `kill-switch` `path`
+
+```
+sigmaos-vpn-manager add-profile <id> <protocol> <host> <port>
+sigmaos-vpn-manager remove-profile <id>
+sigmaos-vpn-manager list-profiles
+sigmaos-vpn-manager get-profile <id>
+sigmaos-vpn-manager connect <id>
+sigmaos-vpn-manager disconnect <id>
+sigmaos-vpn-manager status <id>
+sigmaos-vpn-manager auto-connect <id> [true|false]
+sigmaos-vpn-manager split-tunneling <id> [true|false]
+sigmaos-vpn-manager path
+```
 
 ## See Also
 
-- [SigmaOS Home](./Home)
+- [SigmaOS-network-config](https://github.com/AaryanSinghChauhan09/SigmaOS-network-config)
+- [SigmaOS-wireguard](https://github.com/AaryanSinghChauhan09/SigmaOS-wireguard)
+- [SigmaOS-openvpn](https://github.com/AaryanSinghChauhan09/SigmaOS-openvpn)

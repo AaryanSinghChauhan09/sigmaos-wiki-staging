@@ -11,9 +11,10 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (725)
+## Implemented Component Repositories (745)
 
-### Desktop (10)
+### Desktop (11)
+- [SigmaOS-app-manager](./SigmaOS-app-manager.md)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
 - [SigmaOS-display-manager](./SigmaOS-display-manager)
 - [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu)
@@ -94,9 +95,10 @@
 - [SigmaOS-trial](./SigmaOS-trial/Home)
 - [SigmaOS-trial-windows](./SigmaOS-trial-windows/Home)
 
-### Hardware (2)
+### Hardware (3)
 - [SigmaOS-battery-manager](./SigmaOS-battery-manager.md)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)
+- [SigmaOS-sensor-manager](./SigmaOS-sensor-manager.md)
 
 ### Networking (11)
 - [SigmaOS-dns-manager](./SigmaOS-dns-manager.md)
@@ -182,8 +184,10 @@
 - [SigmaOS-pkgstats](./SigmaOS-pkgstats)
 - [SigmaOS-timeshift](./SigmaOS-timeshift)
 
-### Security (12)
+### Security (14)
 - [SigmaOS-app-sandbox](./SigmaOS-app-sandbox)
+- [SigmaOS-audit-manager](./SigmaOS-audit-manager.md)
+- [SigmaOS-firewall-manager](./SigmaOS-firewall-manager.md)
 - [SigmaOS-key-manager](./SigmaOS-key-manager.md)
 - [SigmaOS-security-scanner](./SigmaOS-security-scanner.md)
 - [SigmaOS-secureboot](./SigmaOS-secureboot/Home)
@@ -206,7 +210,7 @@
 - [SigmaOS-zfs-progs](./SigmaOS-zfs-progs/Home)
 - [SigmaOS-zfs-snapshots](./SigmaOS-zfs-snapshots)
 
-### System (26)
+### System (31)
 - [SigmaOS-ab-boot](./SigmaOS-ab-boot)
 - [SigmaOS-backup-manager](./SigmaOS-backup-manager.md)
 - [SigmaOS-bootctl](./SigmaOS-bootctl/Home)
@@ -214,6 +218,8 @@
 - [SigmaOS-dbus-broker](./SigmaOS-dbus-broker)
 - [SigmaOS-doctor](./SigmaOS-doctor)
 - [SigmaOS-firmware-hub](./SigmaOS-firmware-hub)
+- [SigmaOS-fstrim](./SigmaOS-fstrim.md)
+- [SigmaOS-hostnamectl](./SigmaOS-hostnamectl.md)
 - [SigmaOS-init-openrc](./SigmaOS-init-openrc/Home)
 - [SigmaOS-init-runit](./SigmaOS-init-runit/Home)
 - [SigmaOS-init-systemd](./SigmaOS-init-systemd/Home)
@@ -224,7 +230,9 @@
 - [SigmaOS-power-manager](./SigmaOS-power-manager)
 - [SigmaOS-profile-spec](./SigmaOS-profile-spec/Home)
 - [SigmaOS-provision-owner](./SigmaOS-provision-owner/Home)
+- [SigmaOS-seccomp](./SigmaOS-seccomp.md)
 - [SigmaOS-service-supervisor](./SigmaOS-service-supervisor)
+- [SigmaOS-settings-manager](./SigmaOS-settings-manager.md)
 - [SigmaOS-sleep-inhibitor](./SigmaOS-sleep-inhibitor)
 - [SigmaOS-sysctl](./SigmaOS-sysctl.md)
 - [SigmaOS-sysctl-manager](./SigmaOS-sysctl-manager)
@@ -238,8 +246,9 @@
 ### System Services (1)
 - [SigmaOS-notifications](./SigmaOS-notifications/Home)
 
-### Virtualization (4)
+### Virtualization (5)
 - [SigmaOS-container-engine](./SigmaOS-container-engine)
+- [SigmaOS-container-runtime](./SigmaOS-container-runtime.md)
 - [SigmaOS-kvm](./SigmaOS-kvm/Home)
 - [SigmaOS-kvm-more](./SigmaOS-kvm-more/Home)
 - [SigmaOS-qemu](./SigmaOS-qemu/Home)

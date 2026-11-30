@@ -1,20 +1,34 @@
 # SigmaOS-battery-manager
 
-Battery monitoring and power management for SigmaOS.
+Battery and power management for SigmaOS.
 
 ## Features
 
-## Features
-- Charge percent/status, voltage, current, temperature, cycles
-- Health percentage from design vs full-charge capacity
-- Charge start/end thresholds
-- Power profiles per source (performance/balanced/powersaver)
-- Auto battery-saver below threshold
-- JSON persistence: `$XDG_STATE_HOME/sigmaos/battery-manager.json`
+- **Battery Tracking**: Multiple battery support with charge level, voltage, temperature
+- **Status**: Charging, discharging, full, unknown
+- **Health Metrics**: Capacity, cycle count, condition
+- **Power Consumption**: Current draw, power usage
+- **Time Estimates**: Time to empty, time to full
+- **Thresholds**: Low, critical, reserve battery levels
+- **Alerts**: Threshold violation notifications
+- **Profiles**: Power-saving, balanced, performance modes
+- **History**: Bounded history of readings
+- **JSON Persistence**: `$XDG_STATE_HOME/sigmaos/battery-manager.json`
 
 ## CLI
-`status` `batteries` `add` `remove` `charge` `power-source` `profile-ac` `profile-battery` `saver-threshold` `path`
+
+```
+sigmaos-battery-manager list-batteries
+sigmaos-battery-manager get-battery <id>
+sigmaos-battery-manager status <id>
+sigmaos-battery-manager history <id>
+sigmaos-battery-manager set-threshold <type> <level>
+sigmaos-battery-manager profile <profile>
+sigmaos-battery-manager path
+```
 
 ## See Also
 
-- [SigmaOS Home](./Home)
+- [SigmaOS-power-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager)
+- [SigmaOS-upower](https://github.com/AaryanSinghChauhan09/SigmaOS-upower)
+- [SigmaOS-acpid](https://github.com/AaryanSinghChauhan09/SigmaOS-acpid)

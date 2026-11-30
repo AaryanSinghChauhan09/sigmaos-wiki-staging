@@ -1,43 +1,35 @@
 # SigmaOS-cgroup-manager
 
-**Category:** System | **Language:** Rust | **License:** GPL-3.0-or-later | **Status:** Stable
-
-## Purpose
-
-cgroup v2 resource limit manager for SigmaOS. Provides a typed Rust interface for creating, populating, and enforcing resource limits on cgroup slices — CPU quota, memory ceiling, and PID count — without shell scripts or raw cgroupfs writes.
+Control group (cgroup) management for SigmaOS.
 
 ## Features
 
-- **Typed limits** — `cpu_quota_us`, `cpu_period_us`, `memory_max_bytes`, `pids_max`
-- **Slice lifecycle** — create, attach PIDs, detach PIDs, query limits
-- **Duplicate-attach prevention** — rejects same PID added twice to same slice
-- **Slice isolation** — independent slice state; no cross-slice interference
+- **Cgroup Controllers**: CPU, memory, I/O, pids, devices, rdma
+- **Hierarchies**: v1 and v2 cgroup hierarchy support
+- **Resource Limits**: Set limits on CPU, memory, I/O, pids
+- **Processes**: Add/remove processes to cgroups
+- **Cgroup Creation**: Create/delete cgroups
+- **Statistics**: Current usage, limits, throttling events
+- **Cgroup Hierarchy**: View parent/child relationships
+- **Templates**: Predefined cgroup configurations
+- **JSON Persistence**: `$XDG_STATE_HOME/sigmaos/cgroup-manager.json`
 
-## API
+## CLI
 
-| Function | Description |
-|---|---|
-| `create(name, limits)` | Create a new cgroup slice with resource limits |
-| `attach_pid(cgroup, pid)` | Attach a process to a slice |
-| `detach_pid(cgroup, pid)` | Remove a process from a slice |
-| `get_limits(cgroup)` | Retrieve configured limits for a slice |
-| `pid_count(cgroup)` | Number of PIDs in a slice |
-| `slice_count()` | Total slices tracked |
-
-## Errors
-
-| Error | Condition |
-|---|---|
-| `NotFound(name)` | Operation on unknown slice |
-| `AlreadyExists(name)` | Duplicate slice creation |
-| `PidAlreadyMember { cgroup, pid }` | PID already attached to slice |
-
-## Tests
-
-6 AAA unit tests covering: slice count, memory limit retrieval, attach PID count, duplicate-PID rejection, detach decrement, duplicate-create rejection.
+```
+sigmaos-cgroup-manager create <path>
+sigmaos-cgroup-manager remove <path>
+sigmaos-cgroup-manager list [path]
+sigmaos-cgroup-manager get <path>
+sigmaos-cgroup-manager set-limit <path> <controller> <value>
+sigmaos-cgroup-manager add-process <path> <pid>
+sigmaos-cgroup-manager remove-process <path> <pid>
+sigmaos-cgroup-manager stats <path>
+sigmaos-cgroup-manager path
+```
 
 ## See Also
 
-- [SigmaOS-mount-namespace](SigmaOS-mount-namespace) — mount namespace isolation
-- [SigmaOS-app-sandbox](SigmaOS-app-sandbox) — application sandboxing
-- [SigmaOS-sleep-inhibitor](SigmaOS-sleep-inhibitor) — power inhibit leases
+- [SigmaOS-systemd](https://github.com/AaryanSinghChauhan09/SigmaOS-systemd)
+- [SigmaOS-process-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-process-manager)
+- [SigmaOS-kernel-cgroups](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-cgroups)
