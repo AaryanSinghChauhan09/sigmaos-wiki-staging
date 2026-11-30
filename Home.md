@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (715)
+## Implemented Component Repositories (725)
 
 ### Desktop (10)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -94,10 +94,12 @@
 - [SigmaOS-trial](./SigmaOS-trial/Home)
 - [SigmaOS-trial-windows](./SigmaOS-trial-windows/Home)
 
-### Hardware (1)
+### Hardware (2)
+- [SigmaOS-battery-manager](./SigmaOS-battery-manager.md)
 - [SigmaOS-hw-detect](./SigmaOS-hw-detect)
 
-### Networking (9)
+### Networking (11)
+- [SigmaOS-dns-manager](./SigmaOS-dns-manager.md)
 - [SigmaOS-dns-resolver](./SigmaOS-dns-resolver)
 - [SigmaOS-network-filter](./SigmaOS-network-filter)
 - [SigmaOS-vnc](./SigmaOS-vnc/Home)
@@ -105,6 +107,7 @@
 - [SigmaOS-vncserver](./SigmaOS-vncserver/Home)
 - [SigmaOS-wget](./SigmaOS-wget/Home)
 - [SigmaOS-wpa-supplicant](./SigmaOS-wpa-supplicant/Home)
+- [SigmaOS-vpn-manager](./SigmaOS-vpn-manager.md)
 - [SigmaOS-vpn-pia](./SigmaOS-vpn-pia/Home)
 - [SigmaOS-zipkin](./SigmaOS-zipkin/Home)
 
@@ -179,8 +182,10 @@
 - [SigmaOS-pkgstats](./SigmaOS-pkgstats)
 - [SigmaOS-timeshift](./SigmaOS-timeshift)
 
-### Security (10)
+### Security (12)
 - [SigmaOS-app-sandbox](./SigmaOS-app-sandbox)
+- [SigmaOS-key-manager](./SigmaOS-key-manager.md)
+- [SigmaOS-security-scanner](./SigmaOS-security-scanner.md)
 - [SigmaOS-secureboot](./SigmaOS-secureboot/Home)
 - [SigmaOS-boot-verify](./SigmaOS-boot-verify)
 - [SigmaOS-luks](./SigmaOS-luks.md)
@@ -190,8 +195,9 @@
 - [SigmaOS-secrets-vault](./SigmaOS-secrets-vault)
 - [SigmaOS-tpm](./SigmaOS-tpm/Home)
 
-### Storage (8)
+### Storage (9)
 - [SigmaOS-btrfs-subvols](./SigmaOS-btrfs-subvols)
+- [SigmaOS-storage-manager](./SigmaOS-storage-manager.md)
 - [SigmaOS-state-archive](./SigmaOS-state-archive/Home)
 - [SigmaOS-filesystem-manager](./SigmaOS-filesystem-manager)
 - [SigmaOS-snapshot](./SigmaOS-snapshot)
@@ -200,8 +206,9 @@
 - [SigmaOS-zfs-progs](./SigmaOS-zfs-progs/Home)
 - [SigmaOS-zfs-snapshots](./SigmaOS-zfs-snapshots)
 
-### System (22)
+### System (26)
 - [SigmaOS-ab-boot](./SigmaOS-ab-boot)
+- [SigmaOS-backup-manager](./SigmaOS-backup-manager.md)
 - [SigmaOS-bootctl](./SigmaOS-bootctl/Home)
 - [SigmaOS-cgroup-manager](./SigmaOS-cgroup-manager)
 - [SigmaOS-dbus-broker](./SigmaOS-dbus-broker)
@@ -219,9 +226,12 @@
 - [SigmaOS-provision-owner](./SigmaOS-provision-owner/Home)
 - [SigmaOS-service-supervisor](./SigmaOS-service-supervisor)
 - [SigmaOS-sleep-inhibitor](./SigmaOS-sleep-inhibitor)
+- [SigmaOS-sysctl](./SigmaOS-sysctl.md)
 - [SigmaOS-sysctl-manager](./SigmaOS-sysctl-manager)
 - [SigmaOS-telemetry-exporter](./SigmaOS-telemetry-exporter)
 - [SigmaOS-telemetry-local](./SigmaOS-telemetry-local)
+- [SigmaOS-udevd](./SigmaOS-udevd.md)
+- [SigmaOS-timesync](./SigmaOS-timesync.md)
 - [SigmaOS-time-sync](./SigmaOS-time-sync)
 - [SigmaOS-zoxide](./SigmaOS-zoxide)
 
