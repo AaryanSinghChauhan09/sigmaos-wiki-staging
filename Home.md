@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (751)
+## Implemented Component Repositories (752)
 
 ### Desktop (11)
 - [SigmaOS-app-manager](./SigmaOS-app-manager.md)
@@ -146,7 +146,7 @@
 - [SigmaOS-update](./SigmaOS-update)
 - [SigmaOS-xtask](./SigmaOS-xtask/Home)
 
-### Packaging (38)
+### Packaging (39)
 - [SigmaOS-apt](./SigmaOS-apt/Home)
 - [SigmaOS-arch-chroot](./SigmaOS-arch-chroot.md)
 - [SigmaOS-arch-keyring](./SigmaOS-arch-keyring.md)
@@ -161,6 +161,7 @@
 - [SigmaOS-makepkg](./SigmaOS-makepkg)
 - [SigmaOS-pacman](./SigmaOS-pacman/Home)
 - [SigmaOS-pacman-key](./SigmaOS-pacman-key)
+- [SigmaOS-pacstrap](./SigmaOS-pacstrap.md)
 - [SigmaOS-pkg-mirror](./SigmaOS-pkg-mirror)
 - [SigmaOS-pkg-solver](./SigmaOS-pkg-solver)
 - [SigmaOS-pkgfile](./SigmaOS-pkgfile)
