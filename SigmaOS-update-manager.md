@@ -1,0 +1,30 @@
+# SigmaOS-update-manager
+
+System update orchestration for SigmaOS.
+
+## Features
+
+- **Update Strategies**: Full, security-only, kernel-only, packages-only
+- **State Management**: Idle, checking, downloading, installing, verifying, completed, failed
+- **Update History**: Track all updates with timestamps and package lists
+- **Auto-Update**: Enable/disable automatic updates with cron-like scheduling
+- **Observers**: Event notification system for update state changes
+- **JSON Persistence**: `$XDG_STATE_HOME/sigmaos/update-manager.json`
+
+## CLI
+
+```
+sigmaos-update-manager start <strategy>           Start update (full/security/kernel/packages)
+sigmaos-update-manager status                     Show current state
+sigmaos-update-manager history                    Show update history
+sigmaos-update-manager latest                     Show latest update
+sigmaos-update-manager auto-update [true|false]    Enable/disable auto-update
+sigmaos-update-manager auto-schedule <cron>        Set auto-update schedule
+sigmaos-update-manager path                       Show state path
+```
+
+## See Also
+
+- [SigmaOS-package-manager](SigmaOS-package-manager.md)
+- [SigmaOS-system-update](SigmaOS-system-update.md)
+- [SigmaOS-rollback](SigmaOS-rollback.md)
