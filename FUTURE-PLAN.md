@@ -8,7 +8,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-vpn-manager
 - **Purpose**: VPN client management (WireGuard, OpenVPN, IPSec)
 - **Features**: Profile management, connection status, split tunneling, kill switch
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Container Runtime
 - **Component**: SigmaOS-container-runtime
@@ -26,7 +26,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-backup-manager
 - **Purpose**: System backup and restore
 - **Features**: Scheduled backups, incremental backups, cloud sync, restore wizard
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Disk Encryption Manager
 - **Component**: SigmaOS-disk-encryption
@@ -52,13 +52,14 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-storage-manager
 - **Purpose**: Storage device and filesystem management
 - **Features**: Disk partitioning, RAID, LVM, SMART monitoring
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Battery Manager
 - **Component**: SigmaOS-battery-manager
 - **Purpose**: Battery monitoring and power management
 - **Features**: Charge levels, health, power profiles, battery saver
-- **Status**: Planned
+- **Status**: Implemented
+
 
 ## Network Services (Priority: Medium)
 
@@ -66,7 +67,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-dns-manager
 - **Purpose**: DNS configuration and caching
 - **Features**: DNS server config, caching, DNSSEC, DoH/DoT
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Firewall Manager
 - **Component**: SigmaOS-firewall-manager
@@ -138,7 +139,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-security-scanner
 - **Purpose**: Security vulnerability scanning
 - **Features**: CVE checking, malware scanning, integrity verification
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Audit Manager
 - **Component**: SigmaOS-audit-manager
@@ -150,7 +151,8 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-key-manager
 - **Purpose**: Encryption key management
 - **Features**: Key generation, storage, rotation, hardware security modules
-- **Status**: Planned
+- **Status**: Implemented
+
 
 ## Implementation Timeline
 
