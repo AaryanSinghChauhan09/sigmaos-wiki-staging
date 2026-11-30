@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (752)
+## Implemented Component Repositories (755)
 
 ### Desktop (11)
 - [SigmaOS-app-manager](./SigmaOS-app-manager.md)
@@ -146,7 +146,7 @@
 - [SigmaOS-update](./SigmaOS-update)
 - [SigmaOS-xtask](./SigmaOS-xtask/Home)
 
-### Packaging (39)
+### Packaging (42)
 - [SigmaOS-apt](./SigmaOS-apt/Home)
 - [SigmaOS-arch-chroot](./SigmaOS-arch-chroot.md)
 - [SigmaOS-arch-keyring](./SigmaOS-arch-keyring.md)
@@ -162,9 +162,12 @@
 - [SigmaOS-pacman](./SigmaOS-pacman/Home)
 - [SigmaOS-pacman-key](./SigmaOS-pacman-key)
 - [SigmaOS-pacstrap](./SigmaOS-pacstrap.md)
+- [SigmaOS-asp](./SigmaOS-asp.md)
+- [SigmaOS-mkinitcpio-conf](./SigmaOS-mkinitcpio-conf.md)
 - [SigmaOS-pkg-mirror](./SigmaOS-pkg-mirror)
 - [SigmaOS-pkg-solver](./SigmaOS-pkg-solver)
 - [SigmaOS-pkgfile](./SigmaOS-pkgfile)
+- [SigmaOS-pkgfile-speedup](./SigmaOS-pkgfile-speedup.md)
 - [SigmaOS-pkgsrc](./SigmaOS-pkgsrc/Home)
 - [SigmaOS-pacman-contrib](./SigmaOS-pacman-contrib)
 - [SigmaOS-aurutils](./SigmaOS-aurutils)
