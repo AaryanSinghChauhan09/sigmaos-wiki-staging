@@ -1,66 +1,32 @@
 # SigmaOS-dnf
 
-SigmaOS component: **SigmaOS-dnf**.
-
-## Description
-
-SigmaOS-compatible wrapper for the Fedora dnf package manager. Delegates to the system's dnf while tracking installations in the SigmaOS solver database.
-
-## Usage
-
-```bash
-# Install a package
-sigmaos-dnf install <package>
-
-# Remove a package
-sigmaos-dnf remove <package>
-
-# Search for a package
-sigmaos-dnf search <query>
-
-# Update system
-sigmaos-dnf update
-
-# Show package info
-sigmaos-dnf info <package>
-
-# List installed packages
-sigmaos-dnf list [query]
-
-# Check system consistency
-sigmaos-dnf check [package]
-
-# List package files
-sigmaos-dnf files <package>
-
-# Clean package cache
-sigmaos-dnf clean
-
-# Upgrade system
-sigmaos-dnf upgrade
-
-# Remove unused dependencies
-sigmaos-dnf autoremove
-
-# Show transaction history
-sigmaos-dnf history
-```
+DNF package manager wrapper for SigmaOS (Fedora/RHEL systems).
 
 ## Features
 
-- **Install/Remove**: Package installation and removal with solver DB tracking
-- **Search**: Package search with `dnf search`
-- **Info**: Package metadata with `dnf info`
-- **List**: Installed package listing with `dnf list`
-- **Check**: System consistency check with `dnf check`/`rpm -V`
-- **Files**: Package file listing with `dnf repoquery -l`
-- **Clean**: Package cache cleanup with `dnf clean all`
-- **Upgrade**: System upgrade with `dnf upgrade`
-- **Autoremove**: Unused dependency removal with `dnf autoremove`
-- **History**: Transaction history with `dnf history`
+- Delegates to the system's `dnf` while tracking installations in SigmaOS state
+- Install, remove, search, update, upgrade, info, list, files, clean, autoremove, history
+- Package tracking with installation timestamps and release information
+- JSON persistence at `$XDG_STATE_HOME/sigmaos/dnf.json`
+
+## CLI
+
+```
+sigmaos-dnf install <package>...   Install packages
+sigmaos-dnf remove <package>...    Remove packages
+sigmaos-dnf search <query>         Search for packages
+sigmaos-dnf update                 Update system
+sigmaos-dnf upgrade                Upgrade system
+sigmaos-dnf info <package>         Show package info
+sigmaos-dnf list [query]           List installed packages
+sigmaos-dnf files <package>        List package files
+sigmaos-dnf clean                  Clean package cache
+sigmaos-dnf autoremove             Remove unused dependencies
+sigmaos-dnf history                 Show transaction history
+```
 
 ## See Also
 
-- [Home](Home.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)
-- [SigmaOS-pkg-solver](SigmaOS-pkg-solver.md)
+- [SigmaOS-apt](SigmaOS-apt.md)
+- [SigmaOS-emerge](SigmaOS-emerge.md)

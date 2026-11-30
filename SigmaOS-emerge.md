@@ -1,62 +1,31 @@
 # SigmaOS-emerge
 
-SigmaOS component: **SigmaOS-emerge**.
-
-## Description
-
-SigmaOS-compatible wrapper for the Gentoo emerge package manager. Delegates to the system's emerge while tracking installations in the SigmaOS solver database.
-
-## Usage
-
-```bash
-# Install a package
-sigmaos-emerge install <package>
-
-# Remove a package
-sigmaos-emerge remove <package>
-
-# Search for a package
-sigmaos-emerge search <query>
-
-# Update system
-sigmaos-emerge update
-
-# Show package info
-sigmaos-emerge info <package>
-
-# List installed packages
-sigmaos-emerge list [query]
-
-# Check system consistency
-sigmaos-emerge check [package]
-
-# List package files
-sigmaos-emerge files <package>
-
-# Clean package cache
-sigmaos-emerge clean
-
-# Remove unused dependencies
-sigmaos-emerge depclean
-
-# Sync portage tree
-sigmaos-emerge sync
-```
+Emerge package manager wrapper for SigmaOS (Gentoo systems).
 
 ## Features
 
-- **Install/Remove**: Package installation and removal with solver DB tracking
-- **Search**: Package search with `emerge --search`
-- **Info**: Package metadata with `emerge --info`
-- **List**: Installed package listing with `qlist -I`
-- **Check**: System consistency check with `emerge --check`/`qcheck`
-- **Files**: Package file listing with `qlist -L`
-- **Clean**: Package cache cleanup with `emerge --depclean`
-- **Depclean**: Unused dependency removal with `emerge --depclean`
-- **Sync**: Portage tree synchronization with `emerge --sync`
+- Delegates to the system's `emerge` while tracking installations in SigmaOS state
+- Install, remove, search, sync, update, info, list, check, files, depclean
+- Package tracking with installation timestamps and slot information
+- JSON persistence at `$XDG_STATE_HOME/sigmaos/emerge.json`
+
+## CLI
+
+```
+sigmaos-emerge install <package>...   Install packages
+sigmaos-emerge remove <package>...    Remove packages
+sigmaos-emerge search <query>         Search for packages
+sigmaos-emerge sync                   Sync portage tree
+sigmaos-emerge update                 Update system
+sigmaos-emerge info <package>         Show package info
+sigmaos-emerge list [query]           List installed packages
+sigmaos-emerge check [package]        Check system consistency
+sigmaos-emerge files <package>        List package files
+sigmaos-emerge depclean               Remove unused dependencies
+```
 
 ## See Also
 
-- [Home](Home.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)
-- [SigmaOS-pkg-solver](SigmaOS-pkg-solver.md)
+- [SigmaOS-apt](SigmaOS-apt.md)
+- [SigmaOS-xbps](SigmaOS-xbps.md)
