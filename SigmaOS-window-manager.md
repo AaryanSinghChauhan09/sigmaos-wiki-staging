@@ -1,35 +1,22 @@
 # SigmaOS-window-manager
 
-> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+SigmaOS window-manager component - workspace and window management with tiling, floating, and fullscreen layouts.
 
-## Overview
-SigmaOS window manager — Wayland-compatible tiling/floating window management with workspace and window state, persisted as JSON.
+## Features
 
-## Architecture
-- **Language / Runtime:** `rust`
-- **Key types:** `WindowManager`, `Workspace`, `Window`, `WindowLayout`, `Config`, `WindowManagerComponent`
+- WindowLayout (Tiling, Floating, Fullscreen)
+- Window management with focus and z-order
+- Workspace management with active switching
+- Workspace removal protection
+- Window registry
 
-## Commands
+## Build & Test
 
 ```sh
-usage: sigmaos-window-manager <command> [args]
-commands:
-  run                          start the window manager service
-  status                       service status
-  health                       health check
-  workspaces                   list workspaces
-  ws add <id> <name> [layout]
-  ws remove <id>
-  ws switch <id>
-  win add <ws-id> <win-id> <title>
-  win remove <ws-id> <win-id>
-  layout <ws-id> <tiling|floating|fullscreen>
-  config                       show effective config
-  path                         state file path
+cargo build
+cargo test
 ```
 
-State persists at `$XDG_STATE_HOME/sigmaos/window-manager.json`.
+## License
 
-## Links
-- [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager)
-- [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+GPL-3.0-or-later
