@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (745)
+## Implemented Component Repositories (749)
 
 ### Desktop (11)
 - [SigmaOS-app-manager](./SigmaOS-app-manager.md)
@@ -146,8 +146,10 @@
 - [SigmaOS-update](./SigmaOS-update)
 - [SigmaOS-xtask](./SigmaOS-xtask/Home)
 
-### Packaging (35)
+### Packaging (37)
 - [SigmaOS-apt](./SigmaOS-apt/Home)
+- [SigmaOS-arch-keyring](./SigmaOS-arch-keyring.md)
+- [SigmaOS-arch-repo-add](./SigmaOS-arch-repo-add.md)
 - [SigmaOS-aur](./SigmaOS-aur/Home)
 - [SigmaOS-bin-cache](./SigmaOS-bin-cache)
 - [SigmaOS-dnf](./SigmaOS-dnf/Home)
@@ -210,8 +212,9 @@
 - [SigmaOS-zfs-progs](./SigmaOS-zfs-progs/Home)
 - [SigmaOS-zfs-snapshots](./SigmaOS-zfs-snapshots)
 
-### System (31)
+### System (33)
 - [SigmaOS-ab-boot](./SigmaOS-ab-boot)
+- [SigmaOS-arch-installer](./SigmaOS-arch-installer.md)
 - [SigmaOS-backup-manager](./SigmaOS-backup-manager.md)
 - [SigmaOS-bootctl](./SigmaOS-bootctl/Home)
 - [SigmaOS-cgroup-manager](./SigmaOS-cgroup-manager)
@@ -226,6 +229,7 @@
 - [SigmaOS-install](./SigmaOS-install/Home)
 - [SigmaOS-live-patch](./SigmaOS-live-patch)
 - [SigmaOS-locale-manager](./SigmaOS-locale-manager)
+- [SigmaOS-localectl](./SigmaOS-localectl.md)
 - [SigmaOS-pipewire-studio](./SigmaOS-pipewire-studio)
 - [SigmaOS-power-manager](./SigmaOS-power-manager)
 - [SigmaOS-profile-spec](./SigmaOS-profile-spec/Home)
