@@ -1,0 +1,21 @@
+# SigmaOS-heroic
+
+SigmaOS heroic component - Heroic Games Launcher integration for Epic and GOG games.
+
+## Features
+
+- Epic and GOG game management
+- Cloud saves
+- Wine configuration
+- Launcher integration
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+```
+
+## License
+
+GPL-3.0-or-later

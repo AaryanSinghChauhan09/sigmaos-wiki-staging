@@ -1,0 +1,23 @@
+# SigmaOS-libreoffice
+
+SigmaOS libreoffice component - LibreOffice suite integration (Base, Calc, Draw, Impress, Math, Writer).
+
+## Features
+
+- Base (database)
+- Calc (spreadsheet)
+- Draw (graphics)
+- Impress (presentations)
+- Math (formula editor)
+- Writer (word processing)
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+```
+
+## License
+
+GPL-3.0-or-later
