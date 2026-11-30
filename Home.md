@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (749)
+## Implemented Component Repositories (751)
 
 ### Desktop (11)
 - [SigmaOS-app-manager](./SigmaOS-app-manager.md)
@@ -146,8 +146,9 @@
 - [SigmaOS-update](./SigmaOS-update)
 - [SigmaOS-xtask](./SigmaOS-xtask/Home)
 
-### Packaging (37)
+### Packaging (38)
 - [SigmaOS-apt](./SigmaOS-apt/Home)
+- [SigmaOS-arch-chroot](./SigmaOS-arch-chroot.md)
 - [SigmaOS-arch-keyring](./SigmaOS-arch-keyring.md)
 - [SigmaOS-arch-repo-add](./SigmaOS-arch-repo-add.md)
 - [SigmaOS-aur](./SigmaOS-aur/Home)
@@ -156,6 +157,7 @@
 - [SigmaOS-downgrade](./SigmaOS-downgrade)
 - [SigmaOS-emerge](./SigmaOS-emerge/Home)
 - [SigmaOS-flatpak](./SigmaOS-flatpak/Home)
+- [SigmaOS-genfstab](./SigmaOS-genfstab.md)
 - [SigmaOS-makepkg](./SigmaOS-makepkg)
 - [SigmaOS-pacman](./SigmaOS-pacman/Home)
 - [SigmaOS-pacman-key](./SigmaOS-pacman-key)
@@ -222,6 +224,7 @@
 - [SigmaOS-doctor](./SigmaOS-doctor)
 - [SigmaOS-firmware-hub](./SigmaOS-firmware-hub)
 - [SigmaOS-fstrim](./SigmaOS-fstrim.md)
+- [SigmaOS-genfstab](./SigmaOS-genfstab.md)
 - [SigmaOS-hostnamectl](./SigmaOS-hostnamectl.md)
 - [SigmaOS-init-openrc](./SigmaOS-init-openrc/Home)
 - [SigmaOS-init-runit](./SigmaOS-init-runit/Home)

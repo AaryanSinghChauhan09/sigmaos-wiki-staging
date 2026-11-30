@@ -1,0 +1,62 @@
+# SigmaOS-arch-chroot
+
+Arch Linux chroot management for installation and maintenance.
+
+## Description
+
+SigmaOS component for managing Arch Linux chroot environments during installation and maintenance. Provides CLI commands to create chroots, manage mounts, and execute commands inside chroots.
+
+## Features
+
+- Chroot creation and management
+- Mount management (proc, sys, dev, devpts, run, bind)
+- Mount/unmount all filesystems
+- Execute commands inside chroot
+- JSON persistence at `$XDG_STATE_HOME/sigmaos/arch-chroot.json`
+
+## Usage
+
+```bash
+# Create chroot
+sigmaos-arch-chroot create /mnt
+
+# Add mount
+sigmaos-arch-chroot add-mount /proc proc proc
+
+# List mounts
+sigmaos-arch-chroot list-mounts
+
+# Mount all
+sigmaos-arch-chroot mount-all
+
+# Execute command
+sigmaos-arch-chroot execute pacman -Syu
+
+# Unmount all
+sigmaos-arch-chroot unmount-all
+```
+
+## Commands
+
+- `create <path>` - Create a chroot environment
+- `add-mount <source> <target> <type>` - Add a mount point
+- `list-mounts` - List configured mounts
+- `mount-all` - Mount all configured filesystems
+- `unmount-all` - Unmount all filesystems
+- `execute <command>` - Execute command inside chroot
+- `path` - Show state file path
+
+## Mount Types
+
+- `proc` - /proc filesystem
+- `sys` - /sys filesystem
+- `dev` - /dev device directory
+- `devpts` - /dev/pts pseudo-terminal filesystem
+- `run` - /run directory
+- `bind` - Bind mount
+
+## See Also
+
+- [SigmaOS-arch-installer](SigmaOS-arch-installer.md)
+- [SigmaOS-pacman](SigmaOS-pacman.md)
+- [SigmaOS-genfstab](SigmaOS-genfstab.md)
