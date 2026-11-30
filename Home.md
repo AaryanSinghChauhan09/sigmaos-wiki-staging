@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (537)
+## Implemented Component Repositories (539)
 
 ### Desktop (10)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -354,8 +354,9 @@
 ### desktop-environment (1)
 - [SigmaOS-deskland](./SigmaOS-deskland/Home)
 
-### dos (5)
+### dos (6)
 - [SigmaOS-basic](./SigmaOS-basic/Home)
+- [SigmaOS-dos](./SigmaOS-dos/Home)
 - [SigmaOS-freedos](./SigmaOS-freedos/Home)
 - [SigmaOS-ms-dos](./SigmaOS-ms-dos/Home)
 - [SigmaOS-monologue](./SigmaOS-monologue/Home)
@@ -368,8 +369,9 @@
 - [SigmaOS-seaborn](./SigmaOS-seaborn/Home)
 - [SigmaOS-ydata-profiling](./SigmaOS-ydata-profiling/Home)
 
-### email (3)
+### email (4)
 - [SigmaOS-mailspring](./SigmaOS-mailspring/Home)
+- [SigmaOS-email](./SigmaOS-email/Home)
 - [SigmaOS-thunderbird](./SigmaOS-thunderbird/Home)
 
 ### etl (5)
@@ -618,7 +620,7 @@
 - [SigmaOS-xorg-xauth](./SigmaOS-xorg-xauth/Home)
 - [SigmaOS-zabbix](./SigmaOS-zabbix/Home)
 
-### tools (35)
+### tools (37)
 - [SigmaOS-blender](./SigmaOS-blender/Home)
 - [SigmaOS-cline](./SigmaOS-cline/Home)
 - [SigmaOS-codexcli](./SigmaOS-codexcli/Home)
@@ -651,4 +653,6 @@
 - [SigmaOS-xapp-python](./SigmaOS-xapp-python/Home)
 - [SigmaOS-xapp-thumbnailers](./SigmaOS-xapp-thumbnailers/Home)
 - [SigmaOS-xreader](./SigmaOS-xreader/Home)
+- [SigmaOS-thermal-manager](./SigmaOS-thermal-manager/Home)
+- [SigmaOS-timer](./SigmaOS-timer/Home)
 - [SigmaOS-website](./SigmaOS-website/Home)
