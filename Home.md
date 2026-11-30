@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (709)
+## Implemented Component Repositories (710)
 
 ### Desktop (10)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -507,8 +507,9 @@
 ### reference (1)
 - [SigmaOS-linux-mint](./SigmaOS-linux-mint)
 
-### security (7)
-- [- [SigmaOS-privilege-manager](./SigmaOS-privilege-manager/Home)
+### security (8)
+- [- [SigmaOS-sandbox](./SigmaOS-sandbox/Home)
+- [SigmaOS-privilege-manager](./SigmaOS-privilege-manager/Home)
 - [SigmaOS-openpgpkey](./SigmaOS-openpgpkey/Home)
 SigmaOS-audit-log](./SigmaOS-audit-log)
 - [SigmaOS-crypto-keys](./SigmaOS-crypto-keys)

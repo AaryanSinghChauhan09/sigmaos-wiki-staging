@@ -1,0 +1,15 @@
+# SigmaOS-sandbox
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Sandbox manager for SigmaOS.
+
+## Commands
+
+- `sigmaos-sandbox add/list/remove/run/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
+
+## See Also
+
+- [SigmaOS Home](../Home)
