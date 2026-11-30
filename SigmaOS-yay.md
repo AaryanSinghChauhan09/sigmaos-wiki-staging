@@ -1,15 +1,28 @@
 # SigmaOS-yay
 
-AUR helper inspired by yay/paru for SigmaOS.
+AUR package manager helper for SigmaOS.
 
 ## Features
-- `search <query>` — Search AUR packages
-- `info <package>` — Show package info from AUR
-- `install <package>` — Install from AUR with dependency resolution
-- `update` — Update all AUR packages
-- `remove <package>` — Remove AUR package
+
+- **AUR Package Management**: Add, remove, list AUR packages
+- **Build Environments**: Chroot, container, direct build support
+- **Installation Tracking**: Mark packages as installed with timestamps
+- **Package Metadata**: Version, description, build directory tracking
+- **JSON Persistence**: `$XDG_STATE_HOME/sigmaos/yay.json`
+
+## CLI
+
+```
+sigmaos-yay add <name> <version> <description>
+sigmaos-yay remove <name>
+sigmaos-yay list
+sigmaos-yay install <name>
+sigmaos-yay build-env <env>
+sigmaos-yay path
+```
 
 ## See Also
-- [[SigmaOS-sigma-aur]]
-- [[SigmaOS-pkg-solver]]
-- [[SigmaOS-pm]]
+
+- [SigmaOS-aur](SigmaOS-aur.md)
+- [SigmaOS-aurutils](SigmaOS-aurutils.md)
+- [SigmaOS-pacman](SigmaOS-pacman.md)
