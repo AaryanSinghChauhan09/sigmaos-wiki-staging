@@ -3,12 +3,12 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Btrfs snapshot tool for SigmaOS.
+Snapshot manager for SigmaOS.
 
 ## Commands
 
-- `sigmaos-snapshot create/list/rollback`
-- State persists under `$XDG_STATE_HOME/sigmaos/` or `$XDG_CONFIG_HOME/sigmaos/`.
+- `sigmaos-snapshot create/list/remove/restore/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
 
 ## See Also
 
