@@ -1,18 +1,15 @@
 # SigmaOS-prometheus
 
-> Prometheus monitoring service manager
-
-## Status
-
-- **Component**: sigmaos-prometheus
-- **State**: Implemented — bash component
-- **Source**: https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
+Prometheus metrics manager for SigmaOS.
 
-Prometheus monitoring service manager
+## Commands
+
+- `sigmaos-prometheus add/list/remove/path`
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
 
 ## See Also
 
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
-- [SigmaOS Wiki Home](../Home.md)
+- [SigmaOS Home](../Home)
