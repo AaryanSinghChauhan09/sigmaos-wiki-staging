@@ -11,7 +11,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (533)
+## Implemented Component Repositories (537)
 
 ### Desktop (10)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
@@ -277,7 +277,8 @@
 ### config (1)
 - [SigmaOS-sys-declare](./SigmaOS-sys-declare)
 
-### craft (20)
+### craft (21)
+- [SigmaOS-craft](./SigmaOS-craft/Home)
 - [SigmaOS-craft-3d](./SigmaOS-craft-3d/Home)
 - [SigmaOS-craft-ani](./SigmaOS-craft-ani/Home)
 - [SigmaOS-craft-art](./SigmaOS-craft-art/Home)
@@ -406,6 +407,7 @@
 - [SigmaOS-iloveimg](./SigmaOS-iloveimg)
 
 ### libreoffice (6)
+- [SigmaOS-betteroffice](./SigmaOS-betteroffice/Home)
 - [SigmaOS-libreoffice-base](./SigmaOS-libreoffice-base/Home)
 - [SigmaOS-libreoffice-calc](./SigmaOS-libreoffice-calc/Home)
 - [SigmaOS-libreoffice-draw](./SigmaOS-libreoffice-draw/Home)
@@ -616,7 +618,7 @@
 - [SigmaOS-xorg-xauth](./SigmaOS-xorg-xauth/Home)
 - [SigmaOS-zabbix](./SigmaOS-zabbix/Home)
 
-### tools (34)
+### tools (35)
 - [SigmaOS-blender](./SigmaOS-blender/Home)
 - [SigmaOS-cline](./SigmaOS-cline/Home)
 - [SigmaOS-codexcli](./SigmaOS-codexcli/Home)
@@ -649,3 +651,4 @@
 - [SigmaOS-xapp-python](./SigmaOS-xapp-python/Home)
 - [SigmaOS-xapp-thumbnailers](./SigmaOS-xapp-thumbnailers/Home)
 - [SigmaOS-xreader](./SigmaOS-xreader/Home)
+- [SigmaOS-website](./SigmaOS-website/Home)
