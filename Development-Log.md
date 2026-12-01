@@ -5,6 +5,15 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-01 — System critical components added to ISO
+
+- **Locale and time sync**: Added sigmaos-localectl and sigmaos-timesync to ISO package list.
+- **Bootloader integration**: Added sigmaos-grub and sigmaos-sigma-bootloader to ISO package list.
+- **Component verification**: SigmaOS-grub (5 tests pass), SigmaOS-sigma-bootloader (19 tests pass), SigmaOS-localectl (5 tests pass) all functional.
+- **Bootloader coverage**: SigmaOS-grub, SigmaOS-sigma-bootloader, SigmaOS-boot-manager, SigmaOS-installer provide complete bootloader management.
+- **Security tools**: sigmaos-fail2ban, sigmaos-nmap, sigmaos-netcat added to ISO.
+- **Monitoring tools**: sigmaos-uptime, sigmaos-psutil, sigmaos-battery, sigmaos-syslog added to ISO.
+
 ## 2026-12-01 — SigmaOS native tools added to ISO
 
 - **ISO package list updated**: Added SigmaOS native security and system tools.
