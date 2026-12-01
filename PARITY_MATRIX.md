@@ -389,10 +389,41 @@ Full-ecosystem verification pass across ~500 component repositories.
   documented in AGENTS.md). `SigmaOS-kernel` monolith does not compile on
   a 15 GB host — needs crate splitting before CI can gate it.
 
+#### Promotion gates (Phase 7 — research stays research until these pass)
+
+**sigpkg** may only be described as production-ready when all of the
+following have repeatable evidence:
+
+1. Transaction safety: install/upgrade/remove run as atomic transactions
+   with a journal and rollback on failure (test: kill mid-transaction,
+   verify system state is consistent).
+2. Package signatures: all packages verified against a signed repo key
+   before unpack (test: tampered package is rejected).
+3. Dependency correctness: solver resolves the full `sigmaos-pkg-*`
+   dependency graph with conflict detection (existing solver tests extended).
+4. Arch-parity check: `sigmaos-pkg-*` installs, updates, and removes the
+   same package set as `pacman` for a defined package corpus.
+5. Clean-environment builds: packages build in the ISO's clean chroot,
+   not on developer machines.
+
+**Custom microkernel** milestones (each labeled research until met):
+
+1. Boots to a serial prompt in QEMU (no hardware dependencies).
+2. Minimal syscall boundary: a documented set of syscalls with ABI tests.
+3. One isolated service running in its own address space.
+4. Only then consider integration with the desktop release track —
+   never gated on or blocking `sigmaos-rolling` ISO releases.
+
+Until a gate passes, README/wiki wording must keep saying "experimental"
+or "research" — no "working"/"supported" claims.
+
 ### Gaps confirmed by this audit
 
 1. ISO build was broken for ~2 days (fixed; awaiting green rebuild).
-2. Installer e2e timeout needs investigation after ISO rebuild.
+2. Installer e2e timeout root-caused: the installer fired interactive
+   select menus under serial automation and parked at `#?` until the
+   4800 s timeout. Fixed by forcing `SIGMAOS_NONINTERACTIVE=1` in
+   `qemu_installer_e2e.sh`; retest pending the next ISO.
 3. Snapshot→update→rollback loop has wiring but no passing e2e test.
 4. Hardware matrix rows (GPU/Wi-Fi/BT/audio) remain untested on real HW.
 
