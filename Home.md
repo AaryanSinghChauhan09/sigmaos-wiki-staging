@@ -20,7 +20,7 @@
 - [SigmaOS-app-manager](./SigmaOS-app-manager.md)
 - [SigmaOS-clipboard-manager](./SigmaOS-clipboard-manager)
 - [SigmaOS-display-manager](./SigmaOS-display-manager)
-- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu)
+- [SigmaOS-menu](./SigmaOS-menu)
 - [SigmaOS-font-manager](./SigmaOS-font-manager)
 - [SigmaOS-input-manager](./SigmaOS-input-manager)
 - [SigmaOS-notification-daemon](./SigmaOS-notification-daemon)
@@ -57,7 +57,7 @@
 - [SigmaOS-omaterm](./SigmaOS-omaterm.md)
 - [SigmaOS-omaview](./SigmaOS-omaview.md)
 - [SigmaOS-omawrite](./SigmaOS-omawrite.md)
-- [SigmaOS-omarchy-menu](./SigmaOS-omarchy-menu)
+- [SigmaOS-menu](./SigmaOS-menu)
 - [SigmaOS-oligarchy](./SigmaOS-oligarchy.md)
 
 ### Applications (56)

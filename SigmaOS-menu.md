@@ -1,10 +1,10 @@
-# SigmaOS-omarchy-menu
+# SigmaOS-menu
 
 Application launcher for SigmaOS, inspired by Omarchy's menu system.
 
 ## Overview
 
-`sigmaos-omarchy-menu` provides a unified menu interface for launching applications, managing system settings, and accessing power options. Uses `fzf` for fuzzy selection.
+`sigmaos-menu` provides a unified menu interface for launching applications, managing system settings, and accessing power options. Uses `fzf` for fuzzy selection.
 
 ## Features
 
@@ -19,15 +19,15 @@ Application launcher for SigmaOS, inspired by Omarchy's menu system.
 
 ```bash
 # Show main menu
-sigmaos-omarchy-menu
+sigmaos-menu
 
 # Direct to specific menu
-sigmaos-omarchy-menu --apps
-sigmaos-omarchy-menu --system
-sigmaos-omarchy-menu --settings
-sigmaos-omarchy-menu --power
-sigmaos-omarchy-menu --theme
-sigmaos-omarchy-menu --update
+sigmaos-menu --apps
+sigmaos-menu --system
+sigmaos-menu --settings
+sigmaos-menu --power
+sigmaos-menu --theme
+sigmaos-menu --update
 ```
 
 ## Requirements

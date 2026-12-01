@@ -23,7 +23,7 @@ component status and [Security](Security.md) for the maintenance policy.
 - **Phase C e2e**: `qemu_installer_e2e.sh` now verifies the full
   snapshot → mutate `/etc` → rollback → marker-gone cycle on the installed
   system; boot timeout raised to 1200 s for TCG rsync time.
-- **Menu gap closed**: 9 missing commands referenced by `sigmaos-omarchy-menu`
+- **Menu gap closed**: 9 missing commands referenced by `sigmaos-menu`
   (wallpaper/display/keyboard/mouse/fonts/terminal/lock/logout/switch-user)
   implemented as wrappers over real session backends.
 - **`gum` added** to base packages for the first-boot provisioning TUI.
@@ -82,7 +82,7 @@ component status and [Security](Security.md) for the maintenance policy.
   calling a nonexistent pacman flag; now filters `checkupdates` to
   security-relevant packages), `sigmaos-doctor` Security section
   expanded (firewall/LUKS/Secure Boot/pending security updates),
-  `sigmaos-rescue` live-ISO repair tool added, 9 missing omarchy-menu
+  `sigmaos-rescue` live-ISO repair tool added, 9 missing sigmaos-menu
   command wrappers shipped, ISO repo gained CONTRIBUTING/SECURITY/
   CODE_OF_CONDUCT, and 46 placeholder `AGENTS.md` build sections filled.
 
@@ -92,3 +92,25 @@ component status and [Security](Security.md) for the maintenance policy.
 - Hardware matrix (GPU/Wi-Fi/BT/audio/suspend) on real hardware.
 - `SigmaOS-kernel` monolith crate splitting for CI gating.
 - Optional user profiles (gaming/dev/creative) as independent packages.
+
+## 2026-12-01 — Identity normalization: Omarchy references removed
+
+- **ISO image**: 12 `oma*` launcher scripts renamed to `sigmaos-*`
+  (`sigmaos-{calc,chee,con,cut,dots,pager,archs,reel,snap,term,view,
+  write}`) and `sigmaos-omarchy-menu` → `sigmaos-menu`; hyprland binds,
+  welcome.txt, customize_airootfs.sh, profiledef.sh, and the e2e TOOLS
+  check updated. All Omarchy mentions purged from airootfs, installer
+  sources, and scripts (commit `0f52d95`).
+- **Component repo**: `SigmaOS-omarchy-menu` renamed to `SigmaOS-menu`
+  on GitHub (redirects preserved); crate `sigmaos_menu`, script
+  `sigmaos-menu`, all dependents' `depends_on`/See Also links updated
+  across ~30 repos. cargo test green.
+- **Repo hygiene**: 46 placeholder `AGENTS.md` build sections filled;
+  22 literal-`\n` build blocks fixed; 87 duplicate shebangs removed
+  from `tools-sigmaos.sh`; 11 AGENTS.md missing component names fixed.
+- **Pending identity work**: 12 `SigmaOS-oma*` launcher shim repos are
+  superseded by the ISO `sigmaos-*` scripts and the real app repos
+  (`SigmaOS-calc`, `SigmaOS-view`, ...); consolidation (archive) is a
+  candidate. `SigmaOS-omafind` product name and `SigmaOS-kernel`'s
+  generated `omarchy_*`/`debian_*`/`fedora_*` parity modules still
+  carry third-party names — large refactor, tracked here.

@@ -25,4 +25,4 @@ rendering CSS variables and Hyprland colors, and theme registry/cycling.
 
 - [[SigmaOS-theme-engine]]
 - [[SigmaOS-theme-registry]]
-- [[SigmaOS-omarchy-menu]]
+- [[SigmaOS-menu]]
