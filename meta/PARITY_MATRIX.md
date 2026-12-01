@@ -536,7 +536,7 @@ Comparison of SigmaOS component coverage against the full user specification acr
 | 14 | Notebooks & Experimentation | ○ PARTIAL | `SigmaOS-notebooks` | Standalone `jupyter`, `google-colab`, `knime` repos missing |
 | 15 | OnlyOffice | ○ PARTIAL | `SigmaOS-onlyoffice` | Standalone Document, Forms, Presentation, PDF, Spreadsheet sub-repos missing |
 | 16 | RDBMS | ○ PARTIAL | `SigmaOS-rdbms` | Standalone `dbeaver`, `postgresql`, `mysql`, `superset`, `metabase` repos missing |
-| 17 | Tools (Blender, Cline, etc.) | ○ PARTIAL | `SigmaOS-keepassxc`, `SigmaOS-syncthing`, `SigmaOS-vlc`, `SigmaOS-omafind`, `SigmaOS-screenshot` | 22+ standalone tools (`blender`, `cline`, `codexcli`, `crewai`, `cryptomator`, `docker`, `drawio`, `element`, `excalidraw`, `langchain`, `rustdesk`, `warp`, etc.) missing |
+| 17 | Tools (Blender, Cline, etc.) | ○ PARTIAL | `SigmaOS-keepassxc`, `SigmaOS-syncthing`, `SigmaOS-vlc`, `SigmaOS-find`, `SigmaOS-screenshot` | 22+ standalone tools (`blender`, `cline`, `codexcli`, `crewai`, `cryptomator`, `docker`, `drawio`, `element`, `excalidraw`, `langchain`, `rustdesk`, `warp`, etc.) missing |
 | 18 | Data Science Tools | ✗ MISSING | None standalone | 18 standalone tools (`airbyte`, `hadoop`, `databricks`, `fivetran`, `bigquery`, `lookerstudio`, `julia`, `excel`, `powerbi`, `mongodb`, `python`, `r-lang`, `scala`, `skyvia`, `snowflake`, `sas`, `sql`, `tableau`) missing |
 | 19 | Platform (GUI frameworks) | ✓ PRESENT | `SigmaOS-platform`, `SigmaOS-ui`, `SigmaOS-deskland`, `SigmaOS-quickshell`, `SigmaOS-sddm` | Core GUI platform & Wayland/Hyprland stack present |
 | 20 | Skills (agent skills repos) | ○ PARTIAL | `SigmaOS-skills` | Individual `agent-skills` / `ai-skills` repos staged in wiki only |
@@ -622,7 +622,7 @@ Compliance status across 105 SigmaOS engineering, security, identity, architectu
 | 69 | Email client integration (`SigmaOS-email`) | ○ | Umbrella repo present; Thunderbird/Mailspring standalone repos pending |
 | 70 | Office suites (`betteroffice`, `genoffice`, `libreoffice`, `onlyoffice`, `iloveapi`, `craft`) | ○ | Umbrella & integration repos present and cross-linked |
 | 71 | Data & AI stack (`bigdata`, `bi-analytics`, `data-wrangling`, `eda`, `ml-dl`, `notebooks`, `rdbms`, `local-ai`) | ○ | Umbrella crates + `duckdb`/`trino` present; standalone Python/JVM tool repos pending |
-| 72 | Local AI & semantic search (`SigmaOS-local-ai`, `SigmaOS-omafind`) | ✓ | Pinned `llama.cpp` engine integration |
+| 72 | Local AI & semantic search (`SigmaOS-local-ai`, `SigmaOS-find`) | ✓ | Pinned `llama.cpp` engine integration |
 | 73 | Terminal & shell ergonomics (`SigmaOS-zsh`, `SigmaOS-fish`, `SigmaOS-console`, `SigmaOS-pager`) | ✓ | Enhanced zsh/starship, fish, console, pager |
 | 74 | Editor & Neovim distributions (`SigmaOS-lazyvim`, `SigmaOS-aether.nvim`, `SigmaOS-lumon.nvim`, `SigmaOS-pixel.nvim`) | ✓ | Multiple curated editor configs present |
 | 75 | Notification daemon & center (`SigmaOS-notifications`, `SigmaOS-notification-center`) | ○ | `SigmaOS-notifications` blocked by GitHub archive state (2 unpushed commits) |

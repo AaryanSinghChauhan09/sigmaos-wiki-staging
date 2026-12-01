@@ -24,10 +24,10 @@
 Archived 7 empty/scaffolding repos on GitHub (preserved in canonicals):
 - `SigmaOS-cards-checkmate-dup` → canonical = SigmaOS-cards
 - `SigmaOS-m1n1-done` → canonical = SigmaOS-m1n1
-- `SigmaOS-omarchy-pkgs-sigmaos` → canonical = SigmaOS-omarchy-pkgs (private)
+- `SigmaOS-pkgs` → canonical = SigmaOS-pkgs (private)
 - `SigmaOS-site-crt2` → canonical = SigmaOS-site-crt
-- `SigmaOS-omarchy-plugin-marketplace-tools` → canonical = SigmaOS-plugin-marketplace-tools
-- `SigmaOS-omachee-plugin-marketplace-tools` → canonical = SigmaOS-plugin-marketplace-tools
+- `SigmaOS-plugin-marketplace-tools` → canonical = SigmaOS-plugin-marketplace-tools
+- `SigmaOS-plugin-marketplace-tools` → canonical = SigmaOS-plugin-marketplace-tools
 - `SigmaOS-omakub` → upstream push blocked by secret scanning (user decision)
 - **Documented**: `docs/REPO_CONSOLIDATION.md` updated with archival table.
 

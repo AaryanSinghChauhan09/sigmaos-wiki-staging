@@ -101,7 +101,7 @@ component status and [Security](Security.md) for the maintenance policy.
   welcome.txt, customize_airootfs.sh, profiledef.sh, and the e2e TOOLS
   check updated. All Omarchy mentions purged from airootfs, installer
   sources, and scripts (commit `0f52d95`).
-- **Component repo**: `SigmaOS-omarchy-menu` renamed to `SigmaOS-menu`
+- **Component repo**: `SigmaOS-userland-menu` renamed to `SigmaOS-menu`
   on GitHub (redirects preserved); crate `sigmaos_menu`, script
   `sigmaos-menu`, all dependents' `depends_on`/See Also links updated
   across ~30 repos. cargo test green.
@@ -114,11 +114,11 @@ component status and [Security](Security.md) for the maintenance policy.
   snap,term,view,write}` and the real applications live in
   `SigmaOS-{calc,chee,con,cut,dots,pager,archs,view,write}` etc.
   Archiving is reversible via repo settings.
-- **Pending identity work**: `SigmaOS-omafind` product name (deep
+- **Pending identity work**: `SigmaOS-find` product name (deep
   rename across crates/sockets/systemd units) and `SigmaOS-kernel`'s
   generated `omarchy_*`/`debian_*`/`fedora_*`/`mint_omarchy_*` parity
   modules still carry third-party names — large refactor, tracked
-  here. `SigmaOS-omakub`, `SigmaOS-linux-mint`, `SigmaOS-omafind`
+  here. `SigmaOS-omakub`, `SigmaOS-linux-mint`, `SigmaOS-find`
   repo names also pending rename decisions.
 
 ## 2026-12-01 (cont.) — Fleet-wide Omarchy purge + installer tool-copy fix
@@ -132,7 +132,7 @@ component status and [Security](Security.md) for the maintenance policy.
   (hype, owe, mirror, audio-tuner) compile clean.
 - **Deferred (documented)**: `SigmaOS-kernel` generated parity modules
   (`omarchy_*`, `debian_*`, `fedora_*`, `mint_omarchy_*` — hundreds of
-  files, crate doesn't build on 15 GB host anyway), `SigmaOS-omafind`
+  files, crate doesn't build on 15 GB host anyway), `SigmaOS-find`
   product name (deep rename across crates/sockets/units), archived
   `SigmaOS-oma*` shim repos (read-only).
 - **E2E run 46614788753 FAILED** — root cause: `sigmaos-install`

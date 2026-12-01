@@ -15,10 +15,10 @@ The [SigmaOS](https://sigmaos.org) screensaver: a native Wayland overlay on ever
 - **Rolling Release:** Continuously integrated with no static version release tags.
 
 ## CLI Reference
-- **Binary:** `omarchy-launch-screensaver`
+- **Binary:** `sigmaos-launch-screensaver`
 
 ```sh
-omarchy-launch-screensaver --help
+sigmaos-launch-screensaver --help
 ```
 
 ## Configuration

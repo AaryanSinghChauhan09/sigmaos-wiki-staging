@@ -62,7 +62,7 @@ clap CLIs, GPL-3.0-or-later.
   - `SigmaOS-gliff` — needs `wayland-server` (pkg-config)
   - `SigmaOS-screensaver` — needs `xkbcommon`
   - `SigmaOS-video` — needs `libavcodec` (ffmpeg)
-  - `SigmaOS-omafind` — needs libclang (bindgen) + optional llama.cpp engine
+  - `SigmaOS-find` — needs libclang (bindgen) + optional llama.cpp engine
   - `SigmaOS-herdr` — needs `zig` toolchain for vendored libghostty-vt
 - **HARNESS: 1** — `SigmaOS-ui` is a vendored multi-framework UI kit;
   root `cargo test` exceeds 5 min. Use its own `bin/test` harness.
@@ -434,7 +434,7 @@ Remaining formatted repos still pending clippy verification: `iloveapi`,
 
 - `SigmaOS-screensaver` + `SigmaOS-ui`: install `libxkbcommon-dev` in CI
   (smithay-client-toolkit / rune test binaries link `-lxkbcommon`).
-- `SigmaOS-omafind`: CI fetches the pinned llama.cpp engine via
+- `SigmaOS-find`: CI fetches the pinned llama.cpp engine via
   `scripts/fetch-engine.sh cpu` and scopes clippy/test to
   `--workspace --exclude omafind-app` (GPUI Kit needs a long tail of
   system GUI libs). All green.

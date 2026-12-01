@@ -1,0 +1,10 @@
+# SigmaOS-tools-snap
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+Tools snap - Wayland screenshot utility component for SigmaOS.
+
+## See Also
+
+- [SigmaOS Home](../Home)
