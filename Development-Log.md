@@ -5,6 +5,19 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-01 — SigmaOS-psutil created
+
+- **SigmaOS-psutil created**: System resource monitoring tool.
+  - CPU usage and core count
+  - Memory usage statistics
+  - Disk usage information
+  - JSON output for scripting
+  - Reads from /proc filesystem
+  - CLI: default, --json, --cpu, --mem
+  - All tests pass (3 unit tests)
+  - GPL-3.0-or-later license, #![forbid(unsafe_code)]
+- **Wiki page added**: SigmaOS-psutil documentation page created in Wiki staging.
+
 ## 2026-12-01 — SigmaOS-uptime created
 
 - **SigmaOS-uptime created**: System uptime monitoring tool.
