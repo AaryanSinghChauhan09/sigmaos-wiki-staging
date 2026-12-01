@@ -1,21 +1,41 @@
 # SigmaOS-state-archive
 
-SigmaOS state-archive component - State archival system.
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component state-archive — system state backup/restore with tar/borg/restic backend support.
 
 ## Features
+- Creates compressed tar archives of system state (configs, package lists, unit files)
+- Timestamped archives with rotation by count
+- Optional borg or restic backend for deduplicated, encrypted backups
+- Restore functionality with safety confirmation
+- Configurable paths and retention policy
 
-- State snapshots
-- Compression
-- Indexing
-- Retrieval
+## Usage
+```bash
+# tar backend (default)
+sigmaos-state-archive create [name]
+sigmaos-state-archive list
+sigmaos-state-archive restore <name>
+sigmaos-state-archive prune [N]
 
-## Build & Test
+# borg backend
+SIGMAOS_STATE_BACKEND=borg sigmaos-state-archive init-borg
+SIGMAOS_STATE_BACKEND=borg sigmaos-state-archive create [name]
 
-```sh
-cargo build
-cargo test
+# restic backend
+SIGMAOS_STATE_BACKEND=restic sigmaos-state-archive init-restic
+SIGMAOS_STATE_BACKEND=restic sigmaos-state-archive create [name]
 ```
 
-## License
+## Build & Test
+```sh
+bash -n sigmaos-state-archive
+./sigmaos-state-archive --help
+```
 
-GPL-3.0-or-later
+## See Also
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+- [SigmaOS-snapshot](https://github.com/AaryanSinghChauhan09/SigmaOS-snapshot)
+- [SigmaOS-timeshift](https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift)
