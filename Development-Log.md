@@ -5,6 +5,20 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-01 — SigmaOS-syslog created
+
+- **SigmaOS-syslog created**: System logging daemon.
+  - Severity levels (Emergency, Alert, Critical, Error, Warning, Notice, Info, Debug)
+  - Facility codes (Kernel, User, Daemon, Auth, Syslog, Local0-7)
+  - Timestamped log entries
+  - Process and PID tracking
+  - RFC 3164 syslog format output
+  - Configurable log rotation
+  - CLI: log, status
+  - All tests pass (3 unit tests)
+  - GPL-3.0-or-later license, #![forbid(unsafe_code)]
+- **Wiki page added**: SigmaOS-syslog documentation page created in Wiki staging.
+
 ## 2026-12-01 — SigmaOS-psutil created
 
 - **SigmaOS-psutil created**: System resource monitoring tool.
