@@ -142,3 +142,21 @@ component status and [Security](Security.md) for the maintenance policy.
   the next ISO publishes.
 - Also archived `SigmaOS-omakub` (manifest-only stub, no code) and
   `SigmaOS-linux-mint` (redundant launcher shim) — reversible.
+
+## 2026-12-01 (cont.) — Upstream URL repair + e2e failure analysis
+
+- **Caught a regression from the fleet rename**: the blanket
+  `omarchy`→`sigmaos` pass also rewrote `omacom/omarchy-*` upstream
+  resource URLs (PKGBUILD sources, GHCR images, release guards) into
+  nonexistent `omacom/sigmaos-*` paths across 36 repos. Reverted all
+  `omacom/sigmaos` → `omacom/omarchy` and restored the
+  `omacom/try-omarchy-windows` release-workflow guard; pushed.
+- **E2E 46614788753 root-caused**: install, OVMF boot, package/btrfs/
+  tool checks, Phase C snapshot→mutate→rollback→MARKER-GONE all
+  passed on the renamed image. Sole failure: `MISSING-sigmaos-rescue`
+  — the ISO predated the rescue tool. `d5bd9bb` (installer now globs
+  all `sigmaos-*` tools) is building; e2e rerun pending.
+- e2e script now reports failed systemd unit names
+  (`VALUE_FAILED_UNIT_NAMES`) — run showed 1 failed unit, name TBD
+  on next run.
+- PARITY_MATRIX installer-e2e row updated with both run IDs.

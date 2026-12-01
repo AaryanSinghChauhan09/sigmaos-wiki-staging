@@ -371,9 +371,9 @@ Full-ecosystem verification pass across ~500 component repositories.
 | ISO builds in CI | ✓ | Fixed absolute systemd symlinks in airootfs; `build-iso` green and publishing `sigmaos-desktop-2026.12.01` rolling ISOs |
 | BIOS + UEFI boot | ✓ (previous release) | `sigmaos-desktop-2026.11.29` release assets; `secureboot-e2e` CI green 2026-11-30 |
 | Secure Boot signed ISO | ✓ | `secureboot-e2e.yml` passing; signed `*-secureboot.iso` + CA cert in releases |
-| Installer e2e | ✓ | Run 46565798262 passed 2026-12-01: noninteractive install → OVMF boot → login → pacman/btrfs/tools checks → Phase C snapshot→mutate→rollback→MARKER-GONE |
+| Installer e2e | ✓ | Run 46565798262 passed 2026-12-01: noninteractive install → OVMF boot → login → pacman/btrfs/tools checks → Phase C snapshot→mutate→rollback→MARKER-GONE. Run 46614788753 re-verified install/boot/snapshot/rollback on the renamed `sigmaos-*` image; only failure was `MISSING-sigmaos-rescue` because that ISO predated the tool — fixed by `d5bd9bb` tool-copy glob, rerun pending on next ISO |
 | Boot smoke | ✓ | Green on `2026.12.01` ISO (BIOS+UEFI firmware boot tests also green) |
-| Snapshot/rollback wiring | ✓ | Verified end-to-end in installer-e2e 46565798262: `sigmaos-snapshot create` → marker mutation → `rollback --yes` (real rsync restore, `-x` confined to @ subvolume) → marker gone |
+| Snapshot/rollback wiring | ✓ | Verified end-to-end in installer-e2e 46565798262 and re-verified in 46614788753: `sigmaos-snapshot create` → marker mutation → `rollback --yes` (real rsync restore, `-x` confined to @ subvolume) → marker gone |
 | Update path | ○ | `sigmaos-update`, `sigmaos-arch-update`, `sigmaos-checkupdates`, auto-update systemd timer present in image |
 | `sigmaos-doctor` | ✓ | Ships in image (148 lines), syntax-validated, runs `--help` |
 | `sigmaos-welcome` | ✓ | First-login cheatsheet, syntax-validated |
