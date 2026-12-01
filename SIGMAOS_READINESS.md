@@ -26,7 +26,7 @@ SigmaOS is **ready to run like any other Linux distro** with the following found
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
-| **SigmaOS-ISO** | ✅ Verified | Builds bootable ISO with 244 packages; GitHub Actions CI validates boot in QEMU |
+| **SigmaOS-ISO** | ✅ Verified | Builds bootable ISO with 256 packages; GitHub Actions CI validates boot in QEMU |
 | **SigmaOS-installer** | ✅ Verified | E2E installer tests pass (blank-disk install, OVMF boot, Btrfs snapshot, rollback) |
 | **SigmaOS-grub** | ✅ Verified | 5 unit tests pass; GRUB bootloader configuration manager |
 | **SigmaOS-sigma-bootloader** | ✅ Verified | 19 unit tests pass; modular Rust bootloader with multiboot support |
@@ -118,7 +118,7 @@ SigmaOS is **ready to run like any other Linux distro** with the following found
 
 ---
 
-## ISO Package Profile (244 packages)
+## ISO Package Profile (256 packages)
 
 The ISO includes:
 
