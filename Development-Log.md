@@ -5,6 +5,19 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-01 — SigmaOS native tools added to ISO
+
+- **ISO package list updated**: Added SigmaOS native security and system tools.
+  - sigmaos-nmap: network scanning
+  - sigmaos-netcat: network diagnostics
+  - sigmaos-fail2ban: intrusion prevention
+  - sigmaos-uptime: system monitoring
+  - sigmaos-psutil: resource monitoring
+  - sigmaos-battery: power management
+  - sigmaos-syslog: system logging
+- **Components verified**: SigmaOS-user-manager, SigmaOS-process-manager, SigmaOS-logrotate, SigmaOS-wifi already exist with implementations.
+- **Future component plan created**: FUTURE_COMPONENT_PLAN.md documents strategy for quota-limited scenarios with inspiration from other Linux/BSD distributions.
+
 ## 2026-12-01 — SigmaOS-battery created
 
 - **SigmaOS-battery created**: Battery and power management tool.
