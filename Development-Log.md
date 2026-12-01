@@ -11,6 +11,14 @@ component status and [Security](Security.md) for the maintenance policy.
 - **Fix**: Built release binaries for all SigmaOS components and copied to airootfs/usr/local/bin/.
 - **Components built**: nmap, netcat, fail2ban, uptime, psutil, battery, syslog, localectl, grub, display-manager, browser, libreoffice, settings-manager, printer, deskland, vscode, wifi.
 - **Total tools**: 78 sigmaos tools now in airootfs overlay.
+- **ISO build**: Successfully completed in 28m52s after fix application.
+
+## 2026-12-01 (cont.) — Fixed ISO build failure
+
+- **Root cause**: SigmaOS-* packages were added to packages.x86_64 but are not in Arch repositories.
+- **Fix**: Built release binaries for all SigmaOS components and copied to airootfs/usr/local/bin/.
+- **Components built**: nmap, netcat, fail2ban, uptime, psutil, battery, syslog, localectl, grub, display-manager, browser, libreoffice, settings-manager, printer, deskland, vscode, wifi.
+- **Total tools**: 78 sigmaos tools now in airootfs overlay.
 - **ISO build**: In progress after fix application.
 
 ## 2026-12-01 (cont.) — Expanded ISO with desktop, apps, admin, and hardware components
