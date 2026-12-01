@@ -10,6 +10,7 @@
 - [Component Map](./Component-Map) — Visual Mermaid dependency map
 - [Parity Matrix](./PARITY_MATRIX) — Verified capability status vs Arch/Omarchy (2026-12-01 audit)
 - [Development Log](./Development-Log) — Running log of milestones, fixes, and verification evidence
+- [Hardware Support](./Hardware-Support) — Evidence-based hardware test matrix
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
