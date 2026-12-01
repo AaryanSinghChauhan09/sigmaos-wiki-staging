@@ -160,3 +160,35 @@ component status and [Security](Security.md) for the maintenance policy.
   (`VALUE_FAILED_UNIT_NAMES`) — run showed 1 failed unit, name TBD
   on next run.
 - PARITY_MATRIX installer-e2e row updated with both run IDs.
+
+## 2026-12-01 (cont.) — SigmaOS-find rename + repo renames + wiki cleanup
+
+- **`SigmaOS-omafind` → `SigmaOS-find`** (repo renamed on GitHub):
+  full product rename omafind → SigmaOS Find across 11 crates
+  (`sigmaos-find-{core,embed,store,extract,index,client,setup,app,cli}`,
+  `sigmaos-findd`), binaries `sigmaos-find`/`sigmaos-findd`/
+  `sigmaos-find-app`, env `SIGMAOS_FIND_*`, systemd unit
+  `sigmaos-findd.service`, desktop file, Hyprland Lua module
+  `hypr.sigmaos_find` (`~/.config/hypr/sigmaos_find.lua`), data dirs
+  `~/.local/share|config/sigmaos-find`, PKGBUILD. Verified: cargo check
+  clean on core/store/extract/client; 28 tests pass. GUI/engine crates
+  remain env-bound (fontconfig, libclang, llama.cpp engine).
+- **Repo renames**: `SigmaOS-omarchy`→`SigmaOS-userland`,
+  `SigmaOS-omarchy-iso`→`SigmaOS-iso-builder`,
+  `SigmaOS-omarchy-pkgs`→`SigmaOS-pkgs`, `SigmaOS-omamac`→`SigmaOS-mac`,
+  `SigmaOS-tools-oma{calc,cut,reel,snap,write}`→`SigmaOS-tools-{calc,
+  cut,reel,snap,write}`; descriptions updated. `SigmaOS-tools-omafind`
+  kept (unrelated word-search game component).
+- **Wiki**: pages renamed to match; pages for archived shim repos
+  (12 `SigmaOS-oma*`, omakub, linux-mint, plugin-marketplace variants)
+  removed — SUPERSEDED.md already maps them to the real repos.
+  Home.md index updated; PARITY_MATRIX comparison docs intentionally
+  keep Omarchy/Arch names (they are the comparators).
+- **E2E rerun dispatched**: run 46630805122 against the `d5bd9bb` ISO
+  (installer globs all `sigmaos-*` tools; `sigmaos-rescue` present).
+  Prior run 46614788753 proved install→OVMF boot→snapshot→rollback
+  green; only missed `sigmaos-rescue` (ISO predated it).
+- **Known remaining**: ~2000 GitHub repos exist but only ~500 are
+  cloned in sigmaos-work; uncloned repos may still carry omarchy
+  content — needs a clone+audit sweep. `SigmaOS-kernel` generated
+  parity modules still pending.
