@@ -1,0 +1,10 @@
+# SigmaOS-linux-userland
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component SigmaOS-linux-userland.
+
+## See Also
+- [SigmaOS Home](../Home)
+
