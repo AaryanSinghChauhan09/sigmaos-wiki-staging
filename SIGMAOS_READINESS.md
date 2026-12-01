@@ -154,6 +154,41 @@ The ISO includes:
 - Secure Boot signing (optional)
 - Rolling release publication
 
+### Critical Runtime Fix — Boot Hang (2026-12-01)
+
+**Symptom**: Live ISO appeared to "not work at all" — boot stalled
+indefinitely on a systemd spinner.
+
+**Root cause**: `apparmor-enforce.service` (a custom oneshot unit
+enabled via `sysinit.target.wants`) ran `aa-enforce`/`aa-status` over
+`/etc/apparmor.d` during early boot. In the live environment those
+tools hang, and the unit had no job timeout (`no limit`), so
+`sysinit.target` never completed and the boot wedged before
+`multi-user.target`.
+
+**Fix**:
+- Removed the `sysinit.target.wants/apparmor-enforce.service` enable
+  symlink so the unit never starts.
+- Removed the dead `apparmor-enforce.service` unit file and its
+  `file_permissions` entries in `profiledef.sh` (mkarchiso errors on
+  permission entries for missing paths).
+- The `apparmor` package remains installed for compatibility; kernel
+  params still pass `apparmor=1 security=apparmor`.
+
+**CI test hardening**: the QEMU boot smoke test previously matched any
+`Reached target` line — systemd emits those for early slice/path units
+seconds into boot, so the hung ISO still passed. Markers now require
+post-`sysinit` evidence (`Reached target Multi-User System`,
+`Reached target Graphical`, or a getty `login:` prompt) plus hang
+detection that fails when the systemd spinner persists past 8 minutes.
+
+**Verification**: ISO build run 46686833459 passed all QEMU tests
+(boot smoke, BIOS+UEFI firmware boot, installer dry-run) in 27m17s.
+Local QEMU reproduction of the original hang confirmed the stall was
+inside `apparmor-enforce.service`; the disabled unit removes the only
+blocking job observed. Follow-up build 46695271639 re-validates boot
+with the hardened markers above.
+
 ---
 
 ## Documentation Coverage

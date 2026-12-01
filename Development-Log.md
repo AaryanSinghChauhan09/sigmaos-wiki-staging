@@ -5,6 +5,31 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-01 (cont.) — Fixed live-ISO boot hang (apparmor-enforce.service)
+
+- **Symptom reported**: "tried to run the os & it didn't work at all" —
+  reproduced locally in QEMU: boot wedged on the systemd spinner.
+- **Root cause**: `etc/systemd/system/apparmor-enforce.service` was
+  enabled via `sysinit.target.wants`. Its `ExecStart` ran
+  `aa-enforce`/`aa-status` across `/etc/apparmor.d`; those commands
+  hang in the live environment and the unit had no job timeout, so
+  `sysinit.target` never completed — boot stalled before
+  `multi-user.target` every time.
+- **Fix**: removed the wants symlink (unit disabled), deleted the dead
+  unit file, and removed its `file_permissions` entries from
+  `profiledef.sh` — mkarchiso errors with "Outside of valid path" when
+  permission entries reference missing files (missing entries only
+  warn).
+- **CI blind spot found**: `qemu_iso_boot.sh` matched ANY
+  `Reached target` line; systemd prints those for early slice/path
+  units seconds into boot, so the hung ISO passed CI. Hardened the
+  test: markers now require post-sysinit evidence
+  (`Reached target Multi-User System`, `Reached target Graphical`, or
+  getty `login:`) and it fails fast if the systemd spinner persists
+  past 8 minutes.
+- **Verification**: build 46686833459 green (27m17s, all QEMU tests);
+  build 46695271639 re-validates with hardened markers.
+
 ## 2026-12-01 (cont.) — Fixed ISO build failure
 
 - **Root cause**: SigmaOS-* packages were added to packages.x86_64 but are not in Arch repositories.
