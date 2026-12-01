@@ -140,3 +140,5 @@ component status and [Security](Security.md) for the maintenance policy.
   `sigmaos-*` launchers). Fixed in `d5bd9bb`: installer now copies the
   whole `sigmaos-*` glob + non-prefixed helpers. Re-dispatch e2e after
   the next ISO publishes.
+- Also archived `SigmaOS-omakub` (manifest-only stub, no code) and
+  `SigmaOS-linux-mint` (redundant launcher shim) — reversible.
