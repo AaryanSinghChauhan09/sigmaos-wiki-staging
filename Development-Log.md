@@ -120,3 +120,23 @@ component status and [Security](Security.md) for the maintenance policy.
   modules still carry third-party names — large refactor, tracked
   here. `SigmaOS-omakub`, `SigmaOS-linux-mint`, `SigmaOS-omafind`
   repo names also pending rename decisions.
+
+## 2026-12-01 (cont.) — Fleet-wide Omarchy purge + installer tool-copy fix
+
+- **~110 repos**: all `omarchy`/`Omarchy`/`OMARCHY` occurrences replaced
+  with SigmaOS equivalents across docs, scripts, configs, translations,
+  C/C++/Rust/Go/Python sources; 165 files and 17 directories renamed
+  (`omarchy-*` → `sigmaos-*`, incl. SigmaOS-ui's GTK/QML/Rune/GPUI/
+  Ratatui/BubbleTea/Textual binding trees and crate dirs).
+  `SigmaOS-ui` workspace `cargo check` green; spot-checked Rust repos
+  (hype, owe, mirror, audio-tuner) compile clean.
+- **Deferred (documented)**: `SigmaOS-kernel` generated parity modules
+  (`omarchy_*`, `debian_*`, `fedora_*`, `mint_omarchy_*` — hundreds of
+  files, crate doesn't build on 15 GB host anyway), `SigmaOS-omafind`
+  product name (deep rename across crates/sockets/units), archived
+  `SigmaOS-oma*` shim repos (read-only).
+- **E2E run 46614788753 FAILED** — root cause: `sigmaos-install`
+  copied a hardcoded tool list missing `sigmaos-rescue` (and the new
+  `sigmaos-*` launchers). Fixed in `d5bd9bb`: installer now copies the
+  whole `sigmaos-*` glob + non-prefixed helpers. Re-dispatch e2e after
+  the next ISO publishes.
