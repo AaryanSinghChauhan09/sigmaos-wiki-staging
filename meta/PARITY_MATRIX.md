@@ -424,7 +424,9 @@ or "research" — no "working"/"supported" claims.
    select menus under serial automation and parked at `#?` until the
    4800 s timeout. Fixed by forcing `SIGMAOS_NONINTERACTIVE=1` in
    `qemu_installer_e2e.sh`; retest pending the next ISO.
-3. Snapshot→update→rollback loop has wiring but no passing e2e test.
+3. Snapshot→update→rollback loop has wiring; e2e Phase C added and
+   dispatched (result pending). `sigmaos-rescue` live-ISO repair tool
+   added 2026-12-01 (mount/chroot/bootloader/snapshot-restore/fstab).
 4. Hardware matrix rows (GPU/Wi-Fi/BT/audio) remain untested on real HW.
 
 ## Notes

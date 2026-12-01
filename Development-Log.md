@@ -27,6 +27,10 @@ component status and [Security](Security.md) for the maintenance policy.
   (wallpaper/display/keyboard/mouse/fonts/terminal/lock/logout/switch-user)
   implemented as wrappers over real session backends.
 - **`gum` added** to base packages for the first-boot provisioning TUI.
+- **`sigmaos-rescue` added**: live-ISO repair tool — locates the
+  SIGMAOS_ROOT btrfs filesystem and provides mount/chroot/bootloader
+  reinstall/snapshot restore/fstab regeneration for systems that
+  cannot boot (P0 recovery-path gap).
 - **Repo hygiene**: untracked `target/` artifacts in 8 repos; all 500 repos
   confirmed to have `COMPONENT.toml`, `AGENTS.md`, `README.md`, `LICENSE`,
   `tools-sigmaos.sh`, CI workflow, and a wiki page.
