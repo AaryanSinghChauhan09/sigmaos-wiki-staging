@@ -68,3 +68,27 @@ component status and [Security](Security.md) for the maintenance policy.
 - Hardware matrix (GPU/Wi-Fi/BT/audio/suspend) on real hardware.
 - `SigmaOS-kernel` monolith crate splitting for CI gating.
 - Optional user profiles (gaming/dev/creative) as independent packages.
+
+## 2026-12-01 — Installer e2e PASSED (milestone)
+
+- `installer-e2e` run **46565798262 succeeded** against the
+  `sigmaos-desktop-2026.12.01` ISO: noninteractive install to blank
+  disk (~43 min under TCG) → OVMF boot → autologin → pacman/btrfs/tools
+  checks → **Phase C verified**: `sigmaos-snapshot create e2e-pre` →
+  `/etc` marker mutation → `sigmaos-snapshot rollback --yes` → real
+  rsync restore → `MARKER-GONE`.
+- This is the first full VM proof of install→boot→snapshot→rollback.
+- Also this round: `sigmaos-update --security-only` rewritten (was
+  calling a nonexistent pacman flag; now filters `checkupdates` to
+  security-relevant packages), `sigmaos-doctor` Security section
+  expanded (firewall/LUKS/Secure Boot/pending security updates),
+  `sigmaos-rescue` live-ISO repair tool added, 9 missing omarchy-menu
+  command wrappers shipped, ISO repo gained CONTRIBUTING/SECURITY/
+  CODE_OF_CONDUCT, and 46 placeholder `AGENTS.md` build sections filled.
+
+## Open verification items (updated)
+
+- ~~Installer-e2e~~ — PASSED 2026-12-01 (run 46565798262).
+- Hardware matrix (GPU/Wi-Fi/BT/audio/suspend) on real hardware.
+- `SigmaOS-kernel` monolith crate splitting for CI gating.
+- Optional user profiles (gaming/dev/creative) as independent packages.

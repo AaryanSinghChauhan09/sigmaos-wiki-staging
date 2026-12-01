@@ -368,12 +368,12 @@ Full-ecosystem verification pass across ~500 component repositories.
 
 | Claim | Status | Evidence |
 |-------|--------|----------|
-| ISO builds in CI | ⚠ Regession found & fixed | `build-iso` failed since 2026-11-29: absolute systemd symlinks in airootfs broke mkarchiso permission pass. Fixed (relative links), rebuild in progress |
+| ISO builds in CI | ✓ | Fixed absolute systemd symlinks in airootfs; `build-iso` green and publishing `sigmaos-desktop-2026.12.01` rolling ISOs |
 | BIOS + UEFI boot | ✓ (previous release) | `sigmaos-desktop-2026.11.29` release assets; `secureboot-e2e` CI green 2026-11-30 |
 | Secure Boot signed ISO | ✓ | `secureboot-e2e.yml` passing; signed `*-secureboot.iso` + CA cert in releases |
-| Installer e2e | ⚠ | `installer-e2e` timed out 2026-11-30 (downstream of broken ISO build; retest after rebuild) |
-| Boot smoke | ⚠ | Failed 2026-11-30 — no ISO artifact while build was broken |
-| Snapshot/rollback wiring | ○ Wired, e2e unverified | pacman pre/post transaction hooks → `sigmaos-snapshot` (btrfs, 390-line controller) shipped in airootfs; README correctly notes end-to-end not yet verified |
+| Installer e2e | ✓ | Run 46565798262 passed 2026-12-01: noninteractive install → OVMF boot → login → pacman/btrfs/tools checks → Phase C snapshot→mutate→rollback→MARKER-GONE |
+| Boot smoke | ✓ | Green on `2026.12.01` ISO (BIOS+UEFI firmware boot tests also green) |
+| Snapshot/rollback wiring | ✓ | Verified end-to-end in installer-e2e 46565798262: `sigmaos-snapshot create` → marker mutation → `rollback --yes` (real rsync restore, `-x` confined to @ subvolume) → marker gone |
 | Update path | ○ | `sigmaos-update`, `sigmaos-arch-update`, `sigmaos-checkupdates`, auto-update systemd timer present in image |
 | `sigmaos-doctor` | ✓ | Ships in image (148 lines), syntax-validated, runs `--help` |
 | `sigmaos-welcome` | ✓ | First-login cheatsheet, syntax-validated |
@@ -419,14 +419,14 @@ or "research" — no "working"/"supported" claims.
 
 ### Gaps confirmed by this audit
 
-1. ISO build was broken for ~2 days (fixed; awaiting green rebuild).
-2. Installer e2e timeout root-caused: the installer fired interactive
-   select menus under serial automation and parked at `#?` until the
-   4800 s timeout. Fixed by forcing `SIGMAOS_NONINTERACTIVE=1` in
-   `qemu_installer_e2e.sh`; retest pending the next ISO.
-3. Snapshot→update→rollback loop has wiring; e2e Phase C added and
-   dispatched (result pending). `sigmaos-rescue` live-ISO repair tool
-   added 2026-12-01 (mount/chroot/bootloader/snapshot-restore/fstab).
+1. ~~ISO build broken~~ — fixed; `2026.12.01` ISO published and green.
+2. ~~Installer e2e timeout~~ — root-caused (interactive `#?` menus under
+   serial automation), fixed via `SIGMAOS_NONINTERACTIVE=1`; **e2e
+   run 46565798262 passed 2026-12-01** including Phase C
+   snapshot→mutate→rollback→marker-gone verification.
+3. Snapshot→update→rollback loop **verified end-to-end**;
+   `sigmaos-rescue` live-ISO repair tool shipped 2026-12-01
+   (mount/chroot/bootloader/snapshot-restore/fstab).
 4. Hardware matrix rows (GPU/Wi-Fi/BT/audio) remain untested on real HW.
 
 ## Notes
