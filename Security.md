@@ -24,6 +24,28 @@
 ## Reporting Vulnerabilities
 Report security issues privately through the repository's security advisory channel without exposing exploit details in public issues.
 
+### Vulnerability reporting route
+1. **Preferred**: open a [GitHub Security Advisory](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/security/advisories/new) (private) against the affected repository — `SigmaOS-ISO` for install/image issues, or the specific `SigmaOS-*` component repo.
+2. Include: affected component/version, reproduction steps, impact assessment, and any proposed fix. Do **not** open public issues for unpatched vulnerabilities.
+3. Expected response: acknowledgment within 72 hours; triage and severity assignment within 7 days.
+4. Coordinated disclosure: fixes are published first, then advisories are made public after users have had a reasonable update window.
+
+### Supported releases & maintenance lifecycle
+- **`sigmaos-rolling`** is the only supported release track. It tracks the latest verified ISO build from `SigmaOS-ISO` `main`.
+- Each rolling snapshot is supported until the next snapshot ships; there are no long-term-support branches yet.
+- Experimental components (`sigpkg`, microkernel research) carry **no security support guarantee** until they meet the promotion gates in [PARITY_MATRIX](PARITY_MATRIX.md).
+
+### Package & component ownership
+- Maintenance ownership currently sits with the SigmaOS project maintainers across all `SigmaOS-*` component repos (single-maintainer project).
+- Each component's `COMPONENT.toml` records its tier, stability, maturity status, and test evidence — the de-facto ownership/responsibility record until per-component owners are assigned.
+- The component's `AGENTS.md` defines build/test obligations (`cargo test --offline`, clippy, fmt) that gate merges.
+- CI (`.github/workflows/`) is the release gate: components must pass tests before changes reach `main`; ISO releases must pass build-iso, boot-smoke, installer-e2e, and secureboot-e2e before a rolling snapshot is published.
+
+### Security-fix tracking
+- Security fixes land on `main` of the affected repo with a `security:` prefix or linked advisory.
+- ISO-level fixes are picked up by the next rolling build automatically; users recover via `sigmaos-snapshot`/`sigmaos-timeshift` if an update introduces a regression.
+- `sigmaos-doctor` and `sigmaos-sec-audit` provide local checks for firewall state, disk encryption, Secure Boot status, and pending security updates where supported.
+
 ## Capability-Based Security (Added 2026-11)
 - **[SigmaOS-pledge-caps](SigmaOS-pledge-caps)** — pledge/unveil-style capability confinement; processes declare required capabilities at startup
 - **[SigmaOS-audit-log](SigmaOS-audit-log)** — cryptographically signed audit event journal; tamper-evident log ring with SHA-256 chaining
