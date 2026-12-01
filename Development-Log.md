@@ -5,6 +5,15 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-01 (cont.) — Expanded ISO with desktop, apps, admin, and hardware components
+
+- **Desktop environment management**: Added sigmaos-display-manager (8 tests pass) and sigmaos-deskland to ISO.
+- **Application ecosystem**: Added sigmaos-browser (7 tests pass), sigmaos-libreoffice (7 tests pass), and sigmaos-vscode to ISO.
+- **System administration**: Added sigmaos-settings-manager (9 tests pass) to ISO.
+- **Hardware support**: Added sigmaos-printer (2 tests pass), sigmaos-bluetooth, and sigmaos-wifi to ISO.
+- **Component verification**: All added components tested and passing.
+- **SigmaOS-printer fix**: Fixed compilation error by replacing unwrap_or_default with unwrap_or_else.
+
 ## 2026-12-01 — System critical components added to ISO
 
 - **Locale and time sync**: Added sigmaos-localectl and sigmaos-timesync to ISO package list.
