@@ -4,6 +4,20 @@ Running log of major engineering milestones, fixes, and verification evidence.
 Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
+
+## 2026-12-01 — SigmaOS-netcat created
+
+- **SigmaOS-netcat created**: Network diagnostics tool inspired by netcat.
+  - TCP client and server modes
+  - Configurable host and port
+  - Async/await with tokio
+  - Data transfer support
+  - Verbose logging
+  - CLI: listen, connect, status
+  - All tests pass (2 unit tests)
+  - GPL-3.0-or-later license, #![forbid(unsafe_code)]
+- **Interconnections updated**: SigmaOS-nmap peers now reference SigmaOS-netcat as a related network diagnostics component.
+- **Wiki page added**: SigmaOS-netcat documentation page created in Wiki staging.
 ## 2026-12-01 — New security and network components added
 
 - **SigmaOS-fail2ban created**: Intrusion prevention system inspired by fail2ban.
