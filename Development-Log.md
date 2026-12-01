@@ -177,7 +177,7 @@ component status and [Security](Security.md) for the maintenance policy.
   `SigmaOS-omarchy-iso`→`SigmaOS-iso-builder`,
   `SigmaOS-omarchy-pkgs`→`SigmaOS-pkgs`, `SigmaOS-omamac`→`SigmaOS-mac`,
   `SigmaOS-tools-oma{calc,cut,reel,snap,write}`→`SigmaOS-tools-{calc,
-  cut,reel,snap,write}`; descriptions updated. `SigmaOS-tools-omafind`
+  cut,reel,snap,write}`; descriptions updated. `SigmaOS-tools-find`
   kept (unrelated word-search game component).
 - **Wiki**: pages renamed to match; pages for archived shim repos
   (12 `SigmaOS-oma*`, omakub, linux-mint, plugin-marketplace variants)
