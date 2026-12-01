@@ -1,0 +1,10 @@
+# SigmaOS-pacstrap
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component SigmaOS-pacstrap.
+
+## See Also
+
+- [SigmaOS Home](../Home)
