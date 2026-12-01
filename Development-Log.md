@@ -4,6 +4,34 @@ Running log of major engineering milestones, fixes, and verification evidence.
 Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
+## 2026-12-01 — New security and network components added
+
+- **SigmaOS-fail2ban created**: Intrusion prevention system inspired by fail2ban.
+  - Log file monitoring with regex pattern matching
+  - Configurable jails with retry limits and ban times
+  - Automatic IP blocking and unblocking
+  - CLI: status, scan, ban, unban, list-bans, check-expired
+  - All tests pass (5 unit tests)
+  - GPL-3.0-or-later license, #![forbid(unsafe_code)]
+- **SigmaOS-nmap created**: Network scanning and discovery tool inspired by nmap.
+  - TCP connect port scanning
+  - Ping-based host discovery
+  - Configurable port ranges with service detection
+  - Async/parallel scanning with tokio
+  - Range scanning for multiple hosts
+  - CLI: scan, scan-range, status
+  - All tests pass (3 unit tests)
+  - GPL-3.0-or-later license, #![forbid(unsafe_code)]
+- **SigmaOS-state-archive enhanced**: Added borg/restic backend support.
+  - SIGMAOS_STATE_BACKEND env var (tar/borg/restic)
+  - init-borg and init-restic commands for repository initialization
+  - borg: deduplicated, encrypted backups with compression
+  - restic: snapshot-based backups with tagging
+  - All backends support create, list, restore, prune
+  - tools-sigmaos.sh standardized to v2.1 format
+- **Interconnections updated**: SigmaOS-fail2ban and SigmaOS-nmap peers now reference each other and related security components. SigmaOS-state-archive peers reference SigmaOS-snapshot, SigmaOS-timeshift, and SigmaOS-ISO.
+- **Wiki pages added**: SigmaOS-fail2ban, SigmaOS-nmap, and updated SigmaOS-state-archive with new backend information.
+
 ## 2026-12-01 — OS quality review: packages, signing, desktop, system tools
 
 - **Package list audit**: SigmaOS-ISO package manifest reviewed against Arch
