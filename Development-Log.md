@@ -220,3 +220,12 @@ component status and [Security](Security.md) for the maintenance policy.
   - `AGENTS.md`: added 2026-12-01 identity normalization section documenting all renames
 - **SigmaOS-main runtime workspace**: No Omarchy/omarchy identifiers found in active Rust code (persona, system, and other crates already SigmaOS-native).
 - **SigmaOS-kernel parity modules**: 296 files contain `omarchy_*/debian_*/fedora_*/mint_*` references in generated parity research modules and test files. These are documented as research artifacts; large-scale rename deferred due to scope and host resource constraints (crate does not build on 15 GB host). The current naming indicates target distro for each parity module, which is useful for understanding the research scope.
+
+## 2026-12-01 (cont.) — Fleet cleanup, wiki coverage, and interconnection review
+
+- **Archived obsolete launcher repos**: `SigmaOS-arch-bugtracker`, `SigmaOS-arch-chroot`, `SigmaOS-arch-installer`, `SigmaOS-arch-installscripts`, `SigmaOS-arch-keyring`, `SigmaOS-arch-news`, `SigmaOS-arch-rebuild`, `SigmaOS-arch-repo-add`, `SigmaOS-arch-security`, `SigmaOS-arch-wiki` (Arch tooling superseded by native SigmaOS ISO and tools).
+- **Already archived**: `SigmaOS-omacalc`, `SigmaOS-omachee`, `SigmaOS-omacon`, `SigmaOS-omacut`, `SigmaOS-omadots`, `SigmaOS-omakub`, `SigmaOS-omapager`, `SigmaOS-omarchs`, `SigmaOS-omareel`, `SigmaOS-omasnap`, `SigmaOS-omaterm`, `SigmaOS-omaview`, `SigmaOS-omawrite`, `SigmaOS-linux-mint` (these were renamed or superseded earlier).
+- **Wiki coverage**: Added wiki stubs for 8 active repos without pages (`SigmaOS-asp`, `SigmaOS-genfstab`, `SigmaOS-libappindicator`, `SigmaOS-localectl`, `SigmaOS-main`, `SigmaOS-mkinitcpio-conf`, `SigmaOS-pacstrap`, `SigmaOS-pkgfile-speedup`). All 506 cloned SigmaOS-* repos now have wiki pages.
+- **Stub/demo code audit**: Found 4 "demo" references in `SigmaOS-libappindicator` tests (legitimate test values), no actual stub/demo code. Fixed dead code warning by making `Component.name` public. All tests pass.
+- **Secrets audit**: No hardcoded secrets found in fleet (excluding SigmaOS-kernel research modules).
+- **Interconnection review**: Standard v2.1 `tools-sigmaos.sh` provides consistent `info/test/build/sync/deps/peers/link/status/check` commands across cargo-based repos. SigmaOS-menu has custom menu-specific commands. SigmaOS-snapshot has install/uninstall/status pattern. Architecture is sound: component isolation, loose coupling via `depends_on` manifests, standardized interconnect tools.
