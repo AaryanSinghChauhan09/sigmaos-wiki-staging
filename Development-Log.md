@@ -5,6 +5,20 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-01 — SigmaOS-battery created
+
+- **SigmaOS-battery created**: Battery and power management tool.
+  - Battery capacity percentage
+  - Charging status
+  - Energy level in Wh
+  - Power consumption in W
+  - JSON output for scripting
+  - Reads from /sys/class/power_supply
+  - CLI: default, --json
+  - All tests pass (1 unit test)
+  - GPL-3.0-or-later license, #![forbid(unsafe_code)]
+- **Wiki page added**: SigmaOS-battery documentation page created in Wiki staging.
+
 ## 2026-12-01 — SigmaOS-syslog created
 
 - **SigmaOS-syslog created**: System logging daemon.
