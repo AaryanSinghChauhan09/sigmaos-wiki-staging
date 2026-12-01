@@ -12,7 +12,7 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Implemented Component Repositories (475)
+## Implemented Component Repositories (500)
 
 ### Desktop (24)
 - [SigmaOS-app-manager](./SigmaOS-app-manager.md)
