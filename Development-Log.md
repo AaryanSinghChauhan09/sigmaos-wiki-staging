@@ -210,3 +210,13 @@ component status and [Security](Security.md) for the maintenance policy.
   pass `cargo check` + tests. Wiki stubs created.
 - **E2E run 46630805122** in progress (30+ min, install phase) against ISO
   with `sigmaos-rescue` tool-copy fix (`d5bd9bb`).
+
+## 2026-12-01 (cont.) — SigmaOS-tools-omafind rename + connector cleanup
+
+- **SigmaOS-tools-omafind → SigmaOS-tools-find**: Renamed crate (`sigmaos-tools-omafind` → `sigmaos-tools-find`), updated COMPONENT.toml, README.md, source comments, and test imports. License changed from MIT to GPL-3.0-or-later. All 6 tests pass. This is a lightweight word-search library (lexical + cosine similarity), distinct from the full SigmaOS-find semantic search product (GPUI UI, Hyprland integration, llama.cpp engine).
+- **SigmaOS-main connector repo**: Cleaned remaining `omarchy` references:
+  - `scripts/sigma_hub.sh`: family filters changed from `omarchy`/`mint` to `sigmaos`
+  - `README.md`: replaced `omarchy` with `sigmaos-shell` in tooling table; fixed AI & Agentic Suite description
+  - `AGENTS.md`: added 2026-12-01 identity normalization section documenting all renames
+- **SigmaOS-main runtime workspace**: No Omarchy/omarchy identifiers found in active Rust code (persona, system, and other crates already SigmaOS-native).
+- **SigmaOS-kernel parity modules**: 296 files contain `omarchy_*/debian_*/fedora_*/mint_*` references in generated parity research modules and test files. These are documented as research artifacts; large-scale rename deferred due to scope and host resource constraints (crate does not build on 15 GB host). The current naming indicates target distro for each parity module, which is useful for understanding the research scope.
