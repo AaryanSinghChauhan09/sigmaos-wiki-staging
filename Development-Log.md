@@ -192,3 +192,21 @@ component status and [Security](Security.md) for the maintenance policy.
   cloned in sigmaos-work; uncloned repos may still carry omarchy
   content — needs a clone+audit sweep. `SigmaOS-kernel` generated
   parity modules still pending.
+
+## 2026-12-01 (cont.) — SigmaOS-main registry + uncloned repo renames
+
+- **SigmaOS-main connector registry (`COMPONENTS.toml`)**: renamed all oma*
+  entries to sigmaos* (`omadots`→`dots`, `omafind`→`find`, `omamac`→`mac`,
+  `omareel`→`video`, `omaview`→`view`, `omarchy-ui`→`ui-tokens`,
+  `omarchy-mirror`→`mirror-sync`, `omarchy-pkgs`→`pkgs`, `omarchy`→`userland`,
+  `linux-omarchy`→`linux-userland`, `tools-oma{calc,cut,reel,snap,write}`→
+  `tools-{calc,cut,reel,snap,write}`). Deleted archived entries
+  (`SigmaOS-omasnap`, `SigmaOS-linux-mint`). Cleaned `omarchy`/`omafind`
+  references in docs; `COMPONENTS-ACTIVE.toml`, `CONSOLIDATION.toml`,
+  `AGENTS.md`, `README.md` updated. Pushed.
+- **Uncloned repos renamed** (GitHub rename + local clone + identity sweep):
+  `SigmaOS-linux-omarchy`→`SigmaOS-linux-userland`, `SigmaOS-omarchy-ui`→
+  `SigmaOS-ui-tokens`, `SigmaOS-omarchy-mirror`→`SigmaOS-mirror-sync`. All three
+  pass `cargo check` + tests. Wiki stubs created.
+- **E2E run 46630805122** in progress (30+ min, install phase) against ISO
+  with `sigmaos-rescue` tool-copy fix (`d5bd9bb`).
