@@ -108,9 +108,15 @@ component status and [Security](Security.md) for the maintenance policy.
 - **Repo hygiene**: 46 placeholder `AGENTS.md` build sections filled;
   22 literal-`\n` build blocks fixed; 87 duplicate shebangs removed
   from `tools-sigmaos.sh`; 11 AGENTS.md missing component names fixed.
-- **Pending identity work**: 12 `SigmaOS-oma*` launcher shim repos are
-  superseded by the ISO `sigmaos-*` scripts and the real app repos
-  (`SigmaOS-calc`, `SigmaOS-view`, ...); consolidation (archive) is a
-  candidate. `SigmaOS-omafind` product name and `SigmaOS-kernel`'s
-  generated `omarchy_*`/`debian_*`/`fedora_*` parity modules still
-  carry third-party names — large refactor, tracked here.
+- **Consolidation done**: the 12 `SigmaOS-oma*` launcher shim repos
+  (`omacalc`…`omawrite`) are **archived** — their functionality ships
+  in the ISO as `sigmaos-{calc,chee,con,cut,dots,pager,archs,reel,
+  snap,term,view,write}` and the real applications live in
+  `SigmaOS-{calc,chee,con,cut,dots,pager,archs,view,write}` etc.
+  Archiving is reversible via repo settings.
+- **Pending identity work**: `SigmaOS-omafind` product name (deep
+  rename across crates/sockets/systemd units) and `SigmaOS-kernel`'s
+  generated `omarchy_*`/`debian_*`/`fedora_*`/`mint_omarchy_*` parity
+  modules still carry third-party names — large refactor, tracked
+  here. `SigmaOS-omakub`, `SigmaOS-linux-mint`, `SigmaOS-omafind`
+  repo names also pending rename decisions.
