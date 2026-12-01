@@ -4,6 +4,43 @@ Running log of major engineering milestones, fixes, and verification evidence.
 Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
+## 2026-12-01 — OS quality review: packages, signing, desktop, system tools
+
+- **Package list audit**: SigmaOS-ISO package manifest reviewed against Arch
+  base/desktop standards. The profile includes base system, security (apparmor,
+  audit), storage (btrfs, ext4, xfs, ntfs, exfat), networking (NetworkManager,
+  wireless, Bluetooth), Wayland stack (Hyprland, Waybar, foot, rofi), audio
+  (PipeWire), fonts, file managers, CLI utilities, development tools, gaming
+  libraries, and everyday applications. Deliberately excludes duplicate snapshot
+  tools (Snapper/Timeshift) since SigmaOS ships `sigmaos-snapshot` with pacman
+  hooks.
+- **Package signing infrastructure**: Verified `archlinux-keyring` in packages,
+  `pacman-key --init`/`--populate archlinux` in `customize_airootfs.sh` with
+  fallback keyserver populate, and validation via `pacman-key --list-keys`.
+  Secure Boot signing script (`sign-iso-secureboot.sh`) and E2E script
+  (`qemu_secureboot_e2e.sh`) use OVMF snakeoil keys for CI verification.
+- **SigmaOS-pacman-key improved**: Fixed `verify` command to use GPG signature
+  verification against the pacman keyring (was only checking package metadata
+  with `pacman -Qip`). Now checks for `.sig` file and runs `gpg --verify`.
+- **Desktop configuration reviewed**: Hyprland configuration (tiling, gaps,
+  decorations, animations, keybinds, window rules), Waybar config (workspaces,
+  clock, media, CPU/memory/battery modules), and autostart script (wallpaper,
+  wallust theming, clipboard, notifications, welcome) all present and SigmaOS-
+  native. Wallust is optional (AUR-only, guarded with `command -v`).
+- **Update/snapshot system**: `SigmaOS-update` provides channel-based update
+  management with rollback support. `SigmaOS-snapshot` bash script plus pacman
+  hooks (`05-sigmaos-snapshot-pre.hook`, `95-sigmaos-snapshot-post.hook`) provide
+  pre/post-transaction Btrfs snapshots. This is a complete implementation —
+  no duplicate subsystems needed.
+- **System tools added**: Added `logrotate` for log management, `thermald` for
+  Intel CPU thermal control, and `powertop` for power analysis to the ISO package
+  manifest. Documented that `SigmaOS-pf-firewall` and `SigmaOS-thermal-manager`
+  are installed via airootfs for advanced management.
+- **Keyring/mirror components**: `SigmaOS-keyring` (freedesktop Secret Service
+  keyring manager) license normalized to GPL-3.0-or-later; all tests pass.
+  `SigmaOS-arch-keyring` (Arch Linux GPG key management) and `SigmaOS-mirror`
+  (mirror manager) verified building/testing. Wiki pages added for all three.
+
 ## 2026-12-01 — ISO pipeline unblocked; snapshot rollback made real; e2e extended
 
 - **ISO build fixed**: `airootfs/etc/systemd/system/*.wants/` absolute symlinks
