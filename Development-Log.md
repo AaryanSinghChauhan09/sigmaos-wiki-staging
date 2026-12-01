@@ -1,0 +1,66 @@
+# SigmaOS Development Log
+
+Running log of major engineering milestones, fixes, and verification evidence.
+Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
+component status and [Security](Security.md) for the maintenance policy.
+
+## 2026-12-01 — ISO pipeline unblocked; snapshot rollback made real; e2e extended
+
+- **ISO build fixed**: `airootfs/etc/systemd/system/*.wants/` absolute symlinks
+  broke mkarchiso ("Outside of valid path") since Nov 29. Converted to relative
+  links; `build-iso` then passed every step — QEMU boot smoke, BIOS+UEFI
+  firmware boot, installer dry-run, Secure Boot signing — and published
+  `sigmaos-desktop-2026.12.01` ISOs to the `sigmaos-rolling` release.
+- **Installer e2e root cause**: `sigmaos-install` select menus fired under
+  serial automation (non-`ttyS*` ctty), parking the run at `#?` until the
+  4800 s timeout. E2E now runs `sudo env SIGMAOS_NONINTERACTIVE=1`.
+- **`sigmaos-snapshot rollback` rewritten**: was a stub (safety snapshot +
+  message, no restore). Now performs a real in-place restore via
+  `rsync -aAXHx --delete` confined to the `@` Btrfs subvolume, with
+  `--yes`/`SIGMAOS_NONINTERACTIVE` support.
+- **Noninteractive bypasses** added to `sigmaos-timeshift restore` and
+  `sigmaos-luks` (same hang class as installer-e2e).
+- **Phase C e2e**: `qemu_installer_e2e.sh` now verifies the full
+  snapshot → mutate `/etc` → rollback → marker-gone cycle on the installed
+  system; boot timeout raised to 1200 s for TCG rsync time.
+- **Menu gap closed**: 9 missing commands referenced by `sigmaos-omarchy-menu`
+  (wallpaper/display/keyboard/mouse/fonts/terminal/lock/logout/switch-user)
+  implemented as wrappers over real session backends.
+- **`gum` added** to base packages for the first-boot provisioning TUI.
+- **Repo hygiene**: untracked `target/` artifacts in 8 repos; all 500 repos
+  confirmed to have `COMPONENT.toml`, `AGENTS.md`, `README.md`, `LICENSE`,
+  `tools-sigmaos.sh`, CI workflow, and a wiki page.
+- **Component.toml audit**: 37 repos had placeholder/missing descriptions —
+  all filled from crate docs; fixed 5 pre-existing invalid TOML files
+  (`kernel-{arch,debian,fedora,gentoo,zorin}` stray quote).
+- **Snapshot-trio boundary documented**: `SigmaOS-snapshot` (metadata
+  registry) vs `SigmaOS-timeshift` (copy engine) vs `SigmaOS-rollback`
+  (policy/orchestration) — roles clarified in each README.
+
+## 2026-11-30 — Branch unification & test sweep
+
+- All ~500 repos unified on `main`; GitHub default branches set; zero
+  unpushed commits; divergent `master` branches (8 repos with stranded
+  Nov-30 implementations) merged and pushed.
+- `cargo test` sweep of 343 Rust repos: 329 OK; 11 failures root-caused —
+  5 real bugs fixed (doctor manifest, hype `[package]`, mkinitcpio-conf
+  import, pockets field, workspace members), remainder environment-bound
+  (wayland-sys, zig, llama.cpp, GBM, 15 GB rustc OOM on `SigmaOS-kernel`).
+- Workspace closure: 8 missing core repos cloned, 4 new repos created
+  (`vfs`, `driver-framework`, `coreutils`, `memory-manager`);
+  `SigmaOS-workspace` 13/13 members pass.
+
+## 2026-11-29 — CI rollout & repo creation
+
+- Phase 2 CI: Rust `cargo fmt/clippy/build/test` + shell workflows on all
+  repos. Phase 5: all pending repos created. New components:
+  `ansible-bootstrap`, `git-gui`, `live-usb-builder`.
+- GitHub Pages published for `sigmaos-wiki-staging` (~550 pages).
+
+## Open verification items
+
+- Installer-e2e real run (install → OVMF boot → snapshot/rollback) —
+  dispatched; awaiting result.
+- Hardware matrix (GPU/Wi-Fi/BT/audio/suspend) on real hardware.
+- `SigmaOS-kernel` monolith crate splitting for CI gating.
+- Optional user profiles (gaming/dev/creative) as independent packages.
