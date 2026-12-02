@@ -575,3 +575,18 @@ install-pipeline repos for the pattern:
   `FsType::parse` now returns an error listing valid choices.
 - Commit `aaa16a1`; verified end-to-end (cross-invocation persistence,
   `unknown filesystem 'zfs'` error, `0600` state file).
+
+## arch-installscripts + mkinitcpio-conf: fix dead persistence
+
+Deeper instance of the same bug class — these CLIs started from
+`new()` on every invocation AND never saved after mutations, so the
+`load`/`save` commands could never carry state between invocations
+(a `save` would even wipe previously stored entries):
+
+- SigmaOS-arch-installscripts (`71d0810`): registry now loads at
+  startup; `add`/`remove` auto-save.
+- SigmaOS-mkinitcpio-conf (`c135e79`): config now loads at startup;
+  `hook-add`/`hook-remove`/`preset-add` auto-save. Verified that
+  duplicate hook names are still rejected (fail-fast preserved).
+- Both verified end-to-end with the real binaries across separate
+  invocations; `cargo test`/`clippy`/`fmt` clean.

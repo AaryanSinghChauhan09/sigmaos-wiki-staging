@@ -8,7 +8,7 @@ SigmaOS arch-installscripts component - Arch install scripts management and exec
 - Script phases: pre-install, post-install, pre-remove, post-remove, upgrade
 - Script content storage with descriptions
 - Phase-based script listing
-- JSON persistence at `$XDG_STATE_HOME/sigmaos/arch-installscripts.json` — written atomically (temp file + rename) with owner-only `0600` permissions
+- JSON persistence at `$XDG_STATE_HOME/sigmaos/arch-installscripts.json` — registry loads at startup and auto-saves after `add`/`remove`, so state persists across CLI invocations; written atomically (temp file + rename) with owner-only `0600` permissions
 
 ## Build & Test
 
