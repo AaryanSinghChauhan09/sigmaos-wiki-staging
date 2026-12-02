@@ -30,10 +30,8 @@
 
 ## Blocked Items (Require User Action)
 
-### 1. GitHub Account Transfer (350 repos)
-**Issue:** Repos archived under wrong account `AaryanChauhan09` instead of `AaryanSinghChauhan09`
-**Action Required:** Transfer repos on GitHub or rename account
-**Impact:** Cannot make these repos public or push updates
+### 1. GitHub Account Transfer — RESOLVED
+All repos are now under `AaryanSinghChauhan09`. Zero private repos remain (verified via API).
 
 ### 2. Repo Deletion Scope (13 "oma-" repos)
 **Issue:** Empty duplicate repos need deletion but require `delete_repo` scope
