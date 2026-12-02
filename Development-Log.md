@@ -627,3 +627,24 @@ components:
 
 All use temp file + rename to prevent truncated state on crash,
 and restrict permissions to owner-only.
+
+## System-state hardening extended to 12 additional repos
+
+Applied atomic-write + `0600` pattern to 12 more stateful components:
+
+- SigmaOS-aether.nvim: nvim plugin/theme state
+- SigmaOS-arch-bugtracker: bug tracker state
+- SigmaOS-arch-keyring: Arch keyring state
+- SigmaOS-arch-news: news feed state
+- SigmaOS-arch-rebuild: rebuild dependency state
+- SigmaOS-arch-security: security advisory state
+- SigmaOS-arch-wiki: wiki page state
+- SigmaOS-asp: build server state
+- SigmaOS-audio-tuner: audio configuration
+- SigmaOS-langchain: AI model/prompt/chain state
+- SigmaOS-pkgfile-speedup: pkgfile cache state
+- SigmaOS-vulkan-loader: Vulkan loader/layer state
+
+All use temp file + rename to prevent truncated state on crash,
+and restrict permissions to owner-only. Six repos were archived
+and required unarchive before push.
