@@ -1,10 +1,28 @@
 # SigmaOS-talend
 
-**Category:** Data Wrangling & ETL
+SigmaOS Talend integration component.
 
-Talend Open Studio — open-source visual ETL and data integration.
+## Features
 
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+- Talend configuration management
+- Job path management
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## License
+
+GPL-3.0-or-later
 
 ## See Also
-- [SigmaOS Home](Home)
+
+Related SigmaOS **ETL** repositories:
+
+- [SigmaOS-airflow](../SigmaOS-airflow/README.md) — Airflow integration
+- [SigmaOS-nifi](../SigmaOS-nifi/README.md) — NiFi integration
