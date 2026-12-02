@@ -711,3 +711,9 @@ also succeeded — installer pipeline is validated.
 - Normalized all 528 repos to GPL-3.0-or-later: replaced 73 MIT/Apache LICENSE files with canonical GPL-3.0 text ("SigmaOS contributors"), added LICENSE to 11 repos missing it, aligned 64 Cargo.toml `license` fields.
 - Created + pushed `SigmaOS-kernel-cluster` to GitHub (was local-only, no remote).
 - Final state: 0 non-GPL LICENSE files, 0 missing LICENSE, 0 non-GPL cargo license fields.
+
+## 2026-12-02 (cont.) — CI coverage complete
+
+- All 530 SigmaOS repos now have GitHub Actions workflows (was 498). Added `ci.yml` to 25 Rust crates (fmt/clippy -D warnings/test) and shell-check `ci.yml` to 7 kernel config variants.
+- Fixed lint issues surfaced by the new CI: fmt normalization in 10 repos, clippy fixes in backup-manager, logrotate, printer, settings-manager, uptime.
+- Verified locally: every repo passes fmt + clippy -D warnings + tests before push.
