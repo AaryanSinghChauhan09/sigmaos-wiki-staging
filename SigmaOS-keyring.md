@@ -10,7 +10,7 @@ SigmaOS component keyring — freedesktop Secret Service keyring manager with lo
 - Secret items with attributes and content types
 - Lock/unlock semantics (login keyring starts locked)
 - Attribute-based search
-- JSON persistence at `$SIGMAOS_KEYRING_FILE` or `~/.local/share/sigmaos/keyring.json`
+- JSON persistence at `$SIGMAOS_KEYRING_FILE` or `~/.local/share/sigmaos/keyring.json` — written atomically (temp file + rename) with owner-only `0600` permissions
 - Safe defaults: secrets never logged
 
 ## Build & Test
