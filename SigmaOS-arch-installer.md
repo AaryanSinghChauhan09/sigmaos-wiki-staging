@@ -17,7 +17,7 @@ SigmaOS component for configuring and orchestrating Arch Linux installations. Pr
 - Auto-persists state after every mutating command — each CLI invocation is independent
 - Strict input validation: unknown filesystem, bootloader, desktop, or network type fails with an error listing valid choices (no silent defaults)
 - Mutating commands before `init-config` fail fast with a clear error
-- JSON persistence at `$XDG_STATE_HOME/sigmaos/arch-installer.json`
+- JSON persistence at `$XDG_STATE_HOME/sigmaos/arch-installer.json` — written atomically (temp file + rename) with owner-only `0600` permissions
 
 ## Usage
 

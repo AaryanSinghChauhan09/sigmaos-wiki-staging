@@ -529,3 +529,20 @@ end-to-end with the real CLIs and `cargo test`/`clippy -D warnings`/`fmt`.
 - Both GitHub repos were archived (read-only); unarchived via `gh repo
   unarchive` before pushing.
 - Wiki pages for all three components updated.
+
+## Installer-family hardening: atomic state writes + 0600 permissions
+
+Follow-up to the six bug fixes, applying ATOMIC OPERATIONS and
+LEAST PRIVILEGE principles across all three installer components:
+
+- `save_to` in SigmaOS-pacstrap (`e25e7ba`), SigmaOS-arch-chroot
+  (`ba8c86b`), and SigmaOS-arch-installer (`03e6b64`) now writes to a
+  sibling `.tmp` file and renames — a crash mid-write can no longer
+  leave a truncated JSON state file.
+- State files are created mode `0600` (owner-only) since they describe
+  target system layout / may contain user details.
+- New unix-gated tests assert `0600` mode and that no `.tmp` file
+  remains after the atomic rename.
+- Dispatched `Installer E2E (QEMU)` (run 46883917856) against the
+  current `sigmaos-rolling` ISO to verify the full install→boot path
+  after the desktop-render fixes.
