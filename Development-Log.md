@@ -696,3 +696,7 @@ also succeeded — installer pipeline is validated.
 
 - `SigmaOS-shell`: new `modules.rs` — manifest-driven dynamic module discovery (`~/.config/sigmaos/modules/*.toml` → `ShellModule`, inline or `content_file` body). 8 tests.
 - `SigmaOS-config-system`: new `atomic.rs` — temp-file + fsync + rename writes; both `ConfigManager` persistence paths now atomic. 5 tests.
+
+## 2026-12-02 (cont.) — Scheduler hygiene
+
+- `SigmaOS-scheduler`: removed `#![allow(warnings, unused)]` blanket suppression; fixed 13 rustc warnings + 25 clippy lints. Resolved ambiguous glob re-exports (legacy top-level policy modules still reachable via paths; `scheduler/` subsystem names now unambiguous), added `Default` impls, `quantum()` accessor, `checked_div`, collapsed if-lets. 94 tests pass, clippy `-D warnings` clean.
