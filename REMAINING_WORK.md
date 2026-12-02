@@ -33,13 +33,11 @@
 ### 1. GitHub Account Transfer — RESOLVED
 All repos are now under `AaryanSinghChauhan09`. Zero private repos remain (verified via API).
 
-### 2. Repo Deletion Scope (13 "oma-" repos)
-**Issue:** Empty duplicate repos need deletion but require `delete_repo` scope
-**Action Required:** Run `gh auth refresh -h github.com -s delete_repo`
-**Repos:** SigmaOS-omacalc, SigmaOS-omachee, SigmaOS-omacon, SigmaOS-omacut, SigmaOS-omadots, SigmaOS-omakub, SigmaOS-omapager, SigmaOS-omarchs, SigmaOS-omareel, SigmaOS-omasnap, SigmaOS-omaterm, SigmaOS-omaview, SigmaOS-omawrite
+### 2. Repo Deletion — RESOLVED
+`delete_repo` scope granted. Deleted 13 "oma-" prefixed empty duplicate repos on GitHub AND locally, plus 6 other empty archived shells (cards-checkmate-dup, m1n1-done, site-crt2, omarchy-pkgs-sigmaos, omarchy-plugin-marketplace-tools, omachee-plugin-marketplace-tools). Unarchived SigmaOS-linux-mint (real component, tests pass).
 
-### 3. GitHub Rate Limit — RESOLVED
-All 16 new component repos are now on GitHub under AaryanSinghChauhan09.
+### 3. GitHub Rate Limit — PARTIAL
+All 16 new component repos pushed. Kernel fallback variants: SigmaOS-kernel-ubuntu pushed; SigmaOS-kernel-rocky, -rhel, -suse, -nixos, -mint created locally, pending push (rate limit). Script: `push_kernel_variants.sh`.
 
 ## Remaining Principles to Address
 
@@ -65,13 +63,11 @@ All 16 new component repos are now on GitHub under AaryanSinghChauhan09.
 
 ## Next Steps
 
-1. **Immediate (User Action):**
-   - Transfer repos to correct GitHub account
-   - Refresh GitHub auth for delete_repo scope
-   - Wait for rate limit, run push script
+1. **Immediate:**
+   - Run `push_kernel_variants.sh` when GitHub repo-creation rate limit resets (5 kernel fallback repos pending)
 
 2. **After Unblocking:**
-   - Delete oma- prefixed repos
+   - Push 5 pending kernel variant repos
    - Implement fallback systems for other distros
    - Add centralized logging system
    - Implement swappable component system
