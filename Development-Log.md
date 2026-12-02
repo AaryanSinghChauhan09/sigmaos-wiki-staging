@@ -691,3 +691,8 @@ also succeeded — installer pipeline is validated.
 
 - `SigmaOS-syslog`: new `client.rs` — `Logger` for component code with `/dev/log` unix-datagram sink, append-only file fallback, and Null sink; convenience levels. 6 new tests.
 - `SigmaOS-cluster` (new repo): distributed node registry, Lamport-clock heartbeats, deterministic leader election, replayable membership events.
+
+## 2026-12-02 (cont.) — Dynamic modules + atomic config
+
+- `SigmaOS-shell`: new `modules.rs` — manifest-driven dynamic module discovery (`~/.config/sigmaos/modules/*.toml` → `ShellModule`, inline or `content_file` body). 8 tests.
+- `SigmaOS-config-system`: new `atomic.rs` — temp-file + fsync + rename writes; both `ConfigManager` persistence paths now atomic. 5 tests.
