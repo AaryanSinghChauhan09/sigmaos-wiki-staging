@@ -675,3 +675,10 @@ also succeeded — installer pipeline is validated.
 - `SigmaOS-update-system`: `support.rs` — distro-style support lifecycle (full/security-only/EOL windows per pocket).
 - `SigmaOS-mirror`: latency probing, `ranked()`/`best()` selection preferring fastest reachable TLS mirror; CLI `best`/`rank` commands.
 - Hygiene: untracked `target/` in 20 repos, restored SigmaOS-ISO SECURITY.md, removed stale flatpak branch.
+
+## 2026-12-02 (cont.) — Deeper principle implementations
+
+- `SigmaOS-memory-manager`: new `vmem.rs` — virtual memory abstraction (AddressSpace VA→PA page tables, anonymous/shared maps, fork semantics, translation) over the physical frame allocator. 10 new tests.
+- `SigmaOS-python`: new `venv.rs` — virtual environment manager creating `.venv/` with `pyvenv.cfg` + `requirements.lock` exact pins; pin/save/load/destroy. 8 new tests.
+- `SigmaOS-openpgpkey`: RFC 4880 packet parsing (new/old header formats, 1/2/5-octet lengths), user-ID extraction, fingerprint validation, email search. 10 new tests.
+- `SigmaOS-xtask`: real build-task runner — `depends_on` graph, topological `execution_order()` with cycle detection, `run`/`run_all` shell execution with fail-fast. 8 new tests.
