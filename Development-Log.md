@@ -686,3 +686,8 @@ also succeeded — installer pipeline is validated.
 ## 2026-12-02 (cont.) — SigmaOS-cluster
 
 - New component `SigmaOS-cluster`: distributed node registry with heartbeats (Lamport clocks), deterministic leader election, and replayable membership event log. 9 tests, clippy-clean, pushed to GitHub.
+
+## 2026-12-02 (cont.) — Logging client + cluster
+
+- `SigmaOS-syslog`: new `client.rs` — `Logger` for component code with `/dev/log` unix-datagram sink, append-only file fallback, and Null sink; convenience levels. 6 new tests.
+- `SigmaOS-cluster` (new repo): distributed node registry, Lamport-clock heartbeats, deterministic leader election, replayable membership events.
