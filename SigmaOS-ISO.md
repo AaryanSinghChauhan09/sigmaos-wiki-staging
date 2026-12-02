@@ -33,6 +33,17 @@ SigmaOS distribution using archiso profiles.
 This exists because Hyprland's Aquamarine backend fails to create an EGL
 renderer on GPU-less virtual devices and leaves a black screen.
 
+Two follow-on fixes were needed for the fallback itself:
+
+- `WLR_DRM_NO_ATOMIC=1` forced wlroots onto the legacy modeset path, which
+  bochs-drm cannot commit (`Backend commit failed` → outputs disabled →
+  black). Removed everywhere; wlroots auto-selects atomic.
+- The sway config used invalid `output * gaps` syntax and a duplicate
+  `bar {}` block. Now a self-contained config at
+  `usr/share/sigmaos/sessions/sway/config` (single waybar panel,
+  `gaps inner/outer`, SigmaOS wallpaper) shared by live and installed
+  sway sessions.
+
 ## CI validation (`.github/workflows/build-iso.yml`)
 
 | Test | Script | Proves |
@@ -43,9 +54,10 @@ renderer on GPU-less virtual devices and leaves a black screen.
 | Installer dry-run | `qemu_installer_dryrun.sh` | install plan works, disk untouched |
 | Desktop render | `qemu_desktop_render.sh` | non-uniform screendump = pixels render |
 
-The desktop render test boots the real firmware path with `bochs-display`
-(no render node → exercises the Sway fallback) and requires a non-uniform
-frame — catching black-screen compositor failures that boot-marker tests miss.
+The desktop render test boots the real firmware path with a single
+`bochs-display` GPU (`-vga none`; no render node → exercises the Sway
+fallback) and polls screendumps for a non-uniform frame — catching
+black-screen compositor failures that boot-marker tests miss.
 
 ## Live credentials
 

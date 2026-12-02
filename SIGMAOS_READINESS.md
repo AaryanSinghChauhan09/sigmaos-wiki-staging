@@ -207,27 +207,43 @@ The `WLR_RENDERER=pixman` / `WLR_DRM_NO_ATOMIC` / `LIBGL_ALWAYS_SOFTWARE`
 vars in `.bash_profile` are wlroots-specific — Hyprland ignores them.
 Real hardware with a GPU is unaffected.
 
-**Fix**:
+**Fix (round 1 — session fallback)**:
 - Added `sway` to `packages.x86_64` (already a supported installer
-  session) and a skel `~/.config/sway/config` that reuses the existing
-  `sessions/sway` waybar config and wallpaper.
-- `.bash_profile` now auto-selects the session: if `/dev/dri/renderD*`
-  exists (only present when a GPU driver with render support is loaded)
-  → Hyprland; otherwise → sway, which renders via pixman on any
-  dumb-buffer DRM device. `SIGMAOS_SESSION=hyprland|sway` overrides.
+  session); `.bash_profile` auto-selects: `/dev/dri/renderD*` present →
+  Hyprland, absent → sway (pixman renders on any dumb-buffer DRM
+  device). `SIGMAOS_SESSION=hyprland|sway` overrides.
 
-**CI test added**: `scripts/ci/qemu_desktop_render.sh` boots the real
-firmware path (syslinux → kernel) with `bochs-display`, waits for
-multi-user, then requires a **non-uniform screendump** — proving the
-tty1 autologin → compositor chain renders pixels, not just that
-systemd reached a target. Wired into `build-iso.yml` after the
-installer dry-run. This test would have caught both the boot hang
-(weak markers) and the black screen (uniform frame) had it existed.
+**Fix (round 2 — sway itself still black)**: the first fallback build
+still produced a pure-black frame in CI. Serial-console debugging on
+the live ISO showed sway running but every output `(disabled)`, with
+`sway` logging `Backend commit failed`. Two sub-bugs:
 
-**Verification**: local QEMU serial-console probe confirmed Hyprland
-running (PID present, tty1 session active) with the renderer errors
-above; the sway fallback path is exercised by the new CI render test
-on `bochs-display` (no render node → sway → pixman → pixels).
+- `WLR_DRM_NO_ATOMIC=1` (set in `.bash_profile`, the installer sway
+  profile, and systemd `environment.d`) forced wlroots onto the legacy
+  modeset path, which bochs-drm cannot commit. wlroots auto-selects
+  atomic when the kernel exposes it — the override was removed
+  everywhere. Verified in QEMU: `env -u WLR_DRM_NO_ATOMIC sway` →
+  outputs enabled, swaybg/waybar clients attached.
+- The sway config used i3-style `output * gaps 5` (invalid → swaynag)
+  and added a second `bar {}` block next to the distro default's,
+  spawning two stacked swaybars. Replaced by a self-contained session
+  config at `usr/share/sigmaos/sessions/sway/config` (valid
+  `gaps inner/outer`, single waybar panel, SigmaOS wallpaper, standard
+  bindings); the skel config now just `include`s it, and the installer
+  copies it verbatim for installed sway sessions.
+
+**CI test**: `scripts/ci/qemu_desktop_render.sh` boots the real
+firmware path (syslinux → kernel) with a single `bochs-display` GPU
+(`-vga none`), waits for multi-user, then polls screendumps for a
+**non-uniform frame** — proving the tty1 autologin → compositor chain
+renders pixels, not just that systemd reached a target. Wired into
+`build-iso.yml` after the installer dry-run.
+
+**Verification**: local QEMU serial-console probes confirmed the
+Hyprland renderer errors, sway's `Backend commit failed` under
+`WLR_DRM_NO_ATOMIC=1`, and clean output enablement without it; the
+end-to-end pixel proof is the CI render test on `bochs-display`
+(no render node → sway → pixman → pixels).
 
 ---
 

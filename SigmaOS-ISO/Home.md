@@ -55,9 +55,13 @@ Each console session (Hyprland/Sway/i3) gets a generated `.bash_profile`
 carrying starship, editor/terminal env, and software-rendering fallbacks
 (`WLR_RENDERER=pixman`, `LIBGL_ALWAYS_SOFTWARE`, `GALLIUM_DRIVER=llvmpipe`)
 so it boots on VMs/llvmpipe the same way the live ISO does. Sway ships a
-real config (`include /etc/sway/config` + waybar bar) under
-`/usr/share/sigmaos/sessions/sway/`; i3 uses its packaged default (i3bar);
-Plasma launches via SDDM with no tty autologin.
+self-contained config (own bindings, single waybar panel, `gaps
+inner/outer`, wallpaper) under `/usr/share/sigmaos/sessions/sway/` —
+it deliberately does not include `/etc/sway/config` to avoid a duplicate
+status bar. i3 uses its packaged default (i3bar); Plasma launches via
+SDDM with no tty autologin. Note: `WLR_DRM_NO_ATOMIC` is intentionally
+NOT set for wlroots sessions — it breaks atomic-incapable legacy
+modesets on simple DRM drivers like bochs-drm.
 
 Init system (`systemd`) and package manager (`pacman`) are fixed by
 design. Serial consoles, pipes, `--dry-run`, and
