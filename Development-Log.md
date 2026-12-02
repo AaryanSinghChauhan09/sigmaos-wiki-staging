@@ -723,3 +723,8 @@ also succeeded — installer pipeline is validated.
 - CONTRIBUTING.md rollout to all repos in progress (~357/527 done, 0 failures); SigmaOS-herdr and SigmaOS-ISO excluded (herdr has its own external-project rules, ISO already had one).
 - New components: `SigmaOS-localsend` (file-transfer protocol: beacons, chunked transfer, FNV-1a integrity — 10 tests, pushed), `SigmaOS-dbearer` (conn-string parsing, ResultSet model, migration runner — 8 tests, pushed), `SigmaOS-waydroid` (session manager with mount/property validation — 10 tests, pushed).
 - `SigmaOS-wails` (JSON-RPC desktop bridge — 9 tests) and `SigmaOS-react-native` (retained UI tree + style resolution — 12 tests) implemented and committed locally; GitHub repo creation pending rate limit.
+
+## 2026-12-02 (cont.) — container-runtime + CONTRIBUTING rollout
+
+- `SigmaOS-container-runtime`: implemented real OCI runtime core in the previously empty repo — ContainerConfig validation (id/image/mount-destination/env rules), Namespaces + Resources (cgroup) specs, ImageManifest→UnpackPlan with sha256 digest validation, and a lifecycle state machine with enforced transitions. 9 AAA tests, clippy clean, pushed.
+- CONTRIBUTING.md rollout finished: all ~527 repos now carry the standard SigmaOS contribution guide (only `SigmaOS-herdr` excluded — external mirror with its own rules). Verified 0 dirty repos, 0 unpushed commits across the workspace.
