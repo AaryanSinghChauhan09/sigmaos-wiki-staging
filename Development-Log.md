@@ -648,3 +648,19 @@ Applied atomic-write + `0600` pattern to 12 more stateful components:
 All use temp file + rename to prevent truncated state on crash,
 and restrict permissions to owner-only. Six repos were archived
 and required unarchive before push.
+
+## Changelog component added
+
+Created SigmaOS-changelog component for rolling release management:
+
+- Version entry management with categorized changes (added, changed, deprecated, removed, fixed, security)
+- Markdown rendering for release notes
+- Atomic state persistence at `$XDG_STATE_HOME/sigmaos/changelog.json` with owner-only `0600` permissions
+- CLI commands: add, list, render, path
+- Repo created and pushed to GitHub (AaryanSinghChauhan09/SigmaOS-changelog)
+
+## Installer E2E validation
+
+Installer E2E run 46883917856 completed successfully, validating the full
+destructive install path in QEMU with rolling ISO. Previous run on Dec 1
+also succeeded — installer pipeline is validated.
