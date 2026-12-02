@@ -682,3 +682,7 @@ also succeeded — installer pipeline is validated.
 - `SigmaOS-python`: new `venv.rs` — virtual environment manager creating `.venv/` with `pyvenv.cfg` + `requirements.lock` exact pins; pin/save/load/destroy. 8 new tests.
 - `SigmaOS-openpgpkey`: RFC 4880 packet parsing (new/old header formats, 1/2/5-octet lengths), user-ID extraction, fingerprint validation, email search. 10 new tests.
 - `SigmaOS-xtask`: real build-task runner — `depends_on` graph, topological `execution_order()` with cycle detection, `run`/`run_all` shell execution with fail-fast. 8 new tests.
+
+## 2026-12-02 (cont.) — SigmaOS-cluster
+
+- New component `SigmaOS-cluster`: distributed node registry with heartbeats (Lamport clocks), deterministic leader election, and replayable membership event log. 9 tests, clippy-clean, pushed to GitHub.
