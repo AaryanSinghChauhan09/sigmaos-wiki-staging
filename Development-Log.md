@@ -664,3 +664,14 @@ Created SigmaOS-changelog component for rolling release management:
 Installer E2E run 46883917856 completed successfully, validating the full
 destructive install path in QEMU with rolling ISO. Previous run on Dec 1
 also succeeded — installer pipeline is validated.
+
+## 2026-12-02 — Consolidation, fallback stacks, and support lifecycle
+
+- Deleted 13 `oma-` prefixed empty duplicate repos and 6 archived empty shells; removed local copies.
+- Unarchived SigmaOS-linux-mint (real component, 9 tests passing).
+- Added 6 kernel fallback variant repos (ubuntu, rocky, rhel, suse, nixos, mint) completing the stable-fallback distro matrix.
+- `SigmaOS-system-profile`: new `[fallbacks]` table + `resolve_with_fallbacks()` — unhealthy components substitute to first healthy fallback (kernel → kernel-debian → kernel-ubuntu → …).
+- `SigmaOS-build-system`: `BuildOptions.target` cross-compilation triples (gnu/musl, x86_64/aarch64/armv7/riscv64) with upfront validation.
+- `SigmaOS-update-system`: `support.rs` — distro-style support lifecycle (full/security-only/EOL windows per pocket).
+- `SigmaOS-mirror`: latency probing, `ranked()`/`best()` selection preferring fastest reachable TLS mirror; CLI `best`/`rank` commands.
+- Hygiene: untracked `target/` in 20 repos, restored SigmaOS-ISO SECURITY.md, removed stale flatpak branch.
