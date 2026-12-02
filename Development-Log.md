@@ -700,3 +700,8 @@ also succeeded — installer pipeline is validated.
 ## 2026-12-02 (cont.) — Scheduler hygiene
 
 - `SigmaOS-scheduler`: removed `#![allow(warnings, unused)]` blanket suppression; fixed 13 rustc warnings + 25 clippy lints. Resolved ambiguous glob re-exports (legacy top-level policy modules still reachable via paths; `scheduler/` subsystem names now unambiguous), added `Default` impls, `quantum()` accessor, `checked_div`, collapsed if-lets. 94 tests pass, clippy `-D warnings` clean.
+
+## 2026-12-02 (cont.) — Unsafe-code coverage
+
+- Added `#![forbid(unsafe_code)]` to 14 repos that had zero unsafe usage: allocators, boot-manager, gedit, init, ISO, keyring, libreoffice, linux-userland, makepkg, redis, sys, theme, update, zfs, zfs-progs. All verified with `cargo check`.
+- Remaining ~23 crates without the forbid are low-level kernel/driver/scheduler components with legitimate unsafe (lock-free lists, MMIO) — covered by the documented exception.
