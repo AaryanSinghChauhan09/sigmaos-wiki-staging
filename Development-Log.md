@@ -562,3 +562,16 @@ stores, keeping behavior identical otherwise:
 `SigmaOS-arch-repo-add` and `SigmaOS-arch-installscripts` were again
 found archived on GitHub; unarchived via `gh repo unarchive` before
 pushing. All five pass `cargo test`, `clippy -D warnings`, `fmt`.
+
+## SigmaOS-genfstab: fix broken CLI persistence + strict fs parsing
+
+Same bug class as the arch-installer fixes, found by sweeping the
+install-pipeline repos for the pattern:
+
+- The CLI never loaded or saved state — `add` mutated an in-memory
+  `Genfstab` discarded on exit; `list`/`render` always started empty.
+  Now loads at startup, auto-saves after `add`, gains `save`/`load`.
+- `parse_fs_type` silently mapped unknown filesystems to Ext4;
+  `FsType::parse` now returns an error listing valid choices.
+- Commit `aaa16a1`; verified end-to-end (cross-invocation persistence,
+  `unknown filesystem 'zfs'` error, `0600` state file).

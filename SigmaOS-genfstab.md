@@ -12,7 +12,8 @@ SigmaOS component for automatically generating /etc/fstab entries for mounted fi
 - Multiple filesystem types (Ext4, Btrfs, Xfs, Reiserfs, F2fs, Swap, Vfat, Ntfs)
 - Dump and pass configuration
 - Render fstab file content
-- JSON persistence at `$XDG_STATE_HOME/sigmaos/genfstab.json` — written atomically (temp file + rename) with owner-only `0600` permissions
+- JSON persistence at `$XDG_STATE_HOME/sigmaos/genfstab.json` — entries persist across CLI invocations (auto-save on `add`); written atomically (temp file + rename) with owner-only `0600` permissions
+- Strict filesystem-type validation: unknown values fail with an error listing supported types
 
 ## Usage
 
@@ -35,6 +36,8 @@ sigmaos-genfstab render
 - `add <device> <mount> <type> <options> <dump> <pass>` - Add a fstab entry
 - `list` - List all entries
 - `render` - Render fstab file content
+- `save` - Save fstab config to state file
+- `load` - Load fstab config from state file
 - `path` - Show state file path
 
 ## Filesystem Types
