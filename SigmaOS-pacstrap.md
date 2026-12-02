@@ -10,7 +10,7 @@ SigmaOS component for installing packages to a new Arch Linux system during inst
 
 - Target directory management
 - Package list management
-- JSON persistence at `$XDG_STATE_HOME/sigmaos/pacstrap.json`
+- Versioned JSON state at `$XDG_STATE_HOME/sigmaos/pacstrap.json` — persists both target and packages; legacy bare-array state files still load (target defaults to `/mnt`)
 
 ## Usage
 
@@ -27,7 +27,7 @@ sigmaos-pacstrap list
 
 ## Commands
 
-- `create <target>` - Create a pacstrap target directory
+- `create <target>` - Create a pacstrap target directory (persists target immediately)
 - `add <package>` - Add a package to install
 - `list` - List configured packages
 - `path` - Show state file path

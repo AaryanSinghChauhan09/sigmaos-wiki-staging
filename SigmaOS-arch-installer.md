@@ -14,6 +14,9 @@ SigmaOS component for configuring and orchestrating Arch Linux installations. Pr
 - Desktop environment selection (Gnome, Plasma, Xfce, i3, Hyprland)
 - Package selection
 - Locale and timezone configuration
+- Auto-persists state after every mutating command — each CLI invocation is independent
+- Strict input validation: unknown filesystem, bootloader, desktop, or network type fails with an error listing valid choices (no silent defaults)
+- Mutating commands before `init-config` fail fast with a clear error
 - JSON persistence at `$XDG_STATE_HOME/sigmaos/arch-installer.json`
 
 ## Usage

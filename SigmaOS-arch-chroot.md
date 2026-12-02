@@ -12,12 +12,14 @@ SigmaOS component for managing Arch Linux chroot environments during installatio
 - Mount management (proc, sys, dev, devpts, run, bind)
 - Mount/unmount all filesystems
 - Execute commands inside chroot
-- JSON persistence at `$XDG_STATE_HOME/sigmaos/arch-chroot.json`
+- Versioned JSON state at `$XDG_STATE_HOME/sigmaos/arch-chroot.json` — persists both chroot path and mounts; legacy bare-array state files still load (path defaults to `/mnt`)
+- Mount/unmount failures (spawn errors, non-zero exits) propagate as errors; a failed `mount-all` rolls back already-mounted filesystems
+- `execute <program> [args...]` passes argv verbatim — arguments containing spaces are preserved
 
 ## Usage
 
 ```bash
-# Create chroot
+# Create chroot (persists path)
 sigmaos-arch-chroot create /mnt
 
 # Add mount

@@ -500,3 +500,32 @@ component status and [Security](Security.md) for the maintenance policy.
   203 colors) over the SigmaOS wallpaper (4777 colors).
 - Commit `9a93981` on SigmaOS-ISO main; release `sigmaos-rolling`
   republished with the working desktop.
+
+## Installer-family bug fixes: arch-installer, pacstrap, arch-chroot
+
+Six concrete bugs fixed across the installer toolchain; all verified
+end-to-end with the real CLIs and `cargo test`/`clippy -D warnings`/`fmt`.
+
+- **SigmaOS-arch-installer** (`bd78c3a`): mutating commands previously
+  changed in-memory state only — each CLI invocation exited without
+  persisting. Every mutating command now saves after success. Silent
+  `_ =>` fallbacks in `parse_filesystem`/`parse_bootloader`/`parse_desktop`
+  replaced by `parse()` methods returning errors that list valid
+  choices; network type restricted to `dhcp|static`. Mutators called
+  before `init-config` returned `()` and silently no-oped (or a
+  misleading `EmptyUsername`) — they now return `InstallerError::NoConfig`.
+- **SigmaOS-pacstrap** (`daefa12`): `save_to` serialized only
+  `Vec<Package>` so `load_from` always restored target `/mnt`. State is
+  now versioned `{version, target, packages}`; legacy bare-array files
+  still load with `/mnt` default. `create` now persists immediately.
+- **SigmaOS-arch-chroot** (`3288210`): same persistence bug — state now
+  `{version, path, mounts}` with legacy fallback. `mount_all`/`unmount_all`
+  swallowed `Err` from `Command::status()` — spawn failures and non-zero
+  exits now propagate, and `mount_all` rolls back partial mounts.
+  `execute` re-joined argv with spaces then re-split on whitespace,
+  mangling space-containing args — it now takes program + args slice.
+  `create` persists the chroot path; `parse_mount_type` rejects unknown
+  types instead of defaulting to `Bind`.
+- Both GitHub repos were archived (read-only); unarchived via `gh repo
+  unarchive` before pushing.
+- Wiki pages for all three components updated.
