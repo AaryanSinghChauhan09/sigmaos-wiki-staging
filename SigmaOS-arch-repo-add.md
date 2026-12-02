@@ -12,7 +12,7 @@ SigmaOS component for managing Arch Linux package repositories in pacman.conf. P
 - SigLevel configuration (Never, Optional, Required, Package, Database)
 - Enable/disable repositories
 - Render pacman.conf snippets
-- JSON persistence at `$XDG_STATE_HOME/sigmaos/arch-repo-add.json`
+- JSON persistence at `$XDG_STATE_HOME/sigmaos/arch-repo-add.json` — written atomically (temp file + rename) with owner-only `0600` permissions
 
 ## Usage
 

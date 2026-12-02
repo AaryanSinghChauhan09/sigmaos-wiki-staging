@@ -8,7 +8,7 @@ SigmaOS mkinitcpio-conf component - mkinitcpio configuration management.
 - Preset management (add, render)
 - Compression support (gzip, bzip2, xz, lzma, lzop, zstd, none)
 - Default hooks (base, udev, autodetect, modconf, block, filesystems, keyboard, keymap, consolefont)
-- JSON persistence at `$XDG_STATE_HOME/sigmaos/mkinitcpio-conf.json`
+- JSON persistence at `$XDG_STATE_HOME/sigmaos/mkinitcpio-conf.json` — written atomically (temp file + rename) with owner-only `0600` permissions
 
 ## Build & Test
 

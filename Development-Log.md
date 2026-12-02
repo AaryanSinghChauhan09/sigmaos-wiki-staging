@@ -546,3 +546,19 @@ LEAST PRIVILEGE principles across all three installer components:
 - Dispatched `Installer E2E (QEMU)` (run 46883917856) against the
   current `sigmaos-rolling` ISO to verify the full install→boot path
   after the desktop-render fixes.
+
+## Install-pipeline state hardening extended to five more components
+
+Applied the same atomic-write + `0600` pattern (temp file + rename,
+owner-only mode) to `save_to` in the remaining install-pipeline state
+stores, keeping behavior identical otherwise:
+
+- SigmaOS-genfstab (`edbd1e4`)
+- SigmaOS-arch-repo-add (`e8a22cb`)
+- SigmaOS-arch-installscripts (`8532478`)
+- SigmaOS-mkinitcpio-conf (`04d63e5`)
+- SigmaOS-localectl (`1572697`)
+
+`SigmaOS-arch-repo-add` and `SigmaOS-arch-installscripts` were again
+found archived on GitHub; unarchived via `gh repo unarchive` before
+pushing. All five pass `cargo test`, `clippy -D warnings`, `fmt`.

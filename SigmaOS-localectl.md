@@ -12,7 +12,7 @@ SigmaOS component for managing system locale, keyboard layout, and console font 
 - Keyboard layout configuration (vconsole, X11)
 - Console font configuration
 - Render locale.conf and vconsole.conf snippets
-- JSON persistence at `$XDG_STATE_HOME/sigmaos/localectl.json`
+- JSON persistence at `$XDG_STATE_HOME/sigmaos/localectl.json` — written atomically (temp file + rename) with owner-only `0600` permissions
 
 ## Usage
 
