@@ -87,7 +87,7 @@
 - **[Tableau](https://github.com/AaryanSinghChauhan09/SigmaOS-tableau)** - BI tool
 - **[PowerBI](https://github.com/AaryanSinghChauhan09/SigmaOS-powerbi)** - Business intelligence
 - **[Excel](https://github.com/AaryanSinghChauhan09/SigmaOS-excel)** - Spreadsheet analysis
-- **[Looker Studio](https://github.com/AaryanSinghChauhan09/SigmaOS-looker-studio)** - Data visualization
+- **[Looker Studio](https://github.com/AaryanSinghChauhan09/SigmaOS-lookerstudio)** - Data visualization
 
 ### Data Integration & ETL
 
@@ -129,11 +129,11 @@
 - **[Excalidraw](https://github.com/AaryanSinghChauhan09/SigmaOS-excalidraw)** - Diagrams
 - **[Free File Sync](https://github.com/AaryanSinghChauhan09/SigmaOS-free-file-sync)** - File sync
 - **[Hermes Agent](https://github.com/AaryanSinghChauhan09/SigmaOS-hermes-agent)** - AI agent
-- **[KDE Connect](https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect)** - Device integration
+- **[KDE Connect](https://github.com/AaryanSinghChauhan09/SigmaOS-kde-connect)** - Device integration
 - **[KeePass](https://github.com/AaryanSinghChauhan09/SigmaOS-keepass)** - Password manager
 - **[LangChain](https://github.com/AaryanSinghChauhan09/SigmaOS-langchain)** - LLM framework
 - **[Local Send](https://github.com/AaryanSinghChauhan09/SigmaOS-localsend)** - File sharing
-- **[Notepad++](https://github.com/AaryanSinghChauhan09/SigmaOS-notepad-plus-plus)** - Text editor
+- **[Notepad++](https://github.com/AaryanSinghChauhan09/SigmaOS-notepadpp)** - Text editor
 - **[OpenBoard](https://github.com/AaryanSinghChauhan09/SigmaOS-openboard)** - Whiteboard
 - **[OpenClaw](https://github.com/AaryanSinghChauhan09/SigmaOS-openclaw)** - AI agent
 - **[Warp](https://github.com/AaryanSinghChauhan09/SigmaOS-warp)** - Terminal
