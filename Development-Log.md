@@ -705,3 +705,9 @@ also succeeded — installer pipeline is validated.
 
 - Added `#![forbid(unsafe_code)]` to 14 repos that had zero unsafe usage: allocators, boot-manager, gedit, init, ISO, keyring, libreoffice, linux-userland, makepkg, redis, sys, theme, update, zfs, zfs-progs. All verified with `cargo check`.
 - Remaining ~23 crates without the forbid are low-level kernel/driver/scheduler components with legitimate unsafe (lock-free lists, MMIO) — covered by the documented exception.
+
+## 2026-12-02 (cont.) — License normalization
+
+- Normalized all 528 repos to GPL-3.0-or-later: replaced 73 MIT/Apache LICENSE files with canonical GPL-3.0 text ("SigmaOS contributors"), added LICENSE to 11 repos missing it, aligned 64 Cargo.toml `license` fields.
+- Created + pushed `SigmaOS-kernel-cluster` to GitHub (was local-only, no remote).
+- Final state: 0 non-GPL LICENSE files, 0 missing LICENSE, 0 non-GPL cargo license fields.
