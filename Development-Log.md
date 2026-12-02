@@ -590,3 +590,15 @@ Deeper instance of the same bug class — these CLIs started from
   duplicate hook names are still rejected (fail-fast preserved).
 - Both verified end-to-end with the real binaries across separate
   invocations; `cargo test`/`clippy`/`fmt` clean.
+
+## System-state hardening extended to keyring, sql, boot-manager
+
+Applied atomic-write + `0600` pattern to three additional
+sensitive-state components:
+
+- SigmaOS-boot-manager (`629b7fc`): boot entry configuration
+- SigmaOS-keyring (`be7e42f`): keyring state contains secrets
+- SigmaOS-sql (`af707f0`): database connection/query state
+
+All use temp file + rename to prevent truncated state on crash,
+and restrict permissions to owner-only.
