@@ -1,0 +1,29 @@
+# SigmaOS Interrupt
+
+SigmaOS interrupt handling discipline component.
+
+## Features
+
+- Interrupt handling management
+- IRQ routing
+- Interrupt priority management
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## License
+
+GPL-3.0-or-later
+
+## See Also
+
+Related SigmaOS **Kernel** repositories:
+
+- [SigmaOS-kernel](../SigmaOS-kernel/README.md) — Kernel design documentation
+- [SigmaOS-scheduler](../SigmaOS-scheduler/README.md) — Process scheduler
