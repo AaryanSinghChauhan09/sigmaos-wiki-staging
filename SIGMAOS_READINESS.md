@@ -102,8 +102,9 @@ SigmaOS is **ready to run like any other Linux distro** with the following found
 
 | Component | Status | Evidence |
 |-----------|--------|----------|
-| **Hyprland** | ✅ Included | Wayland compositor in ISO |
-| **Waybar** | ✅ Included | Status bar in ISO |
+| **Hyprland** | ✅ Included | Wayland compositor in ISO (auto-selected when a GPU render node exists) |
+| **Sway** | ✅ Included | Wayland compositor fallback for GPU-less systems (VMs, bochs, virtio-gpu w/o virgl) |
+| **Waybar** | ✅ Included | Status bar in ISO (Hyprland + Sway configs) |
 | **Foot** | ✅ Included | Terminal emulator in ISO |
 | **Rofi-wayland** | ✅ Included | Application launcher in ISO |
 | **PipeWire** | ✅ Included | Audio stack in ISO |
@@ -118,7 +119,7 @@ SigmaOS is **ready to run like any other Linux distro** with the following found
 
 ---
 
-## ISO Package Profile (256 packages)
+## ISO Package Profile (257 packages)
 
 The ISO includes:
 
@@ -148,9 +149,10 @@ The ISO includes:
 - GitHub Actions workflow: `build-iso.yml`
 - Validates ISO profile
 - Builds ISO with Docker
-- Boot smoke test in QEMU
+- Boot smoke test in QEMU (hardened post-sysinit markers + hang detection)
 - Firmware boot test (BIOS + UEFI)
 - Installer dry-run test
+- Desktop render test in QEMU (non-uniform screendump proves compositor renders)
 - Secure Boot signing (optional)
 - Rolling release publication
 
@@ -188,6 +190,44 @@ Local QEMU reproduction of the original hang confirmed the stall was
 inside `apparmor-enforce.service`; the disabled unit removes the only
 blocking job observed. Follow-up build 46695271639 re-validates boot
 with the hardened markers above.
+
+### Critical Runtime Fix — Black Screen on GPU-less VMs (2026-12-02)
+
+**Symptom**: After the boot hang was fixed, the live ISO still appeared
+broken in VMs — systemd reached multi-user and tty1 autologin ran, but
+the screen stayed black.
+
+**Root cause**: Hyprland's Aquamarine backend cannot create an EGL
+renderer on GPU-less virtual devices (`bochs-display`,
+`virtio-gpu-pci` without virgl). Verified in QEMU: `/dev/dri` exposed
+`card0`/`card1` but **no `renderD*` nodes**, and `hyprland.log` showed
+`CDRMRenderer(drm): Can't create renderer, no matching devices found`.
+Hyprland modesets (1280x800@75Hz), stays alive, and renders nothing.
+The `WLR_RENDERER=pixman` / `WLR_DRM_NO_ATOMIC` / `LIBGL_ALWAYS_SOFTWARE`
+vars in `.bash_profile` are wlroots-specific — Hyprland ignores them.
+Real hardware with a GPU is unaffected.
+
+**Fix**:
+- Added `sway` to `packages.x86_64` (already a supported installer
+  session) and a skel `~/.config/sway/config` that reuses the existing
+  `sessions/sway` waybar config and wallpaper.
+- `.bash_profile` now auto-selects the session: if `/dev/dri/renderD*`
+  exists (only present when a GPU driver with render support is loaded)
+  → Hyprland; otherwise → sway, which renders via pixman on any
+  dumb-buffer DRM device. `SIGMAOS_SESSION=hyprland|sway` overrides.
+
+**CI test added**: `scripts/ci/qemu_desktop_render.sh` boots the real
+firmware path (syslinux → kernel) with `bochs-display`, waits for
+multi-user, then requires a **non-uniform screendump** — proving the
+tty1 autologin → compositor chain renders pixels, not just that
+systemd reached a target. Wired into `build-iso.yml` after the
+installer dry-run. This test would have caught both the boot hang
+(weak markers) and the black screen (uniform frame) had it existed.
+
+**Verification**: local QEMU serial-console probe confirmed Hyprland
+running (PID present, tty1 session active) with the renderer errors
+above; the sway fallback path is exercised by the new CI render test
+on `bochs-display` (no render node → sway → pixman → pixels).
 
 ---
 
@@ -245,7 +285,7 @@ with the hardened markers above.
 |----------|--------|
 | Bootable ISO | ✅ Yes |
 | Graphical installer | ✅ Yes |
-| Desktop environment | ✅ Yes (Hyprland) |
+| Desktop environment | ✅ Yes (Hyprland on GPU, Sway fallback on GPU-less) |
 | Package management | ✅ Yes (pacman + AUR) |
 | System updates | ✅ Yes |
 | Snapshots & rollback | ✅ Yes |

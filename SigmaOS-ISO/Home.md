@@ -66,5 +66,25 @@ design. Serial consoles, pipes, `--dry-run`, and
 `SIGMAOS_SHELL`, `SIGMAOS_THEME`)
 or defaults, keeping CI/e2e automation deterministic.
 
+## Live-session compositor auto-selection
+
+The live ISO's `etc/skel/.bash_profile` picks the compositor at boot:
+
+- `/dev/dri/renderD*` present → **Hyprland** (requires an EGL-capable GPU)
+- No render node → **Sway** (wlroots pixman renders on any dumb-buffer
+  DRM device — bochs, virtio-gpu without virgl, basic VMware/VirtualBox)
+- `SIGMAOS_SESSION=hyprland|sway` forces a choice
+
+This exists because Hyprland's Aquamarine backend fails to create an EGL
+renderer on GPU-less virtual devices and leaves a black screen despite
+modesetting successfully. Sway ships in `packages.x86_64` with a skel
+config under `etc/skel/.config/sway/` that reuses the
+`/usr/share/sigmaos/sessions/sway/` waybar config and wallpaper.
+
+CI guards this with `scripts/ci/qemu_desktop_render.sh`: it boots the
+real firmware path with `bochs-display` (no render node → Sway path),
+waits for multi-user, and requires a **non-uniform screendump** —
+proving pixels render, not just that systemd reached a target.
+
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)

@@ -448,3 +448,26 @@ component status and [Security](Security.md) for the maintenance policy.
   - No hardcoded secrets found in fleet
   - No actual stub/demo code (only legitimate test values)
 - **Interconnection architecture**: Standard tools-sigmaos.sh provides consistent commands (info/test/build/sync/deps/peers/link/status/check) across cargo-based repos. Component isolation maintained via depends_on manifests. Loose coupling via interconnect tools.
+
+## 2026-12-02 — Live-ISO runtime fixes: boot hang + GPU-less black screen
+
+- **Boot hang fix (commit `64fdd65`)**: Removed dead `apparmor-enforce.service`
+  (its `sysinit.target.wants` symlink blocked boot forever — `aa-enforce`
+  hung with no job timeout) plus stale `file_permissions` entries in
+  `profiledef.sh` that broke mkarchiso. Hardened `qemu_iso_boot.sh` markers
+  to require post-sysinit evidence (`Multi-User System`/`Graphical`/`login:`)
+  plus hang detection — the old test passed on early `Reached target` lines.
+- **GPU-less black screen fix (commit `c5507c5`)**: QEMU serial probe proved
+  Hyprland runs but renders black on `bochs-display`/`virtio-gpu` without
+  virgl — Aquamarine can't create an EGL renderer (`no matching devices
+  found`), and `WLR_RENDERER=pixman` is ignored (wlroots-only var). `/dev/dri`
+  has no `renderD*` node on such devices. Fix: ship `sway` in
+  `packages.x86_64`, add skel `~/.config/sway/config`, and auto-select in
+  `.bash_profile` — render node → Hyprland, none → sway; `SIGMAOS_SESSION`
+  overrides.
+- **New CI test**: `scripts/ci/qemu_desktop_render.sh` boots the real
+  firmware path with bochs-display and requires a non-uniform screendump —
+  catches compositor black screens that boot-marker tests miss. Wired into
+  `build-iso.yml` as "Desktop render test (QEMU)".
+- **Wiki**: `SIGMAOS_READINESS.md` and `SigmaOS-ISO.md` updated with both
+  root causes, fixes, and verification evidence.
