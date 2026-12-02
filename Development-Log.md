@@ -717,3 +717,9 @@ also succeeded — installer pipeline is validated.
 - All 530 SigmaOS repos now have GitHub Actions workflows (was 498). Added `ci.yml` to 25 Rust crates (fmt/clippy -D warnings/test) and shell-check `ci.yml` to 7 kernel config variants.
 - Fixed lint issues surfaced by the new CI: fmt normalization in 10 repos, clippy fixes in backup-manager, logrotate, printer, settings-manager, uptime.
 - Verified locally: every repo passes fmt + clippy -D warnings + tests before push.
+
+## 2026-12-02 (cont.) — CONTRIBUTING rollout + new components
+
+- CONTRIBUTING.md rollout to all repos in progress (~357/527 done, 0 failures); SigmaOS-herdr and SigmaOS-ISO excluded (herdr has its own external-project rules, ISO already had one).
+- New components: `SigmaOS-localsend` (file-transfer protocol: beacons, chunked transfer, FNV-1a integrity — 10 tests, pushed), `SigmaOS-dbearer` (conn-string parsing, ResultSet model, migration runner — 8 tests, pushed), `SigmaOS-waydroid` (session manager with mount/property validation — 10 tests, pushed).
+- `SigmaOS-wails` (JSON-RPC desktop bridge — 9 tests) and `SigmaOS-react-native` (retained UI tree + style resolution — 12 tests) implemented and committed locally; GitHub repo creation pending rate limit.
