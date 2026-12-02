@@ -50,3 +50,7 @@ The component stores its state in `$XDG_STATE_HOME/sigmaos/arch-keyring.json` (t
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-arch-repo-add](SigmaOS-arch-repo-add.md)
 - [SigmaOS-reflector](SigmaOS-reflector.md)
+
+## Persistence
+
+- JSON persistence with atomic writes (temp file + rename) and owner-only `0600` permissions

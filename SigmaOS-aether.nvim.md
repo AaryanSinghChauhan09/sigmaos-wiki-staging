@@ -20,3 +20,7 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## Persistence
+
+- JSON persistence with atomic writes (temp file + rename) and owner-only `0600` permissions
