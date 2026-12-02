@@ -614,3 +614,16 @@ sensitive-state components:
 
 All use temp file + rename to prevent truncated state on crash,
 and restrict permissions to owner-only.
+
+## System-state hardening extended to notification-center, wallpaper, wiki-integration
+
+Applied atomic-write + `0600` pattern to three user-facing stateful
+components:
+
+- SigmaOS-notification-center (`9a50a0e`): notification configuration
+- SigmaOS-wallpaper (`8f2a5c0`): wallpaper/output assignment
+- SigmaOS-wiki-integration (`4ee247a`): wiki sync state (also fixed
+  integration test import mismatch)
+
+All use temp file + rename to prevent truncated state on crash,
+and restrict permissions to owner-only.

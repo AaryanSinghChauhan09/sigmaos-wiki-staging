@@ -31,3 +31,7 @@ commands:
 ## Links
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-wallpaper)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+
+## Persistence
+
+- JSON persistence with atomic writes (temp file + rename) and owner-only `0600` permissions
