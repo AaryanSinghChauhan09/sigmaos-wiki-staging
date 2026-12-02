@@ -471,3 +471,32 @@ component status and [Security](Security.md) for the maintenance policy.
   `build-iso.yml` as "Desktop render test (QEMU)".
 - **Wiki**: `SIGMAOS_READINESS.md` and `SigmaOS-ISO.md` updated with both
   root causes, fixes, and verification evidence.
+
+## 2026-12-02 (cont.) — Sway fallback round 2: atomic modeset + config fixes
+
+- **Second black screen root-caused**: the first sway-fallback build still
+  rendered pure black in CI. Serial-console debugging (kill tty1 sway,
+  re-run with captured stderr via TIOCSTI injection) showed sway running
+  with every output `(disabled)` and `Backend commit failed` in its log.
+- **`WLR_DRM_NO_ATOMIC=1` was the killer**: it forced wlroots onto the
+  legacy modeset path, which bochs-drm cannot commit. `env -u
+  WLR_DRM_NO_ATOMIC sway` → outputs enabled instantly, swaybg/waybar
+  attached. Removed the var from `.bash_profile`, the installer sway
+  profile (`SWAY_ENV`), and systemd `environment.d/90-sigmaos.conf`.
+- **Config bugs fixed**: `output * gaps 5` is invalid sway syntax (i3-ism
+  → swaynag) and the config added a second `bar {}` block next to the
+  distro default's → two stacked swaybars. Replaced by a self-contained
+  `usr/share/sigmaos/sessions/sway/config` (valid `gaps inner/outer`,
+  single waybar panel, SigmaOS wallpaper, standard bindings incl.
+  foot/rofi/grim/slurp/media keys); skel config now just `include`s it.
+- **CI hardening**: `qemu_desktop_render.sh` now uses `-vga none` +
+  single `-device bochs-display` (default std VGA is itself bochs-drm →
+  two GPUs made the screendump target ambiguous).
+- **Verified end-to-end**: CI run 46856613642 all-green including
+  "Desktop render test (QEMU)" — `1280x800: 2985 sampled colors,
+  dominant=4.4%` on first poll. Independently reproduced locally against
+  the published `sigmaos-rolling` ISO (checksum-verified parts): same
+  2985-color frame; pixel analysis shows waybar panel (dark red bar,
+  203 colors) over the SigmaOS wallpaper (4777 colors).
+- Commit `9a93981` on SigmaOS-ISO main; release `sigmaos-rolling`
+  republished with the working desktop.
