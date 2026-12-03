@@ -728,3 +728,11 @@ also succeeded — installer pipeline is validated.
 
 - `SigmaOS-container-runtime`: implemented real OCI runtime core in the previously empty repo — ContainerConfig validation (id/image/mount-destination/env rules), Namespaces + Resources (cgroup) specs, ImageManifest→UnpackPlan with sha256 digest validation, and a lifecycle state machine with enforced transitions. 9 AAA tests, clippy clean, pushed.
 - CONTRIBUTING.md rollout finished: all ~527 repos now carry the standard SigmaOS contribution guide (only `SigmaOS-herdr` excluded — external mirror with its own rules). Verified 0 dirty repos, 0 unpushed commits across the workspace.
+
+## Session — Arch-inspired gap filling
+
+- **SigmaOS-lsinitcpio** (new): cpio newc parser — entry metadata,
+  listing, extraction, link targets, stats, TRAILER integrity;
+  `build_cpio` writer. 7 AAA tests, clippy clean. Pushed to GitHub.
+- **SigmaOS-plugin-registry**: fixed system-test case assertion
+  ("DASHBOARD"→"Dashboard"); pushed addressable 2.10.0 lockfile bump.
