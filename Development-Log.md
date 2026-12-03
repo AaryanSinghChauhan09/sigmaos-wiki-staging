@@ -755,3 +755,41 @@ also succeeded — installer pipeline is validated.
 - **SigmaOS-kernel-install** (new): /boot layout planner, keep-N
   retention, bootloader entries for grub/systemd-boot/syslinux/limine.
   9 AAA tests, clippy clean. Pushed to GitHub.
+
+## Session — arch-* consolidation + remote-repo normalization at scale
+
+### Discovery
+Full remote audit revealed **~2,566 SigmaOS-* repos** on GitHub (prior
+audits covered only ~576 local clones). ~1,982 remote-only scaffold
+repos existed — mass-generated, never normalized: Apache-2.0/MIT
+licenses, SPDX Apache headers, "Inspired by <project>" claims,
+missing hygiene files.
+
+### arch-* identity normalization (13 repos)
+- **Renamed** (SigmaOS-native names, content rebranded, pushed):
+  arch-bugtracker→bugtracker, arch-installer→installer-config,
+  arch-keyring→pacman-keyring, arch-news→news,
+  arch-rebuild→rebuild-db, arch-repo-add→repo-conf,
+  arch-wiki→wiki-client, archs→community-site (Omarchy art site
+  fully rebranded: assets renamed, worker config, docs),
+  kernel-arch→kernel-vanilla.
+- **Consolidated** (real impl ported into canonical repo, arch-*
+  deleted): arch-chroot→SigmaOS-chroot, arch-installscripts→
+  SigmaOS-install-scripts, arch-security→SigmaOS-security-audit,
+  arch-update→SigmaOS-update-notifier.
+
+### Mass normalization (1,982 repos)
+Batch job cloned every remote-only repo, normalized, pushed:
+- LICENSE→GPL-3.0 (removed LICENSE-APACHE/LICENSE-MIT), Cargo
+  license fields fixed
+- SPDX headers → GPL-3.0-or-later; "Inspired by/Forked from"
+  claims scrubbed; "Arch Linux"/archlinux.org refs → SigmaOS
+- Missing AGENTS/CONTRIBUTING/CHANGELOG/SECURITY/tools-sigmaos.sh/
+  CI workflow added from canonical templates
+- 212 archived repos unarchived to allow pushes; all pushes
+  verified (0 remaining failures)
+
+### Wiki
+- All arch-* wiki pages renamed; links updated repo-wide.
+- Remaining: ~2,000 repos lack hand-written wiki pages (scaffold
+  wikis are empty; dedicated *-Wiki content repos exist for some).
