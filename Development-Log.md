@@ -843,3 +843,23 @@ Batch job cloned every remote-only repo, normalized, pushed:
   QA: per-check PASS/FAIL records, image sha256 verification,
   ReleaseGate (required checks + N distinct verified sign-offs),
   markdown template renderer. 6 tests.
+
+### pacman-contrib CLI + solver/vercmp fixes + abs build scripts
+- `SigmaOS-pacman-contrib`: real CLI binary replacing the stub —
+  subcommands search/expac/tree/checkupdates/pacdiff/updpkgsums/
+  cache/namcap/checkpkg over the library modules; `pkgdb` gained
+  `load_db_dir` + `load_localdb` filesystem loaders. Smoke-tested
+  end-to-end (search/expac/tree/updpkgsums verified on fixture db).
+- `SigmaOS-pacman` solver fixes: `<` dep constraint was parsed as `<=`
+  (ConstraintOp::Lte) — now Lt with regression test; vercmp gained
+  `~` pre-release ordering matching pacman-contrib/alpm semantics.
+- `SigmaOS-abs`: BuildPlan::makepkg_command(s) + render_build_script —
+  emits ordered `makepkg -si --noconfirm` + per-package `repo-add`
+  shell script (abs workflow), POSIX-quoted paths. 2 new tests.
+- `SigmaOS-aur-helper`: fixed AUR multiinfo query — arg[]= params
+  were whole-string percent-encoded into one argument; now encoded
+  per-name. Unit tests for query builder.
+- `SigmaOS-ISO`: resolved SigmaOS-docs registry divergence (rebase;
+  remote snapshot already contained scrubbed content).
+- Workspace audit: 0 dirty repos, 0 unpushed commits, 0 missing
+  remotes across all ~1,620 local clones.
