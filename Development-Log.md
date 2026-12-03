@@ -5,6 +5,36 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-03 (cont.) — Arch tooling CLI parity pass
+
+Closed the "library-only" gap across the Arch tooling stack — every
+component that is a command upstream now has a runnable CLI:
+
+- **`SigmaOS-abs`**: new `sigmaos-abs` binary — scan a PKGBUILD tree,
+  print dependency-ordered build plan, `--json` output, `--script`
+  emits a runnable makepkg+repo-add build script. Build commands now
+  use `sigmaos-makepkg`/`sigmaos-repo-add` (SigmaOS-native names).
+- **`SigmaOS-lsinitcpio`**: new `sigmaos-lsinitcpio` binary
+  (`list`/`stats`/`extract`/`verify`) plus `decompress_image()` —
+  auto-detects gzip/xz/zstd/bzip2/lz4/lzma via magic bytes so real
+  mkinitcpio-produced images work, not just raw cpio. Lookups
+  tolerate `/` and `./` prefixes.
+- **`SigmaOS-kernel-install`**: new `sigmaos-kernel-install` binary —
+  `list` scans a boot dir for `vmlinuz-*`/`initramfs-*` pairs,
+  `add` plans install+prune+bootloader entry (grub/systemd-boot/
+  syslinux/limine) with `--apply` performing copies/removals.
+- **`SigmaOS-makechrootpkg`**: new `sigmaos-makechrootpkg` binary —
+  dry-run plan by default (bind mounts, in-chroot commands, env),
+  `--script` emits a mount→chroot→umount POSIX script, `--execute`
+  runs it (requires root).
+- **`SigmaOS-repo-delta`**: `apply` mode reconstructs a package
+  archive from base+delta via `zstd -d --patch-from` — verified
+  byte-identical roundtrip.
+- **`SigmaOS-makepkg`**: runs `pkgver()`/`prepare()`/`check()` hooks
+  in upstream order; new flags `-C/--cleanbuild`, `-d/--nodeps`,
+  `--verifysource` (checksum-verify then exit), `--check` (gates
+  `check()`).
+
 ## 2026-12-03 — repo-delta, mkinitcpio presets/hooks, pacman extras
 
 - **`SigmaOS-repo-delta`** (new component, pushed): binary delta
