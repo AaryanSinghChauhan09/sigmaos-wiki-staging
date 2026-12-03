@@ -269,6 +269,7 @@
 - [SigmaOS-expac](./SigmaOS-expac)
 - [SigmaOS-repo-add](./SigmaOS-repo-add)
 - [SigmaOS-repo-remove](./SigmaOS-repo-remove)
+- [SigmaOS-repo-delta](./SigmaOS-repo-delta)
 - [SigmaOS-pm](./SigmaOS-pm/Home)
 - [SigmaOS-pockets](./SigmaOS-pockets)
 - [SigmaOS-ports-tree](./SigmaOS-ports-tree)

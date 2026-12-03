@@ -5,6 +5,35 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-03 — repo-delta, mkinitcpio presets/hooks, pacman extras
+
+- **`SigmaOS-repo-delta`** (new component, pushed): binary delta
+  packages between repo versions via `zstd --patch-from` (no bsdiff
+  needed). Groups `.pkg.tar.*` by name+arch, emits
+  `<name>-<old>-<new>-<arch>.delta.zst` + `deltas` TSV index;
+  `--verify` roundtrip-checks reconstruction, `-k` keeps existing.
+  Verified end-to-end against real archives.
+- **`SigmaOS-mkinitcpio`**: hook `.install` companion scripts now
+  execute during `build` — `build()`/`install()` functions sourced
+  via bash inside the staging tree (upstream semantics, both
+  `../install/<hook>.install` and sibling layouts, failure
+  propagation). New `build --preset <name>` (`mkinitcpio -p`)
+  parses Arch `.preset` files (`PRESETS`, `ALL_`/`default_`
+  fallbacks, dashed preset names, quoting) and builds every entry
+  to its image path.
+- **`SigmaOS-pacman`**: `clean` command (`-Sc`/`-Scc` cache cleaning,
+  `$SIGMAOS_PACMAN_CACHE`), `install --needed` (`-S --needed`
+  parity via vercmp), `IgnorePkg`/`HoldPkg`/`IgnoreGroup` pacman.conf
+  upgrade blocking in `check_updates` (glob `*` support, group
+  membership for IgnoreGroup). 44 tests, clippy clean.
+- **`SigmaOS-devtools`**: CLI no longer ignores arguments — real
+  `checkpkg <PKGBUILD>` lint (exit non-zero on errors), `signoff
+  <dir> list|sign|matrix`, `commit <pkgbuild> <repo> <msg>
+  [--signoff]`; verified end-to-end.
+- **`SigmaOS-makepkg`**: `--sign` GPG-signs packages
+  (`<pkgfile>.sig`, `GPG_SIGNER` key selection) — verified with
+  `gpg --verify`; `-i` prefers `sigmaos-pacman install` for `-U`.
+
 ## 2026-12-02 (cont.) — pacman -U, -T, -Rs parity + contrib vercmp/siglevel
 
 - **`SigmaOS-pacman`**:
