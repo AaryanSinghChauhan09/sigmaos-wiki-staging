@@ -793,3 +793,18 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - All arch-* wiki pages renamed; links updated repo-wide.
 - Remaining: ~2,000 repos lack hand-written wiki pages (scaffold
   wikis are empty; dedicated *-Wiki content repos exist for some).
+
+### Stub-repo purge (user-approved deletions)
+- **320 `SigmaOS-arch-*` repos deleted** (remote+local): mass-generated
+  boilerplate (`Component` template, 84/104/178-line variants) with
+  absurd names (bitcoin-kernel, censorship-kernel, dao-kernel).
+- **611 template-stub repos deleted** (remote+local): identical
+  generated fingerprints — "declares its interface in COMPONENT.toml",
+  "CLI-style tool: subcommand dispatch", "Primary domain entity for".
+- Remote SigmaOS repo count: 2,566 → **1,631**. Local clones: 1,623.
+- **491 "domain model" repos kept** per user rule (delete only if a
+  better alternative exists): automated checks (provides-token dupes,
+  name-sibling overlap, numbered variants) found no superior
+  counterparts — they remain as generated-quality components.
+- Note: ~30 provides-token duplicates and omarchy-referencing names
+  (e.g. omarchy-system-monitor) remain as future cleanup candidates.
