@@ -1097,3 +1097,23 @@ Batch job cloned every remote-only repo, normalized, pushed:
   over the hook+install planning library.
 - `SigmaOS-makepkg`: --key <keyid> signing-key selection,
   --skippgpcheck compat flag.
+
+### Contrib toolchain — dead-command elimination + yay upgrade path
+- `sigmaos-pacman-contrib`: `verify`/`orphans`/`missingdeps` now delegate
+  to the native sigmaos-pacman engine (verify/orphans/check) instead of
+  reading a packages.json nothing writes; bash wrapper prefers the Rust
+  binary and falls back to sigmaos-pacman directly.
+- `sigmaos-pacman`: new `installed <pkg>` query — exact-name localdb
+  lookup with exit 0/1 (pacman -Q equivalent; `info` falls back to sync
+  repos and `list` substring-matches, so neither sufficed).
+- `sigmaos-aurutils`: `pm()` shim translates pacman -Q/-S invocations
+  to sigmaos-pacman installed/info/install, dropping pacman-only flags;
+  build-dependency checks now use the native engine.
+- `sigmaos-pm`: sigmaos-pacman added as top-priority detected package
+  manager with full command mapping (install/remove/update/search/info/
+  list).
+- `sigmaos-doctor`, `sigmaos-paccache`, and the creative/music/office
+  multicall `installed()` helpers prefer sigmaos-pacman.
+- `sigmaos-yay`: new `upgrade` command — rebuilds every helper-installed
+  AUR package whose AUR version moved ahead (yay -Syu equivalent);
+  `fetch` now records packages in yay state so upgrade can track them.
