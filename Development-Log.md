@@ -916,3 +916,34 @@ Batch job cloned every remote-only repo, normalized, pushed:
   handles `--printsrcinfo` natively.
 - Consolidation: deleted `SigmaOS-svntogit-community` — byte-identical
   clone of `SigmaOS-svntogit-packages` modulo error-type naming.
+
+### Arch package-tooling native rewrite + contrib backends
+- `SigmaOS-pacman-key`: rewritten from system-pacman-key passthrough to
+  native gpg-based CLI (init/populate/add/remove/list/refresh/verify,
+  SIGMAOS_PACMAN_GNUPGHOME + SIGMAOS_KEYSERVER overrides). Verified
+  end-to-end with a real generated key.
+- `SigmaOS-repo-add` / `SigmaOS-repo-remove`: rewritten from
+  repo-add/repo-remove passthroughs to native implementations —
+  extract .PKGINFO from each .pkg.tar.*, convert to pacman sync-db
+  desc format, rebuild repo.db.tar.gz (+ optional repo.db.sig).
+  Verified end-to-end with synthetic packages.
+- `SigmaOS-pacman` (major): the CLI previously delegated everything to
+  system pacman via PacmanManager. Rewired main.rs to the native
+  Pacman engine and added:
+  - `load_repos`: pacman.conf [section]/Server parsing
+    (SIGMAOS_PACMAN_CONF → /etc/sigmaos/pacman.conf → /etc/pacman.conf)
+  - files-db sync (`syncfiles`, pacman -Fy): files.tar.gz download +
+    per-package %FILES% parsing with dir detection
+  - `owns` (pacman -F): file→package lookup over repo + local dbs
+  - `checkupdates`: dry-run upgrade check (pub check_updates)
+  - `explicit`/`deps`/`orphans`/`reason`/`foreign`/`verify` commands
+  - file:// Server URL handling; pkg.repo stamping on sync
+  - 39 tests, clippy-clean; verified full lifecycle on file:// repo.
+- `SigmaOS-makepkg`: --packagelist, --repackage, --allsource;
+  fixed relative-path source() bug, log-capture into $pkgfile,
+  zstd overwrite, --nobuild false failure.
+- pacman-contrib tools gained sigmaos-pacman backends:
+  `SigmaOS-paclist` (explicit/deps/orphans/foreign via native cmds),
+  `SigmaOS-pkgstats` (all reports + json/csv export via localdb),
+  `SigmaOS-pkgfile` (localdb files lists + `sigmaos-pacman files`),
+  `SigmaOS-pacsearch` (search/--files/--info via native CLI).
