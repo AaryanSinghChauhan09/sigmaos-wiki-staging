@@ -206,7 +206,7 @@ component status and [Security](Security.md) for the maintenance policy.
   are installed via airootfs for advanced management.
 - **Keyring/mirror components**: `SigmaOS-keyring` (freedesktop Secret Service
   keyring manager) license normalized to GPL-3.0-or-later; all tests pass.
-  `SigmaOS-arch-keyring` (Arch Linux GPG key management) and `SigmaOS-mirror`
+  `SigmaOS-pacman-keyring` (Arch Linux GPG key management) and `SigmaOS-mirror`
   (mirror manager) verified building/testing. Wiki pages added for all three.
 
 ## 2026-12-01 — ISO pipeline unblocked; snapshot rollback made real; e2e extended
@@ -428,7 +428,7 @@ component status and [Security](Security.md) for the maintenance policy.
 
 ## 2026-12-01 (cont.) — Fleet cleanup, wiki coverage, and interconnection review
 
-- **Archived obsolete launcher repos**: `SigmaOS-arch-bugtracker`, `SigmaOS-arch-chroot`, `SigmaOS-arch-installer`, `SigmaOS-arch-installscripts`, `SigmaOS-arch-keyring`, `SigmaOS-arch-news`, `SigmaOS-arch-rebuild`, `SigmaOS-arch-repo-add`, `SigmaOS-arch-security`, `SigmaOS-arch-wiki` (Arch tooling superseded by native SigmaOS ISO and tools).
+- **Archived obsolete launcher repos**: `SigmaOS-bugtracker`, `SigmaOS-chroot`, `SigmaOS-installer-config`, `SigmaOS-install-scripts`, `SigmaOS-pacman-keyring`, `SigmaOS-news`, `SigmaOS-rebuild-db`, `SigmaOS-repo-conf`, `SigmaOS-security-audit`, `SigmaOS-wiki-client` (Arch tooling superseded by native SigmaOS ISO and tools).
 - **Already archived**: `SigmaOS-omacalc`, `SigmaOS-omachee`, `SigmaOS-omacon`, `SigmaOS-omacut`, `SigmaOS-omadots`, `SigmaOS-omakub`, `SigmaOS-omapager`, `SigmaOS-omarchs`, `SigmaOS-omareel`, `SigmaOS-omasnap`, `SigmaOS-omaterm`, `SigmaOS-omaview`, `SigmaOS-omawrite`, `SigmaOS-linux-mint` (these were renamed or superseded earlier).
 - **Wiki coverage**: Added wiki stubs for 8 active repos without pages (`SigmaOS-asp`, `SigmaOS-genfstab`, `SigmaOS-libappindicator`, `SigmaOS-localectl`, `SigmaOS-main`, `SigmaOS-mkinitcpio-conf`, `SigmaOS-pacstrap`, `SigmaOS-pkgfile-speedup`). All 506 cloned SigmaOS-* repos now have wiki pages.
 - **Stub/demo code audit**: Found 4 "demo" references in `SigmaOS-libappindicator` tests (legitimate test values), no actual stub/demo code. Fixed dead code warning by making `Component.name` public. All tests pass.
@@ -506,7 +506,7 @@ component status and [Security](Security.md) for the maintenance policy.
 Six concrete bugs fixed across the installer toolchain; all verified
 end-to-end with the real CLIs and `cargo test`/`clippy -D warnings`/`fmt`.
 
-- **SigmaOS-arch-installer** (`bd78c3a`): mutating commands previously
+- **SigmaOS-installer-config** (`bd78c3a`): mutating commands previously
   changed in-memory state only — each CLI invocation exited without
   persisting. Every mutating command now saves after success. Silent
   `_ =>` fallbacks in `parse_filesystem`/`parse_bootloader`/`parse_desktop`
@@ -518,7 +518,7 @@ end-to-end with the real CLIs and `cargo test`/`clippy -D warnings`/`fmt`.
   `Vec<Package>` so `load_from` always restored target `/mnt`. State is
   now versioned `{version, target, packages}`; legacy bare-array files
   still load with `/mnt` default. `create` now persists immediately.
-- **SigmaOS-arch-chroot** (`3288210`): same persistence bug — state now
+- **SigmaOS-chroot** (`3288210`): same persistence bug — state now
   `{version, path, mounts}` with legacy fallback. `mount_all`/`unmount_all`
   swallowed `Err` from `Command::status()` — spawn failures and non-zero
   exits now propagate, and `mount_all` rolls back partial mounts.
@@ -535,8 +535,8 @@ end-to-end with the real CLIs and `cargo test`/`clippy -D warnings`/`fmt`.
 Follow-up to the six bug fixes, applying ATOMIC OPERATIONS and
 LEAST PRIVILEGE principles across all three installer components:
 
-- `save_to` in SigmaOS-pacstrap (`e25e7ba`), SigmaOS-arch-chroot
-  (`ba8c86b`), and SigmaOS-arch-installer (`03e6b64`) now writes to a
+- `save_to` in SigmaOS-pacstrap (`e25e7ba`), SigmaOS-chroot
+  (`ba8c86b`), and SigmaOS-installer-config (`03e6b64`) now writes to a
   sibling `.tmp` file and renames — a crash mid-write can no longer
   leave a truncated JSON state file.
 - State files are created mode `0600` (owner-only) since they describe
@@ -554,12 +554,12 @@ owner-only mode) to `save_to` in the remaining install-pipeline state
 stores, keeping behavior identical otherwise:
 
 - SigmaOS-genfstab (`edbd1e4`)
-- SigmaOS-arch-repo-add (`e8a22cb`)
-- SigmaOS-arch-installscripts (`8532478`)
+- SigmaOS-repo-conf (`e8a22cb`)
+- SigmaOS-install-scripts (`8532478`)
 - SigmaOS-mkinitcpio-conf (`04d63e5`)
 - SigmaOS-localectl (`1572697`)
 
-`SigmaOS-arch-repo-add` and `SigmaOS-arch-installscripts` were again
+`SigmaOS-repo-conf` and `SigmaOS-install-scripts` were again
 found archived on GitHub; unarchived via `gh repo unarchive` before
 pushing. All five pass `cargo test`, `clippy -D warnings`, `fmt`.
 
@@ -583,7 +583,7 @@ Deeper instance of the same bug class — these CLIs started from
 `load`/`save` commands could never carry state between invocations
 (a `save` would even wipe previously stored entries):
 
-- SigmaOS-arch-installscripts (`71d0810`): registry now loads at
+- SigmaOS-install-scripts (`71d0810`): registry now loads at
   startup; `add`/`remove` auto-save.
 - SigmaOS-mkinitcpio-conf (`c135e79`): config now loads at startup;
   `hook-add`/`hook-remove`/`preset-add` auto-save. Verified that
@@ -633,12 +633,12 @@ and restrict permissions to owner-only.
 Applied atomic-write + `0600` pattern to 12 more stateful components:
 
 - SigmaOS-aether.nvim: nvim plugin/theme state
-- SigmaOS-arch-bugtracker: bug tracker state
-- SigmaOS-arch-keyring: Arch keyring state
-- SigmaOS-arch-news: news feed state
-- SigmaOS-arch-rebuild: rebuild dependency state
-- SigmaOS-arch-security: security advisory state
-- SigmaOS-arch-wiki: wiki page state
+- SigmaOS-bugtracker: bug tracker state
+- SigmaOS-pacman-keyring: Arch keyring state
+- SigmaOS-news: news feed state
+- SigmaOS-rebuild-db: rebuild dependency state
+- SigmaOS-security-audit: security advisory state
+- SigmaOS-wiki-client: wiki page state
 - SigmaOS-asp: build server state
 - SigmaOS-audio-tuner: audio configuration
 - SigmaOS-langchain: AI model/prompt/chain state

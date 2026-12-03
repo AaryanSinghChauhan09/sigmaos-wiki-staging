@@ -21,4 +21,4 @@ cargo test
 
 ## See Also
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
-- [SigmaOS-arch-keyring](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-keyring)
+- [SigmaOS-pacman-keyring](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-keyring)

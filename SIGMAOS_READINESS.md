@@ -40,7 +40,7 @@ SigmaOS is **ready to run like any other Linux distro** with the following found
 | **SigmaOS-pacman** | ✅ Verified | Package manager wrapper |
 | **SigmaOS-aur** | ✅ Verified | AUR helper (yay/paru-style) |
 | **SigmaOS-keyring** | ✅ Verified | Arch keyring integration |
-| **SigmaOS-arch-keyring** | ✅ Verified | Official Arch keyring |
+| **SigmaOS-pacman-keyring** | ✅ Verified | Official Arch keyring |
 | **SigmaOS-mirror** | ✅ Verified | Mirror selection and management |
 
 ### 3. Storage & Snapshots

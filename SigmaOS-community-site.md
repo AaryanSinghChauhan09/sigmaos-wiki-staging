@@ -1,4 +1,4 @@
-# SigmaOS-archs
+# SigmaOS-community-site
 
 SigmaOS archs component - Arch Linux distribution integration and compatibility.
 

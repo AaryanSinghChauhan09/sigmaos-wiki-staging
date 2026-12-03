@@ -1,4 +1,4 @@
-# SigmaOS-arch-repo-add
+# SigmaOS-repo-conf
 
 Add Arch Linux repositories to pacman.conf.
 
@@ -18,16 +18,16 @@ SigmaOS component for managing Arch Linux package repositories in pacman.conf. P
 
 ```bash
 # Add a repository
-sigmaos-arch-repo-add add core core https://archlinux.org/$repo/os/$arch
+sigmaos-repo-conf add core core https://archlinux.org/$repo/os/$arch
 
 # List repositories
-sigmaos-arch-repo-add list
+sigmaos-repo-conf list
 
 # Render pacman.conf snippet
-sigmaos-arch-repo-add render
+sigmaos-repo-conf render
 
 # Remove a repository
-sigmaos-arch-repo-add remove core
+sigmaos-repo-conf remove core
 ```
 
 ## Commands

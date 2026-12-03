@@ -9,7 +9,7 @@ should not be treated as new repo-creation targets.
 | `SigmaOS-omawrite` | `SigmaOS-write` |
 | `SigmaOS-omaview` | `SigmaOS-view` |
 | `SigmaOS-omadots` | `SigmaOS-dots` |
-| `SigmaOS-omarchs` | `SigmaOS-archs` |
+| `SigmaOS-omarchs` | `SigmaOS-community-site` |
 | `SigmaOS-omacalc` | `SigmaOS-calc` |
 | `SigmaOS-omachee` | `SigmaOS-chee` |
 | `SigmaOS-omacon` | `SigmaOS-con` |

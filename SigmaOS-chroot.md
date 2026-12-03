@@ -1,4 +1,4 @@
-# SigmaOS-arch-chroot
+# SigmaOS-chroot
 
 Arch Linux chroot management for installation and maintenance.
 
@@ -20,22 +20,22 @@ SigmaOS component for managing Arch Linux chroot environments during installatio
 
 ```bash
 # Create chroot (persists path)
-sigmaos-arch-chroot create /mnt
+sigmaos-chroot create /mnt
 
 # Add mount
-sigmaos-arch-chroot add-mount /proc proc proc
+sigmaos-chroot add-mount /proc proc proc
 
 # List mounts
-sigmaos-arch-chroot list-mounts
+sigmaos-chroot list-mounts
 
 # Mount all
-sigmaos-arch-chroot mount-all
+sigmaos-chroot mount-all
 
 # Execute command
-sigmaos-arch-chroot execute pacman -Syu
+sigmaos-chroot execute pacman -Syu
 
 # Unmount all
-sigmaos-arch-chroot unmount-all
+sigmaos-chroot unmount-all
 ```
 
 ## Commands
@@ -59,6 +59,6 @@ sigmaos-arch-chroot unmount-all
 
 ## See Also
 
-- [SigmaOS-arch-installer](SigmaOS-arch-installer.md)
+- [SigmaOS-installer-config](SigmaOS-installer-config.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-genfstab](SigmaOS-genfstab.md)

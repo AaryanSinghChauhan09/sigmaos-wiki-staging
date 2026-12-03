@@ -1,4 +1,4 @@
-# SigmaOS-arch-news
+# SigmaOS-news
 
 SigmaOS arch-news component - Arch news feed and announcement management.
 
@@ -21,12 +21,12 @@ cargo fmt --check
 ## CLI Usage
 
 ```sh
-sigmaos-arch-news add <id> <title> <url> <author> [content]
-sigmaos-arch-news remove <id>
-sigmaos-arch-news list
-sigmaos-arch-news recent [limit]
-sigmaos-arch-news save
-sigmaos-arch-news load
+sigmaos-news add <id> <title> <url> <author> [content]
+sigmaos-news remove <id>
+sigmaos-news list
+sigmaos-news recent [limit]
+sigmaos-news save
+sigmaos-news load
 ```
 
 ## License

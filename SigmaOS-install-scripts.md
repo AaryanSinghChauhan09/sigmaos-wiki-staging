@@ -1,4 +1,4 @@
-# SigmaOS-arch-installscripts
+# SigmaOS-install-scripts
 
 SigmaOS arch-installscripts component - Arch install scripts management and execution.
 
@@ -22,13 +22,13 @@ cargo fmt --check
 ## CLI Usage
 
 ```sh
-sigmaos-arch-installscripts add <name> <phase> <content> [description]
-sigmaos-arch-installscripts remove <name>
-sigmaos-arch-installscripts list
-sigmaos-arch-installscripts list-phase <phase>
-sigmaos-arch-installscripts show <name>
-sigmaos-arch-installscripts save
-sigmaos-arch-installscripts load
+sigmaos-install-scripts add <name> <phase> <content> [description]
+sigmaos-install-scripts remove <name>
+sigmaos-install-scripts list
+sigmaos-install-scripts list-phase <phase>
+sigmaos-install-scripts show <name>
+sigmaos-install-scripts save
+sigmaos-install-scripts load
 ```
 
 ## License

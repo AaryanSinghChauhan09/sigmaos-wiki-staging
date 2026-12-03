@@ -374,7 +374,7 @@ Full-ecosystem verification pass across ~500 component repositories.
 | Installer e2e | ✓ | Run 46565798262 passed 2026-12-01: noninteractive install → OVMF boot → login → pacman/btrfs/tools checks → Phase C snapshot→mutate→rollback→MARKER-GONE |
 | Boot smoke | ✓ | Green on `2026.12.01` ISO (BIOS+UEFI firmware boot tests also green) |
 | Snapshot/rollback wiring | ✓ | Verified end-to-end in installer-e2e 46565798262: `sigmaos-snapshot create` → marker mutation → `rollback --yes` (real rsync restore, `-x` confined to @ subvolume) → marker gone |
-| Update path | ○ | `sigmaos-update`, `sigmaos-arch-update`, `sigmaos-checkupdates`, auto-update systemd timer present in image |
+| Update path | ○ | `sigmaos-update`, `sigmaos-update-notifier`, `sigmaos-checkupdates`, auto-update systemd timer present in image |
 | `sigmaos-doctor` | ✓ | Ships in image (148 lines), syntax-validated, runs `--help` |
 | `sigmaos-welcome` | ✓ | First-login cheatsheet, syntax-validated |
 | `sigmaos-theme` | ✓ | Rust crate, 10 unit tests pass; 3 themes ship |
@@ -531,7 +531,7 @@ Comparison of SigmaOS component coverage against the full user specification acr
 | 9 | GenOffice | ○ PARTIAL | `SigmaOS-genoffice` | Standalone Docs, HTML, Markdown, PDF, Sheet, Slides sub-repos missing |
 | 10 | iLovePDF/iLoveAPI/iLoveIMG/iLoveSign | ○ PARTIAL | `SigmaOS-iloveapi` | Standalone iLovePDF, iLoveIMG, iLoveSign repos missing |
 | 11 | LibreOffice/OpenOffice | ○ PARTIAL | `SigmaOS-libreoffice` | Standalone Base, Calc, Draw, Impress, Math, Writer sub-repos missing |
-| 12 | Linux & Linux Kernel repos | ○ PARTIAL | `SigmaOS-sigma-kernel`, `SigmaOS-archs` | Reference tracking repos (`mint`, `nixos`, `omarchy`) not created |
+| 12 | Linux & Linux Kernel repos | ○ PARTIAL | `SigmaOS-sigma-kernel`, `SigmaOS-community-site` | Reference tracking repos (`mint`, `nixos`, `omarchy`) not created |
 | 13 | ML & DL | ○ PARTIAL | `SigmaOS-ml-dl`, `SigmaOS-local-ai` | Standalone `pytorch`, `scikit-learn`, `statsmodels`, `tensorflow` repos missing |
 | 14 | Notebooks & Experimentation | ○ PARTIAL | `SigmaOS-notebooks` | Standalone `jupyter`, `google-colab`, `knime` repos missing |
 | 15 | OnlyOffice | ○ PARTIAL | `SigmaOS-onlyoffice` | Standalone Document, Forms, Presentation, PDF, Spreadsheet sub-repos missing |

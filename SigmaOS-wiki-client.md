@@ -1,4 +1,4 @@
-# SigmaOS-arch-wiki
+# SigmaOS-wiki-client
 
 SigmaOS arch-wiki component - Arch wiki documentation management.
 
@@ -21,11 +21,11 @@ cargo fmt --check
 ## CLI Usage
 
 ```sh
-sigmaos-arch-wiki add <title> <category> <content>
-sigmaos-arch-wiki get <title>
-sigmaos-arch-wiki list-category <category>
-sigmaos-arch-wiki save
-sigmaos-arch-wiki load
+sigmaos-wiki-client add <title> <category> <content>
+sigmaos-wiki-client get <title>
+sigmaos-wiki-client list-category <category>
+sigmaos-wiki-client save
+sigmaos-wiki-client load
 ```
 
 ## License

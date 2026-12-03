@@ -1,4 +1,4 @@
-# SigmaOS-arch-installer
+# SigmaOS-installer-config
 
 Arch Linux installer configuration and orchestration.
 
@@ -23,34 +23,34 @@ SigmaOS component for configuring and orchestrating Arch Linux installations. Pr
 
 ```bash
 # Initialize config
-sigmaos-arch-installer init-config sigmaos user
+sigmaos-installer-config init-config sigmaos user
 
 # Add disk
-sigmaos-arch-installer add-disk /dev/sda / ext4
+sigmaos-installer-config add-disk /dev/sda / ext4
 
 # Set network
-sigmaos-arch-installer set-network eth0 dhcp
+sigmaos-installer-config set-network eth0 dhcp
 
 # Set bootloader
-sigmaos-arch-installer set-bootloader systemd-boot
+sigmaos-installer-config set-bootloader systemd-boot
 
 # Set desktop
-sigmaos-arch-installer set-desktop hyprland
+sigmaos-installer-config set-desktop hyprland
 
 # Add package
-sigmaos-arch-installer add-package vim
+sigmaos-installer-config add-package vim
 
 # Set locale
-sigmaos-arch-installer set-locale en_US.UTF-8
+sigmaos-installer-config set-locale en_US.UTF-8
 
 # Set timezone
-sigmaos-arch-installer set-timezone UTC
+sigmaos-installer-config set-timezone UTC
 
 # Show config
-sigmaos-arch-installer show-config
+sigmaos-installer-config show-config
 
 # Save config
-sigmaos-arch-installer save
+sigmaos-installer-config save
 ```
 
 ## Commands
@@ -83,6 +83,6 @@ The component stores its state in `$XDG_STATE_HOME/sigmaos/arch-installer.json` 
 ## See Also
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
-- [SigmaOS-arch-repo-add](SigmaOS-arch-repo-add.md)
+- [SigmaOS-repo-conf](SigmaOS-repo-conf.md)
 - [SigmaOS-installer](SigmaOS-installer.md)
 - [SigmaOS-localectl](SigmaOS-localectl.md)

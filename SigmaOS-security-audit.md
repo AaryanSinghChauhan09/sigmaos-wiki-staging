@@ -1,4 +1,4 @@
-# SigmaOS-arch-security
+# SigmaOS-security-audit
 
 SigmaOS arch-security component - Arch package security audit tool.
 
@@ -24,15 +24,15 @@ cargo fmt --check
 ## CLI Usage
 
 ```sh
-sigmaos-arch-security add <id> <type> <severity> <package> <version> [description] [url]
-sigmaos-arch-security remove <id>
-sigmaos-arch-security list
-sigmaos-arch-security list-package <package>
-sigmaos-arch-security list-severity <severity>
-sigmaos-arch-security critical
-sigmaos-arch-security stats
-sigmaos-arch-security save
-sigmaos-arch-security load
+sigmaos-security-audit add <id> <type> <severity> <package> <version> [description] [url]
+sigmaos-security-audit remove <id>
+sigmaos-security-audit list
+sigmaos-security-audit list-package <package>
+sigmaos-security-audit list-severity <severity>
+sigmaos-security-audit critical
+sigmaos-security-audit stats
+sigmaos-security-audit save
+sigmaos-security-audit load
 ```
 
 ## License

@@ -1,6 +1,6 @@
-# SigmaOS-arch-update
+# SigmaOS-update-notifier
 
-SigmaOS component: **SigmaOS-arch-update**.
+SigmaOS component: **SigmaOS-update-notifier**.
 
 ## Description
 
@@ -10,7 +10,7 @@ arch-update is a SigmaOS component providing package management or system config
 
 ```bash
 # Run the tool
-sigmaos-arch-update --help
+sigmaos-update-notifier --help
 ```
 
 ## See Also

@@ -1,4 +1,4 @@
-# SigmaOS-arch-keyring
+# SigmaOS-pacman-keyring
 
 Arch Linux keyring management for GPG keys.
 
@@ -17,19 +17,19 @@ SigmaOS component for managing Arch Linux GPG keys used for package signing. Pro
 
 ```bash
 # Add a key
-sigmaos-arch-keyring add 12345678 ABCD1234EFGH5678 "SigmaOS Developer" dev@sigmaos.org valid
+sigmaos-pacman-keyring add 12345678 ABCD1234EFGH5678 "SigmaOS Developer" dev@sigmaos.org valid
 
 # List all keys
-sigmaos-arch-keyring list
+sigmaos-pacman-keyring list
 
 # List valid keys only
-sigmaos-arch-keyring list-valid
+sigmaos-pacman-keyring list-valid
 
 # List revoked keys
-sigmaos-arch-keyring list-revoked
+sigmaos-pacman-keyring list-revoked
 
 # Remove a key
-sigmaos-arch-keyring remove 12345678
+sigmaos-pacman-keyring remove 12345678
 ```
 
 ## Commands
@@ -48,7 +48,7 @@ The component stores its state in `$XDG_STATE_HOME/sigmaos/arch-keyring.json` (t
 ## See Also
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
-- [SigmaOS-arch-repo-add](SigmaOS-arch-repo-add.md)
+- [SigmaOS-repo-conf](SigmaOS-repo-conf.md)
 - [SigmaOS-reflector](SigmaOS-reflector.md)
 
 ## Persistence

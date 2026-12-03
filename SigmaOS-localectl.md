@@ -75,6 +75,6 @@ The component manages the following locale variables:
 
 ## See Also
 
-- [SigmaOS-arch-installer](SigmaOS-arch-installer.md)
+- [SigmaOS-installer-config](SigmaOS-installer-config.md)
 - [SigmaOS-keyboard](SigmaOS-keyboard.md)
-- [SigmaOS-arch-keyring](SigmaOS-arch-keyring.md)
+- [SigmaOS-pacman-keyring](SigmaOS-pacman-keyring.md)

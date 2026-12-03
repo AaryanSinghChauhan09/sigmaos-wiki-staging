@@ -1,4 +1,4 @@
-# SigmaOS-arch-bugtracker
+# SigmaOS-bugtracker
 
 SigmaOS arch-bugtracker component - Arch bug tracking and issue management.
 
@@ -22,13 +22,13 @@ cargo fmt --check
 ## CLI Usage
 
 ```sh
-sigmaos-arch-bugtracker add <id> <title> <package> <severity> [description]
-sigmaos-arch-bugtracker remove <id>
-sigmaos-arch-bugtracker list
-sigmaos-arch-bugtracker list-package <package>
-sigmaos-arch-bugtracker list-severity <severity>
-sigmaos-arch-bugtracker save
-sigmaos-arch-bugtracker load
+sigmaos-bugtracker add <id> <title> <package> <severity> [description]
+sigmaos-bugtracker remove <id>
+sigmaos-bugtracker list
+sigmaos-bugtracker list-package <package>
+sigmaos-bugtracker list-severity <severity>
+sigmaos-bugtracker save
+sigmaos-bugtracker load
 ```
 
 ## License

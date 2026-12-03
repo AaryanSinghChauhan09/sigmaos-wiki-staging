@@ -26,4 +26,4 @@ GPL-3.0-or-later
 Related SigmaOS **Installation** repositories:
 
 - [SigmaOS-ISO](../SigmaOS-ISO/README.md) — ISO build pipeline
-- [SigmaOS-arch-installer](../SigmaOS-arch-installer/README.md) — Arch installer
+- [SigmaOS-installer-config](../SigmaOS-installer-config/README.md) — Arch installer

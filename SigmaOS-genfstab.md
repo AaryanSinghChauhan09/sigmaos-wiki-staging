@@ -53,6 +53,6 @@ sigmaos-genfstab render
 
 ## See Also
 
-- [SigmaOS-arch-chroot](SigmaOS-arch-chroot.md)
-- [SigmaOS-arch-installer](SigmaOS-arch-installer.md)
+- [SigmaOS-chroot](SigmaOS-chroot.md)
+- [SigmaOS-installer-config](SigmaOS-installer-config.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)
