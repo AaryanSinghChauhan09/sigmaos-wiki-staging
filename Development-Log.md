@@ -863,3 +863,32 @@ Batch job cloned every remote-only repo, normalized, pushed:
   remote snapshot already contained scrubbed content).
 - Workspace audit: 0 dirty repos, 0 unpushed commits, 0 missing
   remotes across all ~1,620 local clones.
+
+### Dead-code module activation sweep (pacman engine + 7 repos)
+- `SigmaOS-pacman`: discovered the full pacman engine (aur, config,
+  database, dependency, group, hook, package, pacman, repository,
+  solver, transaction — ~2,000 lines) was never declared in lib.rs.
+  Wired all modules: 7 → 27 live tests. Implemented real
+  `Repository::sync` (http(s) → `{url}/syncdb.tar.gz` via curl+tar;
+  local path → pacman `desc` dir loader with %-field/list parsing),
+  `PackageDatabase` localdb at `/var/lib/sigmaos/pacman/local`
+  (`SIGMAOS_LOCALDB` override) with init/save/remove persistence,
+  transaction execution now saves. All clippy-clean.
+- Same dead-module pattern fixed in 6 more repos, activating 81
+  previously-untested-in-CI tests:
+  - `SigmaOS-bluetooth`: sigmabluetooth.rs (16 tests); removed unsafe
+    `static mut` singleton (forbid(unsafe_code) restored), renamed
+    `from_str`→`parse`
+  - `SigmaOS-dhcp-client`: sigmadhcp.rs (9 tests)
+  - `SigmaOS-theme-manager`: sigmathemeinstaller.rs (12 tests)
+  - `SigmaOS-update-manager`: sigmaupdatemanager + update_manager +
+    atomic_upgrade (24 tests); replaced missing
+    `sigmaos_runtime_support::crypto::entropy` dep with /dev/urandom +
+    SplitMix64 fallback
+  - `SigmaOS-volume-manager`: sigmalvm.rs (20 tests)
+  - `SigmaOS-theme-color`: palette.rs + icon.rs
+  - `SigmaOS-video-cut`: media.rs + codec.rs
+- `SigmaOS-kernel`: 512KB of orphan modules identified (buddy
+  allocator, pledge, sigma_platform, smoke_tests…) but NOT wired —
+  crate exceeds local memory at rustc SIGKILL even unmodified;
+  needs CI or bigger runner to verify before activation.
