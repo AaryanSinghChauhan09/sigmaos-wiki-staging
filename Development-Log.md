@@ -808,3 +808,18 @@ Batch job cloned every remote-only repo, normalized, pushed:
   counterparts — they remain as generated-quality components.
 - Note: ~30 provides-token duplicates and omarchy-referencing names
   (e.g. omarchy-system-monitor) remain as future cleanup candidates.
+
+### Omarchy-derived component consolidation (continued)
+- **10 `SigmaOS-omarchy-*` repos renamed** to SigmaOS-native names:
+  audio-mixer, bluetoothd, chromium-integration, live-installer,
+  quick-launcher, resource-monitor, theme-pack, sysupdate,
+  keyring-manager (omarchy-keyring-manager merged into existing
+  keyring-manager stub, real impl ported).
+- Cargo.toml/COMPONENT.toml naming normalized (`sigmaos-sigmaos-*`
+  package names fixed); clippy `-D warnings` clean, all tests pass.
+- `SigmaOS-desktop`: leftover `sigma_sigmaos_*` filenames renamed to
+  `sigma_*`, `OmarchyTheme`→`SigmaOSTheme`, comments scrubbed, pushed.
+- Wiki `Home.md` pages created for all 9 renamed repos.
+- Verified: 0 `omarchy`-named repos remain on GitHub.
+- `SigmaOS-wails` and `SigmaOS-react-native` confirmed pushed to
+  GitHub (earlier rate-limit block resolved).
