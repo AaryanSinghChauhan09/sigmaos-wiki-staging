@@ -5,6 +5,31 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-03 (cont. 2) — pacman payload pipeline + repo parity
+
+- **`SigmaOS-pacman` — real package payloads (biggest gap closed)**:
+  installs were metadata-only; now `install`/`update`/`-U` download
+  `.pkg.tar.*` archives (repo servers with mirror failover, local-path
+  repos, `$SIGMAOS_PACMAN_CACHE`), extract payloads under the install
+  root (`SIGMAOS_ROOT`/`--root`, `pkgfile::extract_package` with
+  `..`-escape guards and mode preservation), and record real file
+  entries. `remove`/upgrade delete payload files. New CLI flags:
+  `install --downloadonly`, `install|remove --root <dir>`.
+- **Mirror failover**: extra `Server` lines in pacman.conf register
+  as repo mirrors; `sync`/`sync_files` try primary then mirrors.
+- **Sync-db archives**: `load_repo_dir`/`load_files_dir` now read
+  `repo.db.tar.gz`/`repo.db` and `files.db.tar.gz`/`files.tar.gz`
+  inside repo dirs — the layout `repo-add`/`repo-remove` produce.
+- **Package groups**: sync-db `groups` files parse into
+  `Repository.groups` → `Pacman.groups`; new `groups`/`group <name>`
+  CLI commands (`-Sg` parity); feeds `IgnoreGroup` checks.
+- **`--print-format`**: `sigmaos-pacman info --print "%n %v %D"`
+  implements upstream's printf-like fields (%a %b %d %e %f %n %p %v
+  %l %r %s %C %D %G %H %L %M %O %P %R, %% escape).
+- **`SigmaOS-makepkg`**: `pkgver()`/`prepare()`/`check()` hooks in
+  upstream order; `-C/--cleanbuild`, `-d/--nodeps`,
+  `--verifysource`, `--check`.
+
 ## 2026-12-03 (cont.) — Arch tooling CLI parity pass
 
 Closed the "library-only" gap across the Arch tooling stack — every
