@@ -741,3 +741,13 @@ also succeeded — installer pipeline is validated.
   planner (Kahn's algorithm, cycle/duplicate detection, version-constraint
   stripping). Remote had stub scaffold — merged with `-s ours` to
   supersede. 8 AAA tests, clippy clean. Pushed.
+
+- **SigmaOS-pacman-contrib**: new `checkpkg` module — package linting
+  (PKGINFO presence, name/version/release validity, perms, VCS
+  leftovers, dup paths, escapes, symlinks, empty dirs) with
+  severity-ranked findings; also fixed all pre-existing clippy
+  warnings (now `-D warnings` clean).
+- **SigmaOS-makechrootpkg** (new): chroot build planner — spec
+  validation, bind-mount/unmount plans, dep+makepkg command plan,
+  SOURCE_DATE_EPOCH reproducibility. 9 AAA tests, clippy clean.
+  Pushed to GitHub.
