@@ -823,3 +823,23 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - Verified: 0 `omarchy`-named repos remain on GitHub.
 - `SigmaOS-wails` and `SigmaOS-react-native` confirmed pushed to
   GitHub (earlier rate-limit block resolved).
+
+### pacman-contrib completion + ISO sign-off (Arch-inspired)
+- `SigmaOS-pacman-contrib` gained four upstream-equivalent modules:
+  - `pacdiff`: .pacnew/.pacsave/.pacorig classification, recursive
+    scan (skips .git/node_modules/target/cache), LCS line diff,
+    merge-action planning, kind summary. 5 tests.
+  - `updpkgsums`: streaming MD5+SHA-256 file digests
+    (md-5/sha2 crates), sha256sum-format output. 3 tests.
+  - `checkupdates`: Arch `vercmp` (epoch/pkgver/pkgrel, numeric-run
+    and tilde ordering) + localdb-vs-syncdb update detection across
+    multiple repos. 4 tests.
+  - `expac`: %-field expansion (%n %v %V %R %E %a %d %D %o %l %u %p),
+    simplified pattern matching, db queries. 5 tests.
+  - `namcap`: pkgname/pkgver/dep-spec validation, file-list checks
+    (abspath, '..', duplicates, empty dirs, undeclared etc/ backups),
+    severity-ranked findings. 5 tests.
+- `SigmaOS-ISO`: new `iso/signoff.rs` — arch-signoff-style release
+  QA: per-check PASS/FAIL records, image sha256 verification,
+  ReleaseGate (required checks + N distinct verified sign-offs),
+  markdown template renderer. 6 tests.
