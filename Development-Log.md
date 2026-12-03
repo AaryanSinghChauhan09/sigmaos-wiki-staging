@@ -892,3 +892,27 @@ Batch job cloned every remote-only repo, normalized, pushed:
   allocator, pledge, sigma_platform, smoke_tests…) but NOT wired —
   crate exceeds local memory at rustc SIGKILL even unmodified;
   needs CI or bigger runner to verify before activation.
+
+### Arch devtools/pacman-contrib depth pass
+- `SigmaOS-devtools`: new `checkpkg` module — full PKGBUILD parser
+  (scalar+list assignments, quoting, comments, continuations, function
+  bodies excluded) with lint rules for required fields, pkgname/pkgver/
+  pkgrel format, arch coverage, license, source↔sha256sums pairing and
+  hex validation, http:// sources, dep syntax across all dep arrays,
+  optdepend descriptions, options, backup paths. New `signoff` module —
+  arch-signoff equivalent: directory-backed per-package signoff files,
+  dedupe, per-arch builder counts, package→arch→builders matrix.
+- `SigmaOS-pacman-contrib`: new `rankmirrors` — mirrorlist parser
+  (Server = lines, sections, Include/SigLevel passthrough), injectable
+  latency ranking, live curl probing (10s timeout), mirrorlist-format
+  output. Verified end-to-end against real mirrors.
+- `SigmaOS-pacman`: `-Qk`/`-Qkk` file integrity verification
+  (missing files + size mismatches); `-D` install-reason tracking
+  (%REASON% in localdb, --asexplicit/--asdeps semantics, auto-marks
+  pulled deps, -Qe/-Qd filters); `-T` dependency satisfiability check;
+  `-Qtdq` orphaned-dependency BFS over the depends graph.
+- `SigmaOS-makepkg`: `.SRCINFO` generation (srcinfo.rs — pkgbase +
+  per-pkgname stanzas, deps/optdepends/sources/integrity); Rust binary
+  handles `--printsrcinfo` natively.
+- Consolidation: deleted `SigmaOS-svntogit-community` — byte-identical
+  clone of `SigmaOS-svntogit-packages` modulo error-type naming.
