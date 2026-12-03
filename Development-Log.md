@@ -751,3 +751,7 @@ also succeeded — installer pipeline is validated.
   validation, bind-mount/unmount plans, dep+makepkg command plan,
   SOURCE_DATE_EPOCH reproducibility. 9 AAA tests, clippy clean.
   Pushed to GitHub.
+
+- **SigmaOS-kernel-install** (new): /boot layout planner, keep-N
+  retention, bootloader entries for grub/systemd-boot/syslinux/limine.
+  9 AAA tests, clippy clean. Pushed to GitHub.
