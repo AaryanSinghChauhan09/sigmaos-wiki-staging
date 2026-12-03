@@ -1061,3 +1061,39 @@ Batch job cloned every remote-only repo, normalized, pushed:
   `SigmaOS-pkgstats` (all reports + json/csv export via localdb),
   `SigmaOS-pkgfile` (localdb files lists + `sigmaos-pacman files`),
   `SigmaOS-pacsearch` (search/--files/--info via native CLI).
+
+### Pacman depth pass — hooks, -W, --print, payload lifecycle
+- `SigmaOS-pacman` hook system completed: `*.hook` files under
+  /etc/{sigmaos/,}pacman.d/hooks are parsed ([Trigger] Operation/Type/
+  Target + [Action] When/Exec) and executed for pre/post install,
+  remove, upgrade, and PreTransaction/PostTransaction events — full
+  upstream pacman hook semantics. File-type hooks skipped.
+- `pacman -W` equivalent: `pkgfile` command inspects .pkg.tar.*
+  archives directly (info view + --files listing) via
+  load_package_archive.
+- `--print <fmt>` extended from `info` to `search` and `list`
+  (pacman -Ss/-Q --print parity).
+- Package `.INSTALL` scripts verified end-to-end: pre/post_install and
+  pre/post_upgrade run via bash with PKGNAME/PKGVER/PKGREL/PKGARCH env;
+  pre/post_remove run around payload removal (fixed extract_function
+  closing-brace bug that broke one-line functions).
+- Payload pipeline: install downloads .pkg.tar.* from repo servers
+  (mirror failover, SIGMAOS_PACMAN_CACHE) or local-path repos, extracts
+  under --root, records real FileEntry lists; remove/upgrade delete
+  payload files. Verified byte-level roundtrip.
+
+### Devtools — pkgctl surface completed
+- `repocheck <dir>`: batch checkpkg lint over every PKGBUILD in a tree
+  (pkgctl repo-check equivalent), per-file + aggregate diagnostics.
+- `repackage <pkg>`: rebuild .pkg.tar.zst from localdb desc+files —
+  regenerates .PKGINFO, preserves modes, packs via tar|zstd.
+- `dbupdate <repo-dir>`: real pkgctl db-update — scans *.pkg.tar.*,
+  extracts .PKGINFO (./-prefix tolerant), converts to %FIELD% desc,
+  regenerates repo.db.tar.gz. Plan-only API retained for previews.
+- `SigmaOS-pacstrap install`: real install — seeds target localdb from
+  host, then `sigmaos-pacman install --root <target> --needed` with
+  SIGMAOS_LOCALDB pointed inside the target.
+- `SigmaOS-mkinitcpio-archiso` CLI: hooks/resolve/plan/conf commands
+  over the hook+install planning library.
+- `SigmaOS-makepkg`: --key <keyid> signing-key selection,
+  --skippgpcheck compat flag.
