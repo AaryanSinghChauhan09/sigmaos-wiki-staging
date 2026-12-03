@@ -736,3 +736,8 @@ also succeeded — installer pipeline is validated.
   `build_cpio` writer. 7 AAA tests, clippy clean. Pushed to GitHub.
 - **SigmaOS-plugin-registry**: fixed system-test case assertion
   ("DASHBOARD"→"Dashboard"); pushed addressable 2.10.0 lockfile bump.
+
+- **SigmaOS-abs** (new): PKGBUILD tree scanner + topological build
+  planner (Kahn's algorithm, cycle/duplicate detection, version-constraint
+  stripping). Remote had stub scaffold — merged with `-s ours` to
+  supersede. 8 AAA tests, clippy clean. Pushed.
