@@ -5,6 +5,36 @@ Newest entries first. See [PARITY_MATRIX](PARITY_MATRIX.md) for verified
 component status and [Security](Security.md) for the maintenance policy.
 
 
+## 2026-12-02 (cont.) — pacman -U, -T, -Rs parity + contrib vercmp/siglevel
+
+- **`SigmaOS-pacman`**:
+  - New `pkgfile` module loads local `.pkg.tar.{zst,xz,gz,lz,bz2}` archives:
+    `.PKGINFO` metadata, `.INSTALL` hook-function extraction, payload
+    file list (metadata files excluded). `Pacman::install_local`
+    implements `pacman -U`: pulls unsatisfied deps from repos, replaces
+    existing installs, persists to localdb. CLI `install` auto-detects
+    archive paths.
+  - Removed legacy `PacmanManager` wrapper that shelled out to system
+    `pacman` — the native `Pacman` engine is now the only code path;
+    dropped unused chrono/thiserror/dirs deps.
+  - **Bug fix**: `remove_with_deps` had inverted semantics — it removed
+    packages that *depend on* the target (reverse deps) instead of the
+    target's orphaned dependencies. Rewritten to real `pacman -Rs`
+    semantics: dependency-closure computation + iterative orphan
+    removal; explicit installs never touched. Exposed as `removedeps`.
+  - `check` command (`pacman -T`): `check_specs()` resolves arbitrary
+    dep specs (name + provides + version constraints) against
+    installed+repo packages; exits non-zero listing unsatisfied deps.
+  - 41 tests, clippy clean.
+- **`SigmaOS-pacman-contrib`**: new `vercmp` and `siglevel` subcommands —
+  pacman-style version comparison CLI and `SigLevel` pacman.conf parser
+  (package/database levels, Database-prefix override, Required default).
+- **`SigmaOS-checkupdates`**: delegates to native `sigmaos-pacman
+  checkupdates` when on PATH (single-pass, real vercmp) instead of an
+  O(n) loop of system `pacman -Si` calls; `--dbpath` keeps legacy path.
+- **`SigmaOS-downgrade`**: `pacman -U` calls now route through
+  `sigmaos-pacman install <pkg.tar.*>` when available.
+
 ## 2026-12-01 (cont.) — Fixed live-ISO boot hang (apparmor-enforce.service)
 
 - **Symptom reported**: "tried to run the os & it didn't work at all" —
