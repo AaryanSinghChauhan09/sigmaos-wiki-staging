@@ -1117,3 +1117,10 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - `sigmaos-yay`: new `upgrade` command — rebuilds every helper-installed
   AUR package whose AUR version moved ahead (yay -Syu equivalent);
   `fetch` now records packages in yay state so upgrade can track them.
+
+### Repo db signature verification (SigLevel parity)
+- `sigmaos-pacman`: `fetch_db_tarball` now downloads `<db>.sig` and
+  verifies it with gpg against the pacman keyring — `SIGMAOS_PACMAN_GNUPGHOME`,
+  then `/etc/sigmaos/pacman.d/gnupg`, `/etc/pacman.d/gnupg`, XDG/HOME fallbacks.
+  Bad signature = hard failure (triggers mirror failover); missing .sig or
+  missing keyring = warn-and-continue; `SIGMAOS_PACMAN_NOSIG=1` opts out.
