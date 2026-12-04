@@ -1146,3 +1146,25 @@ Batch job cloned every remote-only repo, normalized, pushed:
   the real commitpkg workflow: checkpkg lint → git add/commit with
   `[repo]`-prefixed message → optional signoff store entry → optional
   push. Verified end-to-end in a scratch git repo.
+
+### SigLevel enforcement + contrib script pacman sweep
+- `sigmaos-pacman`: pacman.conf `[options] SigLevel` parsed and
+  propagated to repositories. `Never` disables verification;
+  `DatabaseRequired`/`PackageRequired` (or bare `Required` without the
+  matching `*Optional`) make missing `.sig` files a hard failure;
+  `Optional`/unset keeps verify-when-published. `SIGMAOS_PACMAN_NOSIG=1`
+  overrides all of it.
+- `sigmaos-yay`: `install <pkg>` now performs a real `yay -S` — repo
+  packages route through sigmaos-pacman (`info --print %r` repo
+  detection), AUR packages build via aur::install and are recorded in
+  yay state for `upgrade`. Previously it only flipped a state flag.
+- Component-manager script sweep: 37 `bin/sigmaos-*` scripts across
+  app repos used raw `pacman -Q`/`pacman -S --needed --noconfirm`;
+  all now prefer `sigmaos-pacman installed`/`install` with pacman
+  fallback.
+- `sigmaos-pkgmgr` (SigmaOS-system-tools): new pm() shim translating
+  pacman ops (-S/-R/-Q/-Ss/-Si/-Dk/-Syu/-Sc/-Qu) to sigmaos-pacman
+  subcommands, applying sudo internally for mutating ops; every
+  pkg_* helper routes through it.
+- `sigmaos-info`/`sigmaos-local-ai` prefer sigmaos-pacman for package
+  counts and installs.
