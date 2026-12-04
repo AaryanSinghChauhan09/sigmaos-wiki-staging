@@ -1124,3 +1124,25 @@ Batch job cloned every remote-only repo, normalized, pushed:
   then `/etc/sigmaos/pacman.d/gnupg`, `/etc/pacman.d/gnupg`, XDG/HOME fallbacks.
   Bad signature = hard failure (triggers mirror failover); missing .sig or
   missing keyring = warn-and-continue; `SIGMAOS_PACMAN_NOSIG=1` opts out.
+
+### Package signature verification + pacman flag/query parity
+- `sigmaos-pacman`: package payloads now verify detached `.sig` files
+  on download (`<pkg>.pkg.tar.*.sig` via curl file/http), same
+  keyring resolution as repo dbs; bad sig rejects the file and falls
+  through to the next mirror. `SIGMAOS_PACMAN_NOSIG=1` opts out of
+  both db and package verification.
+- `install --asdeps` / `--asexplicit`: sets install reason on targets
+  (and all members for group installs), matching `pacman -S` flags.
+- `qi` output completed to full `pacman -Qi` layout: Groups (resolved
+  via repo groups db), Provides, Conflicts With, Replaces, Install
+  Script alongside the existing fields.
+- `--help`/`-h`/`--version`/`-V` entry points added.
+
+### devtools — remaining plan-only commands made real
+- `devtools chroot <chroot> <build-dir> [...]` delegates to the
+  `sigmaos-makechrootpkg` binary on PATH (upstream chrootbuild
+  semantics); bare `chroot` still prints the build plan.
+- `devtools commit <PKGBUILD> <repo> <msg> [--signoff] [--push]` runs
+  the real commitpkg workflow: checkpkg lint → git add/commit with
+  `[repo]`-prefixed message → optional signoff store entry → optional
+  push. Verified end-to-end in a scratch git repo.
