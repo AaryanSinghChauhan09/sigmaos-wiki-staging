@@ -1168,3 +1168,25 @@ Batch job cloned every remote-only repo, normalized, pushed:
   pkg_* helper routes through it.
 - `sigmaos-info`/`sigmaos-local-ai` prefer sigmaos-pacman for package
   counts and installs.
+
+### pacman flag-style CLI compatibility
+- `sigmaos-pacman` now accepts pacman operation flags directly:
+  `-Syu`→update, `-Ss`/`-Si`→search/info, `-Sg`→groups, `-Sc`→clean,
+  `-S`/`-Sy`/`-Sw`→install (with --needed/--downloadonly/--asdeps/
+  --asexplicit/--root/--print passthrough), `-R[s]`→remove/removedeps,
+  `-Q[k/i/e/t/d/m/l/o/g/q]`→verify/qi/explicit/orphans/deps/foreign/
+  files/owns/groups/list, `-D --asdeps/--asexplicit`→reason, `-T`→check,
+  `-Fy`→syncfiles, `-F`→owns, `-W[l]`→pkgfile, `-U`→install, `-G`→groups,
+  `-V`/`-h`→version/help. Global flags (--noconfirm, --dbpath, --arch,
+  --cachedir, --logfile, --config, --assume-installed, --ignore*) are
+  consumed. `-q` maps to `--print %n` on query ops; explicit/deps/
+  foreign/orphans gained `--print` support. Verified end-to-end:
+  `-S --needed --root`, `-Qq`, `-Qe`, `-Qd`, `-Qi`, `-Ss`, `-Si`,
+  `-D --asdeps` all produce correct pacman-format output.
+- `SigmaOS-package-manager`: PacmanBackend prefers sigmaos-pacman on
+  PATH (flag argv works natively), falls back to pacman; fixed
+  pre-existing clippy failures.
+- `sigmaos-update` (system-tools): -Syu path prefers sigmaos-pacman.
+- `SigmaOS-update-system`: install_package now shells to
+  sigmaos-pacman (the previous `sigma-pkg` binary does not exist —
+  every system update would have failed at install).
