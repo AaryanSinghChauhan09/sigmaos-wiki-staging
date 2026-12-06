@@ -1244,3 +1244,37 @@ Batch job cloned every remote-only repo, normalized, pushed:
   feature and `SigmaOS-kernel` cargo-fmt diff committed; 6 repos with
   stranded commits pushed; `SigmaOS-react-native` upstream tracking
   restored. Entire ~430-repo workspace is now clean and in sync.
+
+### userland live-config repair (31b3108, 3029099)
+- `config/hypr/hyprland.lua` required `default.hypr.omarchy` — a module
+  that does not exist (it's `sigmaos.lua`); Hyprland defaults failed to
+  load. Fixed require, SIGMAOS_PATH fallback, sigmaos_* toggle flags.
+- All `config/hypr/*.lua` comments/flags, foot/ghostty theme symlinks,
+  mimeapps handlers, and menu-extension examples moved to sigmaos names.
+- `sigmaos-version-channel` printed `unknown / unknown` always — mirror
+  detection now accepts omarchy.org (what mirrorlists ship) and
+  sigmaos.org; pkgs detection likewise.
+- pacman-*.conf templates restored to `pkgs.omarchy.org` per
+  SigmaOS-pkgs/SIGMAOS_FORK.md (repo URLs stay upstream until SigmaOS
+  runs its own repo; pkgs.sigmaos.org has no DNS and sigmaos.org is a
+  parked domain).
+- `sigmaos-channel-set` dev channel clones SigmaOS-userland;
+  `sigmaos-upgrade-to-quattro` fetches the SigmaOS-userland tarball
+  (previously fetched omarchy master and checked a dir that could never
+  exist — dead fallback).
+- `sigmaos-launch-manual` opens the repo's manual/ tree on GitHub —
+  all 50 locales render there; sigmaos.org is parked and locale manual
+  sites are undeployed.
+- Log upload tries logs.sigmaos.org then logs.omarchy.org.
+- `applications/*.desktop` Exec/Icon/StartupWMClass were all omarchy-*
+  (broken launches); mapped to sigmaos-* commands, shipped icons, and
+  org.sigmaos.* classes.
+- `scripts/i18n-sync.py` fully migrated — extract-scan previously
+  matched no sigmaos-* commands and read a nonexistent
+  default/omarchy/omarchy-menu.jsonc.
+- sigmaos-contribute SKILL.md now files against SigmaOS-userland.
+- SigmaOS-plain i18n-sync brief rebranded.
+- Left intentionally: omarchy.org pacman/mirror/WKD/log/geo endpoints
+  (live upstream infra SigmaOS still depends on), mac-installer
+  omarchy-mac-* artifact names (match real released images), upstream
+  url=/issue references.
