@@ -1278,3 +1278,42 @@ Batch job cloned every remote-only repo, normalized, pushed:
   (live upstream infra SigmaOS still depends on), mac-installer
   omarchy-mac-* artifact names (match real released images), upstream
   url=/issue references.
+
+### packaging, hygiene and platform guard (2026-12-07)
+- `SigmaOS-pkg-core` gained its first recipe:
+  `pkgbuilds/sigmaos-screenshot/PKGBUILD`, pinned to commit a9d7cd1
+  (1.0.r376.g<sha>) until SigmaOS-screenshot cuts v* tags; modeled on
+  SigmaOS-pkgs' omasnap recipe. SigmaOS-screenshot's test.yml and
+  release.yml now source depends/makedepends from it — the declared
+  dependency list of record replaces a hardcoded list and a borrowed
+  upstream PKGBUILD.
+- `SigmaOS-themes-loops` bin/check + workflow now validate against
+  SigmaOS-userland@main instead of omacom/omarchy@quattro ("8 loops
+  match their stills" verified locally).
+- Committed-artifact purge: `target/` was tracked in 8 Rust repos
+  (~3,900 files) and `__pycache__/*.pyc` in 2 Python repos — all
+  untracked and gitignored, pushed.
+- Exec-bit repairs: `sigmaos-remove-service-{dropbox,tailscale}` in
+  userland bin/ were 100644 but launched directly by sigmaos-menu.jsonc;
+  `tools-sigmaos.sh` restored to 100755 in 56 repos (17 pushed; the rest
+  are local-only checkouts whose GitHub repos don't exist yet).
+  SigmaOS-timer2's stale divergent clone resynced to origin/main.
+- `sigmaos-doctor`: user-unit failures (`systemctl --user --failed`)
+  reported; `df / /tmp` dedupes shared filesystems.
+- **Pacman platform guard implemented** (SigmaOS-userland): the
+  `00-sigmaos-platform-guard.hook` + `sigmaos-platform-guard` script +
+  private `sigmaos-hw-platform` copy that sigmaos-settings(-dev)
+  PKGBUILDs already installed conditionally on aarch64. NeedsTargets
+  feeds package names on stdin; one `pacman -Sg` collects all
+  sigmaos-platform-* groups; apple-silicon→aarch64-apple and
+  qualcomm→aarch64-qualcomm mappings; unknown tags fail closed;
+  AbortOnFail refuses the transaction. Verified with stub pacman and
+  hw-platform across allow/refuse paths.
+- `.gitignore` "Omarchy Linux model" branding sweep completed: 926
+  repos rebranded and pushed.
+- Portlint pass: LICENSE present fleet-wide locally; Cargo.toml
+  license+description added to SigmaOS-dev/agent-cli and
+  SigmaOS-main/{sigma-terminal,sigma-file-manager}; workflow SHA
+  pinning audit clean; all 27 userland .desktop files pass
+  desktop-file-validate (webapp wrappers intentionally match upstream
+  omarchy, which ships no Categories either).
