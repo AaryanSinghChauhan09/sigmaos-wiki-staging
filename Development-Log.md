@@ -1190,3 +1190,34 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - `SigmaOS-update-system`: install_package now shells to
   sigmaos-pacman (the previous `sigma-pkg` binary does not exist —
   every system update would have failed at install).
+
+### ISO builder + userland env-contract fixes (rebrand fallout)
+- `sigmaos-iso-installer` exported `OMARCHY_UI_AUTO_REBOOT` /
+  `OMARCHY_EXPECTED_PACKAGES_FILE` but `sigmaos-install-dashboard` reads
+  the `SIGMAOS_` spellings — the install preview silently lost both.
+  Now exports the SIGMAOS_ names.
+- `sigmaos-iso-test` parsed `OMARCHY_KEYBOARD_LAYOUTS` out of the
+  runtime's `setup-form.sh`, which now defines
+  `SIGMAOS_KEYBOARD_LAYOUTS`; accepts either spelling.
+- `sigmaos-n1x-dev-ssh` reads `SIGMAOS_N1X_DEV_SSH_KEYS` (OMARCHY_ kept
+  as fallback) matching its test harness.
+- Orchestrator target-setup env now exports both spellings:
+  `SIGMAOS_PATH`/`SIGMAOS_INSTALL` alongside `OMARCHY_PATH`/
+  `OMARCHY_INSTALL`, plus `OMARCHY_INSTALL_USER` for
+  `sigmaos-apply-system`.
+- `bin/sigmaos-apply-system` (userland): accepts `SIGMAOS_INSTALL_USER`
+  or `OMARCHY_INSTALL_USER` and exports the full dual env contract
+  (`SIGMAOS_INSTALL`, `SIGMAOS_INSTALL_LOG_FILE`, `SIGMAOS_PATH`,
+  `SIGMAOS_FIRST_INSTALL`, `SIGMAOS_UPGRADE`) — install/config/all.sh
+  and logging.sh read the SIGMAOS_ names, so target setup previously
+  ran with `SIGMAOS_INSTALL` unset.
+
+### In-flight: pkgs recipe migration
+- `SigmaOS-pkgs` self-tests (`settings-boot-config`,
+  `settings-etc-overrides`, `settings-runtime-profile`,
+  `passwordless-package-files`) are red on main: tests were renamed to
+  the SigmaOS contract (`SIGMAOS_SRC`, `srcdir/sigmaos`,
+  `usr/share/sigmaos`, sigmaos-* payload names) but the sigmaos /
+  sigmaos-dev / sigmaos-settings / sigmaos-settings-dev recipes still
+  build the upstream Omarchy tree layout. Migration to dual-vintage
+  resolution (sigmaos name first, omarchy fallback) is the next step.
