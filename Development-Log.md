@@ -1221,3 +1221,26 @@ Batch job cloned every remote-only repo, normalized, pushed:
   sigmaos-dev / sigmaos-settings / sigmaos-settings-dev recipes still
   build the upstream Omarchy tree layout. Migration to dual-vintage
   resolution (sigmaos name first, omarchy fallback) is the next step.
+
+### pkgs recipe migration landed + repo-wide hygiene sweep
+- All four core recipes (`sigmaos`, `sigmaos-dev`, `sigmaos-settings`,
+  `sigmaos-settings-dev`) now build `SigmaOS-userland` pinned at
+  6eec821 with `_normalize_source_names` for pre-rename commits;
+  `/usr/share/sigmaos` payload, sigmaos-named hooks/paths, snapper
+  template `etc/snapper/config-templates/sigmaos`, SDDM theme `sigmaos`.
+  `settings-boot-config.sh` and `passwordless-package-lifecycle.py`
+  (11/11 per recipe) pass.
+- Third-party `.install`/script sweep finished: functional fixes for
+  `linux-aarch64-pkgbase-shim` (SIGMAOS_KERNEL_SHIM_ROOT),
+  `qcom-firmware-extract` (/var/lib/sigmaos + legacy migration),
+  `limine-apple-gate` (sigmaos gate/env, checksum updated),
+  `nvidia-ai-workbench` (SIGMAOS_NVWB_MANAGED), `superwhisper-bin`
+  (sigmaos plugins dir/shell/fcitx5 unit), `sigmaos-nvim-setup`
+  (state/sigmaos/current theme path), sigmaos-nvim lua globals.
+  Remaining omarchy strings are upstream url=/attribution or
+  intentional migration-compat paths.
+- Workspace hygiene: 318 repos had uncommitted GitHub Actions SHA-pin
+  changes — all committed and pushed. `SigmaOS-dpkg` conffile-policy
+  feature and `SigmaOS-kernel` cargo-fmt diff committed; 6 repos with
+  stranded commits pushed; `SigmaOS-react-native` upstream tracking
+  restored. Entire ~430-repo workspace is now clean and in sync.
