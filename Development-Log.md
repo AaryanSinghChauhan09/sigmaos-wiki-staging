@@ -1420,3 +1420,12 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **58 unregistered checkouts registered** in `COMPONENTS.toml` (see prior entry); `make verify` green at 4,148 entries.
 - **Repo-creation quota still exhausted** (message 605); phase-4 daemon remains armed — it computes the missing set dynamically each round, so the 3 remote-less debian repos are covered.
 - **Push sweep**: ahead-count 546 → ~145 and falling (~3-4 pushes/min).
+
+## 2026-12-07 (cont.) — single-branch normalization + PR merges
+
+- **GitHub branch audit** (`scripts/audit_github_branches.py`): 1,718 repos audited; 105 needed review — mostly `default=master` with divergent `main`+`master` (scaffold-era dual branches, several with no common ancestor).
+- **Normalization in progress** (`/tmp/branch_normalize.sh`): for ~88 repos, remote `main` force-synced to canonical `master` content (main's unique commits were obsolete wiki-experiment scaffolding), default branch set to `main`, remote `master` deleted, local checkouts moved to `main`. Special cases handled individually: `SigmaOS-changelog` (main strictly ahead → master deleted), 5 no-ancestor repos where local `main` is canonical (airflow/blender/deskland/gtk-plus/onlyoffice → master deleted), 3 remote-only `*-Wiki` repos merged via `--allow-unrelated-histories`.
+- **Orphan branch rescued**: `SigmaOS-timeshift/bash-implementation` held the only copy of the `sigmaos-timeshift` bash tool required by AGENTS.md (ISO-shipped counterpart) — merged into `main` (metadata conflicts resolved to main), remote branch deleted.
+- **Stale automation branches**: `SigmaOS-timer/license-update` (GPL already in main) and `SigmaOS-windows-vm/guest-lock/*` (package-lock patch — merged into main) deleted/merged; `SigmaOS-openpgpkey` stale dependabot branch deleted.
+- **Dependabot PRs merged**: herdr×2, pager×2, pkgs×1 merged; plugin-registry 12 gem/action bumps merging via loop (`/tmp/pr_merge_loop.sh`) — `scan_ruby` failures are pre-existing `bundle audit` CVEs on main (webauthn/websocket-driver), not caused by the bumps; PR#9 actually fixes one advisory.
+- **Fetch refspec fixed fleet-wide**: all clones were single-branch (`+refs/heads/master:...`); set `remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*` everywhere so `@{u}` resolves for push sweeps.
