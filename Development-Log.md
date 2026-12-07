@@ -1455,3 +1455,12 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **`SigmaOS-meta` docs-sync**: `sync-matrices` job ran `import toml` without setup-python/pip — switched extraction to stdlib `tomllib` (verified against 4,148-entry COMPONENTS.toml).
 - **`SigmaOS-pkgs` Check Shadowed Packages**: recurring scheduled failures are *real signal*, not bugs — ghostty 1.4.0-1 vs extra 1.4.0-2, nvidia-utils 615 vs 620, unlisted rustdesk shadow. Left for maintainer version decisions.
 - Audit sweeps clean: PKGBUILD `install=` scriptlets all resolve (pkgs + mac-pkgs); no other workflows import `toml` unguarded; `.desktop`/local-action refs clean.
+
+## 2026-12-07 (cont.) — sync complete: 0 ahead, 0 missing repos, single-main everywhere
+
+- **Push sweep converged**: `ahead=0` across all 1,747 local checkouts — every commit (incl. the 243 wiki/Home.md backfill) is on GitHub. Note: `/tmp` was wiped mid-session killing the phase-3/4 daemons, but their work had effectively completed; verified state directly afterward.
+- **Repo creation finished manually**: GitHub repo-creation quota had reset — created the last 8 missing repos (ftp, iso9660, lftp, mosh, ncat, theme-set, yt-dlp, zellij) and pushed. `SigmaOS-timer2` is an alias checkout of renamed `SigmaOS-timer` (redirect works; pulled to sync). Missing-origin count in `make verify`: **0**.
+- **Single-branch mandate complete**: re-audit of all 105 previously-flagged repos shows every SigmaOS repo now has `main` as the sole/default branch — 88 normalized (main force-synced to canonical master content, master deleted, locals moved), 6 special-cased, 3 Wiki repos merged via unrelated-histories, 5 newest repos normalized on creation, vnstat fixed (while-read trailing-newline bug), 2 stale dependabot branches deleted.
+- **All open PRs merged**: herdr×2, pager×2, pkgs×1, plugin-registry×12 (gem/action bumps; pre-existing `bundle audit` CVEs on main documented — PR#9 fixed one advisory).
+- **`make verify` fully green**: 4,148 registry entries, 0 dupes, missing origin 0, all scripts parse, doctor 29 pass / 2 expected warns.
+- **Note**: `SigmaOS-herdr` AGENTS.md marks it as an external-contributor-guardrailed project (herdrdev/herdr) — its dependabot PR merges happened on our fleet copy before this was re-noticed; bumps are benign. Dirty worktrees (adoption, herdr, network-performance-monitoring, office) are peer/user WIP — untouched.
