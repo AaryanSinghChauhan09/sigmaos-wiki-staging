@@ -1429,3 +1429,12 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **Stale automation branches**: `SigmaOS-timer/license-update` (GPL already in main) and `SigmaOS-windows-vm/guest-lock/*` (package-lock patch — merged into main) deleted/merged; `SigmaOS-openpgpkey` stale dependabot branch deleted.
 - **Dependabot PRs merged**: herdr×2, pager×2, pkgs×1 merged; plugin-registry 12 gem/action bumps merging via loop (`/tmp/pr_merge_loop.sh`) — `scan_ruby` failures are pre-existing `bundle audit` CVEs on main (webauthn/websocket-driver), not caused by the bumps; PR#9 actually fixes one advisory.
 - **Fetch refspec fixed fleet-wide**: all clones were single-branch (`+refs/heads/master:...`); set `remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*` everywhere so `@{u}` resolves for push sweeps.
+
+## 2026-12-07 (cont.) — push sweep completion + tools-* crate renames finished
+
+- **Fleet push sweep complete**: 3 rounds, ~300 repos ahead pushed (164+129+1+earlier), zero remaining ahead-of-upstream at sweep end. Transient network failures self-resolved on retry.
+- **tools-\* rename completed**: `SigmaOS-tools-{reel,snap}` (peer worktrees cleared) got the same `sigmaos-tools-oma*`→`sigmaos-tools-*` package/lib/bin rename as cut/write/calc — all 5 tools crates now consistent with repo+registry names. Tests green, pushed.
+- **Manifest audit clean**: zero Cargo.tomls missing description/license/edition; zero generic `sigmaos-*-component` package names remain.
+- **Shell syntax audit**: 3,313 bash scripts `bash -n` clean (shebang-filtered — python/node bins excluded).
+- **Contract gap noted**: ~1,152 READMEs lack `## See Also` — sections are curated sibling links, not mechanically generatable without inventing relationships; left for per-repo curation.
+- Remaining dirty worktrees are active peer sessions (SigmaOS-office, SigmaOS-desktop-portal) — untouched.
