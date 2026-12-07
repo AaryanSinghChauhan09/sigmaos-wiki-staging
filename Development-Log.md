@@ -1507,3 +1507,16 @@ Per owner directive "all stubs → working; remove stub if working alternative e
 - **Description backfill**: 36 local components with lazy "SigmaOS component X" registry descriptions updated from their own `COMPONENT.toml`.
 - **`make verify` green**: 4,110 entries, 0 dupes, missing origin 0, doctor 29 pass / 2 expected warns.
 - **Peer WIP observed, left untouched**: `SigmaOS-kernel` (ACPI RSDT path fix), `SigmaOS-workspace` (Cargo.lock), `SigmaOS-service-files` (real systemd unit manager rewrite — landed as `d92fe9d` by parallel work mid-session, tests green). `SigmaOS-accessibility-manager` unused-import cleanup committed (`da098b4`).
+
+## 2026-12-07 (cont.) — second stub sweep: 64 more consolidations, appimage real-code rescue
+
+- **Fleet-wide stub-signature rescan** (AssetRegistry / ComponentError-tiny / Plan / generic Registry+Component-handle patterns) found 48 active candidates beyond the emacs cluster; triaged each against real domain code.
+- **64 scaffold stubs consolidated + archived** across three batches:
+  - 27 third-party/tool integrations → `SigmaOS-launch` (cline, codexcli, crewai, deepseek-coder, deskgap, drawio, dbt, electrobun, flink, fyne, ggplot2, gluon, hermes-agent, iloveapi/img/pdf/sign, kde-connect, libadwaita, monomer, nativephp, neutralinojs, nifi, nodegui, pandas, photino, python)
+  - DE/system stubs → canonicals: cinnamon×5→desktop-environment, nemo→file-manager, tray-icon→desktop-app-platform, parted→gpart, system-service-3/data-service→system-service, user-daemon-2→user-daemon, branding→brand, system-monitor→perf-monitor, first-boot→systemd-firstboot, secure-boot→secureboot, software-manager→app-manager, networkmanager-applet→network-config, mintlocale→locale-manager, mintstick→ISO, cadvisor→metrics-collection, alertmanager→alerting, plymouth-themes→theme-manager, systemd→service-files, gsettings-desktop-schemas→gtk4, compositor→desktop-environment, appimage-tools/appimaged→appimage
+  - 11 generic data-* Registry stubs → domain siblings (access-control→data-sharing, backup/recovery-engine→data-protection, definition/registry→data-catalog, display/session checks→data-validation, monitoring/quality-monitoring→data-reliability)
+- **Real code rescued**: `SigmaOS-appimage` already contained a working type-2 AppImage inspector (ELF/`AI` magic, `hsqs` squashfs location, `bytes_used` extraction) but lib.rs also exposed a generic Plan scaffold — scaffold removed, 4 AAA tests added for inspect/extract paths. `SigmaOS-ui-tokens` verified real (design tokens, css_vars/qs_colors).
+- **Verified real, kept**: apt-{cdrom,file,listchanges,transport-https,transport-tor} (genuine Debian tool models), component-core, core, desktop, ceph/kerberos (real conf parsers), emacs-config-file, data-* domain models (17 repos).
+- **Fixed**: `SigmaOS-session-manager` self-referential `[consolidation]` block → canonical status; repo had been archived — unarchived and pushed.
+- Registry updated for all 64 (`consolidated_into` + `archived = true`); `make verify` green. Local stub-signature scan now reports only real-code repos.
+- Peer WIP untouched: 14 dirty worktrees from parallel sessions (app-manager, backup, core, firewall, kernel, sovereign, tools-*, viewer, workspace, etc.).
