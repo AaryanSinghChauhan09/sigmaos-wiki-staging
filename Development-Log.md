@@ -1555,3 +1555,10 @@ Per owner directive "all stubs → working; remove stub if working alternative e
 - **Python fleet audit clean**: 50 files with `pass`/`..`/`NotImplementedError` hits all verified legitimate — exception-class bodies, `except: pass` test assertions, ABC abstract methods (mesa vendored perf script, office vector Shape base).
 - **Demo mains assessed**: `SigmaOS-libva`/`SigmaOS-make` mains construct sample objects against in-memory model libs — honest smoke demos, kept (the libs themselves are domain models, not stubs).
 - Kernel `src/ai/` remaining "simulation" modules triaged: all self-labeled research prototypes (agentic_os_runtime TPM-seal sim in tests, autogen sandbox sim, lift_engine multi-source sim, openclaw mock matcher, qwenpaw semantic-skill renderer, grok-panel placeholder response, wandr mock corpus) — honestly named prototypes in the research track, not deliverable stubs.
+
+## 2026-12-08 (cont.) — stub sweep: launcher wrappers + systemd dead-exec audit
+
+- **Verified real launcher wrappers** (`hype`, `monologue`, `owe` mains): PATH-probing exec wrappers with honest "no backing application" errors — the fleet's app-integration pattern, not stubs.
+- **systemd ExecStart audit fleet-wide**: every unit resolves — binaries ship in the same ISO airootfs/package payloads (sigmaos-snapshot, -update, -paccache, -provision-owner, mac-pkgs touchid/audio/wifi helpers, mac-vm guest bridges), `sigmaos-findd` is a cargo-built bin in SigmaOS-find's workspace, `reflector` is an Arch package in packages.x86_64. Zero dead ExecStart targets.
+- **Small-Rust sweep** (<150 lines): actions/app-center/battery/component-core/guide-developer/prometheus/renamer-bulk/uptime all real domain code; uptime's Cargo.toml was already fixed earlier.
+- Stub-signature coverage is now exhaustive: generated scaffolds, empty repos, tiny lib.rs, demo mains, fabricated outputs, todo!/unimplemented!(), python pass/NotImplemented, bash placeholders, PKGBUILD stubs, dead ExecStart — all clean or consolidated.
