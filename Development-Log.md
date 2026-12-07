@@ -1464,3 +1464,9 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **All open PRs merged**: herdr×2, pager×2, pkgs×1, plugin-registry×12 (gem/action bumps; pre-existing `bundle audit` CVEs on main documented — PR#9 fixed one advisory).
 - **`make verify` fully green**: 4,148 registry entries, 0 dupes, missing origin 0, all scripts parse, doctor 29 pass / 2 expected warns.
 - **Note**: `SigmaOS-herdr` AGENTS.md marks it as an external-contributor-guardrailed project (herdrdev/herdr) — its dependabot PR merges happened on our fleet copy before this was re-noticed; bumps are benign. Dirty worktrees (adoption, herdr, network-performance-monitoring, office) are peer/user WIP — untouched.
+
+## 2026-12-07 (final) — fleet branch normalization verified complete
+
+- **Final sweep caught 8 stragglers** the first audit missed (fs-admin, easy-rsa, axel, network-discovery, nethogs, netdiag, modules-loader, iperf — master-only repos): all normalized to `main` (ref create → default → master delete → local rename). `gh repo list --json defaultBranchRef` now shows **every SigmaOS repo defaulting to `main`**; only non-SigmaOS repos remain (`arch-update` master-default — personal repo, out of scope; `WEBSITE` empty).
+- **Local state verified**: all 1,747 checkouts on `main`, zero extra local branches, zero unpushed commits.
+- **Tooling note**: `scripts/audit_github_branches.py` (GraphQL) currently fails with an HTML-error parse error — likely secondary rate-limiting on the heavy paginated query; REST-based verification (`gh repo list`/`branches`) used instead and is authoritative.
