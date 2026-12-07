@@ -1520,3 +1520,16 @@ Per owner directive "all stubs → working; remove stub if working alternative e
 - **Fixed**: `SigmaOS-session-manager` self-referential `[consolidation]` block → canonical status; repo had been archived — unarchived and pushed.
 - Registry updated for all 64 (`consolidated_into` + `archived = true`); `make verify` green. Local stub-signature scan now reports only real-code repos.
 - Peer WIP untouched: 14 dirty worktrees from parallel sessions (app-manager, backup, core, firewall, kernel, sovereign, tools-*, viewer, workspace, etc.).
+
+## 2026-12-07 (cont.) — windows-vm green end-to-end + fleet clippy gate sweep
+
+- **SigmaOS-windows-vm fully green**: shell-canary failure root-caused to the branding sweep renaming guest-internal wire names in `scripts/shell-canary/` (`guest/keys/omarchy-pkgs.asc`→`sigmaos-pkgs.asc`, `/usr/share/omarchy`→`/usr/share/sigmaos`, `OMARCHY_*` envs, hyprctl fixtures). The canary only operates on the built Omarchy guest, so all 5 files restored byte-identical to upstream (also picks up Omarchy 4.6.0 updates: stable mirrorlist, layers/instances/kb-layout queries, capture-owner regexes, Sway cover socket, extra packages). Two manual dispatches both pass. Guest contract / Importer / Windows launcher / Launcher were already green.
+- **SigmaOS-herdr Windows CI green**: pinned `windows-2022` (VS 18's MSVC 14.52 breaks zig 0.15.2's bundled Clang 22 check) + `png` 0.18 `output_buffer_size()` now returns `Option` → `.unwrap()` in the clipboard test.
+- **Fleet `cargo clippy --all-targets -- -D warnings` sweep complete — all 70 failing repos now pass**:
+  - ~42 auto-fixed via `cargo clippy --fix` + `cargo fmt`, committed per-repo ("lint: satisfy clippy -D warnings gate"). Script bug found+fixed: cargo was consuming the repo list on stdin inside `while read`; also snapshotted pre-dirty paths so peer WIP is never committed.
+  - 19 manual fixes: trait-method renames (`from_str`→`parse` ×3, `next`→`next_image`/`next_slide`, `default()`→`impl Default`), `strip_prefix` conversions (~20 sites incl. SigmaOS-sovereign's 15), `vec![]` literals, struct-update syntax, `&mut Vec`→`&mut [_]`, duplicate `#[path]` module dedup in sovereign (v63/v67 were compiled twice), dead-code removal, missing-docs backfill (backup, rebuilderd-website, tools-hype), pub-field exposure (firewall rule/chain model).
+  - tools-cut: clippy --fix had deleted test-module imports → restored scoped to `#[cfg(test)]`.
+  - video-cut: bin was re-declaring `mod codec/media` (duplicate private copy, all dead) → now uses the lib crate.
+  - Archived repos (backup, compositor): committed locally, push 403 as expected.
+  - screensaver: env-only failure — needs `libxkbcommon-dev` (pkg-config); verified clean via local `.pc`/`.so` shim against the installed runtime lib.
+- Notable real bug fixed in sovereign: `#[path]` re-declaration compiled v63/v67 modules twice; `feature = "standalone_test"` was undeclared → added to Cargo.toml.
