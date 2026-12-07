@@ -1413,3 +1413,10 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **58 unregistered local checkouts added to `COMPONENTS.toml`** (`9975236`): local SigmaOS-* worktrees with GitHub remotes but no registry entry — ethtool, netdiag, vnstat, socat, tftp, iperf, nethogs, debian-compat/app-runner/deb-to-pkg, data-wrangling, ydata-profiling, theme-set, ISO-Wiki, layer-2..8, core/system/user-feature-N scaffolds, rl-probe-2207, GTK-, acme. Entries generated from each repo's `COMPONENT.toml`; `make verify` green (4,148 entries, 0 dupes, missing-origin now 3 = the debian trio awaiting repo creation).
 - **`sigma_hub.sh wire` drift resolved** (`24474e3`): ACTIVE registry `depends_on` was stale vs component manifests — synced `SigmaOS-3d-renderer→["SigmaOS-system"]`, `SigmaOS-ncat→["ncat"]`, `SigmaOS-mosh→["mosh"]`; WIRING.toml regenerated, dry-run drift now 0.
 - **Push sweep status**: ~352 repos still ahead of origin; phase-3 continues (up to 10 passes), phase-4 armed for the remaining repo creations once phase-3 drains.
+
+## 2026-12-07 (cont.) — wiki staging 100% + registry backfill
+
+- **`wiki/Home.md` staging now 100%**: 243 component repos lacked the staging page (mostly repos created during the GitHub sync waves after the original backfill). Generated from each repo's `COMPONENT.toml` description using the fleet template; committed as `docs: add wiki/Home.md staging page`. All 1,747 local checkouts now carry the page; phase-3 push sweep will carry the commits, `wiki_push.sh` publishes wherever GitHub wikis materialize.
+- **58 unregistered checkouts registered** in `COMPONENTS.toml` (see prior entry); `make verify` green at 4,148 entries.
+- **Repo-creation quota still exhausted** (message 605); phase-4 daemon remains armed — it computes the missing set dynamically each round, so the 3 remote-less debian repos are covered.
+- **Push sweep**: ahead-count 546 → ~145 and falling (~3-4 pushes/min).
