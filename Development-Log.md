@@ -1438,3 +1438,11 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **Shell syntax audit**: 3,313 bash scripts `bash -n` clean (shebang-filtered — python/node bins excluded).
 - **Contract gap noted**: ~1,152 READMEs lack `## See Also` — sections are curated sibling links, not mechanically generatable without inventing relationships; left for per-repo curation.
 - Remaining dirty worktrees are active peer sessions (SigmaOS-office, SigmaOS-desktop-portal) — untouched.
+
+## 2026-12-07 (cont.) — CI trigger coverage repair
+
+- **Audit**: 179 workflows had `on.push/pull_request.branches` filters that excluded the repo's default branch — CI silently never ran on the main line (e.g. `[master]` triggers in main-default repos, `[main]` in master-default repos, `[quattro]`/`[develop]`-only lists).
+- **Fix**: appended the actual default branch (`main` or `master`) to every flagged branches filter — 192 workflow files across 144 repos, all additive, YAML re-validated per file. Post-fix audit: **0 workflows missing their default branch**.
+- **Caught + repaired own bug**: block-style list parser produced 5 duplicate `- main` entries (docs×3, mac-vm) — deduped and pushed.
+- Diverged pushes (pkgs, herdr, docs) rebased onto concurrent peer commits cleanly.
+- Local-only repos (axel, easy-rsa, ftp, lftp, mosh, ncat, iperf, iso9660, netdiag, nethogs, network-discovery, modules-loader, fs-admin, socat, core-feature-6 pending) carry the fix locally; phase-4 daemon creates their GitHub repos.
