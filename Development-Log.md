@@ -1361,3 +1361,13 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **Rolling release verified load-bearing**: `sigmaos-rolling` tag + GitHub Release on SigmaOS-ISO are the release channel itself (build-iso.yml, qemu_boot_smoke.sh, SECURITY.md) — kept per "rolling release model" (moving tag, no versioned releases). It is the fleet's only tag.
 - **Registry audit clean**: 4,090 entries, 0 dupes, `make verify` green (29 pass / 2 expected warns).
 - **Wiki status**: `sigmaos-wiki-staging` holds 1,629 md files (fleet docs + ~743 component dirs); `SigmaOS-meta/scripts/wiki_push.sh` pushes Home.md to each repo's `.wiki.git` — fleet-wide run queued in the sync script. `generate_component_wiki.py --check` reports 4,091 flat `Component-*.md` pages missing/stale vs registry (staging uses per-component dirs — layout decision pending).
+
+## 2026-12-07 (cont.) — CI coverage + workflow correctness sweep
+
+- **CI added to 72 repos** that had COMPONENT.toml but no `.github/workflows`: 32 Rust repos got the pinned `component-ci.yml` template; 40 bash/doc-layout repos (bin/ wrappers + test.sh) got a new ci.yml doing `bash -n` over all shell files + `./test.sh`. All pushed.
+- **43 invalid workflow YAMLs fixed**: step names like `Test (FIRST: fast, ...)` contained `: ` unquoted — GitHub Actions would fail to parse. Quoted the scalars; all re-validate. Pushed (SigmaOS-office committed pathspec-limited around peer work).
+- **Path-dep CI repair**: 10 repos with `path = "../SigmaOS-*"` deps had component-ci.yml that could never resolve siblings in single-repo checkout — rewrote to checkout self into `component/` + each sibling at workspace root. SigmaOS-{apt,linux-debian,packages-tools} ci.yml and deb-to-pkg replaced with the proven `rust-validation.yml` pattern (clones transitive SigmaOS-* path deps via tomllib walk). pkg-solver/pockets/sigma-sh already had it.
+- **`cargo fmt` fleet sweep complete**: 440 repos formatted (334 pushed, 106 local-only), 66 skipped for peer-session dirty worktrees.
+- **`permissions: contents: read` sweep complete**: 1351 workflow files across the fleet — 443 repos pushed, 908 local-only commits, 6 skipped dirty. Only write-needing workflow (aether AUR publish) uses SSH key, not GITHUB_TOKEN — verified safe.
+- **Exec-bit audit clean**: zero non-executable .sh at repo roots; non-exec `sigmaos-*` files are docs/configs/media only.
+- **COMPONENT.toml audit**: all parse as TOML; ~1080 repos on older minimal schema (no [contract]/[maturity]) — generational difference, registry audit tolerates it; not mass-backfilled (would invent provides tokens).
