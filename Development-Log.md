@@ -1574,3 +1574,8 @@ Per owner directive "all stubs → working; remove stub if working alternative e
 - **Chain flattening**: 5 transitive consolidation chains collapsed (docs→guide-docs→api-documentation, agent-{command,deepseek,hermes}→tools-*→dev-tools, draw2→draw→craft-core); 23 stale descriptions aligned; transitive scan now returns zero chains.
 - **Canonical health**: all consolidation targets verified unarchived on GitHub with real code (craft-vector/nemo/mintlocale correctly archived — they are themselves consolidated stubs, not canonicals).
 - `make verify` green: 4,110+ entries, 0 dupes, missing origin 0, doctor 29 pass / 2 expected warns.
+
+## 2026-12-08 (cont.) — fleet state check
+
+- Peer sessions active in `SigmaOS-kernel` (compiler/toolchain module restructure, 26 dirty paths) and `SigmaOS-network` (86 dirty) — left untouched; kernel `src/ai/` sim-module conversion deferred to avoid colliding with in-flight reorganization.
+- ~35 repos ahead of upstream are archived (push 403) or local-only awaiting GitHub repo creation — known state, commits safe locally.
