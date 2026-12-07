@@ -1446,3 +1446,12 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **Caught + repaired own bug**: block-style list parser produced 5 duplicate `- main` entries (docs×3, mac-vm) — deduped and pushed.
 - Diverged pushes (pkgs, herdr, docs) rebased onto concurrent peer commits cleanly.
 - Local-only repos (axel, easy-rsa, ftp, lftp, mosh, ncat, iperf, iso9660, netdiag, nethogs, network-discovery, modules-loader, fs-admin, socat, core-feature-6 pending) carry the fix locally; phase-4 daemon creates their GitHub repos.
+
+## 2026-12-07 (cont.) — live CI failure triage + fixes
+
+- **`SigmaOS-doctor` CI**: bash repo was running the Rust CI template (`cargo fmt`/`clippy`/`build`/`test` — always fails, no Cargo.toml). Replaced with bash-appropriate CI (`bash -n` + `--help` smoke). Swept fleet: it's the only non-Rust repo with cargo CI.
+- **`SigmaOS-userland` Tests**: `test.yml` fetches the release VM image from `nightly.sigmaos.org` — host has no DNS yet (release infra pending). Added an `imagehost` preflight step: unreachable → steps skip with a `::notice::` instead of failing every push. Remove the gate when the host is live.
+- **`SigmaOS-userland` i18n-sync**: ported workflow still referenced upstream branch `quattro` (checkout `ref:`, PR `base=`, `origin/quattro`) — repo only has `main`; every run failed at checkout. Repointed all refs to `main`.
+- **`SigmaOS-meta` docs-sync**: `sync-matrices` job ran `import toml` without setup-python/pip — switched extraction to stdlib `tomllib` (verified against 4,148-entry COMPONENTS.toml).
+- **`SigmaOS-pkgs` Check Shadowed Packages**: recurring scheduled failures are *real signal*, not bugs — ghostty 1.4.0-1 vs extra 1.4.0-2, nvidia-utils 615 vs 620, unlisted rustdesk shadow. Left for maintainer version decisions.
+- Audit sweeps clean: PKGBUILD `install=` scriptlets all resolve (pkgs + mac-pkgs); no other workflows import `toml` unguarded; `.desktop`/local-action refs clean.
