@@ -1579,3 +1579,24 @@ Per owner directive "all stubs → working; remove stub if working alternative e
 
 - Peer sessions active in `SigmaOS-kernel` (compiler/toolchain module restructure, 26 dirty paths) and `SigmaOS-network` (86 dirty) — left untouched; kernel `src/ai/` sim-module conversion deferred to avoid colliding with in-flight reorganization.
 - ~35 repos ahead of upstream are archived (push 403) or local-only awaiting GitHub repo creation — known state, commits safe locally.
+
+## 2026-12-07 — ComponentEntry template-stub sweep (46 repos)
+
+A fleet-wide scan for the generated `ComponentEntry`/`ComponentRegistry`
+template (identical 233/245-line `src/lib.rs`, zero domain code) surfaced 46
+unconsolidated repos missed by earlier sweeps — BI/data tools
+(bigquery, databricks, snowflake, tableau, ms-access/excel/powerbi, airbyte,
+fivetran, skyvia, lookerstudio, google-colab, ydata-profiling, knime, sas,
+scala, hadoop, free-file-sync), app-platform shells (electron, nwjs, flutter,
+flet, kivy, javafx, imgui, avalonia, compose-multiplatform, elm-ui, openboard,
+nicegui, crossover, winboat, raven), libreoffice-{base,calc,draw,impress,
+math,writer}, OS variants (ms-dos, freedos, reactos → userland), and dev tools
+(notepadpp, openclaw, basic → dev-tools).
+
+All verified to contain only the generic registry CRUD scaffold (no
+BigQuery/Flutter/etc. domain logic). Each received a `[consolidation]`
+manifest marker, was pushed, and its GitHub repo archived (reversible).
+Canonicals verified real and unarchived: bi-analytics (metrics/dashboards),
+desktop-app-platform, dev-tools, office, userland. `COMPONENTS.toml` notes
+updated for all 46; `make verify` green (4,110+ entries, 0 dupes, 29 pass /
+2 expected warns). Cumulative stub elimination this mandate: ~285 repos.
