@@ -1533,3 +1533,10 @@ Per owner directive "all stubs → working; remove stub if working alternative e
   - Archived repos (backup, compositor): committed locally, push 403 as expected.
   - screensaver: env-only failure — needs `libxkbcommon-dev` (pkg-config); verified clean via local `.pc`/`.so` shim against the installed runtime lib.
 - Notable real bug fixed in sovereign: `#[path]` re-declaration compiled v63/v67 modules twice; `feature = "standalone_test"` was undeclared → added to Cargo.toml.
+
+## 2026-12-07 (cont.) — stub sweep tail: canonical-chain audit, surface verification
+
+- **Canonical-chain audit**: cross-checked every `consolidated_into` target — found and fixed two broken chains: `SigmaOS-GTK` pointed at archived `SigmaOS-GTK-` (repointed to `SigmaOS-gtk4`), and CONSOLIDATION.toml `file_system` suite canonical was archived `SigmaOS-file-manager-system` (repointed to `SigmaOS-file-manager`, constituent list corrected). Transitive chain scan now reports zero.
+- **All consolidation canonicals verified unarchived + real**: launch, perf-monitor, systemd-firstboot, secureboot, app-manager, network-config, locale-manager, ISO, metrics-collection, alerting, theme-manager, gpart, system-service, user-daemon, brand, data-{sharing,protection,catalog,validation,reliability}, file-manager, desktop-app-platform, gtk4, desktop-environment, service-files — all have substantive implementations.
+- **Remaining stub surfaces swept clean**: main.rs scaffolds (only swaync false-positive — real IPC client), Python stubs (none), sub-25-line shell stubs (none — thin wrappers are real entry points), remote-only GitHub repos (10: 5 wikis + arch-install-scripts/libappindicator/rebuilderd which are real).
+- CONSOLIDATION.toml status updated (238 consolidated+archived); `make verify` green.
