@@ -1317,3 +1317,14 @@ Batch job cloned every remote-only repo, normalized, pushed:
   pinning audit clean; all 27 userland .desktop files pass
   desktop-file-validate (webapp wrappers intentionally match upstream
   omarchy, which ships no Categories either).
+
+## 2026-12-07 — Devin skill library + fleet hardening sweep
+
+- **83 Devin skills** created at `~/.config/devin/skills/sigmaos-*` covering every fleet domain (boot, audio, firewall, network, containers, virtualization, storage, security, desktop, dev-env, CI, packaging) — distilling Arch Wiki/Debian/systemd/freedesktop conventions into reusable maintenance workflows.
+- **Path-traversal fixes (5 instances)**: `sigmaos-anacron` (job names), `sigmaos-agent-skills`/`sigmaos-ai-skills` (install/remove/path), `sigmaos-snapshot` ×2 copies (desc→snap_name), `sigmaos-automate` (remove names + unit-file newline injection). Guard: `^[a-zA-Z0-9._-]+$`.
+- **Predictable /tmp fixes**: `sigmaos-tpm` (mktemp ctx), `sigmaos-screenrecord`/`sigmaos-wayvnc` (XDG_RUNTIME_DIR), `sigmaos-pkgfile` (mktemp db).
+- **systemd unit fix**: `sigmaos-snapshot.service` ExecStart had literal `$(date)` — no shell expansion in units.
+- **`--json` coverage**: added to checkupdates, arp, pkgfile, stall (joining info/perf-monitor/hardware/cleaner/display/vnstat/sensors/ethtool/netdiag/doctor/disk-usage).
+- **Bug fixes**: `sigmaos-arp` family-flag position (`ip -4 neigh` not `neigh -4`) + set -u crash; `sigmaos-dunst` pause args (dunstctl true/false/toggle only); `sigmaos-anacron` dead period validation; `sigmaos-fs-admin` tune2fs key mapping; `sigmaos-sysctl` CIS hardening profile; `sigmaos-dns` --persist/flush; `sigmaos-backup` check + same-device warning; `sigmaos-mako` history cmds; `sigmaos-virtualization` --yes gates; `sigmaos-uninstall` PM backend verification.
+- **Fleet CI hardening**: 192 bash repos got `permissions: contents: read` + concurrency + timeout-minutes; SigmaOS-meta templates updated + new `component-ci-bash.yml` with real shellcheck.
+- Bug classes documented in `sigmaos-bash-tool` skill (traversal, dead validation, ExecStart no-shell).
