@@ -1470,3 +1470,20 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **Final sweep caught 8 stragglers** the first audit missed (fs-admin, easy-rsa, axel, network-discovery, nethogs, netdiag, modules-loader, iperf — master-only repos): all normalized to `main` (ref create → default → master delete → local rename). `gh repo list --json defaultBranchRef` now shows **every SigmaOS repo defaulting to `main`**; only non-SigmaOS repos remain (`arch-update` master-default — personal repo, out of scope; `WEBSITE` empty).
 - **Local state verified**: all 1,747 checkouts on `main`, zero extra local branches, zero unpushed commits.
 - **Tooling note**: `scripts/audit_github_branches.py` (GraphQL) currently fails with an HTML-error parse error — likely secondary rate-limiting on the heavy paginated query; REST-based verification (`gh repo list`/`branches`) used instead and is authoritative.
+
+## 2026-12-07 (cont.) — stub elimination: 32 repos converted or consolidated
+
+Per owner directive "all stubs → working; remove stub if working alternative exists":
+
+- **OSI layer stack completed** (were generated duplicates marked `consolidated` into layer-7 — now un-consolidated with real distinct implementations):
+  - `SigmaOS-layer-2`: Ethernet II codec — MAC parse/display, 802.1Q VLAN tags, EtherTypes, frame encode/decode with 64-byte wire padding
+  - `SigmaOS-layer-3`: IPv4 header codec — IHL/options, fragment field, DSCP/ECN, one's-complement `internet_checksum`/`verify_checksum`
+  - `SigmaOS-layer-4`: UDP datagram + TCP segment codecs — pseudo-header checksums, full flag set, data-offset validation
+  - `SigmaOS-layer-5`: session lifecycle state machine — validated transitions, byte accounting, session reuse
+  - `SigmaOS-layer-6`: presentation codecs — RFC 4648 base64 (strict padding), RFC 3986 percent encode/decode, CRLF/CR→LF
+  - `SigmaOS-layer-7`: HTTP/1.1 parser — request/status lines, headers, Content-Length/Transfer-Encoding body split
+  - `SigmaOS-layer-8`: repurposed as SigmaOS inter-component messaging — length-prefixed CRC-32 framed envelope (magic/version/type), stream decoder
+- **27 scaffold stubs consolidated into real canonicals** (COMPONENT.toml `[consolidation]` marker + GitHub repo archived, reversible): accessibility-platform/tool→accessibility, activemq/zeromq→msg-queues, authentication→auth-agents, backup→backup-tool, encryption→mint-encryption-tool, file-manager-system→file-manager, GTK-→gtk4, hardware-matrix→hardware, herdr-runtime→herdr, launcher→quick-launcher, logging→journald, maintenance→cleaner, media-codecs→video-codec-libraries, migration→configuration-migration, panel→panels, pantheon→desktop-environment, permissions→application-permission-management, policy→polkit, release-promotion→release-engineering, settings→settings-manager, sigma-system/system→init, telemetry→metrics-collection, window-manager→window-management-library.
+- **5 stubs implemented with real code** (no canonical alternative existed): session-manager (session save/restore records + atomic persistence), apps (.desktop registry + MIME index + profiles; scaffold binary modules removed), file-associations (mimeapps.list parser/encoder), desktop-app-platform (StatusNotifier tray + clipboard offers + launcher routing), voip (SIP request/response parser, RFC 3261 subset).
+- **Registry truth repair**: found ~317 entries whose `description` literally read "Consolidated into X" while their repos contain real working code and no consolidation marker (bulk-labeled earlier; legit consolidations live in the `note=` field). Restored truthful descriptions from local COMPONENT.toml metadata; `make verify` green (4,110 entries).
+- All work committed and pushed; every implemented crate passes `cargo test` + `cargo clippy` clean with AAA tests.
