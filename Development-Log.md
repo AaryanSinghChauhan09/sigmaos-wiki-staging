@@ -1371,3 +1371,13 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **`permissions: contents: read` sweep complete**: 1351 workflow files across the fleet — 443 repos pushed, 908 local-only commits, 6 skipped dirty. Only write-needing workflow (aether AUR publish) uses SSH key, not GITHUB_TOKEN — verified safe.
 - **Exec-bit audit clean**: zero non-executable .sh at repo roots; non-exec `sigmaos-*` files are docs/configs/media only.
 - **COMPONENT.toml audit**: all parse as TOML; ~1080 repos on older minimal schema (no [contract]/[maturity]) — generational difference, registry audit tolerates it; not mass-backfilled (would invent provides tokens).
+
+## 2026-12-07 (cont.) — dedupe, changelog, interconnect backfill, privacy sweep
+
+- **Duplicate script dedupe**: `SigmaOS-system-tools` carried 7 divergent same-named `sigmaos-*` scripts also owned by dedicated repos (`display`, `info`, `install`, `local-ai`, `provision-owner`, `snapshot`, `tpm`). Removed (`9cabe4b`) — dedicated repos are canonical; nothing in the crate referenced them, and one copy still carried a foreign-distro name. `init-openrc`/`init-runit` same-named files verified as legitimate backend-specific init scripts, kept.
+- **CHANGELOG backfill**: 98 repos lacked any changelog file — added Keep-a-Changelog `CHANGELOG.md` (Unreleased/Added) and committed fleet-wide. `SigmaOS-meta` intentionally exempt (`*.md` gitignored — docs live in wiki).
+- **Interconnect backfill**: 44 repos missing `tools-sigmaos.sh` — generated metadata files (Provides from `[contract] provides`, Commands from executables/Cargo bin) and committed.
+- **Wiki staging 100% local**: `wiki/Home.md` generated + committed for the 187 repos that lacked one — all 1,744 checkouts now carry wiki staging content.
+- **Private→public**: `SigmaOS-rebuilderd` + `SigmaOS-arch-install-scripts` flipped public; `is:private` search returns 0 — fleet is fully public per mandate.
+- **GitHub wiki materialization confirmed blocked**: `<repo>.wiki.git` 404s until the wiki tab is opened once in an authenticated browser; no REST/GraphQL path exists. `wiki_push.sh` pushes wherever materialized, SKIPs the rest — documented in FUTURE_LINUX_BSD_PLAN.md.
+- **Repo-creation rate limit**: `gh repo create` returns "too many repositories, too quickly" — 49 local-only repos queued; phase-4 script retries every ~30min for up to 12h.
