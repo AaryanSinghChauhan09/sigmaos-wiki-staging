@@ -1381,3 +1381,11 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **Private→public**: `SigmaOS-rebuilderd` + `SigmaOS-arch-install-scripts` flipped public; `is:private` search returns 0 — fleet is fully public per mandate.
 - **GitHub wiki materialization confirmed blocked**: `<repo>.wiki.git` 404s until the wiki tab is opened once in an authenticated browser; no REST/GraphQL path exists. `wiki_push.sh` pushes wherever materialized, SKIPs the rest — documented in FUTURE_LINUX_BSD_PLAN.md.
 - **Repo-creation rate limit**: `gh repo create` returns "too many repositories, too quickly" — 49 local-only repos queued; phase-4 script retries every ~30min for up to 12h.
+
+## 2026-12-07 (cont.) — 100% component contract coverage + parity matrix repair
+
+- **Contract coverage now 100% across all 1,744 local checkouts**: backfilled the last gaps — 11 `AGENTS.md` (agent rules per repo), 9 `.github/workflows/ci.yml` (SHA-pinned checkout + rust-toolchain@SHA for Rust repos, `bash -n`+`--help` smoke for bash), all YAML-validated.
+- **PARITY_MATRIX.md corruption repaired**: commits `ef1ac73`/`7fd540f` (2026-12-01) had prepended a stray table row to every line, duplicating the file to 1,340 lines. Restored last clean revision (`e9afac3`) and re-applied the lost network-tools evidence as item 106 (`df9f34b`). Swept all other staging `.md` files for the same signature — clean.
+- **Branch hygiene**: `SigmaOS-ISO` remote had stale `master` alongside `main` (3 commits fully contained in main's evolved history — LICENSE + CI-hardening already present) — deleted remote `master`; single-branch rule restored. Fleet audit: every local repo is single-branch (main or master).
+- **Consolidation check**: the 85 unarchived repos' unpushed commits were all fleet-hygiene (CI pinning, wiki pages, fmt) — no divergent feature work; consolidation expressed via `CONSOLIDATION.toml` suites, not archival.
+- **Pipeline**: phase-3 push sweep grinding through ~630 ahead repos (~3/min on flaky network); phase-4 armed for repo-creation quota retries.
