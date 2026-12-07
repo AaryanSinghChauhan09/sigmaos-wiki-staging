@@ -1389,3 +1389,14 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **Branch hygiene**: `SigmaOS-ISO` remote had stale `master` alongside `main` (3 commits fully contained in main's evolved history — LICENSE + CI-hardening already present) — deleted remote `master`; single-branch rule restored. Fleet audit: every local repo is single-branch (main or master).
 - **Consolidation check**: the 85 unarchived repos' unpushed commits were all fleet-hygiene (CI pinning, wiki pages, fmt) — no divergent feature work; consolidation expressed via `CONSOLIDATION.toml` suites, not archival.
 - **Pipeline**: phase-3 push sweep grinding through ~630 ahead repos (~3/min on flaky network); phase-4 armed for repo-creation quota retries.
+
+## 2026-12-07 (cont.) — manifest identity normalization + registry drift findings
+
+- **Stale component names fixed**: `SigmaOS-tools-{cut,write,calc}` manifests still named `SigmaOS-tools-oma*` after the repo rename — corrected to match registry (tools-reel/tools-snap skipped, peer-owned dirty worktrees).
+- **`SigmaOS-mac`**: completed the omamac→mac rename inside the crate — package/lib/bin `omamac`→`mac`, `Omamac*` types→`Mac*`, manifests updated; tests+clippy+fmt clean (`28f3318`).
+- **`SigmaOS-insomnia`**: same class — `insomnia2`→`insomnia` crate rename; store type `Insomnia2`→`InsomniaStore` (item type `Insomnia` already taken), `Insomnia2Error`→`InsomniaError`; 6 tests pass (`533d4a9`).
+- **8 mint-* scaffold repos renamed to match registry**: `SigmaOS-{command-processor,doc,drivers-detector,drivers-extra,drivers-pack,event-handler,executor,help-tips}` carried `SigmaOS-mint-*`/`mint_*`/`Mint*` identifiers while repos+registry use the bare names — renamed store types to `*Store`, errors to `*Error`, libs to bare names; all tests+clippy+fmt clean, pushed.
+- **`SigmaOS-mint*` repos left alone**: `mintlocale`/`mintnanny`/`mintstick`/`mint` etc. are intentional Linux-Mint-parity ports (upstream tool names), not stale branding.
+- **Registry drift found (not changed — ACTIVE entry)**: GitHub repo `SigmaOS-timer2` was renamed to `SigmaOS-timer` (redirect confirmed via API); both local checkouts now track the same repo. `COMPONENTS-ACTIVE.toml` still declares `SigmaOS-timer2` as a distinct "systemd timer manager" providing `sigmaos-timer` — content was never delivered (repo contains the GNOME Timer integration). Needs maintainer decision: deliver timer2 content under a new repo or retire the ACTIVE entry.
+- **Repo-creation rate limit persists**: `gh repo create` still returns message 605; phase-4 daemon (`/tmp/fleet_sync_phase4.sh`, armed, 24 rounds × 30min) dynamically covers all local-only checkouts including the 3 newly-initialized debian repos.
+- **Pushed stranded commits**: `SigmaOS-{timer,timer2,insomnia}` had unpushed CI-permissions commits; timer2's diverged history rebased onto origin (duplicate commit auto-skipped), all pushed.
