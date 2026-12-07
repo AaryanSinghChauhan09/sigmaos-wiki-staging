@@ -73,3 +73,35 @@ webcam.
 Next: retry `gh repo create <name> --public --source=<dir> --push` per
 repo after the rate-limit window resets; then re-run the `wiki/Home.md`
 push for the stragglers.
+
+## Status update (2026-12-07) — GitHub sync wave
+
+Completed:
+
+- **Unarchived all 85 read-only repositories** via `gh repo unarchive`
+  (includes all `craft-*`, `genoffice-*`, `onlyoffice-*`, `layer-*`,
+  `system-feature-*`, `user-feature-*`, `core-feature-*`, `rdbms-*`,
+  `betteroffice-*`, GTK/GPUI family). Phase-3 item closed.
+- **Push wave**: 121+ repos pushed; transient rate-limit failures are
+  retried by an automated sweep (`/tmp/fleet_sync_{resume,phase2,phase3}.sh`)
+  until `rev-list @{u}..HEAD` is empty fleet-wide.
+- **56 local-only repos** queued for `gh repo create --public --push`
+  (phase-2 script; GitHub repo-creation rate limit permitting).
+- **All private repos made public**: `SigmaOS-rebuilderd`,
+  `SigmaOS-arch-install-scripts` (0 private remain fleet-wide).
+- **Wiki staging coverage 100% local**: `wiki/Home.md` generated and
+  committed for the 187 repos that lacked one (1,744/1,744 checkouts
+  now carry wiki staging content).
+- **Case-collision fix**: `SigmaOS-iso` renamed `SigmaOS-iso9660`
+  (GitHub repo names are case-insensitive — `SigmaOS-iso.git` would
+  have collided with `SigmaOS-ISO`).
+- **Hygiene**: `SigmaOS-sandbox` `target/` build artifacts (602 files)
+  untracked + `.gitignore`; secrets audit clean; only tag fleet-wide
+  is the load-bearing `sigmaos-rolling` release channel (kept).
+
+Blocked — **GitHub wiki materialization**: `<repo>.wiki.git` returns
+404 until the wiki is opened once in an authenticated browser session;
+there is no REST/GraphQL endpoint to materialize it. `wiki_push.sh`
+pushes `Home.md` wherever the wiki repo exists and SKIPs the rest.
+Unblocking requires either a one-time browser visit per repo or
+GitHub support; tracked here as the remaining Phase-3 item.
