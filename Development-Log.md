@@ -1350,3 +1350,14 @@ Batch job cloned every remote-only repo, normalized, pushed:
 - **Least-privilege `permissions:` sweep (running)**: 2720 workflow files had zero permissions blocks (default permissive token). Audited for write-needing workflows first — only SigmaOS-aether/aur.yml matched and it pushes via AUR SSH key, not GITHUB_TOKEN; ISO e2e workflows only `gh release download` (read). Inserting top-level `permissions: contents: read` fleet-wide.
 - **Component contract backfill**: 7 minimal script repos (axel, easy-rsa→sigmaos-pki, fs-admin, ftp, lftp, mosh, ncat) had LICENSE+script but no COMPONENT.toml/README — added truthful manifests ([contract] provides/depends_on, [maturity]) + READMEs.
 - **Verified clean**: all COMPONENT.toml parse as TOML; all `./scripts|tests/*` refs in workflows exist; 25 consolidation constituents without checkouts are virtual planned names (404 upstream — registry-consistent).
+
+## 2026-12-07 (cont.) — GitHub sync wave + repo hygiene
+
+- **Push wave**: 121 repos pushed to GitHub (main+master heads via `push origin HEAD`). 86 initially failed — all remotes **archived/read-only** (403).
+- **Unarchive sweep**: all 85 archived public repos unarchived via `gh repo unarchive` (intermittent GitHub API rate-limiting required retries; a resume script `/tmp/fleet_sync_resume.sh` finishes unarchive → push → `wiki_push.sh` fleet-wide when connectivity allows).
+- **Secrets audit**: scanned fleet for key/token/password literals — only hits were token-*handling* test harnesses in SigmaOS-maclab (pre-existing third-party-governed repos, untouched per their AGENTS rules); no literal secrets found.
+- **Repo hygiene**: `SigmaOS-sandbox` had **602 `target/` build artifacts tracked in git** — added `.gitignore`, `git rm --cached`, committed (`9d17d49`). Fleet-wide check: only repo affected.
+- **Stray diffs committed**: `SigmaOS-kernel` rustfmt reflow (`7d9cad2`); transient workflow-file diffs self-resolved (background formatter).
+- **Rolling release verified load-bearing**: `sigmaos-rolling` tag + GitHub Release on SigmaOS-ISO are the release channel itself (build-iso.yml, qemu_boot_smoke.sh, SECURITY.md) — kept per "rolling release model" (moving tag, no versioned releases). It is the fleet's only tag.
+- **Registry audit clean**: 4,090 entries, 0 dupes, `make verify` green (29 pass / 2 expected warns).
+- **Wiki status**: `sigmaos-wiki-staging` holds 1,629 md files (fleet docs + ~743 component dirs); `SigmaOS-meta/scripts/wiki_push.sh` pushes Home.md to each repo's `.wiki.git` — fleet-wide run queued in the sync script. `generate_component_wiki.py --check` reports 4,091 flat `Component-*.md` pages missing/stale vs registry (staging uses per-component dirs — layout decision pending).
