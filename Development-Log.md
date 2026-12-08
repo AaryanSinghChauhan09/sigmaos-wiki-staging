@@ -2077,3 +2077,9 @@ skill registered.
   - `SigmaOS-chromium`'s `AIzaSy...` Google API key — upstream Chromium's public default build key, identical to what Arch's official PKGBUILD ships; not a SigmaOS secret, required for build parity
   - `go-vectors.json` EC test-vector private key (public Go crypto fixture data)
 - Mandate "no hardcoded secrets" verified clean across the fleet.
+
+## 2025-12-08 (cont.) — Registry classification via official classifier
+
+- Discovered `scripts/classify_components.py` — the sanctioned deterministic classifier (engine+category rules, re-runnable, dry-run by default). Ran `--apply`: **137 additional entries classified** (storage 12, system-services 9, security 8, messaging 7, office 7, network 7, package-mgmt 7, gui-frameworks 6, vcs 6, data-engineering 5, device-drivers 5, + smaller buckets).
+- Unclassified now **213** (was 400). The remainder have placeholder descriptions + ambiguous names — honestly left pending per-repo review rather than guessed.
+- `make verify` green: 4,129 entries, 0 dupes, 29 pass / 2 expected warns.
