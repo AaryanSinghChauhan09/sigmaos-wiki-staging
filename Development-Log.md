@@ -1992,3 +1992,13 @@ skill registered.
   storage, recovery, herdr persist).
 
 `make verify` green.
+
+## 2025 — Fleet maintenance segment: TODO/stub debt elimination + unsafe/global audit
+
+- **`SigmaOS-upgrade-legacy`**: removed dead `init()` no-op (modules stateless, nothing to register — YAGNI). 11 tests green, pushed.
+- **`SigmaOS-desktop`**: removed dead `DesktopEnvironment::run()` busy-spin stub (uncalled, untested); lifecycle stays `initialize()`/`shutdown()`. 1,205 tests green, pushed. Fleet TODO/FIXME debt now zero in prod code.
+- **Unsafe audit**: remaining `unsafe` is justified (no_std kernel/MM/driver modules, ttfx SIMD/perf, sigma-sh bump allocators, ipc raw-pointer IPC) or lint-allowed with comments.
+- **Singleton refactor completed earlier this segment**: ~50 desktop modules' `static mut` + unsafe `init_*`/`get_*` accessors removed; singletons/wrappers/tests rewritten against concrete types.
+- **`.lock().unwrap()` fleet sweep**: ~130 sites across 43 repos → poison-recovery `unwrap_or_else(into_inner)`; `which(...).unwrap()` → fail-fast. All pushed, tests green.
+- **Private→public mandate**: 10 private repos flipped public; GitHub now reports 0 private repos; 72 registry `visibility="private"` fields corrected.
+- **Registry**: `make verify` green — 4,121 entries, 0 dupes, 0 private.
