@@ -1645,3 +1645,46 @@ GitHub archive state:
 
 `make verify` green. All consolidation markers, archive states, and
 registry notes now mutually consistent.
+
+## 2026-12-08 (cont.) — Kernel `src/ai/` fabricated-stub elimination
+
+Completed the "no stub" sweep of SigmaOS-kernel's AI modules — every
+simulated/fabricated code path found by keyword + manual audit is now a
+real implementation or an honest error:
+
+- `perplexity.rs`: hardcoded fake search results → real Perplexity Sonar
+  API calls via system `curl` (chat/completions + citation page fetch +
+  HTML→text), honest errors on missing `PERPLEXITY_API_KEY`/network.
+- `openclaw.rs`: `transcribe_audio_frame` energy-matched canned shell
+  commands → real whisper.cpp CLI transcription (PCM→WAV); `transmit_alert`
+  recorded "sent" without sending → real JSON webhook POSTs (curl `-f`),
+  verified against a local TCP mock in tests.
+- `sigmaos_grok_panel_agent.rs`: `send_user_message` returned fabricated
+  `[provider·model] Processing` replies → real provider calls for all six
+  providers (OpenAI-compatible chat/completions for Grok/GPT-4o/Ollama/
+  SigmaLocal; Anthropic `/messages`; Gemini `generateContent`), keyed by
+  conventional env vars; `no_std` builds get an honest error.
+- `llm.rs`: `infer` returned "Generated response placeholder" + fake tool
+  calls and `load()` accepted any name → requires a real GGUF path,
+  delegates to llama.cpp CLI, reports real token counts and wall time.
+  `generate_object` runs real inference.
+- `voice.rs`: recognizer returned placeholder text @0.95 confidence,
+  synthesizer returned 1s of silence, `WhisperGgufDecoder` returned a
+  canned "System Voice Command" → all delegate to whisper.cpp STT and
+  espeak-ng/espeak/flite/pico2wave TTS with real WAV parsing; compressed
+  formats refused honestly.
+- `developer_platform.rs`: `compute_blake3_simulated` (toy XOR checksum
+  guarding "signature verification") → real SHA-256 via `sha2`, renamed
+  `compute_model_hash` / `expected_sha256_hash`.
+- `qwenpaw.rs`: documented that semantic skills render prompts — the
+  kernel performs no inference itself.
+
+Verification: full crate `cargo check` is OOM-killed on this host (known
+constraint, peer session hit the same), so each touched module was
+compiled and tested standalone — **46 tests pass** across
+perplexity/openclaw/local_llm/llm/voice/developer_platform/grok_panel.
+Kernel commits: `93d9dff`, `e66a43a`, `ca6651d`, `6bf57a2` (+ peer's
+`e5d4e6b` which swept in the perplexity/openclaw/grok_panel rewrites).
+
+Remaining `src/ai/` keyword sweep is clean — surviving "mock/simulate"
+hits are all legitimate test fixtures or honest comments.
