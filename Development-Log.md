@@ -1961,3 +1961,34 @@ skill registered.
   real checkout hits it.**
 
 `make verify` green.
+
+## 2026-12-08 (cont. 10) — Dead design-snapshot excision (desktop + ISO)
+
+- **SigmaOS-desktop**: removed 8 dead `*_vNN[_pr]` snapshot modules
+  (elementary_os_missing_components_{pr,v66,v72},
+  ecosystem_expansion_v64, sovereign_desktop_toolkits_and_services_
+  {v72,v75}_pr, sovereign_de_wm_advancements_{v68,v74}_pr) —
+  self-referential design-suite cluster, zero external use. Peer WIP
+  landed meanwhile (real file ops/auth/metrics + clippy cast fix);
+  1,205 tests green, pushed.
+- **SigmaOS-ISO**: removed 7 dead `sovereign_installer_and_system_
+  tools_advancements[_v2..v7_pr]` modules (~10.4k LOC) — unreferenced
+  by the real installer engine (iso_installer, production_installer_
+  engine, safe_installer, gui_wizard all live). installer/ 13.5k→4.4k
+  LOC, 52 tests green, pushed.
+- **SigmaOS-kernel**: peer completed their excision series — removed
+  654 fabricated PR-proposal modules + 65+36 versioned distro-package
+  simulation suites + parity/gap-closure/supremacy families; my
+  duration_since fixes rode along (0 remaining). Worktree clean.
+- **depends_on integrity**: fixed 2 lowercase tool-name deps →
+  component names (deb-to-pkg→SigmaOS-dpkg,
+  debian-app-runner→SigmaOS-debian-compat) in manifests + registry.
+- **provides-collision audit**: reviewed — all multi-provider tags
+  are legitimate capability declarations (package_manager×26, init×3,
+  etc.); timer/timer2 confirmed same-repo redirect duplicate.
+- **Dead-module pattern now exhausted** fleet-wide: sovereign,
+  desktop, ISO done; kernel handled by peer; mesa = vendored;
+  remaining `snapshot.rs` files are real domain code (timeshift,
+  storage, recovery, herdr persist).
+
+`make verify` green.
