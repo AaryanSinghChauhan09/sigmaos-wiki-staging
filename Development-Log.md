@@ -1730,3 +1730,34 @@ Registry: 4,112 entries, `make verify` green.
   which IS the rolling-release ISO artifact channel (intentional, kept).
   No private repos among the 1,000 checked (all public).
 - `make verify` green: 4,112 registry entries, 29 pass / 2 known warns.
+
+## 2026-12-08 (cont. 3) — In-place stub conversion + consolidation retargeting
+
+**Fleet state change detected:** ~379 GitHub repos were unarchived
+(bulk action, likely owner preparing in-place stub→real conversions —
+matching the craft-* pattern where constituents got real implementations
+after their consolidation markers were written). Archive state is now
+owner-managed; local markers/registry remain the consolidation record.
+
+**SigmaOS-craft-craftlibs converted stub→real** (`461ec32`): the last
+unconverted craftlibs repo — replaced ComponentEntry scaffold with three
+real domains: content-hash-dedup asset library (kind/tag index, atomic
+JSON persistence under XDG state), sRGB color math (hex/HSL, linear-light
+mix, WCAG luminance/contrast), and 2D geometry (Point/Rect/Transform2
+affine, cubic Bézier eval + arc length). CLI: asset/color/geom
+subcommands. 19 AAA tests, clippy-clean, fmt-clean.
+
+**Consolidation retargeting (21 repos):** audit found the earlier
+"app integrations → SigmaOS-launch" sweep mis-mapped non-app tools —
+`SigmaOS-launch` is an XDG desktop launcher and does not cover data or
+agent domains. Repointed: dbt/flink/nifi/pandas → `data-wrangling`,
+ggplot2 → `bi-analytics`, cline/codexcli/crewai/deepseek-coder/
+hermes-agent/python → `dev-tools`, libadwaita → `gtk4`, and 9 UI
+toolkits (deskgap/electrobun/fyne/gluon/monomer/nativephp/
+neutralinojs/nodegui/photino) → `desktop-app-platform`. Legit launch
+integrations kept (drawio, ilove*, kde-connect, keepassxc, syncthing).
+Full `into=` distribution re-audited — remaining mappings verified
+sane (emacs→config-directory, craft→craft-core, agent-*→herdr,
+onlyoffice-*, gtk variants→gtk4, distro variants→userland).
+
+`make verify` green.
