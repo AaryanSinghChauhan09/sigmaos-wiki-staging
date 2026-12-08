@@ -2190,3 +2190,20 @@ changelog preserves. Registry verify remains green.
   with a custom allocator/naked entry, a justified exception).
 - Result: every live crate that can forbid unsafe now does; the
   attribute is a compile-time guarantee fleet-wide.
+
+## 2025-12-08 (cont.) — Metadata & docs hygiene sweeps
+
+- .desktop audit (105 files): all valid — apparent misses were KDE
+  session files (no Type by design), XDG autostart Hidden=true masks,
+  and a NoDisplay MIME-registration entry. No changes needed.
+- Cargo.toml metadata: license/edition coverage verified across all
+  live crates (virtual workspace manifests exempt; members all carry
+  GPL-3.0-or-later). Fixed real drift: SigmaOS-arch-install-scripts and
+  SigmaOS-rebuilderd declared license="Apache-2.0" while LICENSE/README
+  say GPL-3.0-or-later — corrected, pushed.
+- systemd unit audit (155 units): clean — "missing [Unit]" hits were
+  empty mask files and D-Bus .service activation files.
+- Root-doc sprawl audit: 26 repos flagged, 25 legit (CMakeLists/
+  requirements.txt/OFL.txt/assets, SIGMAOS_FORK.md provenance notices,
+  N1X.md hardware doc, ISO-Wiki mirror). Removed one real stray:
+  SigmaOS-dhcp-client/Home.md duplicated the wiki-staging page.
