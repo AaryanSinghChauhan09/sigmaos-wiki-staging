@@ -2023,3 +2023,19 @@ skill registered.
   - `SigmaOS-efivar`: 8 `Mutex::lock().unwrap()` → poison recovery.
   - `SigmaOS-android-studio2`: `pm.active().unwrap()` on empty project → bail.
 - `SigmaOS-sigma-kernel`, `SigmaOS-ipc`, `SigmaOS-herdr` verified clean (herdr: zero prod unwraps; sigma-kernel/ipc: all guarded/invariant).
+
+## 2025-12-08 (cont.) — Agent skill coverage expansion (open-source inspired)
+
+- Fleet had 92 `sigmaos-*` agent skills vs 103 registry component categories. Added 11 new skills closing the largest domain gaps, each modeled on the corresponding open-source ecosystem's maintenance conventions:
+  - `sigmaos-office` — LibreOffice/OnlyOffice filter architecture, ODF-native, formula engine as library
+  - `sigmaos-file-manager` — freedesktop trash/bookmarks/MIME spec, PCManFM/Nautilus/Thunar conventions
+  - `sigmaos-version-control` — git porcelain/plumbing boundary, index safety, cgit forge rules
+  - `sigmaos-messaging` — Matrix/IRC/SMTP protocol rules, offline outbox, E2EE inspectability
+  - `sigmaos-window-manager` — i3/sway/bspwm layout/IPC/hot-reload conventions (distinct from compositor)
+  - `sigmaos-installer` — calamares/archinstall/d-i safety rules: dry-run default, UUID re-verify, bootloader-last
+  - `sigmaos-text-editors` — vim-family modal contract, buffer/undo model, LSP isolation
+  - `sigmaos-compilers` — GNU toolchain + rustup conventions, sysroot/binutils pairing
+  - `sigmaos-science` — Jupyter/KNIME notebook reproducibility, kernel isolation, data-stack rules
+  - `sigmaos-text-processing` — GNU grep/sed/awk/findutils + ripgrep streaming/exit-code/locale rules
+  - `sigmaos-games` — SteamOS/gamemode/SDL conventions (complements sigmaos-gaming driver stack)
+- Total skill coverage now 103 — one per major registry domain.
