@@ -2083,3 +2083,40 @@ skill registered.
 - Discovered `scripts/classify_components.py` — the sanctioned deterministic classifier (engine+category rules, re-runnable, dry-run by default). Ran `--apply`: **137 additional entries classified** (storage 12, system-services 9, security 8, messaging 7, office 7, network 7, package-mgmt 7, gui-frameworks 6, vcs 6, data-engineering 5, device-drivers 5, + smaller buckets).
 - Unclassified now **213** (was 400). The remainder have placeholder descriptions + ambiguous names — honestly left pending per-repo review rather than guessed.
 - `make verify` green: 4,129 entries, 0 dupes, 29 pass / 2 expected warns.
+
+## 2025-12-08 (cont.) — Branch/PR mandate sweep fleet-wide
+
+**GitHub branch audit** (all ~1,740 repos via GraphQL, 2 passes — first hit HTTP 502):
+- `SigmaOS-dnsutils`: stray `master` branch, fully merged → deleted.
+- `SigmaOS-changelog`: 2 orphaned branches (no merge base — main was recreated).
+  `archive/local-changelog-docs-2026-12-06` held unique docs (handbook staging,
+  distribution gap plan, release policy, devlog history) → migrated to
+  wiki-staging (`handbook/`, `Distribution-Gap-Plan.md`, `Release-Policy.md`,
+  `Development-Log-Archive.md`). Branches left in place as intentional preserves;
+  code on them (sigmadhcp prototype) superseded by SigmaOS-dhcp-client.
+- Open PRs: 7 dependabot PRs across 2 repos.
+
+**SigmaOS-plugin-registry — fixed broken main CI, merged all 6 PRs:**
+- Root causes: (1) ruby_llm 2.2.3 → image_processing 2.x dropped runtime deps,
+  removing ruby-vips → `require "vips"` LoadError in test/system-test.
+  (2) bundler-audit: msgpack 1.8.4 (CVE-2026-126366) + net-ssh 7.3.3 (8 GHSAs).
+- Fix: `gem "ruby-vips", "~> 2.3", require: false` (require:false so jobs
+  without libvips don't fail at Bundler.require) + lockfile msgpack 1.8.7,
+  net-ssh 7.3.10. Main CI green.
+- Dependabot PRs: rebased via `@dependabot rebase`; stale-check branches got
+  empty retrigger commits (squash-merged away). All 6 merged: rotp, selenium,
+  commonmarker, aws-sdk-s3, bootsnap, puma. One infra flake (apt stall) resolved
+  by cancel+rerun.
+
+**SigmaOS-openpgpkey — merged wrangler PR; found pre-existing breakage:**
+- `files` job fails on main AND PRs: `sigmaos.gpg` UID is still
+  `Omarchy <pkgs@omarchy.org>` — omarchy→sigmaos rename missed the WKD key.
+  `gpg-wks-client --install-key ... pkgs@sigmaos.org` can't pass. Private key
+  (40DFB630) NOT on this machine — needs key owner to add UID or rekey.
+- `live` job fails: deployed openpgpkey.sigmaos.org serves stale WKD files
+  (Workers Builds deploy issue).
+- Merged dependabot wrangler 4.169→4.171 anyway (devDependency patch bump,
+  failure is orthogonal pre-existing breakage).
+
+**Result:** 0 open PRs fleet-wide, 0 non-main branches except intentional
+changelog preserves. Registry verify remains green.
