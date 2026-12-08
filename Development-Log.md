@@ -2011,3 +2011,15 @@ skill registered.
 - `public_tab_id`/`tab_info` Option unwraps → `unwrap_or_else` fallback to `public_tab_id_for_number` / `expect` with justification.
 - `cargo check`, `clippy --all-targets`, `fmt` clean; 3,139/3,140 tests pass — single failure `config::io::config_diagnostic_summary_uses_compact_actionable_banner` is pre-existing/environmental (untouched module, env-dependent diagnostic path).
 - Herdr now has **zero `unwrap()` in production code**, satisfying its AGENTS.md rule. Pushed to `SigmaOS-herdr` main.
+
+## 2025-12-08 (cont.) — Interconnect hooks + residual unwrap audit
+
+- **tools-sigmaos.sh sweep**: 6 repos had stub `exit 0` hooks (debconf, debootstrap, dialog, dnsutils, needrestart, whois) — replaced with the real v2.1 interconnect helper (info/test/build/sync/deps/peers/link/status/check). `SigmaOS-libappindicator` is an archived consolidated constituent — correctly left untouched.
+- **Fleet prod-unwrap audit completed**: remaining sites classified — provably-safe `try_into()` on length-checked slices, post-insert/post-check invariant lookups, literal parses, and CLI-main fail-fast unwraps. Fixed the genuinely unsafe remainder:
+  - `SigmaOS-ttfx`: 67 `Color::from_hex(literal).unwrap()` → `Color::from_rgb()` across 37 files (compile-time RGB, no parse/panic path); one case-sensitivity test preserved.
+  - `SigmaOS-desktop`: 14 sites — NaN-safe sort comparators, guarded Option unwraps → let-else/error returns, `file_name()` fallbacks, invariant expects.
+  - `SigmaOS-tools-snap`: rect annotations missing geometry now skipped instead of panicking on export.
+  - `SigmaOS-bigdata`: NaN-safe partition sort.
+  - `SigmaOS-efivar`: 8 `Mutex::lock().unwrap()` → poison recovery.
+  - `SigmaOS-android-studio2`: `pm.active().unwrap()` on empty project → bail.
+- `SigmaOS-sigma-kernel`, `SigmaOS-ipc`, `SigmaOS-herdr` verified clean (herdr: zero prod unwraps; sigma-kernel/ipc: all guarded/invariant).
