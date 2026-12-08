@@ -1709,3 +1709,24 @@ checkouts:
 
 Local checkout coverage is now 100% of published component repos.
 Registry: 4,112 entries, `make verify` green.
+
+## 2026-12-08 (cont.) — Wiki coverage sweep + See Also backfill
+
+- **Wiki pages for every component**: `generate_pages.py` (new, idempotent)
+  emitted truthful pages derived from each repo's own COMPONENT.toml /
+  README / source doc headers — never invented content. Coverage went
+  from 625 → **1,793 flat `SigmaOS-*.md` index pages** and **1,791
+  per-repo `SigmaOS-*/Home.md` wiki-home pages** (the format
+  `sync_wikis.py` pushes to each repo's GitHub Wiki). Scaffold-tier repos
+  honestly describe themselves as scaffolds in their Overview.
+- **README `## See Also` backfill**: 164 repos with contract-declared
+  `depends_on` but no See Also section got links generated from those
+  declared dependencies (descriptions pulled from the dependency's own
+  metadata). All committed and pushed per-repo; 2 skipped for peer WIP.
+- **Secrets audit**: fleet-wide scan for keys/tokens/private keys — all
+  hits are documented test fixtures (AWS example key, `gho_fake*` test
+  tokens, throwaway fixture keys). No real secrets committed.
+- **Releases/tags**: only `SigmaOS-ISO` carries a tag — `sigmaos-rolling`,
+  which IS the rolling-release ISO artifact channel (intentional, kept).
+  No private repos among the 1,000 checked (all public).
+- `make verify` green: 4,112 registry entries, 29 pass / 2 known warns.
