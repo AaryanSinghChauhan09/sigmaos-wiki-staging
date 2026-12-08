@@ -1,0 +1,23 @@
+# SigmaOS-man-db
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component man-db — Manual page system: mandb index, man page lookup, roff-subset renderer, whatis/apropos.
+
+## Usage
+```bash
+cargo run --release -- --help
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+---
+
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-man-db](https://github.com/AaryanSinghChauhan09/SigmaOS-man-db)
