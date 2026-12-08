@@ -1807,3 +1807,26 @@ doc-mirror repos outside registry (correct). New `sigmaos-basic` agent
 skill registered.
 
 `make verify` green: 4,112 entries, 29 pass / 2 expected warns.
+
+## 2026-12-08 (cont. 5) — Test coverage + defensive-unwrap hardening
+
+- **SigmaOS-runtime-support**: was the only live flat-src Rust repo with
+  zero tests — added 9-test AAA integration suite (`tests/primitives.rs`)
+  covering Config validate/TOML roundtrip, entropy fill, klib RNG
+  determinism, orchestrator transitions, service lifecycle. Pushed.
+- **Unwrap hardening (4 repos)**: prod-code `.unwrap()` eliminated —
+  `SigmaOS-acct` + `SigmaOS-adium` (4× `duration_since(UNIX_EPOCH)` →
+  `unwrap_or_default`), `SigmaOS-modem-manager` (4× `get_mut().unwrap()`
+  → `ok_or_else(ModemNotFound)`), `SigmaOS-ipc` (mutex/cvar poison →
+  `unwrap_or_else(into_inner)`). All tests+clippy+fmt green, pushed.
+  Fleet scan: 142 repos still carry prod unwraps — queued for future
+  per-repo passes (kernel/herdr/alerting are the largest).
+- **Fleet audits clean**: secrets scan (only documented test fixtures),
+  tags (only SigmaOS-ISO `sigmaos-rolling` artifact channel), 0 private
+  repos, 0 code-less live repos, GitHub wikis confirmed still
+  UI-gated (documented blocker).
+- **Agent rules**: AGENTS.md added to arch-install-scripts + rebuilderd
+  (last 2 repos missing them); changelogs updated for basic /
+  craftlibs / cinnamon-desktop; new `sigmaos-basic` skill registered.
+
+`make verify` green.
