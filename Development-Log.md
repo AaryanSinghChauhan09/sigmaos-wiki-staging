@@ -1830,3 +1830,34 @@ skill registered.
   craftlibs / cinnamon-desktop; new `sigmaos-basic` skill registered.
 
 `make verify` green.
+
+## 2026-12-08 (cont. 6) — Unwrap sweep cont., theme presets, un-consolidations
+
+- **Unwrap hardening continued**: `SigmaOS-crun` (JSON string parser —
+  empty-char-at-EOF now `InvalidData` error instead of `chars().next()
+  .unwrap()`), `SigmaOS-chrony` (SigmaTime mutex poison `.expect()` →
+  `unwrap_or_else(into_inner)`; fixed-array NTP timestamp `try_into()`
+  unwraps verified provably safe), `SigmaOS-power-shell` (Mutex poison →
+  `into_inner` recovery), `SigmaOS-adaptive-server` (partial_cmp +
+  timestamp unwraps → `unwrap_or_default`). `SigmaOS-acct`/`SigmaOS-adium`
+  remaining unwraps confirmed test-only — left per convention.
+- **SigmaOS-theme + SigmaOS-theme-pack**: preset palettes converted from
+  runtime `Color::from_hex(v).unwrap()` parsing to compile-time
+  `Color::rgb(r,g,b)` literals — zero unwraps, no runtime hex parsing,
+  deterministic. 5 preset blocks each, tests+clippy+fmt green, pushed.
+- **Un-consolidations (real code rescued)**: `SigmaOS-logging` (RFC3164
+  syslog parser 714 LOC + dmesg ring buffer + log manager — journald
+  canonical is a 246-LOC item model with no wire-format parsing) and
+  `SigmaOS-encryption` (AEAD primitives ChaCha20-Poly1305/AES-256-GCM +
+  PBKDF2 + volume/key manager — mint-encryption-tool covers LUKS
+  cryptsetup only). Both repos unarchived, `[consolidation]` markers
+  removed with truthful contracts (`stability = "beta"`), manifests
+  pushed, registry `consolidated_into`/`archived` flags cleared.
+  Verified: logging 22 tests, encryption 20 tests, clippy clean.
+- **Borderline consolidations kept** (canonical covers domain):
+  system-monitor→perf-monitor (bash btop-lite), appimaged→appimage,
+  parted→gpart, window-manager→window-management-library,
+  media-codecs→video-codec-libraries, launcher→quick-launcher,
+  settings→settings-manager.
+
+`make verify` green: 4,120 entries, 29 pass / 2 expected warns.
