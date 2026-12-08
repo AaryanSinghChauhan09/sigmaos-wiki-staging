@@ -2143,3 +2143,23 @@ changelog preserves. Registry verify remains green.
   vit, craft, eda, email, live-media, platform, ports, site, antil, GTK-).
 - `make verify` green: 4,129 entries, 0 dupes, 29 pass / 2 expected warns.
   Unclassified 213 → 17 (96% resolved).
+
+## 2025-12-08 (cont.) — Release artifact provenance (SLSA/Sigstore)
+
+- Audited all release workflows fleet-wide: 7 produced GitHub release
+  artifacts with zero provenance; maclab already has its own signing
+  pipeline (release/sign.sh + pinned allowed_signers) — left alone;
+  elsewhen's tag itself is the artifact — nothing to attest.
+- Added `actions/attest-build-provenance` v4.2.2 (SHA-pinned
+  4d101475d8b20a2381f78447822ac1eab6504dd8) to 5 repos, attesting each
+  release artifact in the producing job with `id-token: write` +
+  `attestations: write` permissions: owe (dist tarballs), screenshot
+  (omasnap archive), video (omareel pkg+tarball matrix), herdr (4-target
+  binaries), aether (binary + .deb matrix). All pushed; YAML validated.
+- Registry remote-coverage audit fixed a `.git`-suffix regex bug:
+  confirmed only 2 unexplained missing repos (both already carry
+  consolidated_into+archived). Peer completed classification — registry
+  now 0 Unclassified / 0 unknown engines across 4,129 entries.
+- SigmaOS-kernel: peer landed ~15 real-implementation commits
+  (TPM crypto, fs ops, updater, KLIP); worktree now clean except peer's
+  in-flight screenshot.rs. My earlier unwrap fixes are in.
