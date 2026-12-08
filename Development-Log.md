@@ -2053,3 +2053,9 @@ skill registered.
 - **boot/secure.rs**: TPM unseal returns a SHA-256 KDF over the full PCR state instead of the hardcoded `[0x5A; 32]` "key".
 - **audit/mod.rs**: W^X `scan_page_tables` fails closed (`Err`) without a real page-table walker; crypto shard uses Ed25519+SHA-256, failing closed without a key.
 - `cargo check --lib` clean; module-level `rustc --test` runs pass (11 debian, 6 scan, 9 posix_compat). Full `cargo test --lib` still OOMs rustc on this host (SIGKILL) — environmental, unchanged.
+
+## 2025-12-08 (cont.) — Skill expansion round 2 + registry classification
+
+- **7 more skills** (110 total): terminal-emulators (ghostty/kitty/alacritty VT-parser rules), gui-frameworks (GTK4/libadwaita cascade + a11y), input-devices (evdev/libinput boundaries), data-engineering (Spark/Flink/Airflow semantics), creative (GIMP/Inkscape/Blender non-destructive + color management), cloud-services (Nextcloud/rclone sync + conflict rules), runtimes (python/node/.NET version managers + venvs).
+- **Registry Unclassified triage**: 400 entries audited. First keyword pass (substring matching) produced false positives ('git' matching 'github' in placeholder descriptions) — reverted and redone with word-boundary matching restricted to name+provides: **50 high-confidence reclassifications** (alpm→Package Management, apache-flink→Data Engineering, kvm→Virtualization, nodejs→Runtime, btrfs-subvols→Storage, etc.). 350 remain honestly Unclassified pending per-repo description review — truthful over guessed.
+- `make verify` green: 4,129 entries, 0 dupes, 29 pass / 2 expected warns.
