@@ -1688,3 +1688,24 @@ Kernel commits: `93d9dff`, `e66a43a`, `ca6651d`, `6bf57a2` (+ peer's
 
 Remaining `src/ai/` keyword sweep is clean — surviving "mock/simulate"
 hits are all legitimate test fixtures or honest comments.
+
+## 2026-12-08 (cont. 2) — GitHub-side stub & registry gap sweep
+
+Cross-referenced all 1,729 GitHub repos against the registry and local
+checkouts:
+
+- **SigmaOS-libappindicator**: the last GitHub repo without a local
+  checkout — cloned and found to be a generic `Tool` scaffold stub (143
+  LOC, zero appindicator code). Consolidated into the real
+  `SigmaOS-app-indicator` (615 LOC indicator lifecycle manager), repo
+  archived, registry note updated.
+- **SigmaOS-arch-install-scripts** & **SigmaOS-rebuilderd**: real Rust
+  ports (627/557 LOC — install planning, reproducible-build orchestration)
+  that existed on GitHub but were missing from `COMPONENTS.toml` and local
+  checkouts. Cloned and registered (`3ffc4a0`).
+- Remaining 21 non-registry GitHub repos are non-component mirrors
+  (`SigmaOps-*`, `SigmaOCaml`, `Sigma`, `FORM`, profile repo, 7 `*-Wiki`
+  documentation mirrors) — outside the component registry scope.
+
+Local checkout coverage is now 100% of published component repos.
+Registry: 4,112 entries, `make verify` green.
