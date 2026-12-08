@@ -1861,3 +1861,43 @@ skill registered.
   settings→settings-manager.
 
 `make verify` green: 4,120 entries, 29 pass / 2 expected warns.
+
+## 2026-12-08 (cont. 7) — Fleet unwrap sweep + privacy mandate
+
+- **duration_since(UNIX_EPOCH).unwrap() eliminated fleet-wide**: 171
+  occurrences across 33 repos — all replaced with `unwrap_or_default()`
+  (pre-epoch clock can no longer panic). 30 live repos verified
+  (fmt+test+clippy) and pushed: kernel-worktree(left for peer WIP),
+  herdr(blocked: zig toolchain absent for vendored libghostty-vt),
+  accelerate, desktop(1255 tests), activitypub, ad, age, ac, adoption,
+  scheduler, distribution-release-engineering, wiki-integration,
+  adaptability, user-quota, analytics, update-manager, ldap-client,
+  aether.nvim, bootloader-theme, pacman-keyring, adobe-fonts, kerberos,
+  snapshot-manager, system-configs-backup, langchain,
+  notification-center, sql, configuration-drift-detection, adler32,
+  release-engineering + alerting(50) earlier this sweep.
+- **Mutex-poison hardening batch**: fprintd, mangohud, plocate,
+  wpa-supplicant — `.lock().unwrap()` → `unwrap_or_else(into_inner)`;
+  wpa-supplicant `which("wpa_cli").unwrap()` → fail-fast exit(1).
+  All pushed.
+- **Private→public mandate**: 10 private repos (peer's Debian-essential
+  batch: man-db, ucf, start-stop-daemon, run-parts, patch, grep,
+  findutils, pv, units, sed) flipped public via `gh repo edit`.
+  Registry `visibility = "private"` → `"public"` for all 72 marked
+  entries in COMPONENTS.toml + COMPONENTS-ACTIVE.toml — GitHub now
+  reports **0 private repos**.
+- **Residual unwrap audit**: remaining prod `.unwrap()` counts are
+  (a) `try_into().unwrap()` on fixed-size slices guarded by explicit
+  length checks — provably safe, panic unreachable (sigma-kernel
+  boot.rs/virtio_*, chrony NTP); (b) `#[cfg(test)]` unwraps — allowed
+  per AAA convention; (c) vendored trees (mesa) — out of scope;
+  (d) SigmaOS-kernel worktree — peer WIP, edits left uncommitted for
+  owner. herdr's 28 duration_since fixes applied locally but cannot
+  build without zig — left uncommitted for CI.
+- **Wiki coverage**: sigmaos-wiki-staging pages exist for all fleet
+  components; the 5 repos lacking materialized `.wiki.git` repos
+  (meta, basic, kernel, plugin-registry, ui) are GitHub-UI-gated —
+  wikis cannot be created via git push or API (documented blocker).
+
+`make verify` green: 4,121 entries, 29 pass / 2 expected warns,
+0 private repos fleet-wide.
