@@ -2120,3 +2120,26 @@ skill registered.
 
 **Result:** 0 open PRs fleet-wide, 0 non-main branches except intentional
 changelog preserves. Registry verify remains green.
+
+## 2025-12-08 (cont.) — Unclassified registry entries: manifest-driven review
+
+- Pulled COMPONENT.toml for all 213 Unclassified entries (205 found locally
+  or via raw.githubusercontent.com); augmented the official classifier's
+  name-only matching with `provides`, real descriptions, and upstream URLs.
+- Keyword-proposal pass produced 154 candidates but the classifier's RULES
+  table is too noisy for arbitrary tokens ("nats"/"census"-style false hits)
+  — discarded it in favour of manual review of manifests + READMEs.
+- **197 entries classified** with engine+category pairs reusing existing
+  registry vocabulary: 10 themes→theme_engine/Desktop-UI, 11 net tools→
+  network_tool/Network, 6 OSI codecs→protocol_lib/Networking, 11 compat
+  layers→compatibility/Compatibility, 5 BSD flavors→distro_reference/BSD,
+  18 package tools→package_manager/Package Management, 4 packaging infra→
+  package_infra, 12 GUI toolkits→gui_toolkit/GUI Frameworks, etc.
+- READMEs resolved scaffold-named repos: pager=notification daemon,
+  aether=wallpaper theming, omapager/omaterm/omacut/omawrite/omachee forks
+  identified by real function.
+- **17 remain honestly Unclassified** — dead entries or boilerplate repos
+  with zero signal (ags, aks, analyzer, anchor, cset, sons-of-forest, tempo,
+  vit, craft, eda, email, live-media, platform, ports, site, antil, GTK-).
+- `make verify` green: 4,129 entries, 0 dupes, 29 pass / 2 expected warns.
+  Unclassified 213 → 17 (96% resolved).
