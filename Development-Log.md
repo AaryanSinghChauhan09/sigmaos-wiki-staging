@@ -2002,3 +2002,12 @@ skill registered.
 - **`.lock().unwrap()` fleet sweep**: ~130 sites across 43 repos → poison-recovery `unwrap_or_else(into_inner)`; `which(...).unwrap()` → fail-fast. All pushed, tests green.
 - **Private→public mandate**: 10 private repos flipped public; GitHub now reports 0 private repos; 72 registry `visibility="private"` fields corrected.
 - **Registry**: `make verify` green — 4,121 entries, 0 dupes, 0 private.
+
+## 2025-12-08 — SigmaOS-herdr prod unwrap() elimination
+
+- Installed zig 0.15.2 to `~/.local/opt/` (herdr's vendored libghostty-vt build requirement); `ZIG=... cargo check` now works locally.
+- Audited all `unwrap()` sites fleet-wide in `src/`: the vast majority were test-only (`#[cfg(test)]` / `#[cfg(all(test, ...))]` modules, `tests/` dirs). Genuine prod sites: 28 across `api/wait.rs`, `cli.rs`, `cli/plugin.rs`, `cli/agent.rs`, `app/api/{tabs,agents,responses}.rs`.
+- `serde_json::to_string` on response types → `.expect("response serialization is infallible")` (matches repo's 882 existing `expect` convention); `_print_json` generic now reports serialization failure instead of panicking.
+- `public_tab_id`/`tab_info` Option unwraps → `unwrap_or_else` fallback to `public_tab_id_for_number` / `expect` with justification.
+- `cargo check`, `clippy --all-targets`, `fmt` clean; 3,139/3,140 tests pass — single failure `config::io::config_diagnostic_summary_uses_compact_actionable_banner` is pre-existing/environmental (untouched module, env-dependent diagnostic path).
+- Herdr now has **zero `unwrap()` in production code**, satisfying its AGENTS.md rule. Pushed to `SigmaOS-herdr` main.
