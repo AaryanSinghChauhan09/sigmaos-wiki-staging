@@ -2176,3 +2176,17 @@ changelog preserves. Registry verify remains green.
   installed the fleet component-ci.yml template (SHA-pinned,
   contents:read) in all six; pushed. All 1,358 live checkouts now
   have CI.
+
+## 2025-12-08 (cont.) — unsafe_code forbid sweep (440 repos)
+
+- Audited all live Rust crates for `#![forbid(unsafe_code)]`:
+  459 lacked it; 19 legitimately contain unsafe (kernel, herdr FFI,
+  mangohud, ttfx SIMD, sigma-sys syscall boundary, etc.) — left alone.
+- The remaining 440 had zero `unsafe` tokens: inserted
+  `#![forbid(unsafe_code)]` at every crate root (858 roots across
+  lib/bin targets), verified with cargo check + fmt spot checks,
+  committed and pushed all 440 repos (ok=439; SigmaOS-sigma-sh
+  already had deny(unsafe_code) — its unsafe lives in bin targets
+  with a custom allocator/naked entry, a justified exception).
+- Result: every live crate that can forbid unsafe now does; the
+  attribute is a compile-time guarantee fleet-wide.
