@@ -1,0 +1,20 @@
+# SigmaOS-process-monitor
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component process-monitor — Process viewer — CPU/mem top snapshots, htop/btop launcher, pstree, kill, filter.
+
+## Usage
+```bash
+sigmaos-processes --help
+```
+
+## Build & Test
+```sh
+bash -n tools-sigmaos.sh
+./tools-sigmaos.sh --help
+```
+
+## See Also
+- [SigmaOS Home](../Home)

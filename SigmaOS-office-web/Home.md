@@ -1,0 +1,21 @@
+# SigmaOS-office-web
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component office-web — Offline-first web office suite (Docs, Sheets, Slides, Kanban, CRM, Invoices, Notes) with embedded Rust HTTP server, PWA bundler, and snapshot recovery.
+
+## Usage
+```bash
+cargo fmt --all -- --check
+cargo clippy --all-targets --all-features -- -D warnings
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS Home](../Home)

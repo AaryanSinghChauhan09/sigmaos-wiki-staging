@@ -111,7 +111,7 @@ def contract_links(repo: Path, all_repos: set[str]) -> list[str]:
     return out[:5]
 
 
-def render(repo: Path, all_repos: set[str]) -> str:
+def render(repo: Path, all_repos: set[str], wiki_home: bool = False) -> str:
     name = repo.name
     desc = repo_description(repo)
     lines = [
@@ -130,12 +130,20 @@ def render(repo: Path, all_repos: set[str]) -> str:
     if build:
         lines += ["## Build & Test", "```sh"] + build + ["```", ""]
     links = contract_links(repo, all_repos)
-    if links:
-        lines += ["## See Also"]
-        for n in links:
-            lines.append(f"- [{n}](https://github.com/{OWNER}/{n})")
-        lines.append("")
-    lines += ["---", "", f"Repository: [github.com/{OWNER}/{name}](https://github.com/{OWNER}/{name})", ""]
+    see_also = [f"- [{n}](../{n}/Home)" for n in links] if wiki_home else [
+        f"- [{n}](https://github.com/{OWNER}/{n})" for n in links
+    ]
+    if wiki_home:
+        see_also.append("- [SigmaOS Home](../Home)")
+    if see_also:
+        lines += ["## See Also"] + see_also + [""]
+    if not wiki_home:
+        lines += [
+            "---",
+            "",
+            f"Repository: [github.com/{OWNER}/{name}](https://github.com/{OWNER}/{name})",
+            "",
+        ]
     return "\n".join(lines)
 
 
@@ -157,15 +165,27 @@ def main() -> int:
     for repo in sorted(all_repos):
         seen += 1
         page = STAGING / f"{repo}.md"
-        if page.exists():
+        wiki_dir = STAGING / repo
+        wiki_home = wiki_dir / "Home.md"
+        flat_missing = not page.exists()
+        home_missing = not wiki_home.exists()
+        if not flat_missing and not home_missing:
             skipped += 1
         else:
-            content = render(WORKSPACE / repo, all_repos)
-            if args.dry_run:
-                print(f"would write {page.name} ({len(content)} bytes)")
-            else:
-                page.write_text(content, encoding="utf-8")
-                written += 1
+            if flat_missing:
+                content = render(WORKSPACE / repo, all_repos)
+                if args.dry_run:
+                    print(f"would write {page.name} ({len(content)} bytes)")
+                else:
+                    page.write_text(content, encoding="utf-8")
+            if home_missing:
+                home = render(WORKSPACE / repo, all_repos, wiki_home=True)
+                if args.dry_run:
+                    print(f"would write {repo}/Home.md ({len(home)} bytes)")
+                else:
+                    wiki_dir.mkdir(exist_ok=True)
+                    wiki_home.write_text(home, encoding="utf-8")
+            written += 1
         if args.limit and seen >= args.limit:
             break
     print(f"{'dry-run: ' if args.dry_run else ''}wrote {written}, skipped {skipped} existing")

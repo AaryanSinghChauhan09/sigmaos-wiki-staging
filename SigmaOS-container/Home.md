@@ -1,0 +1,20 @@
+# SigmaOS-container
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component container — Container runtime helper — podman/docker wrapper: ps, images, run, stop, rm, logs, exec, info.
+
+## Usage
+```bash
+sigmaos-container --help
+```
+
+## Build & Test
+```sh
+bash -n tools-sigmaos.sh
+./tools-sigmaos.sh --help
+```
+
+## See Also
+- [SigmaOS Home](../Home)

@@ -1,0 +1,21 @@
+# SigmaOS-battery
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component battery — SigmaOS battery and power management tool
+
+## Usage
+```bash
+sigmaos-battery          # Show battery status
+sigmaos-battery --json   # Show battery status in JSON format
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS Home](../Home)

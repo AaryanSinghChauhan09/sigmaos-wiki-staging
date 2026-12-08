@@ -1,0 +1,20 @@
+# SigmaOS-services
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component services — Manages the lifecycle, health checks, dependency ordering, and restart
+
+## Usage
+```bash
+cargo build --release
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS Home](../Home)
