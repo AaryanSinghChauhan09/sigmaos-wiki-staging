@@ -1,0 +1,16 @@
+# SigmaOS-printer-sharing
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component printer-sharing — Printer Sharing
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+---
+
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-printer-sharing](https://github.com/AaryanSinghChauhan09/SigmaOS-printer-sharing)

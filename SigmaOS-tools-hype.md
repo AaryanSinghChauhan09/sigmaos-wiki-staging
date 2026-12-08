@@ -1,0 +1,16 @@
+# SigmaOS-tools-hype
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component tools-hype — SigmaOS Tools hype - Markdown presentation engine (AaryanSinghChauhan09/hype parity)
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+---
+
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-hype](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hype)

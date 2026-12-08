@@ -1,0 +1,19 @@
+# SigmaOS-text-converter
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component text-converter — Text converter component for SigmaOS
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system)
+
+---
+
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-text-converter](https://github.com/AaryanSinghChauhan09/SigmaOS-text-converter)

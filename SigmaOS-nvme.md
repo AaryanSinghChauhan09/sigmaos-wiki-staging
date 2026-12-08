@@ -1,0 +1,16 @@
+# SigmaOS-nvme
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component nvme — and completion
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+---
+
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-nvme](https://github.com/AaryanSinghChauhan09/SigmaOS-nvme)
