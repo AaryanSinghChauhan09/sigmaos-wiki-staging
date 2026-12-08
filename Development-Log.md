@@ -1931,3 +1931,33 @@ skill registered.
   worktree (uncommitted, alongside their ACPI/desktop WIP).
 
 `make verify` green.
+
+## 2026-12-08 (cont. 9) — Contract-gap closure + wiki coverage 100%
+
+- **Wiki coverage complete**: all 436 live `SigmaOS-*` GitHub repos now
+  have staging wiki pages — added 10 pages for the peer's
+  Debian-essential batch (awk, findutils, grep, man-db, patch, pv,
+  run-parts, start-stop-daemon, ucf, units) as `Name.md` +
+  `Name/Home.md` pairs with real descriptions from each
+  COMPONENT.toml. Verified batch quality: awk 10 tests, grep 7,
+  units 8 — all green.
+- **Contract gaps closed**: `tools-sigmaos.sh` interconnect added to
+  arch-install-scripts, rebuilderd, debian-app-runner, debian-compat,
+  deb-to-pkg (cargo-install variant matching fleet script shape);
+  README.md added to arch-install-scripts + rebuilderd.
+- **CHANGELOG.md backfilled** on 17 repos (fleet Keep-a-Changelog
+  convention) — all pushed.
+- **Fleet hygiene audit clean**: 0 live repos missing AGENTS.md,
+  LICENSE; only CONTRIBUTING/SECURITY sparse (~100 repos —
+  nice-to-have, not contract).
+- **Incident (self-inflicted, fixed)**: `SigmaOS-bc` local dir has no
+  `.git` — a `git add`/commit run inside it resolved to the stray
+  `~/.git` repo (origin = SigmaOS-changelog) and briefly committed
+  `sigmaos-work/SigmaOS-bc/CHANGELOG.md` into SigmaOS-changelog.
+  Reverted and pushed (`REVERTED` commit); bc itself is peer's
+  local-only WIP (real bc/dc arbitrary-precision calculator, no
+  GitHub repo yet) — left untouched. **Reminder: `~/.git` is a
+  botched repo rooted at $HOME; any git command under ~ outside a
+  real checkout hits it.**
+
+`make verify` green.
