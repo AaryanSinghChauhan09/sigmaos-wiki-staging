@@ -1600,3 +1600,28 @@ Canonicals verified real and unarchived: bi-analytics (metrics/dashboards),
 desktop-app-platform, dev-tools, office, userland. `COMPONENTS.toml` notes
 updated for all 46; `make verify` green (4,110+ entries, 0 dupes, 29 pass /
 2 expected warns). Cumulative stub elimination this mandate: ~285 repos.
+
+## 2026-12-08 — Duplicate-pair audit & rename-collision repair
+
+Post-sweep duplicate detection (identical file hashes across unconsolidated
+repos) found and resolved:
+
+- **SigmaOS-timer2 → SigmaOS-timer**: byte-identical checkout. On push,
+  GitHub revealed `SigmaOS-timer2.git` is a rename redirect to
+  `SigmaOS-timer.git` — only one repo exists. The consolidation commit
+  briefly landed on the canonical's `main`; reverted (`af92203`), canonical
+  unarchived, `timer2` registry entry marked consolidated. Fleet-wide
+  remote-vs-dir audit confirmed no other rename collisions; stray
+  `SigmaOS-network/` dir (empty src/tests, no .git) removed.
+- **SigmaOS-sysupdate → SigmaOS-update**: duplicate update-manager domain
+  (near-identical lib.rs/main.rs, divergent tests). Consolidated into the
+  suite-7 canonical `SigmaOS-update`, repo archived, added to
+  CONSOLIDATION.toml `consolidates` and registry note.
+
+**Anomaly reported (not touched):** `/home/aaryansinghchauhan/.git` exists —
+a git repo whose origin is `SigmaOS-changelog.git` and whose worktree is the
+user's home directory (all files untracked). Likely a botched clone/init.
+Any `git` command run under `~` outside a real checkout resolves to it.
+Recommend the user inspect/remove `~/.git` at their discretion.
+
+`make verify` green: 4,110 registry entries, 0 dupes, 29 pass / 2 warns.
