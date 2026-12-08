@@ -1901,3 +1901,33 @@ skill registered.
 
 `make verify` green: 4,121 entries, 29 pass / 2 expected warns,
 0 private repos fleet-wide.
+
+## 2026-12-08 (cont. 8) — Mutex-poison fleet sweep + dead-code deletion
+
+- **`.lock().unwrap()` → poison recovery fleet-wide**: 43 live repos
+  patched (`unwrap_or_else(|e| e.into_inner())`) — systemd-*,
+  storage/backup family, desktop-adjacent managers, ipc protocol
+  modules (plan9_9p2000, zircon_channels, binder_ring_buffer, pipe,
+  futex), libinput, networkmanager-openvpn, amd-ucode, cryptomator,
+  etc. 41 pushed green; **cryptomator false-positive reverted**
+  (`CryptomatorVault::lock()` is a domain method, not a mutex — net
+  zero diff); **desktop left uncommitted** (peer WIP in
+  desktop_file_manager/localization with failing tests — my one-line
+  fix rides along in worktree).
+- **herdr duration_since fixes pushed**: verified the 28-line diff was
+  purely the timestamp fix (no peer WIP) — committed despite local
+  zig-less build (CI validates).
+- **SigmaOS-sovereign dead-code excision**: 12 unreferenced
+  design-snapshot modules deleted (~11k LOC: v52/v53/v60/v61/v62/
+  v63_pr/v68_pr/v69_pr/v71_pr/v75_pr/v76_pr/inspirations_pr) — only
+  v63+v67 suites are used by `sovereign_init_supervisor`. 14,043 →
+  2,858 LOC, 21 tests green, clippy clean, pushed. Git history
+  preserves the snapshots.
+- **SigmaOS-desktop same pattern identified, deferred**: 8 dead
+  `*_vNN[_pr]` snapshot modules (~design-suite engines, self-referential
+  cluster) — repo has active peer WIP with failing tests; left for
+  owner to avoid conflict.
+- **kernel**: 44 duration_since fixes remain in peer's dirty
+  worktree (uncommitted, alongside their ACPI/desktop WIP).
+
+`make verify` green.
