@@ -2067,3 +2067,13 @@ skill registered.
 - **Permissions**: 11 workflow files lacked a `permissions:` block — added top-level `permissions: contents: read` (least privilege; verified none needed write scopes — ISO e2e/hygiene jobs only read releases/artifacts).
 - `SigmaOS-screenshot/codeql.yml` flagged initially was a false positive (`setup-example@v1` inside a comment).
 - 8 repos committed+pushed; YAML validated with `yaml.safe_load` per file.
+
+## 2025-12-08 (cont.) — Fleet secrets audit
+
+- Scanned all tracked files across ~1,732 local checkouts for key/token patterns (AKIA, ghp_, github_pat_, sk-, PRIVATE KEY blocks, xox*, AIza).
+- **No real secrets found.** All hits are benign:
+  - Test fixtures with dummy/truncated keys (`"abc"`, `"b3Blbn"`, AWS's documented `AKIAIOSFODNN7EXAMPLE` example pair)
+  - Detector regexes that scan *for* these patterns (plugin-registry scanner)
+  - `SigmaOS-chromium`'s `AIzaSy...` Google API key — upstream Chromium's public default build key, identical to what Arch's official PKGBUILD ships; not a SigmaOS secret, required for build parity
+  - `go-vectors.json` EC test-vector private key (public Go crypto fixture data)
+- Mandate "no hardcoded secrets" verified clean across the fleet.
