@@ -1761,3 +1761,49 @@ sane (emacs→config-directory, craft→craft-core, agent-*→herdr,
 onlyoffice-*, gtk variants→gtk4, distro variants→userland).
 
 `make verify` green.
+
+## 2026-12-08 (cont. 4) — BASIC interpreter, phantom canonical repair, re-archive sweep
+
+**SigmaOS-basic converted stub→real** (`c028c24`): full classic-BASIC
+interpreter — line lexer, recursive-descent parser, flat-pc evaluator
+(FOR/NEXT + WHILE/WEND compiled to jump targets, GOTO/GOSUB line map,
+step/GOSUB-depth guards), deterministic I/O model, real `sigmaos-basic`
+CLI. Statements: REM/LET/PRINT/INPUT/IF-THEN-ELSE/FOR-NEXT/WHILE-WEND/
+GOTO/GOSUB-RETURN/END; expressions `+-*/^`, comparisons, AND/OR/NOT,
+ABS/INT/SQR/LEN. Three parser bugs found and fixed via AAA tests
+(unconsumed LET ident, inline-statement variant, silent trailing-token
+drops → now parse errors). 23 tests, clippy/fmt clean. COMPONENT.toml
+un-consolidated with real contract.
+
+**Phantom canonical repair:** `SigmaOS-database` never existed on GitHub
+— database suite canonical + 5 `consolidated_into` refs repointed to
+`SigmaOS-sql` (real SQL engine, 557 LOC). rdbms-{apache,metabase,
+postgresql,superset} manifests pushed.
+
+**369 consolidated constituents re-archived:** the fleet-wide unarchive
+had revived every marked stub as a live repo. Verified all 80 distinct
+canonicals live+unarchived with real code, then archived all 369
+(0 failures). `SigmaOS-agent-cli` (last unmarked Supervisor scaffold)
+consolidated → `SigmaOS-herdr`, pushed, archived.
+
+**Registry↔manifest sync:** 137 `consolidated_into` entries had drifted
+from repointed `into=` values — all synced bidirectionally (0 remaining
+mismatches both directions). craft-craftlibs/craft-libs confirmed real
+code on live repos — stale `archived=true` marks removed;
+craft-craftlibs unarchived on GitHub. indicator-sound2/session-manager2
+marked archived.
+
+**Component improvements:** `SigmaOS-cinnamon-desktop` —
+`initialize()` no-op placeholder replaced with real session probing
+(fail-fast DisplayNotAvailable for explicit Wayland/X11, backend
+adoption for Standard, headless- tolerant). AGENTS.md added to
+arch-install-scripts + rebuilderd (last 2 repos missing agent rules).
+Changelogs updated for basic/craftlibs/cinnamon-desktop.
+
+**Audits:** secrets scan clean (only documented test fixtures);
+fleet tags — only `SigmaOS-ISO` `sigmaos-rolling` (intentional artifact
+channel); 0 private repos; 0 code-less live repos; only `*-Wiki`
+doc-mirror repos outside registry (correct). New `sigmaos-basic` agent
+skill registered.
+
+`make verify` green: 4,112 entries, 29 pass / 2 expected warns.
