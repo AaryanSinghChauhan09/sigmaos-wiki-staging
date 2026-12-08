@@ -2163,3 +2163,16 @@ changelog preserves. Registry verify remains green.
 - SigmaOS-kernel: peer landed ~15 real-implementation commits
   (TPM crypto, fs ops, updater, KLIP); worktree now clean except peer's
   in-flight screenshot.rs. My earlier unwrap fixes are in.
+
+## 2025-12-08 (cont.) — Test & CI coverage closure
+
+- Zero-test audit closed: SigmaOS-dialog (7 AAA tests for wrap/center/
+  DialogError) and SigmaOS-react-native (3 tests for find_backend/
+  run_backend) — every live Rust checkout >80 LOC now has tests.
+- LICENSE audit: earlier 1,422 "missing" was a shell glob bug; verified
+  every live Rust checkout already ships GPL-3.0 LICENSE.
+- CI coverage audit: 6 live repos had no workflow at all
+  (dnsutils, whois, needrestart, debconf, debootstrap, dialog) —
+  installed the fleet component-ci.yml template (SHA-pinned,
+  contents:read) in all six; pushed. All 1,358 live checkouts now
+  have CI.
