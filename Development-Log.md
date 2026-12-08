@@ -2039,3 +2039,17 @@ skill registered.
   - `sigmaos-text-processing` — GNU grep/sed/awk/findutils + ripgrep streaming/exit-code/locale rules
   - `sigmaos-games` — SteamOS/gamemode/SDL conventions (complements sigmaos-gaming driver stack)
 - Total skill coverage now 103 — one per major registry domain.
+
+## 2025-12-08 (cont.) — SigmaOS-kernel stub elimination, round 2 (d91f7bd)
+
+- **Mass dead-code excision committed** (c3bf4fd): 572 unreachable `.rs` modules + 251 dead/broken tests deleted after a reachability sweep from `lib.rs`; `posix_compat` wired into `syscall/mod.rs`.
+- **screen recorder** (`src/media/sovereign_screen_recorder.rs`): replaced simulated GPU-encode telemetry with real capture — frames buffered during recording, mixed system+mic audio, encoded on stop via system `ffmpeg` (rawvideo RGBA → mpeg4 + s16le→AAC, real `.mp4`). Compressed bytes, compression ratio, fps, duration, and process CPU% (from `/proc/self/stat`) are all measured. Verified end-to-end: ffprobe confirms valid mpeg4/aac stream.
+- **simple_scan** (`src/tools/simple_scan.rs`): `acquire_scan_page` now drives SANE `scanimage` and decodes real PGM output; OCR runs real `tesseract` on staged PPM; multipage export emits a valid PDF (per-page `/DeviceRGB` image XObject + correct xref — verified with `pdfinfo`/ghostscript). JPEG/PNG/TIFF return honest errors; hardware paths are `#[ignore]`d tests.
+- **debian.rs**: `.deb` parser now extracts real `control.tar.*` members via system `tar` (auto-detects gz/xz/zst); missing control archive is a hard error instead of a fabricated "debian-helper" fallback. New test builds a real `control.tar.gz` and round-trips it.
+- **sigmatime.rs**: real SNTPv4 UDP client (48-byte packet, transmit timestamp, root delay/dispersion) replaces simulated NTP replies; RTC sync via `hwclock`.
+- **tcp_ip_implementation.rs**: real DHCP DORA exchange (UDP 68→67 broadcast, xid/msg-type validation) replaces canned lease.
+- **GPU sysfs** (amdgpu/intel_xe/frequency_scaling): real `std::fs` read/write under `/sys/class/drm`/`/sys/bus/pci`; nvidia delegates to `nvidia-smi`.
+- **Installer** `detect_disks`: real `/sys/block` enumeration (size sectors, model, serial, rotational, removable; skips loop/ram/zram/dm/md/sr).
+- **boot/secure.rs**: TPM unseal returns a SHA-256 KDF over the full PCR state instead of the hardcoded `[0x5A; 32]` "key".
+- **audit/mod.rs**: W^X `scan_page_tables` fails closed (`Err`) without a real page-table walker; crypto shard uses Ed25519+SHA-256, failing closed without a key.
+- `cargo check --lib` clean; module-level `rustc --test` runs pass (11 debian, 6 scan, 9 posix_compat). Full `cargo test --lib` still OOMs rustc on this host (SIGKILL) — environmental, unchanged.
