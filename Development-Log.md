@@ -1625,3 +1625,23 @@ Any `git` command run under `~` outside a real checkout resolves to it.
 Recommend the user inspect/remove `~/.git` at their discretion.
 
 `make verify` green: 4,110 registry entries, 0 dupes, 29 pass / 2 warns.
+
+## 2026-12-08 (cont.) — Consolidation↔archive consistency audit
+
+Bidirectional audit of all 377 `[consolidation]`-marked repos against
+GitHub archive state:
+
+- **5 marked-but-unarchived repos archived**: `indicator-sound2`,
+  `session-manager2`, `system-service-2`, `system-service-3`, `app-center`
+  (app-center also gained the missing `[consolidation]` manifest marker —
+  suite-14 constituent of `SigmaOS-app-store2`).
+- **Chain repairs**: `indicator-sound2` repointed to final canonical
+  `SigmaOS-player` (was alias-of-archived-constituent); `system-service-2`
+  and `system-service-4` repointed to `SigmaOS-system-service`;
+  `craft-libs` repointed to `SigmaOS-craft-core`. Post-fix scan: **0
+  consolidation targets pointing at archived repos**.
+- `SigmaOS-session-manager` confirmed correctly unarchived (live canonical
+  for the session-manager2 alias).
+
+`make verify` green. All consolidation markers, archive states, and
+registry notes now mutually consistent.
