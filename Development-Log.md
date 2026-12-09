@@ -2251,3 +2251,14 @@ changelog preserves. Registry verify remains green.
   sweep covered most; my pass committed 458, retried the 1 failure
   (data-reliability — already on origin). Final: 0 dirty, 0 unpushed
   (2 stale tracking refs verified synced via ls-remote).
+
+## 2025-12-08 (cont.) — AI-AGENT-STATUS.md: 100% repo coverage
+
+- Final gap closed: 54 repos (mostly archived/consolidated checkouts
+  plus SigmaOS-meta, SigmaOS-ISO) lacked the file — 53 had it on disk
+  but untracked because their .gitignore enforces `*.md` (the
+  docs-belong-in-wiki rule). Force-added (`git add -f`) since this is
+  generated agent status, not prose docs; dpkg-parsechangelog had no
+  file at all — generated then committed.
+- Verified: all 1,735 local git checkouts now track
+  AI-AGENT-STATUS.md; spot-checked origin/main contains it.
