@@ -2207,3 +2207,21 @@ changelog preserves. Registry verify remains green.
   requirements.txt/OFL.txt/assets, SIGMAOS_FORK.md provenance notices,
   N1X.md hardware doc, ISO-Wiki mirror). Removed one real stray:
   SigmaOS-dhcp-client/Home.md duplicated the wiki-staging page.
+
+## 2025-12-08 (cont.) — AI-AGENT-STATUS.md fleet rollout
+
+- Task: per-repo "current working & connection status + AI agent rules"
+  doc inspired by open-source counterparts. Discovered peer agent had
+  already built the official path: SigmaOS-meta/scripts/
+  generate_agent_status.py emits AI-AGENT-STATUS.md per checkout
+  (working status from src/COMPONENT.toml/git, connection from
+  origin/dirty/unpushed/interconnect, rules from fleet conventions +
+  per-repo "Inspired by" lines). Reverted my parallel STATUS.md
+  generator fleet-wide (1,302 restores + 53 untracked removals +
+  AGENTS.md whitespace repair) to avoid clobbering peer work.
+- Ran the official generator: repos=1731 changed=1683 unchanged=48.
+- Pushed AI-AGENT-STATUS.md across the fleet (my sweep: 438 repos;
+  peer's concurrent sweep covered the rest — raced on ~12 repos via
+  index.lock/HEAD locks, all resolved on retry; cleared 2 stale locks).
+- Final state: all 1,357 live checkouts carry committed+pushed
+  AI-AGENT-STATUS.md; kernel's peer WIP untouched.
