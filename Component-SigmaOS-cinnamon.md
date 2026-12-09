@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cinnamon desktop component for SigmaOS |
+| `description` | Scaffold stub Consolidated into SigmaOS-desktop-environment (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon |
 | `engine` | desktop_env |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian cinnamon
 
 ## Change and integration guidance
 

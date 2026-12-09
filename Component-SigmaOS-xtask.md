@@ -13,20 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Build runner and QEMU orchestrator for SigmaOS kernel and userspace |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xtask |
-| `engine` | -xtask |
-| `category` | sigmaos |
+| `engine` | build_ci |
+| `category` | DevOps |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-sigma-kernel` (not present in the current component registry)
-- `sigmaos-sigma-bootloader` (not present in the current component registry)
-- `sigmaos-initramfs` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- local component
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adium. |
+| `description` | Provides instant messaging functionality including chat protocols, contact management, message history, and multi-protocol support. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adium |
 | `engine` | common_lib |
 | `category` | Developer Tools |

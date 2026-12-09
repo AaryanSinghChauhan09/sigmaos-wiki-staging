@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Static assets for the SigmaOS plugin marketplace |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-assets |
-| `engine` | -plugin-marketplace-assets |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | plugin_registry |
+| `category` | Utilities |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian screenlets
 
 ## Change and integration guidance
 

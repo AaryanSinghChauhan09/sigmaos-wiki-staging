@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | SigmaOS-workspace — Cargo workspace consolidation for core components. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-workspace |
 | `engine` | workspace_manager |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian i3
 
 ## Change and integration guidance
 

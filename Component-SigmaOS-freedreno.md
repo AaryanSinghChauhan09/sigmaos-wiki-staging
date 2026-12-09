@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Freedreno |
+| `description` | Freedreno/Turnip Adreno Vulkan driver model — SoC/chip device tables |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-freedreno |
 | `engine` | graphics |
 | `category` | Graphics |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Freedreno (Mesa)
 
 ## Change and integration guidance
 

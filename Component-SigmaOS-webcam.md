@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Webcam management — V4L2 device discovery, capability info, snapshot capture via fswebcam. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-webcam |
-| `engine` | -webcam |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | hardware_driver |
+| `category` | Device Drivers |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian webcam
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | This crate is currently an empty no_std library scaffold. The only source beyond the crate declaration is a basic arithmetic test; no Acronis backup, recovery, storage, or security functionality is implemented. |
+| `description` | Backup image model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-acronis |
 | `engine` | security_core |
 | `category` | Security |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Deja Dup
 
 ## Change and integration guidance
 

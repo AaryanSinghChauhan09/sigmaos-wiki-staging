@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Pandoc document converter: package management, config deployment, and CLI helpers. |
+| `description` | Document converter — pandoc wrapper, format presets, batch. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pandoc |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Pandoc document converter
+- Debian pandoc
 
 ## Change and integration guidance
 

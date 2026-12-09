@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GUI/CLI software store (search, install, remove) |
+| `description` | Scaffold stub Consolidated into SigmaOS-app-manager (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-software-manager |
 | `engine` | software_manager |
 | `category` | Package Management |
@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian gnome-software
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | NixOS Configuration |
+| `description` | NixOS configuration model plus backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nixos-configuration |
 | `engine` | declarative_config |
 | `category` | Declarative Config |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- NixOS
 
 ## Change and integration guidance
 

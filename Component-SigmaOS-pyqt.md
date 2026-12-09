@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | PyQt desktop application runtime |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pyqt |
-| `engine` | -pyqt |
-| `category` | sigmaos |
+| `engine` | gui_toolkit |
+| `category` | GUI Frameworks |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- native
+- PyQt
 
 ## Change and integration guidance
 

@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GoldenDict dictionary
+- Debian goldendict
 
 ## Change and integration guidance
 

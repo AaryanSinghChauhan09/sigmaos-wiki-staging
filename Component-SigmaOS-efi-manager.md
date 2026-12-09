@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | EFI manager component for SigmaOS |
+| `description` | EFI boot entry manager via efibootmgr. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-efi-manager |
-| `engine` | efi_manager |
+| `engine` | bootloader |
 | `category` | Utilities |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian efibootmgr
 
 ## Change and integration guidance
 

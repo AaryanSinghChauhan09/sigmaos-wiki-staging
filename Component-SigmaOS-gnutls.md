@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GnuTLS |
+| `description` | TLS toolkit: gnutls-cli/serv-compatible client+server over openssl/gnutls-cli backend, cert inspection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnutls |
 | `engine` | security |
 | `category` | Security |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian OpenSSL
 
 ## Change and integration guidance
 

@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS visual theme for zorin-based systems |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-zorin |
-| `engine` | -theme-zorin |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | messaging |
+| `category` | Messaging |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Zorin themes
 
 ## Change and integration guidance
 

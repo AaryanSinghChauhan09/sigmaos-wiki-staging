@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Automated Installation |
+| `description` | Unattended-install answer-file model plus backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-automated-installation |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian debian-installer
 
 ## Change and integration guidance
 

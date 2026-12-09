@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-gentoo |
-| `engine` | -kernel-gentoo |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | kernel_subsystem |
+| `category` | Kernel |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian gentoo
 
 ## Change and integration guidance
 

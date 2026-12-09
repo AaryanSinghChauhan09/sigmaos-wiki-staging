@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Firewall manager — nftables/iptables ruleset view + gated mutations. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iptables |
 | `engine` | network |
 | `category` | Networking |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian iptables
 
 ## Change and integration guidance
 

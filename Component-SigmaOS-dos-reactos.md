@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility |
+| `description` | Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dos-reactos |
-| `engine` | component |
-| `category` | Components |
+| `engine` | compatibility |
+| `category` | Compatibility |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian userland
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  runit supervision |
+| `description` | runit supervision — service dirs (run/log/run), runsvdir scan |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-runit-supervision |
 | `engine` | init_system |
 | `category` | Init System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- runit
 
 ## Change and integration guidance
 

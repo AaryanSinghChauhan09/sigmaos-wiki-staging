@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Driver manager component for SigmaOS SigmaOS-native component |
+| `description` | Driver registry — PCI/USB/modalias matching, install planning |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drivers |
-| `engine` | -mint-drivers |
-| `category` | sigmaos |
+| `engine` | storage |
+| `category` | Storage |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian mintdrivers
 
 ## Change and integration guidance
 

@@ -11,9 +11,9 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Reusable GitHub Actions workflows for SigmaOS repositories |
+| `description` |  github action component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-github-action |
-| `engine` | unknown |
+| `engine` | build_ci |
 | `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- GitHub Actions
 
 ## Change and integration guidance
 

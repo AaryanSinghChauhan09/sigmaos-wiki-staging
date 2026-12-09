@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Metrics Collection |
+| `description` | Metrics collection manager model plus backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-metrics-collection |
 | `engine` | observability |
 | `category` | Observability |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian node_exporter
 
 ## Change and integration guidance
 

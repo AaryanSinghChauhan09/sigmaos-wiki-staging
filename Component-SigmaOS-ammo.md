@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Ammunition game model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ammo |
 | `engine` | system_library |
 | `category` | System Libraries |

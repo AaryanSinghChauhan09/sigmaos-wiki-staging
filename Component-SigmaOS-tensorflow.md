@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | TensorFlow model lifecycle management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tensorflow |
-| `engine` | -tensorflow |
-| `category` | ml-dl |
+| `engine` | ml_framework |
+| `category` | Science |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- TensorFlow
 
 ## Change and integration guidance
 

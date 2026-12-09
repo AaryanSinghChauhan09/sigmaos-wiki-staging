@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Discover hosts & services on the LAN |
+| `description` | Network discovery — mDNS browse/resolve, ARP-scan, SSDP. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network-discovery |
-| `engine` | net_discovery |
+| `engine` | network_discovery |
 | `category` | Network |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian nmap + Avahi
 
 ## Change and integration guidance
 

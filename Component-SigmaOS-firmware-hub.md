@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -firmware-hub component |
+| `description` | firmware hub component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firmware-hub |
-| `engine` | -firmware-hub |
-| `category` | sigmaos |
+| `engine` | sysadmin |
+| `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- fwupd
 
 ## Change and integration guidance
 

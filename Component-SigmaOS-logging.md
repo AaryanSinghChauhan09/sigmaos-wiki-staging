@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS structured logging and observability framework |
+| `description` | SigmaOS logging: RFC3164 syslog parser, kernel dmesg ring buffer, in-memory log manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logging |
 | `engine` | logging |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian rsyslog
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Consolidated into SigmaOS-herdr (identical Supervisor scaffold; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-agent-openclaw |
 | `engine` | service_daemon |
 | `category` | System Services |

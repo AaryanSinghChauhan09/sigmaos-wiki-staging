@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System settings UI for SigmaOS with panels for display, sound, network, privacy, and accessibility |
+| `description` | Consolidated into SigmaOS-settings-manager (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-settings |
 | `engine` | settings |
 | `category` | Desktop/UI |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian gnome-control-center
 
 ## Change and integration guidance
 

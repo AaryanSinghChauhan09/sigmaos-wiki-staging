@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Systemd presets for SigmaOS |
+| `description` |  systemd presets component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-presets |
 | `engine` | systemd_presets |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian systemd
 
 ## Change and integration guidance
 

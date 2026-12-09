@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Device event daemon and rule engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-udevd |
-| `engine` | -udevd |
-| `category` | system |
+| `engine` | device_manager |
+| `category` | Init System |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian udev
 
 ## Change and integration guidance
 

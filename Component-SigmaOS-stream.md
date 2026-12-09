@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | IPTV / m3u stream player |
+| `description` | Consolidated into SigmaOS-player (thin scaffold/placeholder; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-stream |
 | `engine` | stream_player |
 | `category` | Network |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian mpv
 
 ## Change and integration guidance
 

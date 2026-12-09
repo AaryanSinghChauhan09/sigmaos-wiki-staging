@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- fonts-noto-color-emoji
 
 ## Change and integration guidance
 

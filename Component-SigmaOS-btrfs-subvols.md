@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -btrfs-subvols component |
+| `description` | btrfs subvols component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-subvols |
-| `engine` | -btrfs-subvols |
-| `category` | sigmaos |
+| `engine` | filesystem |
+| `category` | Storage |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian btrfs-progs
 
 ## Change and integration guidance
 

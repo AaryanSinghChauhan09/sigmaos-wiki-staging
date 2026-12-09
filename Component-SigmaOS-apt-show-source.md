@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Debian Sources-index parser: source stanzas, Files checksums, Binaries list, source_of_binary lookup. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-show-source |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian apt-show-source
 
 ## Change and integration guidance
 

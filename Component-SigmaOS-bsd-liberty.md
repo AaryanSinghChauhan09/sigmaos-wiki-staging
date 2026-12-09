@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement |
+| `description` | Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-liberty |
-| `engine` | component |
-| `category` | Components |
+| `engine` | distro_reference |
+| `category` | BSD |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- FreeBSD
 
 ## Change and integration guidance
 

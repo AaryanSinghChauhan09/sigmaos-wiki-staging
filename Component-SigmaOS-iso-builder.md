@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- xorriso
 
 ## Change and integration guidance
 

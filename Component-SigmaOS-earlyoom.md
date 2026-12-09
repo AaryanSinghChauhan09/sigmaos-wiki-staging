@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for earlyoom OOM daemon: package management, config deployment, and CLI helpers. |
+| `description` | earlyoom OOM-daemon wrapper — status/logs/config/control. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-earlyoom |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- earlyoom OOM daemon
+- Debian earlyoom
 
 ## Change and integration guidance
 

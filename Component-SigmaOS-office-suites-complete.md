@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Office suites manager. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-office-suites-complete |
-| `engine` | -office-suites-complete |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | office |
+| `category` | Office |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- LibreOffice
 
 ## Change and integration guidance
 

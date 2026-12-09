@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Android Kotlin model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-android-kotlin |
 | `engine` | language_runtime |
 | `category` | Languages |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Android SDK
 
 ## Change and integration guidance
 

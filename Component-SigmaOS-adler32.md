@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adler32. |
+| `description` | Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adler32 |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- zlib
 
 ## Change and integration guidance
 

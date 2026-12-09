@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS integration component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-writer |
-| `engine` | -writer |
-| `category` | sigmaos |
-| `language` | rust |
+| `engine` | office |
+| `category` | Office |
+| `language` | toml |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- LibreOffice Writer
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PPPoE |
+| `description` | PPPoE toolkit: RFC 2516 header/tag codec, access-concentrator discovery, session start/stop |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pppoe |
 | `engine` | networking |
 | `category` | Networking |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian pppoe
 
 ## Change and integration guidance
 

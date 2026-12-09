@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Universal DNF wrapper for SigmaOS. Delegates to the system's dnf/yum while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Reads /etc/os-release to select the correct Fedora / RHEL / CentOS mirrors. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dnf |
-| `engine` | -dnf |
-| `category` | sigmaos |
+| `engine` | package_manager |
+| `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian dnf
 
 ## Change and integration guidance
 

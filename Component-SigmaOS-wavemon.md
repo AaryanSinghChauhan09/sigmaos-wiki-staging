@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for wavemon WiFi monitor: package management, config deployment, and CLI helpers. |
+| `description` | Wi-Fi link monitor — iw-based signal/bitrate watch. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wavemon |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- wavemon WiFi monitor
+- Debian wavemon
 
 ## Change and integration guidance
 

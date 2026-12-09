@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Desktop application bridge: JSON-RPC-style message envelopes, call registry, and event dispatch between native backend and webview frontend for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wails |
-| `engine` | -wails |
-| `category` | desktop-bridge |
+| `engine` | gui_toolkit |
+| `category` | GUI Frameworks |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Wails
 
 ## Change and integration guidance
 

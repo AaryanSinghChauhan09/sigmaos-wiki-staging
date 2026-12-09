@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | fudgets platform GUI toolkit component |
+| `description` | Fudgets Haskell GUI toolkit model — .cabal manifests, widget tree, layout specs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fudgets |
 | `engine` | gui_toolkit |
 | `category` | Platform |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Fudgets
 
 ## Change and integration guidance
 

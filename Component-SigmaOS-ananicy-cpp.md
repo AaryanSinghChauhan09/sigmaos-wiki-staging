@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for ananicy auto-nice: package management, config deployment, and CLI helpers. |
+| `description` | ananicy-cpp wrapper — auto-nice daemon status/rules/logs. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ananicy-cpp |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies

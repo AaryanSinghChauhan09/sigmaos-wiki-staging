@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS bugtracker component - SigmaOS bug tracking and issue management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bugtracker |
-| `engine` | -bugtracker |
-| `category` | System |
+| `engine` | app_integration |
+| `category` | Applications |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Bugzilla
 
 ## Change and integration guidance
 

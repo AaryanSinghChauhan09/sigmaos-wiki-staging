@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Mirror reflector service for SigmaOS with latency-based mirror ranking |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-reflector |
 | `engine` | mirror_tool |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- reflector
 
 ## Change and integration guidance
 

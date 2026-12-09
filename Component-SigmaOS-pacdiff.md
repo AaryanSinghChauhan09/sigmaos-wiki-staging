@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Compare pacnew/pacsave files with original configs. Interactive merge tool for package upgrade configuration files. Inspired by Arch Linux pacdiff. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacdiff |
-| `engine` | -pacdiff |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | package_manager |
+| `category` | Package Management |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-pacman` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian pacdiff
 
 ## Change and integration guidance
 

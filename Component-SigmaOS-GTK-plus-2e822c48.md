@@ -11,9 +11,9 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GTK+ application suite integration for SigmaOS |
+| `description` |  GTK plus component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-plus |
-| `engine` | unknown |
+| `engine` | gtk_lib |
 | `category` | Desktop/UI |
 | `language` | rust |
 | `visibility` | public |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- GTK+
 
 ## Change and integration guidance
 

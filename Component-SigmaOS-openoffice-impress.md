@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` |  openoffice impress component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-impress |
 | `engine` | office |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- OpenOffice Impress
 
 ## Change and integration guidance
 

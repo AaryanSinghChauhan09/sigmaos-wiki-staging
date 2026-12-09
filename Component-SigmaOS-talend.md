@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS integration component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-talend |
-| `engine` | -talend |
-| `category` | sigmaos |
-| `language` | rust |
+| `engine` | data_engineering |
+| `category` | Data Engineering |
+| `language` | toml |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Talend
 
 ## Change and integration guidance
 

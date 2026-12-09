@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -speedtest component |
+| `description` | speedtest component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-speedtest |
-| `engine` | -speedtest |
-| `category` | sigmaos |
+| `engine` | network_tool |
+| `category` | Network |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian speedtest-cli
 
 ## Change and integration guidance
 

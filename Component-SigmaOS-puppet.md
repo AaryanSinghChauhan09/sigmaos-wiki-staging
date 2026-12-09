@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Puppet |
+| `description` | Puppet model — puppet.conf INI, manifest resource-subset parser |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-puppet |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian puppet
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-wl-clipboard component |
+| `description` | Wayland clipboard manager — wl-copy/paste/persist wrapper. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wl-clipboard |
 | `engine` | component |
 | `category` | Components |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian wl-clipboard
 
 ## Change and integration guidance
 

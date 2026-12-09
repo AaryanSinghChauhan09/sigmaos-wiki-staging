@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Raven sandboxed application environment for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-raven |
-| `engine` | -raven |
-| `category` | app-environment |
+| `engine` | virtualization |
+| `category` | Virtualization |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian CopyQ
 
 ## Change and integration guidance
 

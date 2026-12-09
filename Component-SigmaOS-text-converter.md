@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Text converter component for SigmaOS |
+| `description` | Text converter — charset registry, UTF-16/32 codecs, markup convert |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-text-converter |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian pandoc
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hardware component for SigmaOS |
+| `description` | Hardware inventory — summary, USB/PCI, battery. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hardware |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian TLP
 
 ## Change and integration guidance
 

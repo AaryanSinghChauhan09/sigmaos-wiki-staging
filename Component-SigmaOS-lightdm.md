@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | LightDM control — status/config/sessions/greeter/restart. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lightdm |
 | `engine` | display_manager |
 | `category` | Display Manager |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian lightdm
 
 ## Change and integration guidance
 

@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | security_core |
 | `category` | Security |
 | `language` | rust |
-| `visibility` | private |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux security modules
 
 ## Change and integration guidance
 

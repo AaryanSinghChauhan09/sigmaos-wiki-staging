@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for TLP power manager: package management, config deployment, and CLI helpers. |
+| `description` | TLP power-management wrapper — service control, config, stats. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tlp |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- TLP power manager
+- Debian tlp
 
 ## Change and integration guidance
 

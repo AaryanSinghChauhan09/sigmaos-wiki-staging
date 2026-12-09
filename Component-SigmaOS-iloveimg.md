@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS iLoveIMG — Image processing component |
+| `description` | Scaffold stub Consolidated into SigmaOS-launch (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iloveimg |
-| `engine` | -iloveimg |
-| `category` | image-tools |
+| `engine` | image_graphics |
+| `category` | Graphics |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian rofi
 
 ## Change and integration guidance
 

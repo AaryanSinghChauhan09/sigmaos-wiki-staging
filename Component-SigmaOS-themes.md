@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Unified theming system: icons, GTK3, desktop themes, and design tokens |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-themes |
-| `engine` | -themes |
-| `category` | Core Infrastructure |
+| `engine` | theme_engine |
+| `category` | Desktop/UI |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- adwaita-icon-theme
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Remote Software Deployment |
+| `description` | Ansible-style playbook/inventory model — plays, tasks, tags |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-remote-software-deployment |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Ansible
 
 ## Change and integration guidance
 

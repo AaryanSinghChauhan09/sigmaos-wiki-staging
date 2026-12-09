@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Gdebi component for SigmaOS |
+| `description` |  gdebi component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gdebi |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian gdebi
 
 ## Change and integration guidance
 

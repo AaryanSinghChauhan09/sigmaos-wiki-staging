@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS mkinitcpio-conf component - mkinitcpio configuration management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf |
-| `engine` | -mkinitcpio-conf |
-| `category` | System |
+| `engine` | init_system |
+| `category` | Init System |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian mkinitcpio
 
 ## Change and integration guidance
 

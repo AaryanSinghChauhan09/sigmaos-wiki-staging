@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | kernel_core |
 | `category` | System Services |
 | `language` | rust |
-| `visibility` | private |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kernel
 
 ## Change and integration guidance
 

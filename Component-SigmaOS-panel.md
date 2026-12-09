@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Taskbar / panel applet host |
+| `description` | Consolidated into SigmaOS-panels (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-panel |
 | `engine` | panel |
 | `category` | Desktop/UI |
@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- xfce4-panel
 
 ## Change and integration guidance
 

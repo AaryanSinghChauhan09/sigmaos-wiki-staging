@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CSV spreadsheet engine with formulas |
+| `description` |  spreadsheet component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet |
 | `engine` | spreadsheet |
 | `category` | Creative |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian LibreOffice Calc
 
 ## Change and integration guidance
 

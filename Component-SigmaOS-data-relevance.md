@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Data relevance model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-relevance |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

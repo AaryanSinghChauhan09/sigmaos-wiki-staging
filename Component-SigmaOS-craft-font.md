@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Craft typography and font editor for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-font |
 | `engine` | internationalization |
 | `category` | i18n |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian mousepad
 
 ## Change and integration guidance
 

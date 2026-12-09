@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS asp component - Arch build server/abs tooling wrapper |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-asp |
-| `engine` | -asp |
-| `category` | Packaging |
+| `engine` | package_infra |
+| `category` | Package Infrastructure |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- devtools
 
 ## Change and integration guidance
 

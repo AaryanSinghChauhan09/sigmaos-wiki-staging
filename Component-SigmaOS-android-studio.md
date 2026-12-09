@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Android Studio IDE model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-android-studio |
 | `engine` | ide |
 | `category` | Development Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Android Studio
 
 ## Change and integration guidance
 

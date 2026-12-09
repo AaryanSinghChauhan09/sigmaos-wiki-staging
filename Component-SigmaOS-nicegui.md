@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | NiceGUI web-based Python UI framework integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nicegui |
-| `engine` | -nicegui |
-| `category` | platform |
+| `engine` | gui_toolkit |
+| `category` | GUI Frameworks |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian Python
 
 ## Change and integration guidance
 

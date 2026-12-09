@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Troubleshooting guide |
+| `description` |  guide troubleshooting component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-guide-troubleshooting |
 | `engine` | docs_site |
 | `category` | Documentation |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian yelp
 
 ## Change and integration guidance
 

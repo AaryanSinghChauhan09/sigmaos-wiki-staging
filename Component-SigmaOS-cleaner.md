@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System cleaner + secure file shredder extracted from SigmaOS-system |
+| `description` | Safe disk cleaner — report; --apply gated cleanup. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cleaner |
 | `engine` | common_lib |
 | `category` | System Services |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- bleachbit
 
 ## Change and integration guidance
 

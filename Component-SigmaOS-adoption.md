@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Provides technology adoption tracking for monitoring feature usage, user adoption metrics, and technology lifecycle management. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adoption |
 | `engine` | meta_concept |
 | `category` | Documentation |

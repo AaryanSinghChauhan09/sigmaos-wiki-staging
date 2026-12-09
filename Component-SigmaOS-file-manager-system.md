@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File manager (nemo-style, tabs, extensions) |
+| `description` | Consolidated into SigmaOS-file-manager (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager-system |
 | `engine` | file_manager |
 | `category` | Utilities |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Thunar
 
 ## Change and integration guidance
 

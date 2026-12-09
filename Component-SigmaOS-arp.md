@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Neighbor table inspector — ip neigh with filters. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arp |
 | `engine` | network_tool |
 | `category` | Networking |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian net-tools
 
 ## Change and integration guidance
 

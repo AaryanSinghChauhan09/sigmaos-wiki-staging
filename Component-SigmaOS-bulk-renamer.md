@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmint/bulky) |
+| `description` | Consolidated into SigmaOS-renamer-bulk (thin scaffold/placeholder; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bulk-renamer |
 | `engine` | bulk_renamer |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian GPRename
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | apt preferences/pinning parser: Package/Pin/Pin-Priority stanzas, glob matching, best-rule selection. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-utils |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian apt-utils
 
 ## Change and integration guidance
 

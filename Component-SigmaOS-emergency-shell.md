@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Emergency shell environment manager model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emergency-shell |
 | `engine` | shell |
 | `category` | Shell |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- busybox
 
 ## Change and integration guidance
 

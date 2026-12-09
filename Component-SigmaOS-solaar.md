@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Solaar Logitech: package management, config deployment, and CLI helpers. |
+| `description` | Logitech device manager — solaar wrapper: status/list/battery/pair. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-solaar |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Solaar Logitech
+- Debian solaar
 
 ## Change and integration guidance
 

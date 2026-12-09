@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | HTTP server helper — serve/status/stop/LAN url. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-http |
 | `engine` | protocol_lib |
 | `category` | Networking |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- GNU libmicrohttpd
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | KWallet |
+| `description` | KDE Wallet model — folder/entry structure, locking |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kwallet |
 | `engine` | security |
 | `category` | Security |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian kwallet
 
 ## Change and integration guidance
 

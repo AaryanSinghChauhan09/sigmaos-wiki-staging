@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Markdown to HTML converter with block parsing, inline formatting, and CLI |
+| `description` | Consolidated into SigmaOS-office (office suite). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-markdown |
 | `engine` | office |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Typora
 
 ## Change and integration guidance
 

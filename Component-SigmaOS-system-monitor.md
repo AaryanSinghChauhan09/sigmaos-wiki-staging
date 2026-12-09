@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System monitor for SigmaOS |
+| `description` | Scaffold stub Consolidated into SigmaOS-perf-monitor (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor |
 | `engine` | monitor |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Mission Center
 
 ## Change and integration guidance
 

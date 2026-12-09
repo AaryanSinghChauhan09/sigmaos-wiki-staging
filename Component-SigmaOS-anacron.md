@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Anacron-style missed-job scheduler on stamp files. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-anacron |
 | `engine` | service_daemon |
 | `category` | System Services |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian anacron
 
 ## Change and integration guidance
 

@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Void Linux xbps wrapper for SigmaOS. Delegates to the system's xbps‑install / xbps‑remove while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xbps |
-| `engine` | -xbps |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | package_manager |
+| `category` | Package Management |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian catfish
 
 ## Change and integration guidance
 

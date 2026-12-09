@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS craft sound component |
+| `description` | Consolidated into SigmaOS-craft-core (craft suite). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-sound |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian exiftool
 
 ## Change and integration guidance
 

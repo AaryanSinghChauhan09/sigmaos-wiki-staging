@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Sound indicator (volume, output switch) |
+| `description` | Consolidated into SigmaOS-player (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-indicator-sound |
 | `engine` | indicator_sound |
 | `category` | Desktop/UI |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian indicator-sound
 
 ## Change and integration guidance
 

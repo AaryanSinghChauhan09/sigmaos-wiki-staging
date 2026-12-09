@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -site-crt component |
+| `description` | site crt component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-site-crt |
-| `engine` | -site-crt |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | web_server |
+| `category` | Web Services |
+| `language` | javascript |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Change and integration guidance
 

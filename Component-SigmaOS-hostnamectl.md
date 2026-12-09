@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | System hostname and identity management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hostnamectl |
-| `engine` | -hostnamectl |
-| `category` | system |
+| `engine` | sysadmin |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian systemd
 
 ## Change and integration guidance
 

@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | System update manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sysupdate |
-| `engine` | -sysupdate |
-| `category` | sigmaos |
+| `engine` | package_manager |
+| `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian update-manager
 
 ## Change and integration guidance
 

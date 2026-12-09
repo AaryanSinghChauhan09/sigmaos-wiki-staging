@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | SSH filesystem mount helper — mount/umount/list. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sshfs |
 | `engine` | filesystem |
 | `category` | Filesystems |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian sshfs
 
 ## Change and integration guidance
 

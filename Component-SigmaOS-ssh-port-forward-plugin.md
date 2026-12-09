@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SSH port-forward manager plugin |
+| `description` | Consolidated into SigmaOS-ssh-server (thin scaffold/placeholder; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ssh-port-forward-plugin |
 | `engine` | ssh_forward |
 | `category` | Network |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- OpenSSH
 
 ## Change and integration guidance
 

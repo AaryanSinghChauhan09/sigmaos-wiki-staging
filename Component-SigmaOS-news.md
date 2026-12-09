@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS news component - SigmaOS news feed and announcement management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-news |
-| `engine` | -news |
-| `category` | System |
+| `engine` | app_integration |
+| `category` | Applications |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- liferea
 
 ## Change and integration guidance
 

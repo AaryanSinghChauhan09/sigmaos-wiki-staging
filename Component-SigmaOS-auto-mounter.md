@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Auto-mounter for SigmaOS |
+| `description` | Automount manager — fstab entries + udisksctl mounts. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-auto-mounter |
-| `engine` | auto_mounter |
+| `engine` | storage |
 | `category` | Utilities |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian udisks2
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | FreeFileSync folder synchronization for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-free-file-sync |
-| `engine` | -free-file-sync |
-| `category` | tools |
+| `engine` | storage |
+| `category` | Storage |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian freefilesync
 
 ## Change and integration guidance
 

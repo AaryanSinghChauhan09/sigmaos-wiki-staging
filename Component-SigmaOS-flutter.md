@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Flutter desktop and embedded UI runtime for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flutter |
 | `engine` | language_runtime |
 | `category` | Languages |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Flutter
 
 ## Change and integration guidance
 

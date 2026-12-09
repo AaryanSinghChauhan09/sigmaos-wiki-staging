@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Service discovery (mDNS/zeroconf) for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-service-discovery |
-| `engine` | -service-discovery |
-| `category` | sigmaos |
+| `engine` | service_daemon |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian avahi
 
 ## Change and integration guidance
 

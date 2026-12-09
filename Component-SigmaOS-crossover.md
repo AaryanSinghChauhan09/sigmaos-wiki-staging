@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | CrossOver application compatibility bottle manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-crossover |
-| `engine` | -crossover |
-| `category` | app-environment |
+| `engine` | compiler_toolchain |
+| `category` | Compilers |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Wine
 
 ## Change and integration guidance
 

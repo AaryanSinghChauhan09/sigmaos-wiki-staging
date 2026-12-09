@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -local-ai component |
+| `description` | local ai component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-local-ai |
-| `engine` | -local-ai |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | scientific |
+| `category` | Science |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- llama.cpp
 
 ## Change and integration guidance
 

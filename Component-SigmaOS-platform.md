@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -platform component |
+| `description` | platform component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-platform |
-| `engine` | -platform |
-| `category` | sigmaos |
+| `engine` | hardware |
+| `category` | Hardware |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Change and integration guidance
 

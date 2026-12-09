@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Snap package management — snapd/snap CLI wrapper: find, list, install, remove, refresh, info, changes. |
+| `description` | Snap package manager wrapper — search, install, remove, refresh. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-snap |
-| `engine` | -snap |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | package_manager |
+| `category` | System |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian snap
 
 ## Change and integration guidance
 

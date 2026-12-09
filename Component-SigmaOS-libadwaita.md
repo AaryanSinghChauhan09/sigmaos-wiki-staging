@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS libadwaita — GNOME modern UI library integration |
+| `description` | Scaffold stub Consolidated into SigmaOS-gtk4 (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libadwaita |
-| `engine` | -libadwaita |
-| `category` | gui-platform |
+| `engine` | gui_toolkit |
+| `category` | GUI Frameworks |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian libadwaita
 
 ## Change and integration guidance
 

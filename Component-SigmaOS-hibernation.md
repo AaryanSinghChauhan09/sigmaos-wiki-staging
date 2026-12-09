@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Suspend-to-disk setup and control — swap/resume readiness, guided hibernate setup, systemctl hibernate/suspend wrapper. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hibernation |
-| `engine` | -hibernation |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | sysadmin |
+| `category` | System Services |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian systemd
 
 ## Change and integration guidance
 

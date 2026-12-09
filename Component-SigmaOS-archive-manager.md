@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Archive create/extract/list — tar/tar.gz/tgz/tar.bz2/tar.xz/tar.zst/zip/7z with format auto-detection (file-roller-style CLI). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archive-manager |
-| `engine` | -archive-manager |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | storage |
+| `category` | Storage |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian file-roller
 
 ## Change and integration guidance
 

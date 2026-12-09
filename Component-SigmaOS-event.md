@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Event component for SigmaOS |
+| `description` | Typed pub/sub EventBus with wildcard topics, unsubscribe, bounded history; publish/repl/stats CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-event |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian D-Bus
 
 ## Change and integration guidance
 

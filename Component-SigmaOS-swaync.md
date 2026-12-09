@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Omarchy-style swaync notifications
 
 ## Change and integration guidance
 

@@ -13,19 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Dependency analysis and visualization. Analyze package dependencies, find circular dependencies, identify orphans, and explain package relationships. Inspired by Arch Linux debtap. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debtap |
-| `engine` | -debtap |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | package_manager |
+| `category` | Package Management |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-pacman` (not present in the current component registry)
-- `sigmaos-pkg-solver` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian ImageMagick
 
 ## Change and integration guidance
 

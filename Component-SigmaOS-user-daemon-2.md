@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-user-daemon-2 component |
+| `description` | Scaffold stub Consolidated into SigmaOS-user-daemon (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemon-2 |
-| `engine` | -user-daemon-2 |
-| `category` | sigmaos |
+| `engine` | service_daemon |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- systemd
 
 ## Change and integration guidance
 

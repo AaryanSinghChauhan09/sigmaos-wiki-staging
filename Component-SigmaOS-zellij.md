@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Zellij session manager — ls/new/attach/kill/action. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zellij |
 | `engine` | terminal_multiplexer |
 | `category` | Terminal |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Zellij
 
 ## Change and integration guidance
 

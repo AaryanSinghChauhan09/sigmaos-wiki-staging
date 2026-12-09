@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | bhyve |
+| `description` | FreeBSD bhyve hypervisor model — device strings, VM launch args, rc.conf vars |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bhyve |
 | `engine` | virtualization |
 | `category` | Virtualization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- FreeBSD bhyve
 
 ## Change and integration guidance
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | SigmaOS-sys — shared syscall/ABI abstraction layer. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sys |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | kernel_subsystem |
+| `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kernel
 
 ## Change and integration guidance
 

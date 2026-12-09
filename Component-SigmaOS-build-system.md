@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | SigmaOS package build system — build orchestration and packaging pipeline (DevOps) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-build-system |
 | `engine` | build_ci |
 | `category` | DevOps |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian debhelper
 
 ## Change and integration guidance
 

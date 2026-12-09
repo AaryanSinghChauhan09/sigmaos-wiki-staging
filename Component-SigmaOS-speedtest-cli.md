@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for speedtest-cli: package management, config deployment, and CLI helpers. |
+| `description` | Speed test — speedtest-cli/curl/latency fallbacks. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-speedtest-cli |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- speedtest-cli
+- Debian speedtest-cli
 
 ## Change and integration guidance
 

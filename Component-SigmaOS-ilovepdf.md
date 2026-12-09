@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for iLovePDF: package management, config deployment, and CLI helpers. |
+| `description` | Scaffold stub Consolidated into SigmaOS-launch (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ilovepdf |
 | `engine` | app_integration |
 | `category` | Applications |

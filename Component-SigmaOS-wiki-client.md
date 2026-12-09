@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS wiki-client component - SigmaOS wiki documentation management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-client |
-| `engine` | -wiki-client |
-| `category` | System |
+| `engine` | documentation |
+| `category` | Documentation |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- GNOME Help
 
 ## Change and integration guidance
 

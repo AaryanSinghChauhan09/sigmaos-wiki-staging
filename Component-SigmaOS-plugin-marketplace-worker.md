@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -plugin-marketplace-worker component |
+| `description` | plugin marketplace worker component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-worker |
-| `engine` | -plugin-marketplace-worker |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | plugin_marketplace |
+| `category` | File Manager |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian worker
 
 ## Change and integration guidance
 

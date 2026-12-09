@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | App permission model: network, filesystem, camera, microphone, notification access |
+| `description` | Consolidated into SigmaOS-application-permission-management (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-permissions |
 | `engine` | access_control |
 | `category` | Security |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian coreutils
 
 ## Change and integration guidance
 

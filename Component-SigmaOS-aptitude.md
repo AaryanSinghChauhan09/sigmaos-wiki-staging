@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | aptitude-style package marking CLI with persistent mark database |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aptitude |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian aptitude
 
 ## Change and integration guidance
 

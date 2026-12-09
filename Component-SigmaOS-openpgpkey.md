@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -openpgpkey component |
+| `description` | openpgpkey component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openpgpkey |
-| `engine` | -openpgpkey |
-| `category` | sigmaos |
+| `engine` | security |
+| `category` | Security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- GnuPG
 
 ## Change and integration guidance
 

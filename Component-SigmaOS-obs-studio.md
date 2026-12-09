@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OBS Studio screen recording
+- Debian obs-studio
 
 ## Change and integration guidance
 

@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Generate binary delta packages between repository package versions. Inspired by Arch Linux repo-delta. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repo-delta |
-| `engine` | -repo-delta |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | vcs |
+| `category` | Version Control |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-pacman` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- apt
 
 ## Change and integration guidance
 

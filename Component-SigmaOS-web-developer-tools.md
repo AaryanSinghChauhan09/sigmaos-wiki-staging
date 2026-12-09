@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Browser devtools suite launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-web-developer-tools |
-| `engine` | -web-developer-tools |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | dev_tools |
+| `category` | Developer Tools |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian rofi
 
 ## Change and integration guidance
 

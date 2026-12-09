@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Versioned configuration schemas, profiles, defaults, themes, and migrations |
+| `description` | Config inspector — locate/show/edit/diff SigmaOS configs. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-config |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |
-| `language` | unknown |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian plocate
 
 ## Change and integration guidance
 

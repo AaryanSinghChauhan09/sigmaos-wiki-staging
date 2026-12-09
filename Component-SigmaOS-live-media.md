@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -live-media component |
+| `description` | live media component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-live-media |
-| `engine` | -live-media |
-| `category` | sigmaos |
+| `engine` | live_system |
+| `category` | Boot |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian Live
 
 ## Change and integration guidance
 

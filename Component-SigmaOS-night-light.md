@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  night light |
+| `description` | night light |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-night-light |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian gammastep
 
 ## Change and integration guidance
 

@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Drawing Tool for SigmaOS SigmaOS-native component |
+| `description` | Drawing document model — layered pressure strokes, annotations, undo |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drawing |
-| `engine` | -mint-drawing |
-| `category` | sigmaos |
+| `engine` | image_graphics |
+| `category` | Graphics |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- native
+- Xournal++
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Gradient generator component for SigmaOS |
+| `description` | Real SVG/CSS gradient generator — color stops, linear/radial, svg/css/stops CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gradient-generator |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian GIMP
 
 ## Change and integration guidance
 

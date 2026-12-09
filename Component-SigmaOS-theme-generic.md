@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS generic desktop theme |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-generic |
-| `engine` | -theme-generic |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | theme_engine |
+| `category` | Desktop/UI |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Adwaita
 
 ## Change and integration guidance
 

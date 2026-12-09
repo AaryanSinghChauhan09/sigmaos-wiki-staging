@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS system recovery and rollback system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-system |
-| `engine` | -recovery-system |
-| `category` | sigmaos |
+| `engine` | backup |
+| `category` | Backup |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Timeshift
 
 ## Change and integration guidance
 

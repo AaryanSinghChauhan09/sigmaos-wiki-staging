@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Consolidated into SigmaOS-office (office suite). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-slides |
 | `engine` | office |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- LibreOffice Impress
 
 ## Change and integration guidance
 

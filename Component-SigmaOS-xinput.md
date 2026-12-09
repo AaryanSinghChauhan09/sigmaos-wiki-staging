@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for xinput: package management, config deployment, and CLI helpers. |
+| `description` | X11 input device manager — list/props/set/enable. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xinput |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- xinput
+- Debian xinput
 
 ## Change and integration guidance
 

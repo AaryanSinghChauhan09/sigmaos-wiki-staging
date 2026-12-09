@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | FFmpeg media processing integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpeg |
 | `engine` | media_player |
 | `category` | Multimedia |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian ffmpeg
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Audio device tuner (EQ, profiles) |
+| `description` |  audio tuner component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner |
 | `engine` | audio_tuner |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian gtune
 
 ## Change and integration guidance
 

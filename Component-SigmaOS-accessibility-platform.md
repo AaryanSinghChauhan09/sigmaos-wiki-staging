@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Accessibility platform: screen reader, magnifier, on-screen keyboard, Orca |
+| `description` | Consolidated into SigmaOS-accessibility (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-platform |
 | `engine` | accessibility |
 | `category` | Accessibility |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- AT-SPI2
 
 ## Change and integration guidance
 

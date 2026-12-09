@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Media codec support: GStreamer plugins, FFmpeg, hardware decode, codec licensing |
+| `description` | Consolidated into SigmaOS-video-codec-libraries (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-media-codecs |
 | `engine` | text_editor |
 | `category` | Text Editors |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- FFmpeg
 
 ## Change and integration guidance
 

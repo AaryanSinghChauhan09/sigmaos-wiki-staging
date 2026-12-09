@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -calc component |
+| `description` | calc component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-calc |
-| `engine` | -calc |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | office |
+| `category` | Office |
+| `language` | cpp |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian calc
 
 ## Change and integration guidance
 

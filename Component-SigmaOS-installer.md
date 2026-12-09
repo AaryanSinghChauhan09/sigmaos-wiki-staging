@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Graphical live installer (partition, copy, bootloader) |
+| `description` |  installer component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-installer |
 | `engine` | installer |
 | `category` | Utilities |
@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- debian-installer / calamares
 
 ## Change and integration guidance
 

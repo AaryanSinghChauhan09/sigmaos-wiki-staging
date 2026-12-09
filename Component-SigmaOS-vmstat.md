@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | vmstat wrapper — one-shot/watch/io/mem views. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vmstat |
 | `engine` | system_monitor |
 | `category` | System Utilities |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian sysstat
 
 ## Change and integration guidance
 

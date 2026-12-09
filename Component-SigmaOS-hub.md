@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` |  hub component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hub |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | cli |
+| `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
 

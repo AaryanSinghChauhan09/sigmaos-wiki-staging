@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- ironbar polybar clone (Omarchy-adjacent)
 
 ## Change and integration guidance
 

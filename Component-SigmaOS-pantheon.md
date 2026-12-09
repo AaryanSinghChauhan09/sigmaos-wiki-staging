@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Consolidated into SigmaOS-desktop-environment (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pantheon |
 | `engine` | desktop_env |
 | `category` | Desktop Environment |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Pantheon
 
 ## Change and integration guidance
 
