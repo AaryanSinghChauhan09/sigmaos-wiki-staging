@@ -2236,3 +2236,18 @@ changelog preserves. Registry verify remains green.
 - SigmaOS-xdotool: peer held live git locks mid-push; ls-remote
   confirmed origin/main == local HEAD — fully synced.
 - Final: every live checkout's AI-AGENT-STATUS.md is on origin/main.
+
+## 2025-12-08 (cont.) — inspiration-aware status files
+
+- User re-requested per-repo status+rules docs "inspired by similar
+  open source components". Found the official generator only mined
+  "Inspired by" doc headers and ignored the registry `inspirations`
+  field (1,383 declared counterparts).
+- Patched SigmaOS-meta/scripts/generate_agent_status.py: registry
+  inspirations now authoritative, mined headers fallback; placeholder
+  values ("native linux tooling", "local component") fall through;
+  named inspirations emit an explicit study-the-counterpart rule.
+- Regenerated fleet (changed=1695) and pushed — peer's concurrent
+  sweep covered most; my pass committed 458, retried the 1 failure
+  (data-reliability — already on origin). Final: 0 dirty, 0 unpushed
+  (2 stale tracking refs verified synced via ls-remote).
