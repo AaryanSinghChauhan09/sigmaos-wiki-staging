@@ -2262,3 +2262,21 @@ changelog preserves. Registry verify remains green.
   file at all — generated then committed.
 - Verified: all 1,735 local git checkouts now track
   AI-AGENT-STATUS.md; spot-checked origin/main contains it.
+
+## 2025-12-09 — Debian-inspired component improvements
+
+- Audited the Debian-port suite (78 candidates; ~18 coreutils/dpkg
+  components verified real: grep, sed, findutils, patch, pv, ucf,
+  man-db, debconf, debootstrap, dpkg-scan, apt-* parsers — all have
+  real LOC, tests, CLIs; no stubs).
+- SigmaOS-run-parts: fixed a real Debian-fidelity bug — scripts were
+  forced through `sh`, breaking shebang scripts and binaries. Now
+  executes files directly (shebangs honored) and appends trailing
+  args to every invocation per Debian CLI; `-`-prefixed args after
+  the directory pass through. +1 AAA test. Pushed.
+- SigmaOS-start-stop-daemon: `--status` on a non-running program now
+  exits 3 per the LSB status contract (was generic 1; --oknodo still
+  forces 0). Pushed.
+- Verified already-correct: start-stop-daemon already-running/oknodo
+  handling, ucf real 3-way LCS merge, man-db index/lookup/render,
+  apt-get backend-dispatch with -y/-s passthrough.
