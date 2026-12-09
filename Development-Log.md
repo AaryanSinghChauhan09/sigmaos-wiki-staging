@@ -2280,3 +2280,30 @@ changelog preserves. Registry verify remains green.
 - Verified already-correct: start-stop-daemon already-running/oknodo
   handling, ucf real 3-way LCS merge, man-db index/lookup/render,
   apt-get backend-dispatch with -y/-s passthrough.
+
+## 2026-12-09 (cont.) — Debian-fidelity pass: patch, debootstrap, dpkg-scan
+
+- SigmaOS-patch: fixed rename-apply bug — diffs with differing
+  ---/+++ paths (renames) read the not-yet-existing new path and the
+  rename step was a no-op. Now reads old_path, writes new_path,
+  removes source. +1 AAA test.
+- SigmaOS-debootstrap: five fidelity fixes —
+  (1) parse_packages continuation lines appended to the
+      alphabetically-last BTreeMap key (wrong field) and were dropped
+      entirely when they contained no ':'; now tracked by last key.
+  (2) version constraints (>=, <<, etc.) were ignored and "highest
+      version" assumed index sort order — implemented deb-version(7)
+      comparison (epoch/upstream/revision, tilde ordering) and real
+      constraint satisfaction.
+  (3) [arch]/[!arch] qualifiers ignored — added arch-aware resolution;
+      --arch now filters dependency alternatives.
+  (4) closure order was BFS roots-first; now post-order
+      dependencies-first so pre-depends unpack before dependents.
+  (5) extract_deb: 6-byte xz magic compared against 4-byte slice
+      (xz debs always misdetected as gzip), ar member fallback only
+      retried on spawn failure not nonzero exit, added bz2 and
+      uncompressed-tar paths. +4 AAA tests.
+- SigmaOS-dpkg-scan: scan_binaries now recurses into subdirectories
+  (pool/a/pkg/ layouts) with repo-relative Filename: paths;
+  parse_deb822 continuations extend the last-added field by index,
+  fixing duplicate-key corruption. +2 AAA tests.
