@@ -2225,3 +2225,14 @@ changelog preserves. Registry verify remains green.
   index.lock/HEAD locks, all resolved on retry; cleared 2 stale locks).
 - Final state: all 1,357 live checkouts carry committed+pushed
   AI-AGENT-STATUS.md; kernel's peer WIP untouched.
+
+## 2025-12-08 (cont.) — rollout verification & stragglers
+
+- Post-push audit: 3 repos showed unpushed commits — 2 were stale
+  remote-tracking refs (already on origin), SigmaOS-changelog had
+  diverged (local dup commits vs 18 remote commits incl. peer's own
+  STATUS.md/AI-AGENT work). Resolved by resetting to origin/main and
+  regenerating AI-AGENT-STATUS.md fresh — pushed.
+- SigmaOS-xdotool: peer held live git locks mid-push; ls-remote
+  confirmed origin/main == local HEAD — fully synced.
+- Final: every live checkout's AI-AGENT-STATUS.md is on origin/main.
