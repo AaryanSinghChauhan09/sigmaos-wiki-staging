@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4066 declarations**, **4066 distinct component names**, **0 names with repeated declarations**, and **4064 distinct repository URLs**.
+Registry snapshot: **4067 declarations**, **4067 distinct component names**, **0 names with repeated declarations**, and **4065 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3176,6 +3176,7 @@ Registry snapshot: **4066 declarations**, **4066 distinct component names**, **0
 - [SigmaOS-mate-packages-betsy](Component-SigmaOS-mate-packages-betsy.md)
 - [SigmaOS-mintsources](Component-SigmaOS-mintsources.md)
 - [SigmaOS-mintupdate](Component-SigmaOS-mintupdate.md)
+- [SigmaOS-mmdebstrap](Component-SigmaOS-mmdebstrap.md)
 - [SigmaOS-opt-packages](Component-SigmaOS-opt-packages.md)
 - [SigmaOS-package](Component-SigmaOS-package.md)
 - [SigmaOS-package-db](Component-SigmaOS-package-db.md)
