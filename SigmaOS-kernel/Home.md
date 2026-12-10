@@ -1,29 +1,25 @@
-# SigmaOS Kernel
+# SigmaOS-kernel
 
-SigmaOS microkernel core: scheduler, VFS, syscall gate, and memory management.
+Experimental SigmaOS kernel component covering scheduler, virtual memory,
+filesystem interfaces, and syscall boundaries. Its source repository owns
+implementation and test status; this page records only checked evidence.
 
-## Overview
+## Links
 
-SigmaOS-kernel is the monolithic research kernel crate covering the core OS subsystems — scheduling, virtual memory, filesystem interfaces, and the syscall boundary. It is the reference implementation against which the smaller `SigmaOS-sigma-kernel` research crate is compared.
+- [Component source](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel)
+- [Component manifest](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel/blob/main/COMPONENT.toml)
+- [Central component registry page](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki/Component-SigmaOS-kernel)
+- [Central fleet status](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki/Fleet-Status)
 
-## Status
+## Verified status
 
-- Library tests pass; the full crate is large (~monolithic) and does not compile on hosts with ~15 GB RAM — crate splitting is a known prerequisite before CI can gate it.
-- The pledge/unveil policy now uses atomic one-time activation, accepts only canonical absolute unveil paths and valid `r`/`w`/`x` permission sets, and rejects unsupported requested permissions. Focused standalone pledge tests passed on 2026-12-10.
-- The combined pledge/unveil sandbox rejects empty or unknown promise sets and malformed unveil policy paths. Nested unveil rules use the most-specific matching path, so a narrower child rule overrides a broader parent independently of map iteration order. All 13 standalone pledge/unveil tests passed on 2026-12-10.
-- `SigmaOS-sigma-kernel` remains the actively tested research kernel (`cargo test --lib` passes).
+- Pledge activation uses an atomic one-time transition. Unveil validation requires canonical absolute paths and supported, non-empty permission sets.
+- The separate pledge/unveil policy rejects empty or unknown promise sets and malformed paths. Nested unveil rules select the most-specific matching path.
+- Four focused tests for the pledge/unveil implementation passed using a standalone Rust test binary. Thirteen standalone tests passed for the separate pledge/unveil policy module.
+- The full `cargo test --offline --lib` run did not finish during compilation on the available host. This Wiki does not claim a full crate test pass or production readiness.
 
-## Build & Test
+## Integration
 
-```sh
-cargo test --lib   # on constrained hosts
-cargo build        # requires more RAM / crate splitting
-```
-
-## See Also
-
-- [SigmaOS Wiki Home](../Home.md)
-- [Component Map](../Component-Map.md)
-- [SigmaOS Sigma-Kernel](../SigmaOS-sigma-kernel/Home.md)
-- [SigmaOS Scheduler](../SigmaOS-scheduler/Home.md)
-- [SigmaOS Allocators](../SigmaOS-allocators/Home.md)
+Use `COMPONENT.toml` for the machine-readable `provides` and `depends_on`
+contract. Check the repository's current CI and release evidence before relying
+on an interface or claiming broader kernel functionality.
