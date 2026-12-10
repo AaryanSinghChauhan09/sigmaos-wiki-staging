@@ -17,11 +17,19 @@ import sys
 OWNER = "AaryanSinghChauhan09"
 STAGING = os.path.dirname(os.path.abspath(__file__))
 
-def wiki_exists(repo):
+def wiki_branch_state(repo):
     r = subprocess.run(
-        ["git", "ls-remote", f"https://github.com/{OWNER}/{repo}.wiki.git", "HEAD"],
+        ["git", "ls-remote", "--heads", f"https://github.com/{OWNER}/{repo}.wiki.git"],
         capture_output=True, text=True, timeout=30)
-    return r.returncode == 0
+    if r.returncode != 0:
+        return "unavailable"
+    branches = [line.split("\t", 1)[1].removeprefix("refs/heads/")
+                for line in r.stdout.splitlines() if "\trefs/heads/" in line]
+    if "main" in branches:
+        return "main"
+    if branches:
+        return "other:" + ",".join(sorted(branches))
+    return "empty"
 
 def sync_repo(repo, dry_run):
     src = os.path.join(STAGING, repo)
@@ -34,11 +42,11 @@ def sync_repo(repo, dry_run):
         return f"would-push {len(pages)} pages"
     with open("/dev/null") as dn:
         pass
-    # clone existing wiki (has at least one page after UI init)
+    # Only update Wiki repositories that already have the canonical main branch.
     import tempfile, shutil
     with tempfile.TemporaryDirectory() as td:
         clone = os.path.join(td, "wiki")
-        r = subprocess.run(["git", "clone", "-q",
+        r = subprocess.run(["git", "clone", "-q", "--branch", "main",
                             f"https://github.com/{OWNER}/{repo}.wiki.git", clone],
                            capture_output=True, text=True, timeout=60)
         if r.returncode != 0:
@@ -71,14 +79,14 @@ def main():
                        if d.startswith(("SigmaOS-", "Sigma")) and
                        os.path.isdir(os.path.join(STAGING, d)))
     synced, skipped, failed = [], [], []
-    # Parallelize the existence probe — ~400 serial ls-remote calls take
+    # Parallelize the Wiki branch probe — serial ls-remote calls take
     # minutes; a thread pool finishes in seconds.
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=24) as ex:
-        exists = dict(zip(repos, ex.map(wiki_exists, repos)))
+        states = dict(zip(repos, ex.map(wiki_branch_state, repos)))
     for i, repo in enumerate(repos):
-        if not exists[repo]:
-            skipped.append(repo)
+        if states[repo] != "main":
+            skipped.append((repo, states[repo]))
             continue
         res = sync_repo(repo, args.dry_run)
         print(f"{repo}: {res}", flush=True)
@@ -86,9 +94,13 @@ def main():
             synced.append(repo)
         else:
             failed.append((repo, res))
-    print(f"\nsummary: synced={len(synced)} skipped(no-wiki)={len(skipped)} failed={len(failed)}")
+    other = [(repo, state.removeprefix("other:")) for repo, state in skipped if state.startswith("other:")]
+    print(f"\nsummary: synced={len(synced)} skipped(no-main)={len(skipped)} failed={len(failed)}")
+    print(f"wikis with non-main branches: {len(other)}")
     if skipped:
-        print("skipped repos need one-time wiki init in the GitHub web UI")
+        print("skipped repos need Wiki initialization or migration to the main branch in GitHub")
+    for repo, branches in other:
+        print(f"non-main Wiki branches: {repo}: {branches}")
     for r, e in failed:
         print(f"FAILED {r}: {e}")
 
