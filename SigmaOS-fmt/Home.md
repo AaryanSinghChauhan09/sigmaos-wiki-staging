@@ -22,10 +22,12 @@ words are preserved and can exceed the selected width.
 
 ## Development
 
-The crate forbids unsafe Rust and uses GPL-3.0-or-later. The CI workflow checks
-formatting, build, tests, and Clippy. The next milestone adds broader edge-case
-coverage for indentation modes, prefixes, long tokens, and repeated formatter
-calls.
+The crate forbids unsafe Rust and uses GPL-3.0-or-later. CI checks formatting,
+build, tests, Clippy, and the `tools-sigmaos.sh` interconnect. Twelve integration
+tests cover paragraph behavior, spacing, crown and tagged indentation, prefixes,
+long tokens, repeated formatter calls, and CLI validation. A future milestone
+will evaluate optional Unicode display-column measurement while preserving the
+documented byte-width contract.
 
 See the [component repository](https://github.com/AaryanSinghChauhan09/SigmaOS-fmt)
 for source and the [component registry](https://github.com/AaryanSinghChauhan09/SigmaOS-meta/blob/main/COMPONENTS.toml)
