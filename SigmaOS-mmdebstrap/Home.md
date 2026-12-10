@@ -41,6 +41,10 @@ The component declares dependencies on [SigmaOS-apt](https://github.com/AaryanSi
 
 The crate forbids unsafe Rust and uses GPL-3.0-or-later. Preserve fail-fast validation, restrict writes to a newly created target, and keep dry-run side-effect free. Before extending package acquisition or extraction, maintain archive integrity checks, target confinement, interruption recovery, and deterministic integration evidence.
 
+The component repository's documented verification commands are `cargo fmt --all -- --check`, `cargo clippy --all-targets --all-features -- -D warnings`, `cargo build`, and `cargo test`. Run the relevant gates before reporting implementation work as complete.
+
+See [Engineering Rules](Engineering-Rules.md) for the component-specific contribution and repository rules.
+
 ## Next milestone
 
 Add isolated end-to-end verification using local signed package fixtures, recover safely after interrupted installs, and support cross-architecture targets with an explicit execution strategy before claiming ready-to-use status.
