@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-office (thin scaffold/placeholder; stub removal 2026-12-07). |
+| `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-draw |
 | `engine` | image_graphics |
 | `category` | Graphics |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OpenOffice Draw
+- None declared.
 
 ## Change and integration guidance
 

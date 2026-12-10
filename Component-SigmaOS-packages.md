@@ -11,12 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  packages component for SigmaOS |
+| `description` | Validated package catalog, deterministic dependency planning, and installed-package metadata inventory; does not install packages or verify artifact bytes |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-packages |
 | `engine` | pkg_core |
 | `category` | Package Management |
 | `language` | rust |
-| `visibility` | public |
+| `visibility` | private |
 
 ## Dependencies
 
@@ -28,7 +28,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian archive / apt
+- None declared.
 
 ## Change and integration guidance
 

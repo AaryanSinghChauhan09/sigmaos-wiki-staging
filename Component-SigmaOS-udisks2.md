@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | udisks2 device manager — mount/umount/unlock/eject via udisksctl. |
+| `description` | SigmaOS integration for udisks2 disk manager: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-udisks2 |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | bash |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian udisks2
+- udisks2 disk manager
 
 ## Change and integration guidance
 

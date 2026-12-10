@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-cleaner (archived duplicate). |
+| `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-maintenance |
 | `engine` | meta_concept |
 | `category` | Documentation |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- bleachbit
+- None declared.
 
 ## Change and integration guidance
 

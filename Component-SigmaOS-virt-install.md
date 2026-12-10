@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | virt-install CLI model — install options to domain XML |
+| `description` | virt-install |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-virt-install |
 | `engine` | virtualization |
 | `category` | Virtualization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian libvirt
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  mintupdate component for SigmaOS |
+| `description` | Mint-inspired update policy and backend-reported update lifecycle; no repository or package operations |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate |
 | `engine` | update_checker |
 | `category` | Package Management |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian mintupdate
+- None declared.
 
 ## Change and integration guidance
 

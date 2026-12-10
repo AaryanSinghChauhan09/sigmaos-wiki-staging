@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | systemd-repart model — .repart definitions, size specs, GPT types |
+| `description` |  systemd repart |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-repart |
 | `engine` | init_system |
 | `category` | Init System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  genoffice tests component for SigmaOS |
+| `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-tests |
 | `engine` | office |
 | `category` | Office |

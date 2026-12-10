@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | apt.conf-style scoped config parser (Dir::Etc:: keys, lists, comments) with get/set/dump. |
+| `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-config |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian apt
+- None declared.
 
 ## Change and integration guidance
 

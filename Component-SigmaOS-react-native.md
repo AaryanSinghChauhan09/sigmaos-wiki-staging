@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | React Native tooling — package.json fields, Metro config, autolinking |
+| `description` | SigmaOS SigmaOS-arch-react-native component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-react-native |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- React Native
+- None declared.
 
 ## Change and integration guidance
 

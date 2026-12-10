@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | FreeDOS compatibility environment for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-freedos |
-| `engine` | compatibility |
-| `category` | Compatibility |
+| `engine` | -freedos |
+| `category` | dos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- FreeDOS
+- native
 
 ## Change and integration guidance
 

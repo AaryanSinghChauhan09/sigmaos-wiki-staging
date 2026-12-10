@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | GUI toolkit detector — GTK/Qt/SDL/GLFW via pkg-config. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gui-toolkit |
-| `engine` | dev_tools |
-| `category` | Developer Tools |
-| `language` | bash |
+| `engine` | -gui-toolkit |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GTK
+- native
 
 ## Change and integration guidance
 

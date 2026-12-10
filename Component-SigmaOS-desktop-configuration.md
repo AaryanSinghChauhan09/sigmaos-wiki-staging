@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  desktop configuration component for SigmaOS |
+| `description` | Desktop flavour configuration (browser, shell, WM) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-configuration |
 | `engine` | configurator |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnome-control-center
+- None declared.
 
 ## Change and integration guidance
 

@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | MongoDB Compass GUI launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mongodb-compass |
-| `engine` | database_tool |
-| `category` | Data Engineering |
-| `language` | bash |
+| `engine` | -mongodb-compass |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian MongoDB
+- native
 
 ## Change and integration guidance
 

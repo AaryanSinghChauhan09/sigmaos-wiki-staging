@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | System Monitor system monitor compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor2 |
-| `engine` | service_daemon |
-| `category` | System Services |
+| `engine` | -system-monitor2 |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Mission Center
+- native
 
 ## Change and integration guidance
 

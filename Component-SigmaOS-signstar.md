@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS signstar component (Arch Linux inspired) (upstream: archlinux/signstar) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-signstar |
-| `engine` | security |
-| `category` | Security |
+| `engine` | unknown |
+| `category` | Unclassified |
 | `language` | rust |
 | `visibility` | public |
 

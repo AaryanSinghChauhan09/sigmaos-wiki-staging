@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-desktop-environment (desktop suite). |
+| `description` | XDG session manager (start/stop/save sessions) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-session-manager |
 | `engine` | session_manager |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-logind
+- None declared.
 
 ## Change and integration guidance
 

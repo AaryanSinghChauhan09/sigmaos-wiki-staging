@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | aurweb component: real implementation with passing tests. |
+| `description` | No GitHub description is set; component scope remains unclassified. (upstream: archlinux/aurweb) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aurweb |
 | `engine` | package_helper |
 | `category` | Package Management |

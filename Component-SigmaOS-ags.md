@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ags |
-| `engine` | component |
-| `category` | Components |
+| `engine` | unknown |
+| `category` | Unclassified |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Aylur GTK Shell
+- None declared.
 
 ## Change and integration guidance
 

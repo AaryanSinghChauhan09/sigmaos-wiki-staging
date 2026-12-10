@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Systemd init system component for SigmaOS. Provides systemd unit files for SigmaOS services and sets the default target to multi‑user. The installer can select this init system via the TUI. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-init-systemd |
-| `engine` | init_system |
-| `category` | Init System |
-| `language` | markdown |
+| `engine` | -init-systemd |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- native
 
 ## Change and integration guidance
 

@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | component_contract |
 | `category` | System Services |
 | `language` | rust |
-| `visibility` | public |
+| `visibility` | private |
 
 ## Dependencies
 

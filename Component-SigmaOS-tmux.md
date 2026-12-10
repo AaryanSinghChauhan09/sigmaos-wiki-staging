@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tmux session manager — ls/new/attach/kill/send/capture. |
+| `description` | SigmaOS integration for tmux terminal multiplexer: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tmux |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | bash |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian tmux
+- tmux terminal multiplexer
 
 ## Change and integration guidance
 

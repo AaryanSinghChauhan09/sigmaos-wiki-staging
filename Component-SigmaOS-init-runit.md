@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | runit init system component for SigmaOS. Provides service scripts for SigmaOS services. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-init-runit |
-| `engine` | init_system |
-| `category` | System Services |
-| `language` | bash |
+| `engine` | -init-runit |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- native
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | scikit-learn ML pipeline management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-scikit-learn |
-| `engine` | data_engineering |
-| `category` | Data Engineering |
+| `engine` | -scikit-learn |
+| `category` | ml-dl |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian scikit-learn
+- native
 
 ## Change and integration guidance
 

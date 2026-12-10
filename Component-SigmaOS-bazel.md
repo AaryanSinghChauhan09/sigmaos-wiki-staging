@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bazel BUILD-file parser (Starlark subset) plus backend dispatch |
+| `description` | Bazel |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bazel |
 | `engine` | development |
 | `category` | Development |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Bazel
+- None declared.
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Live USB image creation and device flashing tool for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-live-usb-builder |
-| `engine` | hardware_driver |
-| `category` | Device Drivers |
+| `engine` | -live-usb-builder |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- live-build
+- native
 
 ## Change and integration guidance
 

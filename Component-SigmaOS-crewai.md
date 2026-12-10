@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-dev-tools (stub removal 2026-12-08). |
+| `description` | CrewAI multi-agent orchestration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-crewai |
-| `engine` | app_integration |
-| `category` | AI Framework |
+| `engine` | -crewai |
+| `category` | tools |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- CrewAI
+- native
 
 ## Change and integration guidance
 

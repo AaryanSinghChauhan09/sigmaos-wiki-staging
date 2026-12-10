@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Arch Linux Package Management library: vercmp version comparison, repo/sync database parsing, dependency resolution primitives, and transaction planning for SigmaOS pacman |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-alpm |
-| `engine` | package_manager |
-| `category` | Package Management |
+| `engine` | -alpm |
+| `category` | package-management |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libalpm
+- native
 
 ## Change and integration guidance
 

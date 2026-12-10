@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Input device manager for keyboard, mouse, touchpad |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-input-manager |
-| `engine` | hardware_driver |
-| `category` | Device Drivers |
+| `engine` | -input-manager |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian keyboard-configuration
+- native
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07). |
+| `description` | GitHub description is a placeholder; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apache-data |
 | `engine` | web_server |
 | `category` | Web Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian userland
+- None declared.
 
 ## Change and integration guidance
 

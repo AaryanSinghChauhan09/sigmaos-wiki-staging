@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Wine compatibility wrapper management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wine |
-| `engine` | game |
-| `category` | Games |
+| `engine` | -wine |
+| `category` | app-environment |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian wine
+- native
 
 ## Change and integration guidance
 

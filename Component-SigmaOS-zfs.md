@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ZFS dataset and snapshot manager — SigmaOS-native wrapper around zfs/zpool for datasets, snapshots, and rollback. |
+| `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zfs |
 | `engine` | filesystem |
 | `category` | Filesystems |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian zfsutils-linux
+- None declared.
 
 ## Change and integration guidance
 

@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian syncthing
+- Syncthing file sync
 
 ## Change and integration guidance
 

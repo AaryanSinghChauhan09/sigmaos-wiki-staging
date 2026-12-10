@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-network-config (stub removal 2026-12-08). |
+| `description` | SigmaOS SigmaOS-networkmanager-applet component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-applet |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian NetworkManager
+- None declared.
 
 ## Change and integration guidance
 

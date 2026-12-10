@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Altair declarative chart specification management for SigmaOS |
+| `description` | GitHub description is a placeholder; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-altair |
-| `engine` | data_engineering |
-| `category` | Data Engineering |
+| `engine` | unknown |
+| `category` | Unclassified |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian altair
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | auto-cpufreq wrapper — daemon status, freq stats, monitor. |
+| `description` | SigmaOS integration for auto-cpufreq governor: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-auto-cpufreq |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | bash |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

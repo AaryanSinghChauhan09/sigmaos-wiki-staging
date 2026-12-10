@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Display color temperature / night light. |
+| `description` | SigmaOS integration for Light theme: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-light |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | bash |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian light
+- Light theme
 
 ## Change and integration guidance
 

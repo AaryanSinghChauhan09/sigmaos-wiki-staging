@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Text editor model — settings store, syntax schemes, language detection |
+| `description` | Text Editor for SigmaOS SigmaOS-native component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-editor |
-| `engine` | text_editor |
-| `category` | Text Editors |
+| `engine` | -mint-editor |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Debian mousepad
+- native
 
 ## Change and integration guidance
 

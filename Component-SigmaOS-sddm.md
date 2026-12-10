@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian sddm
+- SDDM display manager
 
 ## Change and integration guidance
 

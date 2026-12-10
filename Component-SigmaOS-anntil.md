@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS sigmaos-anntil component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-anntil |
-| `engine` | component |
-| `category` | Components |
-| `language` | markdown |
+| `engine` | -anntil |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ClamAV
+- native
 
 ## Change and integration guidance
 

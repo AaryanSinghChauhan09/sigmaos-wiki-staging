@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-kernel (identical Supervisor scaffold; stub removal 2026-12-07). |
+| `description` | ReactOS NT-compatible kernel architecture integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-reactos |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- ReactOS
+- None declared.
 
 ## Change and integration guidance
 

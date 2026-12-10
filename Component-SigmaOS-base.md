@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS integration component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-base |
-| `engine` | component |
-| `category` | Components |
-| `language` | toml |
+| `engine` | -base |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- base-files
+- native
 
 ## Change and integration guidance
 

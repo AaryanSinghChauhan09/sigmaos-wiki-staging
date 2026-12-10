@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Blockly workspace model — JSON serialization, blocks/inputs/fields/next-chains |
+| `description` | blockly platform GUI toolkit component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-blockly |
 | `engine` | gui_toolkit |
 | `category` | Platform |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Blockly
+- None declared.
 
 ## Change and integration guidance
 

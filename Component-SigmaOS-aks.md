@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Azure Kubernetes Service model. |
+| `description` | GitHub description is a placeholder; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aks |
-| `engine` | cloud |
-| `category` | Cloud |
+| `engine` | unknown |
+| `category` | Unclassified |
 | `language` | rust |
 | `visibility` | public |
 

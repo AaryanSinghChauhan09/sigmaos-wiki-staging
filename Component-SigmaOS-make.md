@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Models makefiles, targets, dependencies, rules, variables, pattern rules, and build execution. |
+| `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-make |
 | `engine` | compiler_toolchain |
 | `category` | Compilers |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian make
+- None declared.
 
 ## Change and integration guidance
 

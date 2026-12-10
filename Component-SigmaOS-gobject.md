@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GObject-style type system — GType hierarchy, signals, ParamSpec validation |
+| `description` | GObject library compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gobject |
 | `engine` | Rust |
 | `category` | Library |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GLib
+- None declared.
 
 ## Change and integration guidance
 

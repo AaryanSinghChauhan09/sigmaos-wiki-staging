@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | bi analytics component for SigmaOS |
+| `description` | SigmaOS -bi-analytics component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bi-analytics |
-| `engine` | data_engineering |
-| `category` | Data Engineering |
+| `engine` | -bi-analytics |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Metabase
+- native
 
 ## Change and integration guidance
 

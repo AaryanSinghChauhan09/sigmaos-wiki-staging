@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-file-manager (stub removal 2026-12-08). |
+| `description` | Nemo file manager component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nemo |
 | `engine` | sysadmin |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian nemo
+- None declared.
 
 ## Change and integration guidance
 

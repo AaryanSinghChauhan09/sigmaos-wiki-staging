@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Application APIs 2 component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-application-apis-2 |
-| `engine` | common_lib |
-| `category` | Developer Tools |
+| `engine` | -application-apis-2 |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | osaka jade theme component for SigmaOS |
+| `description` | SigmaOS -osaka-jade-theme component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-osaka-jade-theme |
-| `engine` | theme_engine |
-| `category` | Desktop/UI |
-| `language` | toml |
+| `engine` | -osaka-jade-theme |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

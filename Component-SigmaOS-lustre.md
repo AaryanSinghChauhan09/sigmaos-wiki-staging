@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Lustre filesystem model — LNet networks, MGS/MDT/OST targets, mount options |
+| `description` | Lustre |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lustre |
 | `engine` | filesystem |
 | `category` | Filesystem |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian lustre
+- None declared.
 
 ## Change and integration guidance
 

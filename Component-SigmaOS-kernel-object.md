@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel object model — ELF symbol tables, modinfo, modalias matching |
+| `description` | kernel object component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-object |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
+- None declared.
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Database client toolkit: connection-string parsing, query result modeling, and migration management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dbearer |
-| `engine` | database |
-| `category` | Databases |
+| `engine` | -dbearer |
+| `category` | database |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libdbi
+- native
 
 ## Change and integration guidance
 

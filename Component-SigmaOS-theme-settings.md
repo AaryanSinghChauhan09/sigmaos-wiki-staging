@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Mint/GTK theme model — index.theme, gtk.css, color schemes |
+| `description` | Mint theme settings port for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-settings |
 | `engine` | theme_settings |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnome-control-center
+- None declared.
 
 ## Change and integration guidance
 

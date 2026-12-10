@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Bootloader control and management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bootctl |
-| `engine` | boot |
-| `category` | Boot |
+| `engine` | -bootctl |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-ab-boot` (not present in the current component registry)
 
 ## Inspirations
 
-- Debian GRUB
+- native
 
 ## Change and integration guidance
 

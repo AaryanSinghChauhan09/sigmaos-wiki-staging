@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS visual theme for gentoo-based systems |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-gentoo |
-| `engine` | theme_engine |
-| `category` | Desktop/UI |
-| `language` | markdown |
+| `engine` | -theme-gentoo |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gentoo
+- native
 
 ## Change and integration guidance
 

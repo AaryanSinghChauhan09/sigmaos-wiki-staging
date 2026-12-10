@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-service-files (stub removal 2026-12-08). |
+| `description` | Service unit manager (start/enable/mask/status) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd |
 | `engine` | unit_manager |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Change and integration guidance
 

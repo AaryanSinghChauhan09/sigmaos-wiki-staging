@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS integration component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-osquery |
-| `engine` | security |
-| `category` | Security |
-| `language` | toml |
+| `engine` | -osquery |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian osquery
+- native
 
 ## Change and integration guidance
 

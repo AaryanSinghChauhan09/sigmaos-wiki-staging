@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-theme-manager (stub removal 2026-12-08). |
+| `description` | Boot splash / plymouth theme manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-plymouth |
 | `engine` | plymouth |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian plymouth
+- None declared.
 
 ## Change and integration guidance
 

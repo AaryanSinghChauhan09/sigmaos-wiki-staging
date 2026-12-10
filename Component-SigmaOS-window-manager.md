@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-window-management-library (archived duplicate). |
+| `description` | Tiling and stacking window manager for SigmaOS managing workspaces, focus, layouts, and keybindings |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager |
 | `engine` | window_manager |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian i3
+- None declared.
 
 ## Change and integration guidance
 

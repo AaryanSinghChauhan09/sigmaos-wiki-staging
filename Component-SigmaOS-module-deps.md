@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel module dependency files — modules.dep/alias parsing, load ordering |
+| `description` | module deps component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-module-deps |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian depmod
+- None declared.
 
 ## Change and integration guidance
 

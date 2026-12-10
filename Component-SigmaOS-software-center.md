@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package catalog model — .desktop/AppStream parsing, search |
+| `description` | Application catalog with validated listings, exact ID lookup, title search, and Flatpak filtering; does not install applications |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-software-center |
 | `engine` | software_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian PackageKit
+- None declared.
 
 ## Change and integration guidance
 

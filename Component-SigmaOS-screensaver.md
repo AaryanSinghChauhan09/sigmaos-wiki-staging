@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian xscreensaver
+- SigmaOS screensaver
 
 ## Change and integration guidance
 

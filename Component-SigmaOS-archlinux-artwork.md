@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux artwork component for SigmaOS |
+| `description` | SigmaOS SigmaOS-archlinux-artwork component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-artwork |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Arch Linux
+- None declared.
 
 ## Change and integration guidance
 

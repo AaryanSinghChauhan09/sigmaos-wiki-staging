@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Theme manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-pack |
-| `engine` | theme_engine |
-| `category` | Desktop/UI |
+| `engine` | -theme-pack |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian lxappearance
+- native
 
 ## Change and integration guidance
 

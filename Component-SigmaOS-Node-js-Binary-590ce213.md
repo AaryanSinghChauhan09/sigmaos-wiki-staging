@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-Node.js-Binary (case-variant duplicate; stub removal 2026-12-07). |
+| `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-Node-js-Binary |
 | `engine` | language_runtime |
 | `category` | Languages |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Node.js
+- None declared.
 
 ## Change and integration guidance
 

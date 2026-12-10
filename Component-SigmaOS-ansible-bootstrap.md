@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Ansible-based configuration bootstrap for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ansible-bootstrap |
-| `engine` | sysadmin |
-| `category` | DevOps |
+| `engine` | -ansible-bootstrap |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Debian Ansible
+- native
 
 ## Change and integration guidance
 

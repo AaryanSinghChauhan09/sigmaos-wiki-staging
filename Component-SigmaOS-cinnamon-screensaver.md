@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-desktop-environment (stub removal 2026-12-08). |
+| `description` | Cinnamon screensaver component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-screensaver |
 | `engine` | screensaver |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian cinnamon-screensaver
+- None declared.
 
 ## Change and integration guidance
 

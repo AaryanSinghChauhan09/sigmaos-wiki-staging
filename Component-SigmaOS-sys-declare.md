@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Declarative system configuration with diff-and-apply |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sys-declare |
-| `engine` | configurator |
-| `category` | System Services |
+| `engine` | -sys-declare |
+| `category` | config |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- NixOS
+- native
 
 ## Change and integration guidance
 

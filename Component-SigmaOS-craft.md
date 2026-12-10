@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | craft component for SigmaOS |
+| `description` | SigmaOS -craft component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft |
-| `engine` | craft_core |
-| `category` | Creative |
+| `engine` | -craft |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

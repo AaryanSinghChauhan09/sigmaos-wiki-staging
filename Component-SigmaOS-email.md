@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | email component for SigmaOS |
+| `description` | SigmaOS -email component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-email |
-| `engine` | messaging |
-| `category` | Messaging |
+| `engine` | -email |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Thunderbird
+- native
 
 ## Change and integration guidance
 

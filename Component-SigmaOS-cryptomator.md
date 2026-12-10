@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Cryptomator vault management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cryptomator |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -cryptomator |
+| `category` | tools |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Cryptomator
+- native
 
 ## Change and integration guidance
 

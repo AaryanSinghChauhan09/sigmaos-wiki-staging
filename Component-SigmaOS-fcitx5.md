@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian fcitx5
+- None declared.
 
 ## Change and integration guidance
 

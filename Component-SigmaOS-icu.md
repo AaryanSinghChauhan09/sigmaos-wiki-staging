@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ICU-style locale identifier model — parsing, keywords, fallback chains |
+| `description` | ICU |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-icu |
 | `engine` | localization |
 | `category` | Localization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- ICU
+- None declared.
 
 ## Change and integration guidance
 

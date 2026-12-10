@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Amazon Prime video downloader model. |
+| `description` | GitHub description is a placeholder; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amazon-prime-dl |
 | `engine` | media_tool |
 | `category` | Multimedia |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian amazon-prime-downloader
+- None declared.
 
 ## Change and integration guidance
 

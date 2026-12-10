@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Godot .tscn scene model — node tree, ext/sub-resources, signal connections |
+| `description` | Godot Rust runtime compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-godot-rust |
 | `engine` | Rust |
 | `category` | Runtime |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- godot-rust
+- None declared.
 
 ## Change and integration guidance
 

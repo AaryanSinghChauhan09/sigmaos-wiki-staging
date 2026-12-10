@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Encryption key lifecycle management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-key-manager |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -key-manager |
+| `category` | security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GNOME Keyring
+- native
 
 ## Change and integration guidance
 

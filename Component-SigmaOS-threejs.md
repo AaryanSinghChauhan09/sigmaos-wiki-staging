@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | three.js scene-graph model — nodes, transforms, materials, geometries |
+| `description` | Three.js graphics runtime compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-threejs |
 | `engine` | Rust |
 | `category` | Runtime |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian three.js
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Debian preseed/answer-file model — debconf-set-selections parsing |
+| `description` | Preseed |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-preseed |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian preseed
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  screenshot component for SigmaOS |
+| `description` | SigmaOS integration for SigmaOS screenshot: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-screenshot |
 | `engine` | app_integration |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian flameshot
+- SigmaOS screenshot
 
 ## Change and integration guidance
 

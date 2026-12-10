@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Driver registration, compatible-ID device matching, and probe/bind/remove lifecycle for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-driver-framework |
-| `engine` | storage |
-| `category` | Storage |
+| `engine` | -driver-framework |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel driver model
+- native
 
 ## Change and integration guidance
 

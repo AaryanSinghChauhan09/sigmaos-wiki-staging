@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-vpn-manager (thin scaffold/placeholder; stub removal 2026-12-07). |
+| `description` | SigmaOS integration component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wireguard |
-| `engine` | vpn_manager |
-| `category` | Network |
-| `language` | toml |
+| `engine` | -wireguard |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian wireguard
+- native
 
 ## Change and integration guidance
 

@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libstdc++6
+- None declared.
 
 ## Change and integration guidance
 

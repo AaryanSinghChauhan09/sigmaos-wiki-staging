@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Looker Studio report and datasource connector for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lookerstudio |
-| `engine` | data_engineering |
-| `category` | Data Engineering |
+| `engine` | -lookerstudio |
+| `category` | data-science |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Looker
+- native
 
 ## Change and integration guidance
 

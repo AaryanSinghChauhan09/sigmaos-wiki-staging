@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Unified EFI boot entry manager with generation-aware ordering |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-efi-boot |
-| `engine` | boot |
-| `category` | Boot |
+| `engine` | -efi-boot |
+| `category` | boot |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- systemd-boot
+- native
 
 ## Change and integration guidance
 

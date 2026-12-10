@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Skyvia cloud data integration and backup for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-skyvia |
-| `engine` | cloud_provider |
-| `category` | Cloud |
+| `engine` | -skyvia |
+| `category` | data-science |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Deja Dup
+- native
 
 ## Change and integration guidance
 

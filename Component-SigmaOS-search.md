@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | System search — unified fd/ripgrep/plocate CLI: files by name, content search, locate index, update. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-search |
-| `engine` | messaging |
-| `category` | Messaging |
-| `language` | bash |
+| `engine` | -search |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian catfish
+- native
 
 ## Change and integration guidance
 

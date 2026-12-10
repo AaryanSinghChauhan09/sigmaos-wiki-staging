@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-desktop-app-platform (stub removal 2026-12-08). |
+| `description` | System tray icon host (XAppStatusIcon) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tray-icon |
 | `engine` | tray_icon |
 | `category` | Desktop/UI |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian CopyQ
+- None declared.
 
 ## Change and integration guidance
 

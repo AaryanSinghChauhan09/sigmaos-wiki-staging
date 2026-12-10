@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Provides ActivityPub protocol implementation for federated social networking, including actors, activities, objects, and federation with other servers. |
+| `description` | This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-activitypub. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-activitypub |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Mastodon
+- None declared.
 
 ## Change and integration guidance
 

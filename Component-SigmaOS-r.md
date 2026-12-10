@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | R package management — DESCRIPTION parser, dependency resolution, library layout |
+| `description` | R language support component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-r |
-| `engine` | language_runtime |
-| `category` | Languages |
+| `engine` | -r |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- R
+- native
 
 ## Change and integration guidance
 

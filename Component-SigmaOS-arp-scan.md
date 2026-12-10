@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian arp-scan
+- SigmaOS-arp-scan
 
 ## Change and integration guidance
 

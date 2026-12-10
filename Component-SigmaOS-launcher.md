@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-quick-launcher (archived duplicate). |
+| `description` | SigmaOS application launcher and quick access |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-launcher |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian rofi
+- None declared.
 
 ## Change and integration guidance
 

@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | DNS configuration and diagnostics — resolvectl/systemd-resolved wrapper: status, current servers, global set/reset, test resolution. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dns |
-| `engine` | network |
-| `category` | Networking |
-| `language` | bash |
+| `engine` | -dns |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-resolved
+- native
 
 ## Change and integration guidance
 

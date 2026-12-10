@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Crontab manager — list/edit/add/remove. |
+| `description` | Cron daemon and scheduled task engine extracted from SigmaOS-system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cron |
 | `engine` | common_lib |
 | `category` | System Services |
-| `language` | bash |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian cron
+- None declared.
 
 ## Change and integration guidance
 

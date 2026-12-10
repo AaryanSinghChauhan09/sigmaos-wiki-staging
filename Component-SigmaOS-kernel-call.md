@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  kernel call component for SigmaOS |
+| `description` | Kernel call component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call |
 | `engine` | kernel_core |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian strace
+- None declared.
 
 ## Change and integration guidance
 

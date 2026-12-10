@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  pacman frontend component for SigmaOS |
+| `description` | Pacman frontend for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-frontend |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian pacman
+- None declared.
 
 ## Change and integration guidance
 

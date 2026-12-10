@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Application launcher |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-quick-launcher |
-| `engine` | network |
-| `category` | Networking |
+| `engine` | -quick-launcher |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Debian rofi
+- native
 
 ## Change and integration guidance
 

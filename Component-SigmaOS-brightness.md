@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  brightness component for SigmaOS |
+| `description` | SigmaOS integration for SigmaOS brightness: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-brightness |
 | `engine` | app_integration |
 | `category` | Applications |

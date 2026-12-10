@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Check for available package updates without installing. Inspired by Arch Linux checkupdates from pacman-contrib. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-checkupdates |
-| `engine` | package_manager |
-| `category` | Package Management |
-| `language` | bash |
+| `engine` | -checkupdates |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-pacman` (not present in the current component registry)
 
 ## Inspirations
 
-- pacman-contrib
+- native
 
 ## Change and integration guidance
 

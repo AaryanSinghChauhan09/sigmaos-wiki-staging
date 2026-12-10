@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  guide user component for SigmaOS |
+| `description` | User guide |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-guide-user |
 | `engine` | docs_site |
 | `category` | Documentation |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian yelp
+- None declared.
 
 ## Change and integration guidance
 

@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS system state backup/restore — timestamped compressed archives with rotation. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-state-archive |
-| `engine` | storage |
-| `category` | Storage |
-| `language` | bash |
+| `engine` | -state-archive |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-snapshot` (not present in the current component registry)
 
 ## Inspirations
 
-- Debian Deja Dup
+- native
 
 ## Change and integration guidance
 

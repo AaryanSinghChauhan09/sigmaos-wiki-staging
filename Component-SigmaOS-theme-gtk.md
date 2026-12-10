@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for GTK3 theme settings: package management, config deployment, and CLI helpers. |
+| `description` | GTK3 theme engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-gtk |
 | `engine` | app_integration |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnome-control-center
+- None declared.
 
 ## Change and integration guidance
 

@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Add packages to a local pacman repository. Build repository database and manage local packages. Inspired by Arch Linux repo-add. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repo-add |
-| `engine` | vcs |
-| `category` | Version Control |
-| `language` | bash |
+| `engine` | -repo-add |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-pacman` (not present in the current component registry)
 
 ## Inspirations
 
-- apt
+- native
 
 ## Change and integration guidance
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Btrfs filesystem manager — subvolumes, snapshots, scrub, balance. |
+| `description` | Btrfs filesystem component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs |
 | `engine` | filesystem |
 | `category` | System Services |
-| `language` | bash |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian btrfs-progs
+- None declared.
 
 ## Change and integration guidance
 

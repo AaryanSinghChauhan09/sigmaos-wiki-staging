@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian boxes
+- archlinux/boxes
 
 ## Change and integration guidance
 

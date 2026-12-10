@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Filesystem-aware defrag/optimize. |
+| `description` | Filesystem defragmentation manager extracted from SigmaOS-system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-defrag |
 | `engine` | common_lib |
 | `category` | System Services |
-| `language` | bash |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Linux VFS
+- None declared.
 
 ## Change and integration guidance
 

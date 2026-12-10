@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Sandboxed desktop portal for file chooser, notifications, and screen capture |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wayland-portal |
-| `engine` | desktop_portal |
-| `category` | Display Server |
+| `engine` | -wayland-portal |
+| `category` | desktop |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian xdg-desktop-portal
+- native
 
 ## Change and integration guidance
 

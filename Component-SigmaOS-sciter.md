@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Sciter embeddable HTML/CSS/JS UI engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sciter |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -sciter |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Sciter
+- native
 
 ## Change and integration guidance
 

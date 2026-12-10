@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | VDPAU driver registry, wrapper config, backend dispatch |
+| `description` | VDPAU |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vdpau |
 | `engine` | multimedia |
 | `category` | Multimedia |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- VDPAU
+- None declared.
 
 ## Change and integration guidance
 

@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Shiny interactive web app runtime |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-shiny |
-| `engine` | language_runtime |
-| `category` | Languages |
+| `engine` | -shiny |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Shiny
+- native
 
 ## Change and integration guidance
 

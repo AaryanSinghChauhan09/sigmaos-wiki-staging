@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-profile-spec |
-| `engine` | documentation |
-| `category` | Documentation |
-| `language` | markdown |
+| `engine` | -profile-spec |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- NixOS
+- native
 
 ## Change and integration guidance
 

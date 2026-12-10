@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ab boot component for SigmaOS |
+| `description` | SigmaOS -ab-boot component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ab-boot |
-| `engine` | boot |
-| `category` | Boot |
+| `engine` | -ab-boot |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

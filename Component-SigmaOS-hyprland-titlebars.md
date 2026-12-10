@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | hyprland titlebars component for SigmaOS |
+| `description` | SigmaOS -hyprland-titlebars component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hyprland-titlebars |
-| `engine` | window_manager |
-| `category` | Desktop |
-| `language` | cpp |
+| `engine` | -hyprland-titlebars |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Omarchy Hyprland titlebars
+- native
 
 ## Change and integration guidance
 

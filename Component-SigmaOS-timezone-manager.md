@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS sigmaos-timezone-manager component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager |
-| `engine` | sysadmin |
-| `category` | System Services |
+| `engine` | -timezone-manager |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian tzdata
+- native
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | System-wide settings management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-settings-manager |
-| `engine` | configurator |
-| `category` | System Services |
+| `engine` | -settings-manager |
+| `category` | system |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnome-control-center
+- native
 
 ## Change and integration guidance
 

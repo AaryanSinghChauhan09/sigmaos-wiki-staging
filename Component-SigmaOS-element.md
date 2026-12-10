@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Element/Matrix client config manager (rooms, servers, env-var tokens) in Rust |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-element |
-| `engine` | messaging |
-| `category` | Messaging |
+| `engine` | -element |
+| `category` | tools |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Element
+- native
 
 ## Change and integration guidance
 

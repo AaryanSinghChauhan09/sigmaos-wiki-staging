@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian darktable
+- darktable photo workflow
 
 ## Change and integration guidance
 

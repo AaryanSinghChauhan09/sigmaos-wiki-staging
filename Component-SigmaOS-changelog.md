@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS changelog management for rolling releases |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-changelog |
-| `engine` | documentation |
-| `category` | Documentation |
+| `engine` | -changelog |
+| `category` | system |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian dpkg-parsechangelog
+- native
 
 ## Change and integration guidance
 

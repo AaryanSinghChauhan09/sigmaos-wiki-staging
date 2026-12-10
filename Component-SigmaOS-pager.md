@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | pager component for SigmaOS |
+| `description` | SigmaOS -pager component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pager |
-| `engine` | service_daemon |
-| `category` | System Services |
-| `language` | qml |
+| `engine` | -pager |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian less
+- native
 
 ## Change and integration guidance
 

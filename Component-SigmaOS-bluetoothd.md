@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Bluetooth device manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bluetoothd |
-| `engine` | network |
-| `category` | Networking |
+| `engine` | -bluetoothd |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Debian bluez
+- native
 
 ## Change and integration guidance
 

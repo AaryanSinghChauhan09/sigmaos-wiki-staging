@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SQL query engine and schema management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sql |
-| `engine` | database |
-| `category` | Databases |
+| `engine` | -sql |
+| `category` | data-science |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- SQL
+- native
 
 ## Change and integration guidance
 

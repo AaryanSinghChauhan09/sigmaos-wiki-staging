@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- ICCCM/EWMH
+- None declared.
 
 ## Change and integration guidance
 

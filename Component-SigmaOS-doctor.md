@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS system diagnostics — checks boot/session, display, network, audio, disk, and update health with plain-language results and safe next steps. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-doctor |
-| `engine` | diagnostics |
-| `category` | System |
-| `language` | bash |
+| `engine` | -doctor |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-logind
+- native
 
 ## Change and integration guidance
 

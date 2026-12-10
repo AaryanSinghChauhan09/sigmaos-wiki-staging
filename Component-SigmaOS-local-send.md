@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | LocalSend file transfer management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-local-send |
-| `engine` | lan_share |
-| `category` | Network |
+| `engine` | -local-send |
+| `category` | tools |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian filezilla
+- native
 
 ## Change and integration guidance
 

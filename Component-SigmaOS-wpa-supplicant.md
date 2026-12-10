@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Wi-Fi supplicant integration — WPA/WPA2/WPA3 client management (Networking) |
+| `description` | GitHub repository has no published branch; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wpa-supplicant |
 | `engine` | wireless_daemon |
 | `category` | Networking |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian wpasupplicant
+- None declared.
 
 ## Change and integration guidance
 

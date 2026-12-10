@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-office (office suite). |
+| `description` | HTML parser, sanitizer, validator, and text extractor with CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-html |
 | `engine` | office |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian LibreOffice
+- None declared.
 
 ## Change and integration guidance
 

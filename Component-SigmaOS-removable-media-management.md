@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Removable media inventory — lsblk/udisksctl parsing |
+| `description` | Removable Media Management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-removable-media-management |
 | `engine` | filesystem |
 | `category` | Filesystem |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- udisks2
+- None declared.
 
 ## Change and integration guidance
 

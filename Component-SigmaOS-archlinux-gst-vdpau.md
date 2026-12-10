@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux gst vdpau component for SigmaOS |
+| `description` | SigmaOS component repository |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gst-vdpau |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Arch Linux
+- None declared.
 
 ## Change and integration guidance
 

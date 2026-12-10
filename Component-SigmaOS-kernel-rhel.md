@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | RHEL kernel meta-component for SigmaOS fallback compatibility. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-rhel |
-| `engine` | kernel_subsystem |
-| `category` | Kernel |
-| `language` | markdown |
+| `engine` | -kernel-rhel |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
+- native
 
 ## Change and integration guidance
 

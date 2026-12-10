@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Filesystem manager — mounts, fsck hints, mount units. |
+| `description` | SigmaOS filesystem abstractions and VFS layer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fs |
 | `engine` | vfs_core |
 | `category` | System Services |
-| `language` | bash |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Linux VFS
+- None declared.
 
 ## Change and integration guidance
 

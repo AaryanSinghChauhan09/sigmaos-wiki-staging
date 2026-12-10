@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Enhanced package search with pretty output. Search by name, description, or files with colorized results. Inspired by Arch Linux pacsearch. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacsearch |
-| `engine` | messaging |
-| `category` | Messaging |
-| `language` | bash |
+| `engine` | -pacsearch |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-pacman` (not present in the current component registry)
 
 ## Inspirations
 
-- Debian catfish
+- native
 
 ## Change and integration guidance
 

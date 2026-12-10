@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-hardware (archived duplicate). |
+| `description` | Hardware compatibility database: GPU, WiFi, BT, audio, suspend/resume validation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-matrix |
 | `engine` | network |
 | `category` | Networking |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Element
+- None declared.
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Flet Python Flutter UI framework integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flet |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -flet |
+| `category` | platform |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Python
+- native
 
 ## Change and integration guidance
 

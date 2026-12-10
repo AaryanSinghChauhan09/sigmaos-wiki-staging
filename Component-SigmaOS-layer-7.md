@@ -5,16 +5,16 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7.git](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | SigmaOS sigmaos-layer-7 component |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7.git |
-| `engine` | protocol_lib |
-| `category` | Networking |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7 |
+| `engine` | -layer-7 |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- native
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  pciutils component for SigmaOS |
+| `description` | SigmaOS SigmaOS-pciutils component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pciutils |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian pciutils
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mkinitramfs-style initramfs builder — conf.d parsing, hooks, image naming |
+| `description` | initramfs tools component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs-tools |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian initramfs-tools
+- None declared.
 
 ## Change and integration guidance
 

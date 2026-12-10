@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- omacom/sigmaos-pkgs
+- None declared.
 
 ## Change and integration guidance
 

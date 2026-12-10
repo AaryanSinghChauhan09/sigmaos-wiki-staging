@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-dots (thin scaffold/placeholder; stub removal 2026-12-07). |
+| `description` | Dotfiles manager (dots-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dots-configuration |
 | `engine` | dots |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GNU Stow
+- None declared.
 
 ## Change and integration guidance
 

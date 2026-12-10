@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | VM management — virsh/qemu-img. |
+| `description` | Virtualization component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-virtualization |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | bash |
+| `language` | unknown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian qemu-utils
+- None declared.
 
 ## Change and integration guidance
 

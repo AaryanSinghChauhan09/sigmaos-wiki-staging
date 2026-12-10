@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Package building and bundling |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-package-builder |
-| `engine` | package_manager |
-| `category` | Package Management |
+| `engine` | -package-builder |
+| `category` | development |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian dpkg-buildpackage
+- native
 
 ## Change and integration guidance
 

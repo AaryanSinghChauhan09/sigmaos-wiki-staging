@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | labwc rc.xml model — Openbox-style XML config parsing |
+| `description` |  labwc |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-labwc |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian labwc
+- None declared.
 
 ## Change and integration guidance
 

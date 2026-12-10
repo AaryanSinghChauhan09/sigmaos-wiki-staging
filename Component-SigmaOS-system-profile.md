@@ -13,18 +13,20 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Declarative whole-system profile composing all component configs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-profile |
-| `engine` | configurator |
-| `category` | System Services |
+| `engine` | -system-profile |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-config-system` (not present in the current component registry)
+- `sigmaos-shell-config` (not present in the current component registry)
+- `sigmaos-update-system` (not present in the current component registry)
 
 ## Inspirations
 
-- NixOS
+- native
 
 ## Change and integration guidance
 

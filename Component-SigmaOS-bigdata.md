@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | bigdata component for SigmaOS |
+| `description` | SigmaOS -bigdata component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bigdata |
-| `engine` | data_engineering |
-| `category` | Big Data |
+| `engine` | -bigdata |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Apache Hadoop
+- native
 
 ## Change and integration guidance
 

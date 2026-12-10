@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | localectl component for SigmaOS |
+| `description` | Locale and keyboard configuration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-localectl |
-| `engine` | internationalization |
-| `category` | i18n |
+| `engine` | -localectl |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- native
 
 ## Change and integration guidance
 

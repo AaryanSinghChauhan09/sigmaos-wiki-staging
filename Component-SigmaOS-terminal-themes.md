@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal theme parser/editor — sectioned & flat formats, get/set/list/info CLI |
+| `description` | Terminal themes component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-themes |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian foot
+- None declared.
 
 ## Change and integration guidance
 

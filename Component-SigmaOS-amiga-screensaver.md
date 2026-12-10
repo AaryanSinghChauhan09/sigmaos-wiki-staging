@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | amiga screensaver component for SigmaOS |
+| `description` | SigmaOS -amiga-screensaver component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amiga-screensaver |
-| `engine` | desktop |
-| `category` | Desktop |
-| `language` | json |
+| `engine` | -amiga-screensaver |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian xscreensaver
+- native
 
 ## Change and integration guidance
 

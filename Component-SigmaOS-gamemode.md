@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Feral GameMode wrapper — dbus status/start/stop, gamemoderun. |
+| `description` | SigmaOS SigmaOS-gamemode component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gamemode |
 | `engine` | component |
 | `category` | Components |
-| `language` | bash |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gamemode
+- None declared.
 
 ## Change and integration guidance
 

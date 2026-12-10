@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Audio device and mixer manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-audio-mixer |
-| `engine` | media_player |
-| `category` | Multimedia |
+| `engine` | -audio-mixer |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Debian ALSA
+- native
 
 ## Change and integration guidance
 

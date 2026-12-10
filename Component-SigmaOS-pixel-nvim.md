@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | pixel.nvim component for SigmaOS |
+| `description` | SigmaOS -pixel.nvim component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pixel.nvim |
-| `engine` | text_editor |
-| `category` | Text Editors |
-| `language` | markdown |
+| `engine` | -pixel.nvim |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- NeoVim
+- native
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Portage package-db model — /var/db/pkg, .ebuild atoms, emerge sets |
+| `description` | Gentoo Portage package management compatibility layer with ebuild support, USE flags, and source-based compilation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-portage |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gentoo
+- None declared.
 
 ## Change and integration guidance
 

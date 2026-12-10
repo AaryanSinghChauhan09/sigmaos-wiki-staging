@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Distributed node registry and cluster management for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-cluster |
-| `engine` | service_daemon |
-| `category` | Kernel |
-| `language` | markdown |
+| `engine` | -kernel-cluster |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
+- native
 
 ## Change and integration guidance
 

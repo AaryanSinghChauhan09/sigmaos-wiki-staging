@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Locale manager for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-locale-manager |
-| `engine` | internationalization |
-| `category` | i18n |
+| `engine` | -locale-manager |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian locales
+- native
 
 ## Change and integration guidance
 

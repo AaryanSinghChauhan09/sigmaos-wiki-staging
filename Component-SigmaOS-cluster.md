@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Distributed node registry, heartbeat tracking, and deterministic leader election for SigmaOS clusters. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cluster |
-| `engine` | service_daemon |
-| `category` | System Services |
+| `engine` | -cluster |
+| `category` | distributed-systems |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Heartbeat
+- native
 
 ## Change and integration guidance
 

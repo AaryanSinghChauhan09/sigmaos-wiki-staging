@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux fscrypt component for SigmaOS |
+| `description` | SigmaOS component repository |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fscrypt |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian fscrypt
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  tools component for SigmaOS |
+| `description` | Installer, ISO builder, updater, rollback, packaging, and CI tooling |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools |
 | `engine` | installer |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Notification routing engine plus backend dispatch |
+| `description` | notifier chains component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-notifier-chains |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian libnotify
+- None declared.
 
 ## Change and integration guidance
 

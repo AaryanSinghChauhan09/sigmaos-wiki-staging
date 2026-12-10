@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Notepad++ text editor integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-notepadpp |
-| `engine` | text_editor |
-| `category` | Text Editors |
+| `engine` | -notepadpp |
+| `category` | tools |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian xed
+- native
 
 ## Change and integration guidance
 

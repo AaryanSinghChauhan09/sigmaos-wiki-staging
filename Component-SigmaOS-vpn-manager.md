@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | VPN profile and connection management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vpn-manager |
-| `engine` | network |
-| `category` | Networking |
+| `engine` | -vpn-manager |
+| `category` | network |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian NetworkManager-openvpn
+- native
 
 ## Change and integration guidance
 

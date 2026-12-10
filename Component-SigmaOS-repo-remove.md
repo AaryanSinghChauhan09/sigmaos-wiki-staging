@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Remove packages from a local pacman repository. Manage local repository database. Inspired by Arch Linux repo-remove. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repo-remove |
-| `engine` | vcs |
-| `category` | Version Control |
-| `language` | bash |
+| `engine` | -repo-remove |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-pacman` (not present in the current component registry)
 
 ## Inspirations
 
-- apt
+- native
 
 ## Change and integration guidance
 

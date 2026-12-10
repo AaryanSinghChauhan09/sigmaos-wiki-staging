@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Security audit event logging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-audit-manager |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -audit-manager |
+| `category` | security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian auditd
+- native
 
 ## Change and integration guidance
 

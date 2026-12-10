@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-system-service (stub removal 2026-12-08). |
+| `description` | SigmaOS sigmaos-system-service-3 component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-3 |
-| `engine` | service_daemon |
-| `category` | System Services |
+| `engine` | -system-service-3 |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- systemd
+- native
 
 ## Change and integration guidance
 

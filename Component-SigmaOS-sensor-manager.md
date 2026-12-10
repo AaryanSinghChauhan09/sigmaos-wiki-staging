@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Hardware sensor monitoring |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sensor-manager |
-| `engine` | iot |
-| `category` | IoT |
+| `engine` | -sensor-manager |
+| `category` | hardware |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian lm-sensors
+- native
 
 ## Change and integration guidance
 

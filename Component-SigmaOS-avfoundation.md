@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | AVFoundation-style media model — assets, tracks, time ranges, capture devices |
+| `description` | avfoundation component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-avfoundation |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian ffmpeg
+- None declared.
 
 ## Change and integration guidance
 

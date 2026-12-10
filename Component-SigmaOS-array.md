@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Growable SigmaArray container with capacity instrumentation; interactive CLI |
+| `description` | Array component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-array |
 | `engine` | common_lib |
 | `category` | Developer Tools |

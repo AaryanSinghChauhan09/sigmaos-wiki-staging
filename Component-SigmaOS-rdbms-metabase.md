@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-sql (database suite). |
+| `description` | SigmaOS RDBMS Metabase - Metabase analytics query engine integration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-metabase |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Metabase
+- None declared.
 
 ## Change and integration guidance
 

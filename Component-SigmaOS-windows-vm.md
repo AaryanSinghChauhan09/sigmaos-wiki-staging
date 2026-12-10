@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | windows vm component for SigmaOS |
+| `description` | SigmaOS -windows-vm component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-windows-vm |
-| `engine` | virtualization |
-| `category` | Virtualization |
-| `language` | c |
+| `engine` | -windows-vm |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- QEMU
+- native
 
 ## Change and integration guidance
 

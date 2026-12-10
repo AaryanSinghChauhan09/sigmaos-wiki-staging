@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  kdeconnect gui component for SigmaOS |
+| `description` | SigmaOS integration for KDE Connect GUI: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect-gui |
 | `engine` | app_integration |
 | `category` | Applications |

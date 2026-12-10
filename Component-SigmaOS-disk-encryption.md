@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Disk encryption management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-disk-encryption |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -disk-encryption |
+| `category` | security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- cryptsetup
+- native
 
 ## Change and integration guidance
 

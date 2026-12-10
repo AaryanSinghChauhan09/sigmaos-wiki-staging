@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Secure Boot enrolment and EFI binary signing for installed SigmaOS systems |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-secureboot |
-| `engine` | boot |
-| `category` | Boot |
-| `language` | bash |
+| `engine` | -secureboot |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-tpm` (not present in the current component registry)
 
 ## Inspirations
 
-- Debian shim-signed
+- native
 
 ## Change and integration guidance
 

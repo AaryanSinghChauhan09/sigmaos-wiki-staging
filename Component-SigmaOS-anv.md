@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Intel ANV Vulkan driver model — PCI device-ID to GPU generation tables |
+| `description` | ANV |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-anv |
 | `engine` | graphics |
 | `category` | Graphics |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- ANV (Mesa)
+- None declared.
 
 ## Change and integration guidance
 

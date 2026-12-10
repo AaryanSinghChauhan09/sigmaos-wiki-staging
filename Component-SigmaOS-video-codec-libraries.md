@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Codec registry — fourcc/RFC6381/ffmpeg tags, stream probing |
+| `description` | Video Codec Libraries |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-video-codec-libraries |
 | `engine` | multimedia |
 | `category` | Multimedia |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GStreamer
+- None declared.
 
 ## Change and integration guidance
 

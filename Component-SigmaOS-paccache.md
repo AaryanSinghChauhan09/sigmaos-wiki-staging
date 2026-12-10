@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Clean pacman package cache. Removes old package versions while keeping recent ones for rollback. Inspired by Arch Linux paccache. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-paccache |
-| `engine` | storage |
-| `category` | Storage |
+| `engine` | -paccache |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-pacman` (not present in the current component registry)
 
 ## Inspirations
 
-- Debian pacman-contrib
+- native
 
 ## Change and integration guidance
 

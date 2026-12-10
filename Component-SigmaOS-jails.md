@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS Jails — lightweight process, filesystem, and capability isolation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jails |
-| `engine` | virtualization |
-| `category` | Virtualization |
+| `engine` | -jails |
+| `category` | security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Linux VFS
+- native
 
 ## Change and integration guidance
 

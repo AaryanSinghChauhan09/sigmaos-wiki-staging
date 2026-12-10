@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | BTRFS snapshot lifecycle management with Command, Factory, Singleton patterns |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-snapshot-manager |
-| `engine` | package_manager |
-| `category` | Package Management |
+| `engine` | -snapshot-manager |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Snapper
+- native
 
 ## Change and integration guidance
 

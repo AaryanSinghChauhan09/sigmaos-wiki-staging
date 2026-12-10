@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07). |
+| `description` | SigmaOS BSD Karma - Community-driven BSD with package reputation scoring |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-karma |
-| `engine` | testing |
-| `category` | Testing |
+| `engine` | component |
+| `category` | Components |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- FreeBSD
+- None declared.
 
 ## Change and integration guidance
 

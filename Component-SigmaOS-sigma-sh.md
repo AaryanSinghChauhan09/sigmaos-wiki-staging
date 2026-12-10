@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Rescue shell with builtins (ls, ps, mem, reboot, launch) for boot debugging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-sh |
-| `engine` | sigmaos_component |
-| `category` | System Services |
+| `engine` | -sigma-sh |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- native
 
 ## Change and integration guidance
 

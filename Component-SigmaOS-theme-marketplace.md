@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  theme marketplace component for SigmaOS |
+| `description` | Community theme marketplace |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace |
 | `engine` | theme_marketplace |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GNOME Tweaks
+- None declared.
 
 ## Change and integration guidance
 

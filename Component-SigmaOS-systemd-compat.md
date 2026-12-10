@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd compat component for SigmaOS |
+| `description` | systemd compatibility layer with service management, unit file parsing, target management, journal logging, and cgroup support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-compat |
 | `engine` | Rust |
 | `category` | Init System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Change and integration guidance
 

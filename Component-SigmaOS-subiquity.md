@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Curtin storage config parser — storage.config rows, curtin commands |
+| `description` | Subiquity |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-subiquity |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Subiquity
+- None declared.
 
 ## Change and integration guidance
 

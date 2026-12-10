@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | pywebview lightweight Python webview wrapper |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pywebview |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -pywebview |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Debian Python
+- native
 
 ## Change and integration guidance
 

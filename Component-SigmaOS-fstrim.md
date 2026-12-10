@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | TRIM/discard management for SSDs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fstrim |
-| `engine` | storage |
-| `category` | Storage |
+| `engine` | -fstrim |
+| `category` | storage |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- util-linux fstrim
+- native
 
 ## Change and integration guidance
 

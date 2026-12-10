@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | OpenRC init system component for SigmaOS. Provides /etc/init.d/ service scripts for SigmaOS services and sets the default runlevel to boot. The installer can select this init system via the TUI. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-init-openrc |
-| `engine` | init_system |
-| `category` | System Services |
-| `language` | bash |
+| `engine` | -init-openrc |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian OpenRC
+- native
 
 ## Change and integration guidance
 

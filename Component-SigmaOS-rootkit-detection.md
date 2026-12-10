@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | chkrootkit/rkhunter-style integrity checks plus backend dispatch |
+| `description` | Rootkit Detection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rootkit-detection |
 | `engine` | security |
 | `category` | Security |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian chkrootkit
+- None declared.
 
 ## Change and integration guidance
 

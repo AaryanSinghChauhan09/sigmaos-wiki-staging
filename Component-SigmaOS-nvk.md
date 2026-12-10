@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | NVK (NVIDIA Vulkan) driver model — GPU architecture device tables |
+| `description` | NVK |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nvk |
 | `engine` | graphics |
 | `category` | Graphics |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- NVK (Mesa)
+- None declared.
 
 ## Change and integration guidance
 

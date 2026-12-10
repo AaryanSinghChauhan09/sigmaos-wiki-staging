@@ -11,9 +11,9 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-herdr (archived duplicate). |
+| `description` | Runtime agent and live coding environment for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-herdr-runtime |
-| `engine` | herdr |
+| `engine` | unknown |
 | `category` | Developer Tools |
 | `language` | unknown |
 | `visibility` | public |

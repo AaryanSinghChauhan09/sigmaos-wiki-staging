@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | OCI container runtime: image unpacking plans, container config generation, namespace/cgroup setup specs, and lifecycle state machine for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-container-runtime |
-| `engine` | virtualization |
-| `category` | Virtualization |
+| `engine` | -container-runtime |
+| `category` | container-runtime |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Podman
+- native
 
 ## Change and integration guidance
 

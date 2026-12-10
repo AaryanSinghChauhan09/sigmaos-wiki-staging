@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ThreadSanitizer model — report parsing, suppression files |
+| `description` | ThreadSanitizer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-threadsanitizer |
 | `engine` | development |
 | `category` | Development |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GCC
+- None declared.
 
 ## Change and integration guidance
 

@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | GOG Galaxy client launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gog |
-| `engine` | game |
-| `category` | Games |
-| `language` | bash |
+| `engine` | -gog |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian rofi
+- native
 
 ## Change and integration guidance
 

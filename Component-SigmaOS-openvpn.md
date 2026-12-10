@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-networkmanager-openvpn (thin scaffold/placeholder; stub removal 2026-12-07). |
+| `description` | SigmaOS integration for OpenVPN: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openvpn |
 | `engine` | app_integration |
 | `category` | Applications |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian openvpn
+- OpenVPN
 
 ## Change and integration guidance
 

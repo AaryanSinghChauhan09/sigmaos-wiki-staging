@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CUPS model — cupsd.conf directives, printers.conf, PPD handling |
+| `description` | Printer Sharing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-printer-sharing |
 | `engine` | printing |
 | `category` | Printing |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- CUPS
+- None declared.
 
 ## Change and integration guidance
 

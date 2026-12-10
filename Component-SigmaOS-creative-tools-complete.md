@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Creative tools suite manager — installs/checks the creative suite via sigmaos-pm. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-creative-tools-complete |
-| `engine` | app_integration |
-| `category` | Creative |
-| `language` | bash |
+| `engine` | -creative-tools-complete |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GIMP
+- native
 
 ## Change and integration guidance
 

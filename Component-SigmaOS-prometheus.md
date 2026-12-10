@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Prometheus monitoring service manager. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus |
-| `engine` | monitoring |
-| `category` | System Services |
+| `engine` | -prometheus |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian prometheus
+- native
 
 ## Change and integration guidance
 

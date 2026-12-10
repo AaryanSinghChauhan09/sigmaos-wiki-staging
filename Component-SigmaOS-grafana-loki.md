@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Grafana Loki log aggregation service manager. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-grafana-loki |
-| `engine` | logging |
-| `category` | System Services |
-| `language` | bash |
+| `engine` | -grafana-loki |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Grafana
+- native
 
 ## Change and integration guidance
 

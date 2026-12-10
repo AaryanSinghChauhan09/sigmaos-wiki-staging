@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logrotate |
-| `engine` | sysadmin |
-| `category` | System Services |
+| `engine` | -logrotate |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian logrotate
+- native
 
 ## Change and integration guidance
 

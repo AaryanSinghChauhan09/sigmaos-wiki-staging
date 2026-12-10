@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | community site component for SigmaOS |
+| `description` | SigmaOS -community-site component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-community-site |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
-| `language` | markdown |
+| `engine` | -community-site |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

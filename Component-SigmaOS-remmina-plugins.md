@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Plugin registry: name-keyed plugins behind a trait object, fail-fast duplicate/missing. |
+| `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-remmina-plugins |
 | `engine` | remote_desktop |
 | `category` | Remote Access |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Remmina
+- None declared.
 
 ## Change and integration guidance
 

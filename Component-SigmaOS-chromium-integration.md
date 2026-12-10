@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Chromium browser integration manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chromium-integration |
-| `engine` | browser |
-| `category` | Browser |
+| `engine` | -chromium-integration |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Debian Chromium
+- native
 
 ## Change and integration guidance
 

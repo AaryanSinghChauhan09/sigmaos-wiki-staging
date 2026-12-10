@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | pockets component for SigmaOS |
+| `description` | SigmaOS -pockets component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pockets |
-| `engine` | package_manager |
-| `category` | Package Management |
+| `engine` | -pockets |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

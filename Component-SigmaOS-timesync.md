@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Time synchronization service (NTP-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-timesync |
-| `engine` | storage |
-| `category` | Storage |
+| `engine` | -timesync |
+| `category` | system |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian chrony
+- native
 
 ## Change and integration guidance
 

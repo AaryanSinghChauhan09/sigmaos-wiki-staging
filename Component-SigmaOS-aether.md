@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | aether component for SigmaOS |
+| `description` | SigmaOS -aether component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aether |
-| `engine` | theme_engine |
-| `category` | Desktop/UI |
-| `language` | qml |
+| `engine` | -aether |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

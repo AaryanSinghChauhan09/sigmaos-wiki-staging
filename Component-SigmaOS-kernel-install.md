@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Kernel+initramfs installer: /boot layout, versioned images, retention policy, bootloader entry generation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-install |
-| `engine` | sysadmin |
-| `category` | Kernel |
+| `engine` | -kernel-install |
+| `category` | system |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GRUB
+- native
 
 ## Change and integration guidance
 

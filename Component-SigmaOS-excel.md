@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Spreadsheet application launcher (libreoffice/localc/gnumeric). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-excel |
-| `engine` | office |
-| `category` | Office |
-| `language` | bash |
+| `engine` | -excel |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian LibreOffice
+- native
 
 ## Change and integration guidance
 

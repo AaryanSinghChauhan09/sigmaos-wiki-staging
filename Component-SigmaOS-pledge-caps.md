@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Declarative capability-based privilege reduction |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pledge-caps |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -pledge-caps |
+| `category` | security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OpenBSD pledge
+- native
 
 ## Change and integration guidance
 

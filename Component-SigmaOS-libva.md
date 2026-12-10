@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Models VA displays, surfaces, codecs, profiles, image formats, and hardware-accelerated video processing. |
+| `description` | No GitHub description is set; component scope remains unclassified. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libva |
 | `engine` | system_library |
 | `category` | System Libraries |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libva
+- None declared.
 
 ## Change and integration guidance
 

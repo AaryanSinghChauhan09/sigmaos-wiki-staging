@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GLVND vendor/ICD inventory — egl_vendor.d/glx_vendor.d JSON manifests |
+| `description` | GLX Vendor Libraries |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-glx-vendor-libraries |
 | `engine` | graphics |
 | `category` | Graphics |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Mesa
+- None declared.
 
 ## Change and integration guidance
 

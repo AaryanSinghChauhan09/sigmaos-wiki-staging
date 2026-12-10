@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Rust toolchain manifest parsing, channel/profile/target resolution, and toolchain discovery for SigmaOS. |
+| `description` | SigmaOS component repository |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rust |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Rust
+- None declared.
 
 ## Change and integration guidance
 

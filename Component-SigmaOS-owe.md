@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | owe component for SigmaOS |
+| `description` | SigmaOS -owe component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-owe |
-| `engine` | media_player |
-| `category` | Multimedia |
+| `engine` | -owe |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

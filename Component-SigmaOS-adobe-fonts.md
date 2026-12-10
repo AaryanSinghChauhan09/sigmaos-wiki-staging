@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Provides font management for Adobe fonts, including font cataloging, metadata extraction, and font rendering support. |
+| `description` | This crate is currently an empty no_std library scaffold. The source contains no font files, font installation logic, or Adobe Fonts integration; the test module only checks basic arithmetic. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adobe-fonts |
 | `engine` | common_lib |
 | `category` | Developer Tools |

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | pacman keyring component for SigmaOS |
+| `description` | SigmaOS keyring management for GPG keys |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-keyring |
-| `engine` | keyring_manager |
-| `category` | Package Management |
+| `engine` | -pacman-keyring |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnome-keyring
+- native
 
 ## Change and integration guidance
 

@@ -11,9 +11,9 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Classic-BASIC interpreter (lexer/parser/evaluator) and sigmaos-basic runner for SigmaOS |
+| `description` | BASIC interpreter and legacy program runner for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-basic |
-| `engine` | rust |
+| `engine` | -basic |
 | `category` | dos |
 | `language` | rust |
 | `visibility` | public |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Bywater BASIC
+- native
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Emacs theme-directory scaffold consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08). |
+| `description` | SigmaOS integration for Emacs vterm: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-vterm |
 | `engine` | app_integration |
 | `category` | Applications |

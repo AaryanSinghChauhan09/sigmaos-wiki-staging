@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-windows-vm (stub removal 2026-12-08). |
+| `description` | Try SigmaOS from Windows (WSL/boot) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-try-windows |
 | `engine` | try_live |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Wine
+- None declared.
 
 ## Change and integration guidance
 

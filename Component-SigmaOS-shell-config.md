@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | shell config component for SigmaOS |
+| `description` | SigmaOS -shell-config component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-shell-config |
-| `engine` | shell |
-| `category` | Shell |
+| `engine` | -shell-config |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GNU Stow
+- native
 
 ## Change and integration guidance
 

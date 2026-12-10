@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Craft SVG and Bezier vector studio for SigmaOS |
+| `description` | SigmaOS component SigmaOS-craft-vector |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-vector |
 | `engine` | scientific |
 | `category` | Science |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Vector
+- None declared.
 
 ## Change and integration guidance
 

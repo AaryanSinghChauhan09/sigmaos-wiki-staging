@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-launch (stub removal 2026-12-08). |
+| `description` | SigmaOS iLoveAPI — API client and testing component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iloveapi |
-| `engine` | app_integration |
-| `category` | Applications |
+| `engine` | -iloveapi |
+| `category` | api-tools |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian rofi
+- native
 
 ## Change and integration guidance
 

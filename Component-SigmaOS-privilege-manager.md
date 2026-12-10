@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS sigmaos-privilege-manager component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-privilege-manager |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -privilege-manager |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian sudo
+- native
 
 ## Change and integration guidance
 

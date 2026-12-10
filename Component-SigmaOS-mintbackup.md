@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  mintbackup component for SigmaOS |
+| `description` | Mint backup component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mintbackup |
 | `engine` | backup |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian mintbackup
+- None declared.
 
 ## Change and integration guidance
 

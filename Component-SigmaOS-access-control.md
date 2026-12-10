@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Provides access control functionality for resources, including permissions, roles, policies, and access control lists (ACLs). |
+| `description` | This repository is currently a minimal no_std component scaffold. Its library exposes a Component value with the fixed name SigmaOS-access-control. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-access-control |
 | `engine` | configurator |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- AppArmor
+- None declared.
 
 ## Change and integration guidance
 

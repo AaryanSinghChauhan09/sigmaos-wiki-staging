@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian scala
+- Scala CLI
 
 ## Change and integration guidance
 

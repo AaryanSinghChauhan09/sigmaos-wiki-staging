@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-nodejs (thin scaffold/placeholder; stub removal 2026-12-07). |
+| `description` | Embedded JS interpreter (cjs/mullion) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-JS-interpreter |
 | `engine` | js_interpreter |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- QuickJS
+- None declared.
 
 ## Change and integration guidance
 

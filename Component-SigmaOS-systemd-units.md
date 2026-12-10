@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd units component for SigmaOS |
+| `description` | Systemd units component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-units |
 | `engine` | system_core |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- None declared.
 
 ## Change and integration guidance
 

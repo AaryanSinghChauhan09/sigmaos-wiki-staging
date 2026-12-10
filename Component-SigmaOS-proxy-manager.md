@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | System proxy configuration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-proxy-manager |
-| `engine` | web_server |
-| `category` | Web Services |
+| `engine` | -proxy-manager |
+| `category` | networking |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- squid
+- native
 
 ## Change and integration guidance
 

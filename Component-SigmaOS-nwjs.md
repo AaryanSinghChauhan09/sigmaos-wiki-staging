@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | NW.js desktop web runtime integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nwjs |
-| `engine` | gui_toolkit |
-| `category` | GUI Frameworks |
+| `engine` | -nwjs |
+| `category` | platform |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- NW.js
+- native
 
 ## Change and integration guidance
 

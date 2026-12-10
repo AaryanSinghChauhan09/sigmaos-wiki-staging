@@ -5,16 +5,16 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git](https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling](https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-data-wrangling component |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git |
-| `engine` | data_engineering |
-| `category` | Data Engineering |
+| `description` | SigmaOS -data-wrangling component |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling |
+| `engine` | -data-wrangling |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- pandas
+- native
 
 ## Change and integration guidance
 

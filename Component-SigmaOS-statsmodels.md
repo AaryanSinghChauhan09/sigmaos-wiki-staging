@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Statsmodels statistical model management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-statsmodels |
-| `engine` | data_engineering |
-| `category` | Data Engineering |
+| `engine` | -statsmodels |
+| `category` | ml-dl |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian statsmodels
+- native
 
 ## Change and integration guidance
 

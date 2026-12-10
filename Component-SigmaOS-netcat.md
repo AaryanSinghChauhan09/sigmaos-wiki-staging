@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-netcat |
-| `engine` | network_tool |
-| `category` | Network |
+| `engine` | -netcat |
+| `category` | network |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian netcat-openbsd
+- native
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Buildroot defconfig/config-fragment merge model plus backend dispatch |
+| `description` | Buildroot |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-buildroot |
 | `engine` | development |
 | `category` | Development |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Buildroot
+- None declared.
 
 ## Change and integration guidance
 

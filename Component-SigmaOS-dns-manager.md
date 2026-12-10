@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | DNS resolver configuration and caching |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dns-manager |
-| `engine` | network |
-| `category` | Networking |
+| `engine` | -dns-manager |
+| `category` | network |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- systemd-resolved
+- native
 
 ## Change and integration guidance
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | pipewire studio component for SigmaOS |
+| `description` | SigmaOS -pipewire-studio component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pipewire-studio |
-| `engine` | audio |
-| `category` | Multimedia |
+| `engine` | -pipewire-studio |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian PipeWire
+- native
 
 ## Change and integration guidance
 

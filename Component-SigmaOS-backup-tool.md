@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backup helper — restic/borg wrapper. |
+| `description` | Backup / restore with manifest & verification |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-backup-tool |
 | `engine` | backup |
 | `category` | Utilities |
-| `language` | bash |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Deja Dup
+- None declared.
 
 ## Change and integration guidance
 

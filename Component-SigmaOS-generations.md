@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | generations component for SigmaOS |
+| `description` | SigmaOS -generations component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-generations |
-| `engine` | backup |
-| `category` | Backup |
+| `engine` | -generations |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- logrotate
+- native
 
 ## Change and integration guidance
 

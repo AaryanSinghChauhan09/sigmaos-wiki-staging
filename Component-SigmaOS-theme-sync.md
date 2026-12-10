@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  theme sync component for SigmaOS |
+| `description` | Sync themes across machines |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-sync |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian GNOME Tweaks
+- None declared.
 
 ## Change and integration guidance
 

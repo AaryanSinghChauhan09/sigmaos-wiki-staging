@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS security hardening system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -security-hardening |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian debian-hardening
+- native
 
 ## Change and integration guidance
 

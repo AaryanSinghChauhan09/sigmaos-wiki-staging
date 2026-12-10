@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS sigmaos-dev component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dev |
-| `engine` | dev_tools |
-| `category` | Developer Tools |
+| `engine` | -dev |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

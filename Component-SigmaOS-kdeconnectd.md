@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  kdeconnectd component for SigmaOS |
+| `description` | SigmaOS integration for KDE Connect daemon: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnectd |
 | `engine` | app_integration |
 | `category` | Applications |

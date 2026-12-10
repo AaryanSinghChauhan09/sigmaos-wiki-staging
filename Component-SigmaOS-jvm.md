@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Java class-file model — constant-pool parsing, attributes, version checks |
+| `description` | JVM |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jvm |
 | `engine` | development |
 | `category` | Development |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- OpenJDK
+- None declared.
 
 ## Change and integration guidance
 

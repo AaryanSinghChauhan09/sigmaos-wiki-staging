@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Terminal git client session and repository manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-git-gui |
-| `engine` | vcs |
-| `category` | Version Control |
+| `engine` | -git-gui |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian git-gui
+- native
 
 ## Change and integration guidance
 

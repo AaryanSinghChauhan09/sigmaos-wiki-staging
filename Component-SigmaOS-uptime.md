@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS system uptime monitoring tool with human-readable and JSON output |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-uptime |
-| `engine` | system_monitor |
-| `category` | System Utilities |
+| `engine` | -uptime |
+| `category` | system |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian xrandr
+- native
 
 ## Change and integration guidance
 

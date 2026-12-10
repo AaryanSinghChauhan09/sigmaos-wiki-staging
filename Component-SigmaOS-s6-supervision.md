@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | s6/s6-rc service-directory model — deps, Kahn start ordering |
+| `description` |  s6 supervision |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-s6-supervision |
 | `engine` | init_system |
 | `category` | Init System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian s6
+- None declared.
 
 ## Change and integration guidance
 

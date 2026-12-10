@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | libFuzzer option/corpus model plus backend dispatch |
+| `description` | libFuzzer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libfuzzer |
 | `engine` | development |
 | `category` | Development |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- libFuzzer
+- None declared.
 
 ## Change and integration guidance
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-bi-analytics (stub removal 2026-12-08). |
+| `description` | SigmaOS ggplot2 — grammar of graphics declarative plotting |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ggplot2 |
-| `engine` | data_engineering |
-| `category` | Data Engineering |
+| `engine` | -ggplot2 |
+| `category` | eda |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- ggplot2
+- native
 
 ## Change and integration guidance
 

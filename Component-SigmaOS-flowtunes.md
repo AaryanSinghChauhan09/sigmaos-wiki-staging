@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | flowtunes component for SigmaOS |
+| `description` | SigmaOS -flowtunes component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flowtunes |
-| `engine` | app_integration |
-| `category` | Creative |
-| `language` | cpp |
+| `engine` | -flowtunes |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian linux-libc-dev
+- None declared.
 
 ## Change and integration guidance
 

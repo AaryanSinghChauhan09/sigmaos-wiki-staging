@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Arch devtools port — chroot builds, db-update, commitpkg |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-devtools |
-| `engine` | package_infra |
-| `category` | Package Infrastructure |
+| `engine` | -devtools |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `pacman-contrib` (not present in the current component registry)
 
 ## Inspirations
 
-- devtools
+- native
 
 ## Change and integration guidance
 

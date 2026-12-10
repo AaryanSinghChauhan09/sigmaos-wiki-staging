@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Oh My Zsh model — .zshrc settings, plugins/themes, prompt escape tokenizer |
+| `description` | Oh My Zsh component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-oh-my-zsh |
 | `engine` | shell_framework |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Oh My Zsh
+- None declared.
 
 ## Change and integration guidance
 

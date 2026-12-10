@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GNU Shepherd service model — status parsing, dependency graph |
+| `description` | GNU Shepherd init system compatibility layer with Guile-based configuration and provision-based dependencies |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-shepherd |
 | `engine` | Rust |
 | `category` | Init System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- GNU Shepherd
+- None declared.
 
 ## Change and integration guidance
 

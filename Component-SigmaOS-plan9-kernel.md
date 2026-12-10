@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Plan 9
+- None declared.
 
 ## Change and integration guidance
 

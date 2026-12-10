@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | MS-DOS legacy runtime compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ms-dos |
-| `engine` | compatibility |
-| `category` | Compatibility |
+| `engine` | -ms-dos |
+| `category` | dos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian userland
+- native
 
 ## Change and integration guidance
 

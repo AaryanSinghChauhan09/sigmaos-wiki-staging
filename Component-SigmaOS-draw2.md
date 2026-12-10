@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-craft-core (thin scaffold/placeholder; stub removal 2026-12-07). |
+| `description` | Vector drawing app alternate component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-draw2 |
-| `engine` | image_graphics |
-| `category` | Graphics |
-| `language` | python |
+| `engine` | -draw2 |
+| `category` | sigmaos |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian exiftool
+- native
 
 ## Change and integration guidance
 

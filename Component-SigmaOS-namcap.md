@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Package checker for SigmaOS. Analyzes built packages for common mistakes and policy violations. Inspired by Arch Linux namcap. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-namcap |
-| `engine` | package_infra |
-| `category` | Package Infrastructure |
-| `language` | bash |
+| `engine` | -namcap |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
 
-- None declared.
+- `sigmaos-makepkg` (not present in the current component registry)
 
 ## Inspirations
 
-- Debian namcap
+- native
 
 ## Change and integration guidance
 

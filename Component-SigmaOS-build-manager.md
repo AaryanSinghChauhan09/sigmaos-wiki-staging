@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Build system management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-build-manager |
-| `engine` | build_ci |
-| `category` | DevOps |
+| `engine` | -build-manager |
+| `category` | development |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian sbuild
+- native
 
 ## Change and integration guidance
 

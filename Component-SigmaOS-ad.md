@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Provides Active Directory functionality for identity management, including users, groups, organizational units, and domain services. |
+| `description` | This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-ad. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ad |
 | `engine` | common_lib |
 | `category` | Developer Tools |

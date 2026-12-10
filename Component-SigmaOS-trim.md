@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SSD TRIM/discard management — fstrim wrapper for all or single mounts, fstrim.timer status/enable (util-linux/GNOME Disks-style). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-trim |
-| `engine` | storage |
-| `category` | Storage |
-| `language` | bash |
+| `engine` | -trim |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gnome-disk-utility
+- native
 
 ## Change and integration guidance
 

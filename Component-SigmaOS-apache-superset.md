@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Apache Superset analytics integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apache-superset |
-| `engine` | data_engineering |
-| `category` | Data Engineering |
+| `engine` | -apache-superset |
+| `category` | bi-analytics |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Apache Superset
+- native
 
 ## Change and integration guidance
 

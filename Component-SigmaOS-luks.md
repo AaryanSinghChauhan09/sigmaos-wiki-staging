@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | LUKS disk encryption helpers for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-luks |
-| `engine` | security |
-| `category` | Security |
+| `engine` | -luks |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian cryptsetup
+- native
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Pacman configuration management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-conf |
-| `engine` | package_manager |
-| `category` | Package Management |
+| `engine` | -pacman-conf |
+| `category` | system |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian pacman
+- native
 
 ## Change and integration guidance
 

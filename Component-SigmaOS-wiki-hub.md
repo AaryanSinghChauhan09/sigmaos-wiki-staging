@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | wiki hub component for SigmaOS |
+| `description` | SigmaOS -wiki-hub component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-hub |
-| `engine` | documentation |
-| `category` | Documentation |
+| `engine` | -wiki-hub |
+| `category` | sigmaos |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

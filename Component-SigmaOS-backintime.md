@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Back In Time
+- None declared.
 
 ## Change and integration guidance
 

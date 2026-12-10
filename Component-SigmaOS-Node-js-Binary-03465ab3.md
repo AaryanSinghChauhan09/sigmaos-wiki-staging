@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Node.js binary distribution manager — version resolution (.nvmrc/.node-version/engines), official dist URLs, local store, SHA-256 verification |
+| `description` | Node.js binary distribution manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-Node.js-Binary |
 | `engine` | node_binary |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian Node.js
+- None declared.
 
 ## Change and integration guidance
 

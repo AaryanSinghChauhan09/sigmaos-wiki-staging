@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | cgroup v2 resource control management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cgroup-manager |
-| `engine` | user_management |
-| `category` | User Management |
+| `engine` | -cgroup-manager |
+| `category` | system |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd
+- native
 
 ## Change and integration guidance
 

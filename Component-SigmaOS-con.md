@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | con component for SigmaOS |
+| `description` | SigmaOS -con component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-con |
-| `engine` | app_framework |
-| `category` | Applications |
-| `language` | markdown |
+| `engine` | -con |
+| `category` | sigmaos |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- local component
+- native
 
 ## Change and integration guidance
 

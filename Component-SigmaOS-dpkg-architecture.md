@@ -5,16 +5,16 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Resolves build, host, and target architecture names, GNU tuples, and multiarch paths |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture |
 | `engine` | packaging |
-| `category` | System |
+| `category` | Core Utilities |
 | `language` | rust |
 | `visibility` | public |
 

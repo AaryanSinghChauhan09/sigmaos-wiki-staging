@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-system-service (stub removal 2026-12-08). |
+| `description` | System administration toolkit (services, disks, logs) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-admin |
 | `engine` | sysadmin |
 | `category` | System Services |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian sysadmin guide
+- None declared.
 
 ## Change and integration guidance
 

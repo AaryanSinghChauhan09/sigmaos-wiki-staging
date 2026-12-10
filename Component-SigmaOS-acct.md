@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Provides process accounting functionality for tracking system usage, including command execution, resource consumption, and user activity. |
+| `description` | This crate is currently an empty no_std library scaffold. It contains no account database, user/group management, or acct command implementation. The existing test module only checks basic Rust arithmetic and does not validate account functionality. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-acct |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian acct
+- None declared.
 
 ## Change and integration guidance
 
