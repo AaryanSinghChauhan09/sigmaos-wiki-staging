@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4173 declarations**, **4173 distinct component names**, **0 names with repeated declarations**, and **4173 distinct repository URLs**.
+Registry snapshot: **4174 declarations**, **4174 distinct component names**, **0 names with repeated declarations**, and **4174 distinct repository URLs**.
 
 ## Accessibility
 
@@ -1521,6 +1521,10 @@ Registry snapshot: **4173 declarations**, **4173 distinct component names**, **0
 - [SigmaOS-yazi](Component-SigmaOS-yazi.md)
 - [SigmaOS-zlib](Component-SigmaOS-zlib.md)
 - [SigmaOS-zoxide](Component-SigmaOS-zoxide.md)
+
+## Core Utilities
+
+- [SigmaOS-fmt](Component-SigmaOS-fmt.md)
 
 ## Creative
 

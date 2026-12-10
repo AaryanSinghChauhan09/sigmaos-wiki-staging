@@ -14,12 +14,14 @@
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 
-## Component catalog (4,173 registered)
+## Component catalog (4,174 registered)
 
 - [Browse the complete component index](./Components.md) — generated from the SigmaOS registry, with one page for each registered component.
 - Component pages describe registry metadata; a listing does not by itself assert that the component is implemented or release-ready.
 
 ### Featured components
+
+- [SigmaOS-fmt](./SigmaOS-fmt/Home) — Rust text formatter with configurable paragraph wrapping.
 
 ### Desktop (24)
 - [SigmaOS-app-manager](./SigmaOS-app-manager.md)
