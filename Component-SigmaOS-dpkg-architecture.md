@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-architecture-compatible Debian architecture variable tool |
+| `description` | Resolves build, host, and target architecture names, GNU tuples, and multiarch paths |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture.git |
 | `engine` | packaging |
 | `category` | System |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- dpkg-architecture (dpkg-dev)
+- native
 
 ## Change and integration guidance
 

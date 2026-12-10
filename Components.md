@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4174 declarations**, **4174 distinct component names**, **0 names with repeated declarations**, and **4174 distinct repository URLs**.
+Registry snapshot: **4175 declarations**, **4175 distinct component names**, **0 names with repeated declarations**, and **4175 distinct repository URLs**.
 
 ## Accessibility
 
@@ -1524,6 +1524,7 @@ Registry snapshot: **4174 declarations**, **4174 distinct component names**, **0
 
 ## Core Utilities
 
+- [SigmaOS-dpkg-shlibs](Component-SigmaOS-dpkg-shlibs.md)
 - [SigmaOS-fmt](Component-SigmaOS-fmt.md)
 
 ## Creative
