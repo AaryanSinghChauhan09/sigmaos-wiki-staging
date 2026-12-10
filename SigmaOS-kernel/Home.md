@@ -9,6 +9,8 @@ SigmaOS-kernel is the monolithic research kernel crate covering the core OS subs
 ## Status
 
 - Library tests pass; the full crate is large (~monolithic) and does not compile on hosts with ~15 GB RAM — crate splitting is a known prerequisite before CI can gate it.
+- The pledge/unveil policy now uses atomic one-time activation, accepts only canonical absolute unveil paths and valid `r`/`w`/`x` permission sets, and rejects unsupported requested permissions. Focused standalone pledge tests passed on 2026-12-10.
+- The combined pledge/unveil sandbox rejects empty or unknown promise sets and malformed unveil policy paths. Nested unveil rules use the most-specific matching path, so a narrower child rule overrides a broader parent independently of map iteration order. All 13 standalone pledge/unveil tests passed on 2026-12-10.
 - `SigmaOS-sigma-kernel` remains the actively tested research kernel (`cargo test --lib` passes).
 
 ## Build & Test
