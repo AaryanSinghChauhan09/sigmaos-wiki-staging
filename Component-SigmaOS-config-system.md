@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS declarative configuration system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-config-system |
-| `engine` | -config-system |
-| `category` | sigmaos |
+| `engine` | cloud_provider |
+| `category` | Cloud |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian debconf
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Volume manager component for SigmaOS |
+| `description` | LVM model — PV/VG/LV metadata, allocation, thin pools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-volume-manager |
 | `engine` | sysadmin |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian pavucontrol
 
 ## Change and integration guidance
 

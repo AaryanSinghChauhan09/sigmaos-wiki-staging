@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Immutable root filesystem with A/B boot slot management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-atomic-root |
-| `engine` | -atomic-root |
-| `category` | boot |
+| `engine` | text_editor |
+| `category` | Text Editors |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian Linux VFS
 
 ## Change and integration guidance
 

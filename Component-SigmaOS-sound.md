@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PipeWire/PulseAudio volume and device control — sinks, sources, mute, per-device levels (pavucontrol/KDE-volume-style CLI; wpctl preferred, pactl fallback). |
+| `description` | PipeWire/PulseAudio volume control — devices, sinks, sources, mute. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sound |
-| `engine` | -sound |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | audio |
+| `category` | Desktop |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian PulseAudio
 
 ## Change and integration guidance
 

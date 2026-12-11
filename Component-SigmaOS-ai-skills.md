@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | AI/ML skills registry — install/list/remove SKILL.md packs. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ai-skills |
-| `engine` | -ai-skills |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | scientific |
+| `category` | Science |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Change and integration guidance
 

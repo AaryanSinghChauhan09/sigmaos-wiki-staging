@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Assembles the directory tree that becomes the bootable system: ```text <sysroot>/ boot/vmlinuz-<triple> kernel image boot/initramfs-<triple>.img initramfs archive usr/bin/… userland binaries (coreutils…) usr/lib/… libraries etc/… configuration ``` |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sysroot |
 | `engine` | toolchain |
 | `category` | Compilers |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kernel
 
 ## Change and integration guidance
 

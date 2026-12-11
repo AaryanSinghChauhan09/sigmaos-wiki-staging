@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Zen Browser launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zen |
-| `engine` | -zen |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | app_integration |
+| `category` | Browser |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian rofi
 
 ## Change and integration guidance
 

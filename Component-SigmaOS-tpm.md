@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | TPM (Trusted Platform Module) security tools for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tpm |
-| `engine` | -tpm |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | security |
+| `category` | Security |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-luks` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian tpm2-tools
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS arch-release-promotion component (Arch Linux inspired) |
+| `description` | Consolidated into SigmaOS-release-engineering (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-release-promotion |
 | `engine` | build_ci |
 | `category` | DevOps |

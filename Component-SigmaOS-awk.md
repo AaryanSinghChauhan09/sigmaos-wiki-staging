@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | AWK interpreter: pattern-action rules, BEGIN/END, fields, arrays, regex match, C-style and for-in loops, print/printf with redirects. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-awk |
 | `engine` | system_tool |
 | `category` | System Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian mawk
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Debian Contents-index parser + file-to-package search (apt-file-inspired): owners(), search(), files_of(). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-file |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian apt-file
 
 ## Change and integration guidance
 

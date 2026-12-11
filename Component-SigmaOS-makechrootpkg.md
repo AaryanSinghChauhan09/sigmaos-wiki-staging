@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Clean-chroot package builder: chroot spec, bind-mount plan, makepkg execution plan, cleanup — inspired by chroot build isolation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-makechrootpkg |
-| `engine` | -makechrootpkg |
-| `category` | packaging |
+| `engine` | compiler_toolchain |
+| `category` | Compilers |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- devtools
 
 ## Change and integration guidance
 

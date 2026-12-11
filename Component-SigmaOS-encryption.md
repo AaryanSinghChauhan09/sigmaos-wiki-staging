@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | AEAD encryption primitives (ChaCha20-Poly1305, AES-256-GCM, PBKDF2) and volume/key management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-encryption |
 | `engine` | security |
 | `category` | Security |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian cryptsetup
 
 ## Change and integration guidance
 

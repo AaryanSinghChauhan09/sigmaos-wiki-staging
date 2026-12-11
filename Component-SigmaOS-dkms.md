@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -dkms component |
+| `description` | dkms component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dkms |
-| `engine` | -dkms |
-| `category` | sigmaos |
+| `engine` | kernel_subsystem |
+| `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian dkms
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dracut component |
+| `description` | dracut-style initramfs assembly from module directories plus backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dracut |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian dracut
 
 ## Change and integration guidance
 

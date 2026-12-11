@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Part of SigmaOS architecture: SigmaOS-container |
+| `description` | Container runtime helper — podman/docker. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-container |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian podman
 
 ## Change and integration guidance
 

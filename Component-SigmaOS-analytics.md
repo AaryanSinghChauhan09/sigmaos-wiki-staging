@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Event aggregation and analytics with counters, histograms, and persistence |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-analytics |
-| `engine` | -analytics |
-| `category` | sigmaos |
+| `engine` | data_engineering |
+| `category` | Data Engineering |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Prometheus
 
 ## Change and integration guidance
 

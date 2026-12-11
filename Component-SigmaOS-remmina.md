@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Remmina connection manager — list/connect/new profiles. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-remmina |
 | `engine` | remote_desktop |
 | `category` | Remote Access |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian remmina
 
 ## Change and integration guidance
 

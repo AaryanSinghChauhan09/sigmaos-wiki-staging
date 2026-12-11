@@ -13,19 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS rolling release update system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-update-system |
-| `engine` | -update-system |
-| `category` | sigmaos |
+| `engine` | sysadmin |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-config-system` (not present in the current component registry)
-- `sigmaos-build-system` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian unattended-upgrades
 
 ## Change and integration guidance
 

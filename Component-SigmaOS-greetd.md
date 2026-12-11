@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for greetd display manager: package management, config deployment, and CLI helpers. |
+| `description` | greetd control — status/sessions/config/restart. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-greetd |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- greetd display manager
+- Debian greetd
 
 ## Change and integration guidance
 

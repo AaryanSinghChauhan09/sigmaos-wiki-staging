@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Network Manager network manager compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager2 |
-| `engine` | -network-manager2 |
-| `category` | sigmaos |
+| `engine` | network |
+| `category` | Networking |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian NetworkManager
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Email client configuration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mail-manager |
-| `engine` | -mail-manager |
-| `category` | desktop |
+| `engine` | messaging |
+| `category` | Messaging |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Thunderbird
 
 ## Change and integration guidance
 

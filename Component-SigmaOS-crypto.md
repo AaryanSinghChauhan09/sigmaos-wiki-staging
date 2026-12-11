@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cryptographic primitives and libraries for the SigmaOS project. |
+| `description` | Disk encryption — LUKS status/info/open/close. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-crypto |
 | `engine` | common_lib |
 | `category` | Developer Tools |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- libsodium
 
 ## Change and integration guidance
 

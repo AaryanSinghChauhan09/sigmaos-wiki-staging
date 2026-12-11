@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | SigmaOS-airflow — minimal DAG runner for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-airflow |
 | `engine` | data_engineering |
 | `category` | Data Engineering |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Airflow
 
 ## Change and integration guidance
 

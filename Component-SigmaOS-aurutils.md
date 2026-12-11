@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | AUR helper utilities for SigmaOS. Provides search, install, update, and remove operations for Arch User Repository packages. Inspired by Arch Linux aurutils. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aurutils |
-| `engine` | -aurutils |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | package_manager |
+| `category` | Package Management |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-pacman` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian catfish
 
 ## Change and integration guidance
 

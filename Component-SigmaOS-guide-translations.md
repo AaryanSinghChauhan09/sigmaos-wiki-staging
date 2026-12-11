@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Translation guide & tooling |
+| `description` | Consolidated into SigmaOS-api-documentation (thin scaffold/placeholder; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-guide-translations |
 | `engine` | translations |
 | `category` | Documentation |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian yelp
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | macOS integration component for SigmaOS |
+| `description` | macOS-style integration — defaults plist, URL schemes, pasteboard, osascript |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mac |
 | `engine` | common_lib |
 | `category` | Developer Tools |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- macOS
 
 ## Change and integration guidance
 

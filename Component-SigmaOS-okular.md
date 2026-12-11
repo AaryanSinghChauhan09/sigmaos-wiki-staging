@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Okular document viewer
+- Debian okular
 
 ## Change and integration guidance
 

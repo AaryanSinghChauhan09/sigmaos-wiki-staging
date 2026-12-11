@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | PySide6 Qt for Python integration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pyside |
-| `engine` | -pyside |
-| `category` | sigmaos |
+| `engine` | gui_toolkit |
+| `category` | GUI Frameworks |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian Python
 
 ## Change and integration guidance
 

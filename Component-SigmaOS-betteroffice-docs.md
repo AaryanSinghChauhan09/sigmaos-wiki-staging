@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | betteroffice docs component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-docs |
-| `engine` | -betteroffice-docs |
-| `category` | sigmaos |
+| `engine` | office |
+| `category` | Office |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian LibreOffice
 
 ## Change and integration guidance
 

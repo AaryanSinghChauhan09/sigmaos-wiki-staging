@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ALSA sound subsystem: PCM and control devices |
+| `description` | ALSA kernel-interface access layer (aplay/amixer-style control) plus backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-alsa-subsystem |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- ALSA
 
 ## Change and integration guidance
 

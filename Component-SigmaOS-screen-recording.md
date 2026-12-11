@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  screen recording |
+| `description` | Screen-capture manager model plus backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-screen-recording |
 | `engine` | desktop |
 | `category` | Desktop |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian wf-recorder
 
 ## Change and integration guidance
 

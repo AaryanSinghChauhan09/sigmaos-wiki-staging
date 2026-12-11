@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Supplementary wiki content |
+| `description` | Consolidated into SigmaOS-api-documentation (thin scaffold/placeholder; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-extra |
 | `engine` | docs_site |
 | `category` | Documentation |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian MediaWiki
 
 ## Change and integration guidance
 

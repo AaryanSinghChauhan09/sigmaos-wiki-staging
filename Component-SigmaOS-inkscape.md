@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Inkscape vector graphics
+- Debian inkscape
 
 ## Change and integration guidance
 

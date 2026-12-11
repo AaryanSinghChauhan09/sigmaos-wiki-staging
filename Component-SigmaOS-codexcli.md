@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | OpenAI Codex CLI integration for SigmaOS |
+| `description` | Scaffold stub Consolidated into SigmaOS-dev-tools (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-codexcli |
-| `engine` | -codexcli |
-| `category` | tools |
+| `engine` | text_editor |
+| `category` | Text Editors |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- OpenAI Codex CLI
 
 ## Change and integration guidance
 

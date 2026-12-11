@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | SigmaOS initramfs component following standard Linux initramfs conventions. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian initramfs-tools
 
 ## Change and integration guidance
 

@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Avant Window Navigator
 
 ## Change and integration guidance
 

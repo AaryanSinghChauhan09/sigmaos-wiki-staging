@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Node.js runtime helper — version/which/run/list. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs |
-| `engine` | -nodejs |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | language_runtime |
+| `category` | Runtime |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian nodejs
 
 ## Change and integration guidance
 

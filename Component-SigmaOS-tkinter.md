@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Tkinter Python GUI toolkit integration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tkinter |
-| `engine` | -tkinter |
-| `category` | sigmaos |
+| `engine` | gui_toolkit |
+| `category` | GUI Frameworks |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- [SigmaOS-system](Component-SigmaOS-system.md)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian Python
 
 ## Change and integration guidance
 

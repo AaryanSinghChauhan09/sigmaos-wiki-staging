@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component repository |
+| `description` |  archlinux fail2ban component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fail2ban |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Fail2ban
 
 ## Change and integration guidance
 

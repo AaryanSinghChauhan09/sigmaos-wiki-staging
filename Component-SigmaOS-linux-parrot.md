@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component: SigmaOS-linux-parrot |
+| `description` | Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-parrot |
 | `engine` | distro_reference |
 | `category` | Linux |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Parrot OS
 
 ## Change and integration guidance
 

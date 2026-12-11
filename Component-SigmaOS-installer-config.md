@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS installer configuration and orchestration |
+| `description` | installer config component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-installer-config |
-| `engine` | -installer-config |
-| `category` | sigmaos |
+| `engine` | cloud_provider |
+| `category` | Cloud |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- debconf
 
 ## Change and integration guidance
 

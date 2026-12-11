@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Arbitrum L2 blockchain model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arbitrum |
 | `engine` | blockchain |
 | `category` | Science |

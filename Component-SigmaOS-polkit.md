@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Polkit action and defaults authorization model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-polkit |
 | `engine` | user_management |
 | `category` | User Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian policykit-1
 
 ## Change and integration guidance
 

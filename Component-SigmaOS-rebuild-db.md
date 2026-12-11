@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS rebuild-db component - SigmaOS rebuild database tool for dependency tracking |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-db |
-| `engine` | -rebuild-db |
-| `category` | Packaging |
+| `engine` | database |
+| `category` | Databases |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian mandb
 
 ## Change and integration guidance
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -app-env component |
+| `description` | app env component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-env |
-| `engine` | -app-env |
-| `category` | sigmaos |
+| `engine` | messaging |
+| `category` | Messaging |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- environment-modules
 
 ## Change and integration guidance
 

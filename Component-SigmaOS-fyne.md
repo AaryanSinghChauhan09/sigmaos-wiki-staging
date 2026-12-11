@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Fyne — Go-based cross-platform GUI toolkit |
+| `description` | Scaffold stub Consolidated into SigmaOS-desktop-app-platform (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fyne |
-| `engine` | -fyne |
-| `category` | gui-platform |
+| `engine` | gui_toolkit |
+| `category` | GUI Frameworks |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Fyne
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Backup job and restore point management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-backup-manager |
-| `engine` | -backup-manager |
-| `category` | system |
+| `engine` | storage |
+| `category` | Storage |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian backup-manager
 
 ## Change and integration guidance
 

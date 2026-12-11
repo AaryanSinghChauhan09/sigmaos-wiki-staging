@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Arc browser compatibility layer for SigmaOS |
+| `description` | Browser argv[0] compat layer — family detection, arg translation, UA strings |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arc-browser |
 | `engine` | Rust |
 | `category` | Browser |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Arc browser
 
 ## Change and integration guidance
 

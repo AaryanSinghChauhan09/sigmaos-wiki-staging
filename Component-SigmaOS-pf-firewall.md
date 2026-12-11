@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS PF Firewall — declarative stateful packet filter and default-deny network policy engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pf-firewall |
-| `engine` | -pf-firewall |
-| `category` | security |
+| `engine` | network |
+| `category` | Networking |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian ufw
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | ReactOS compatibility runtime for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-reactos |
-| `engine` | -reactos |
-| `category` | dos |
+| `engine` | compatibility |
+| `category` | Compatibility |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- ReactOS
 
 ## Change and integration guidance
 

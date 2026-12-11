@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -themes-loops component |
+| `description` | themes loops component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-themes-loops |
-| `engine` | -themes-loops |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | filesystem |
+| `category` | Filesystems |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Change and integration guidance
 

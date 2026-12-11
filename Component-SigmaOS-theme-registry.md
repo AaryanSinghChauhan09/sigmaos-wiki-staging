@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Theme registry & index |
+| `description` |  theme registry component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry |
 | `engine` | theme_marketplace |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian GNOME Tweaks
 
 ## Change and integration guidance
 

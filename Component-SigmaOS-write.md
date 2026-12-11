@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -write component |
+| `description` | write component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-write |
-| `engine` | -write |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | text_editor |
+| `category` | Text Editors |
+| `language` | cpp |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Change and integration guidance
 

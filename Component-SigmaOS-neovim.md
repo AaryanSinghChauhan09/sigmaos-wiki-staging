@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Neovim launcher with SigmaOS config-dir support. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-neovim |
-| `engine` | -neovim |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | text_editor |
+| `category` | Text Editors |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian neovim
 
 ## Change and integration guidance
 

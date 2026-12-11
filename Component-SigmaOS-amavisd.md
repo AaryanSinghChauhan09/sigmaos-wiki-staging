@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Amavisd-new email scanner model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amavisd |
 | `engine` | security_tool |
 | `category` | Security |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian amavisd-new
 
 ## Change and integration guidance
 

@@ -11,12 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Init, service manager, system orchestration, and advisory PSI-based memory-pressure policy |
+| `description` | System services layer: init, service management, and OS-level primitives |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system |
 | `engine` | system_core |
 | `category` | System Services |
 | `language` | rust |
-| `visibility` | private |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian base system
 
 ## Change and integration guidance
 

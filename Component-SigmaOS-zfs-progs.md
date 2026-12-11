@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Low-level ZFS wrapper — allowlisted zfs/zpool passthrough with dataset-name validation and convenience summaries. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zfs-progs |
 | `engine` | filesystem |
 | `category` | Filesystems |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- ZFS
 
 ## Change and integration guidance
 

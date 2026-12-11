@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-nvtop component |
+| `description` | GPU monitor — nvtop/nvidia-smi/sysfs fallback. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nvtop |
 | `engine` | component |
 | `category` | Components |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian nvtop
 
 ## Change and integration guidance
 

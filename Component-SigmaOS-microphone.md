@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Microphone/input-device management — wpctl source list/select/volume/mute (GNOME Settings input panel-style). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-microphone |
-| `engine` | -microphone |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | audio_tool |
+| `category` | Multimedia |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian PipeWire
 
 ## Change and integration guidance
 

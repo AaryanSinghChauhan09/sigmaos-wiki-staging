@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Data sharing model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-sharing |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -ml-dl component |
+| `description` | ml dl component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ml-dl |
-| `engine` | -ml-dl |
-| `category` | sigmaos |
+| `engine` | scientific |
+| `category` | Science |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- scikit-learn
 
 ## Change and integration guidance
 

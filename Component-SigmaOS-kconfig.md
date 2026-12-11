@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | kconfig component |
+| `description` | Kconfig language and .config file model (kernel-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kconfig |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux kconfig
 
 ## Change and integration guidance
 

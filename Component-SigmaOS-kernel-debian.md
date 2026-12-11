@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Debian kernel meta‑component for SigmaOS. Installs linux-image-6.1.0-aml64 from the Debian repos and applies the distro‑specific boot‑parameters. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-debian |
-| `engine` | -kernel-debian |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | kernel_subsystem |
+| `category` | Kernel |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Linux kernel
 
 ## Change and integration guidance
 

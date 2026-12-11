@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Alternate installer (ubiquity-style) |
+| `description` | Consolidated into SigmaOS-install (thin scaffold/placeholder; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-install2 |
-| `engine` | -install2 |
-| `category` | sigmaos |
-| `language` | rust |
+| `engine` | installer |
+| `category` | Installer |
+| `language` | python |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian gdm3
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Release upgrade compatibility metadata |
+| `description` |  upgrade info component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-info |
 | `engine` | upgrade |
 | `category` | Package Management |
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian do-release-upgrade
 
 ## Change and integration guidance
 

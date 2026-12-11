@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | List installed packages by repository. Filter by repo, foreign, explicit, dependencies, or orphans. Inspired by Arch Linux paclist. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-paclist |
-| `engine` | -paclist |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | package_manager |
+| `category` | Package Management |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-pacman` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian pacman-contrib
 
 ## Change and integration guidance
 

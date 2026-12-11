@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GRUB configurator for SigmaOS |
+| `description` | GRUB bootloader manager — entries, default, cmdline params. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-grub-configurator |
 | `engine` | bootloader |
 | `category` | System Services |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian debconf
 
 ## Change and integration guidance
 

@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- SigmaOS battery monitor
+- Debian upower
 
 ## Change and integration guidance
 

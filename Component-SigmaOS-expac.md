@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Package query tool for SigmaOS. Extracts information from package databases using custom format strings. Inspired by Arch Linux expac. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-expac |
-| `engine` | -expac |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | package_manager |
+| `category` | Package Management |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-pacman` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- expac
 
 ## Change and integration guidance
 

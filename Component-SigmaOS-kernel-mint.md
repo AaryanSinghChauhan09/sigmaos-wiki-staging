@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Linux Mint kernel meta-component for SigmaOS fallback compatibility. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-mint |
-| `engine` | -kernel-mint |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | kernel_subsystem |
+| `category` | Kernel |
+| `language` | markdown |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Linux kernel
 
 ## Change and integration guidance
 

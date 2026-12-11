@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS PostgreSQL RDBMS component - Rust implementation with AAA tests |
+| `description` | Consolidated into SigmaOS-sql (database suite). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-postgresql |
 | `engine` | component |
 | `category` | Components |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian PostgreSQL
 
 ## Change and integration guidance
 

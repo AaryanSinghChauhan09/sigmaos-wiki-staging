@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Music production suite manager. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-music-production-complete |
-| `engine` | -music-production-complete |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | media_player |
+| `category` | Multimedia |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Ardour
 
 ## Change and integration guidance
 

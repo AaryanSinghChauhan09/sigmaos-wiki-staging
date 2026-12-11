@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-cliphist component |
+| `description` | Clipboard history — cliphist list/search/copy-back. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cliphist |
 | `engine` | component |
 | `category` | Components |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian cliphist
 
 ## Change and integration guidance
 

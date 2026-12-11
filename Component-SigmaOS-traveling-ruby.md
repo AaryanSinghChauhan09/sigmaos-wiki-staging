@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | traveling-ruby platform GUI toolkit component |
+| `description` | Ruby toolchain — Gemfile/lock parsing, version requirements, resolver |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-traveling-ruby |
 | `engine` | gui_toolkit |
 | `category` | Platform |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Traveling Ruby
 
 ## Change and integration guidance
 

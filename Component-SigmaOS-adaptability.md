@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adaptability. |
+| `description` | Provides adaptability assessment for systems, applications, and organizations, including flexibility metrics, adaptation strategies, and resilience analysis. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adaptability |
 | `engine` | sources_manager |
 | `category` | Package Management |

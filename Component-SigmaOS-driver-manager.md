@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Validated device-driver registration, exact PCI matching, and in-memory lifecycle state |
+| `description` | GPU driver detection and installation helper. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-driver-manager |
 | `engine` | driver_manager |
 | `category` | Drivers & Hardware |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian ubuntu-drivers
 
 ## Change and integration guidance
 

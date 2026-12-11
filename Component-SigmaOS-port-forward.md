@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -port-forward component |
+| `description` | port forward component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-port-forward |
-| `engine` | -port-forward |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | network_tool |
+| `category` | Network |
+| `language` | qml |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- OpenSSH
 
 ## Change and integration guidance
 

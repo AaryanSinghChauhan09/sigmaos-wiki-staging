@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Craft 2D/3D animation studio for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-ani |
 | `engine` | creative_suite |
 | `category` | Office |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Blender
 
 ## Change and integration guidance
 

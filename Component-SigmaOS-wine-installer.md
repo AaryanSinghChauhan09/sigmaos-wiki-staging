@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Wine prefix setup & Windows app installer |
+| `description` | Scaffold stub Consolidated into SigmaOS-wine (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wine-installer |
 | `engine` | wine_installer |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian wine-installer
 
 ## Change and integration guidance
 

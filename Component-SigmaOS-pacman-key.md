@@ -13,18 +13,18 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | GPG key management for pacman packages. Initialize keyring, manage keys, and verify package signatures. Inspired by Arch Linux pacman-key. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-key |
-| `engine` | -pacman-key |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | keyring_manager |
+| `category` | Package Management |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-pacman` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian gnome-keyring
 
 ## Change and integration guidance
 

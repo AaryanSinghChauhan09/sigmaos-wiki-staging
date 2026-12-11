@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Application and desktop entry management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-manager |
-| `engine` | -app-manager |
-| `category` | desktop |
+| `engine` | desktop |
+| `category` | Desktop |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian gnome-software
 
 ## Change and integration guidance
 

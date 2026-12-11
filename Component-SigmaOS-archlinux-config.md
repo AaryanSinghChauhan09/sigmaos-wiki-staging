@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` |  archlinux config component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-config |
 | `engine` | cloud_provider |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Arch Linux
 
 ## Change and integration guidance
 

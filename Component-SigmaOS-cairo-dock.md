@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Cairo-dock panel applet: position and config model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cairo-dock |
 | `engine` | system_library |
 | `category` | System Libraries |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian cairo-dock
 
 ## Change and integration guidance
 

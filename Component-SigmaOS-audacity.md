@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Audacity audio editor integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-audacity |
 | `engine` | media_player |
 | `category` | Multimedia |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian audacity
 
 ## Change and integration guidance
 

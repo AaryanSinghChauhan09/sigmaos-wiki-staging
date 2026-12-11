@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Colorized pacman for SigmaOS |
+| `description` |  pacman color component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-color |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Arch Linux pacman
 
 ## Change and integration guidance
 

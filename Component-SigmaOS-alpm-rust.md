@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-rust |
 | `engine` | language_runtime |
 | `category` | Languages |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- libalpm
 
 ## Change and integration guidance
 

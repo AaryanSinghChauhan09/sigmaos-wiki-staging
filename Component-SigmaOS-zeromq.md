@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Message queue: publish/consume/ack, queues, states |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zeromq |
 | `engine` | messaging |
 | `category` | Messaging |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian ZeroMQ
 
 ## Change and integration guidance
 

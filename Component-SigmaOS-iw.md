@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Wireless interface info — scan/link/signal/channels. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iw |
-| `engine` | wireless_tool |
+| `engine` | wireless |
 | `category` | Networking |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian iw
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Consolidated into SigmaOS-metrics-collection (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-telemetry |
 | `engine` | debugging |
 | `category` | Debugging |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- OpenTelemetry
 
 ## Change and integration guidance
 

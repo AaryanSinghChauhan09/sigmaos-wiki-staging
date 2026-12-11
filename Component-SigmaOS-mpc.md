@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for mpc MPD client: package management, config deployment, and CLI helpers. |
+| `description` | MPD client wrapper — transport/volume/playlist/search. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mpc |
 | `engine` | app_integration |
 | `category` | Applications |
-| `language` | shell |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- mpc MPD client
+- Debian mpc
 
 ## Change and integration guidance
 

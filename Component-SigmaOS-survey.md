@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -survey component |
+| `description` | survey component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-survey |
-| `engine` | -survey |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | app_integration |
+| `category` | Applications |
+| `language` | javascript |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Change and integration guidance
 

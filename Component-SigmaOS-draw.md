@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Simple raster drawing app |
+| `description` | Consolidated into SigmaOS-craft-core (thin scaffold/placeholder; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-draw |
 | `engine` | draw |
 | `category` | Creative |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- LibreOffice Draw
 
 ## Change and integration guidance
 

@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -notebooks component |
+| `description` | notebooks component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-notebooks |
-| `engine` | -notebooks |
-| `category` | sigmaos |
+| `engine` | office |
+| `category` | Office |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Jupyter
 
 ## Change and integration guidance
 

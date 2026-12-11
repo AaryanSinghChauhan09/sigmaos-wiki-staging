@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Steam client
+- Debian steam
 
 ## Change and integration guidance
 

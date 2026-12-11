@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-plocate component |
+| `description` | plocate/mlocate filename DB wrapper — update/query/which. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-plocate |
 | `engine` | component |
 | `category` | Components |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian plocate
 
 ## Change and integration guidance
 

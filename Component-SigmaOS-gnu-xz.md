@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GNU XZ |
+| `description` | XZ Utils compatible multicall (xz/unxz/xzcat/lzma) over system xz backend |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-xz |
 | `engine` | system_utilities |
 | `category` | System Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- xz-utils
 
 ## Change and integration guidance
 

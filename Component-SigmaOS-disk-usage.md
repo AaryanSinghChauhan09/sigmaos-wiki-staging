@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Directory size scanner — ranked du output, human sizes, bars, JSON (baobab/GNOME-disks-style, read-only). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-disk-usage |
-| `engine` | -disk-usage |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | storage |
+| `category` | Storage |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian gnome-disk-utility
 
 ## Change and integration guidance
 

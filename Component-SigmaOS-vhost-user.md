@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | vhost-user |
+| `description` | vhost-user backend model — message model, feature bits, state FSM |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vhost-user |
 | `engine` | virtualization |
 | `category` | Virtualization |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian vhost-user
 
 ## Change and integration guidance
 

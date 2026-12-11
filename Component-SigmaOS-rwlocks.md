@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rwlocks component |
+| `description` | Writer-preferring reader/writer lock over std::sync::RwLock; stress/try CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rwlocks |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian pcsc-tools
 
 ## Change and integration guidance
 

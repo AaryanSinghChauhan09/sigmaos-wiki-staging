@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS desklet manager for desktop widgets and applets |
+| `description` | Scaffold stub Consolidated into SigmaOS-desktop-environment (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-desklet-manager |
 | `engine` | desktop_core |
 | `category` | Desktop/UI |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian screenlets
 
 ## Change and integration guidance
 

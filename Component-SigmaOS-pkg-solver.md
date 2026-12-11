@@ -11,20 +11,20 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backtracking dependency solver for SigmaOS with version selection, virtual provides, and conflict resolution |
+| `description` | pkg solver component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-solver |
-| `engine` | -pkg-solver |
-| `category` | sigmaos |
+| `engine` | package_manager |
+| `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
 
-- `sigmaos-pkg-core` (not present in the current component registry)
+- None declared.
 
 ## Inspirations
 
-- native
+- Debian apt
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS neoasknot component (Arch Linux inspired) (upstream: archlinux/neoasknot) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-neoasknot |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | system_tool |
+| `category` | System Utilities |
 | `language` | rust |
 | `visibility` | public |
 

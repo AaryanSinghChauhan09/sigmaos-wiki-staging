@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian xdg-desktop-portal-kde
 
 ## Change and integration guidance
 

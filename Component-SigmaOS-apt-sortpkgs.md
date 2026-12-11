@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Debian Packages-file deb822 stanza parser and deterministic sorter (apt-sortpkgs-inspired). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-sortpkgs |
 | `engine` | package_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian apt
 
 ## Change and integration guidance
 

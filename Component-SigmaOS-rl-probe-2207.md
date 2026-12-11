@@ -5,17 +5,17 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-rl-probe-2207](https://github.com/AaryanSinghChauhan09/SigmaOS-rl-probe-2207)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-rl-probe-2207.git](https://github.com/AaryanSinghChauhan09/SigmaOS-rl-probe-2207.git)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | System resource/load probe for workload pre-flight checks. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rl-probe-2207 |
-| `engine` | -rl-probe-2207 |
-| `category` | sigmaos |
-| `language` | shell |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rl-probe-2207.git |
+| `engine` | system_tool |
+| `category` | System Utilities |
+| `language` | source |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- sysstat
 
 ## Change and integration guidance
 

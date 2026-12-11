@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Apache Flink service manager. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apache-flink |
-| `engine` | -apache-flink |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | data_engineering |
+| `category` | Data Engineering |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian systemd
 
 ## Change and integration guidance
 

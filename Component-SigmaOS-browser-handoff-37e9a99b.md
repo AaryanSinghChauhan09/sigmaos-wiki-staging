@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | A Rust state model for browser choice and URL handoff. It represents default/custom browser selection, reports handoff outcomes, stores URLs deferred when no browser is configured, and provides host extraction helpers. |
+| `description` |  browser_handoff component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-browser_handoff |
 | `engine` | configurator |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- xdg-utils
 
 ## Change and integration guidance
 

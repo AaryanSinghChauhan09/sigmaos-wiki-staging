@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Extra drivers for SigmaOS |
+| `description` | Kernel module management — modules.dep/alias/softdep parsing, dep ordering |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-drivers-extra |
 | `engine` | driver_manager |
 | `category` | Drivers & Hardware |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian kmod
 
 ## Change and integration guidance
 

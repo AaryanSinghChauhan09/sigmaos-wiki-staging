@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Android Gradle build model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-android-gradle |
 | `engine` | compiler_toolchain |
 | `category` | Compilers |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Android SDK
 
 ## Change and integration guidance
 

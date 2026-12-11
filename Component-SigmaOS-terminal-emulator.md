@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | VT/ANSI terminal parser, cell grid model, and terminal emulator engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-emulator |
 | `engine` | shell |
 | `category` | Shell |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian foot
 
 ## Change and integration guidance
 

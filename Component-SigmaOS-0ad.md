@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Real-time strategy game model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-0ad |
 | `engine` | game_engine |
 | `category` | Games |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian 0ad
 
 ## Change and integration guidance
 

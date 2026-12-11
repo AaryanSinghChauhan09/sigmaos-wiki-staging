@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Vulkan loader: ICD and layer dispatch |
+| `description` | Vulkan loader model — ICD/layer JSON manifests, minimal JSON parser |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vulkan-loader |
 | `engine` | system_library |
 | `category` | System Libraries |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Vulkan-Loader
 
 ## Change and integration guidance
 

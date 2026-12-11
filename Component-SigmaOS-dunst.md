@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dunst notification daemon for SigmaOS |
+| `description` | Notification daemon control — dunstctl count/list/dismiss/pause. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dunst |
 | `engine` | notification_system |
 | `category` | System Services |
-| `language` | c |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian dunst
 
 ## Change and integration guidance
 

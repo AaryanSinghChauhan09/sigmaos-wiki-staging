@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Brave browser integration and launcher profile manager in Rust |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-brave |
-| `engine` | -brave |
-| `category` | browser |
+| `engine` | browser |
+| `category` | Browser |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian rofi
 
 ## Change and integration guidance
 

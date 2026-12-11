@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | NFS helpers — server exports/status, client mounts, export-line generator, mount/unmount. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nfs |
-| `engine` | -nfs |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | filesystem |
+| `category` | Filesystems |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian nfs-kernel-server
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Autoconf |
+| `description` | Autoconf model — configure.ac directives, .m4 macro registry, config.h.in templates |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-autoconf |
 | `engine` | development |
 | `category` | Development |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian autoconf
 
 ## Change and integration guidance
 

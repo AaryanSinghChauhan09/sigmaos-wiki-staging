@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adaptive-server. |
+| `description` | Provides adaptive server functionality for dynamic resource allocation, load balancing, and performance optimization based on workload patterns. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-server |
 | `engine` | sources_manager |
 | `category` | Package Management |

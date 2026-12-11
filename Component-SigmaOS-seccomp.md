@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Seccomp syscall filter profile management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-seccomp |
-| `engine` | -seccomp |
-| `category` | security |
+| `engine` | security |
+| `category` | Security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian seccomp
 
 ## Change and integration guidance
 

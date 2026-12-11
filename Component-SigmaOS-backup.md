@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backup component for SigmaOS |
+| `description` | Consolidated into SigmaOS-backup-tool (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-backup |
 | `engine` | backup |
 | `category` | Utilities |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian timeshift
 
 ## Change and integration guidance
 

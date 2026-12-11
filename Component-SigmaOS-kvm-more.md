@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | KVM extended VM management — info, internal snapshots, stats. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kvm-more |
-| `engine` | -kvm-more |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | virtualization |
+| `category` | Virtualization |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- QEMU
 
 ## Change and integration guidance
 

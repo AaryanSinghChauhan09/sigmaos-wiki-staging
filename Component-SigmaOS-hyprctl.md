@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Hyprland IPC socket client (hyprctl command model). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hyprctl |
 | `engine` | compositor_tool |
 | `category` | Display Server |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Omarchy hyprctl IPC tooling
 
 ## Change and integration guidance
 

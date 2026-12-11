@@ -11,12 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Networking stack: TCP/IP, TLS, mDNS discovery |
+| `description` | Consolidated into SigmaOS-networking (working alternative; stub removal 2026-12-07). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network |
 | `engine` | net_core |
 | `category` | Network |
 | `language` | rust |
-| `visibility` | private |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Linux networking (iproute2)
 
 ## Change and integration guidance
 

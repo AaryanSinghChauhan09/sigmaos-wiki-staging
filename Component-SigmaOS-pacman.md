@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pacman compatible package tooling with makepkg source checksums and Arch PKGBUILD name/version/release validation |
+| `description` | Universal Pacman wrapper for SigmaOS. Delegates to the system's pacman while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Generates /etc/pacman.d/sigmaos.conf with core/extra mirrors if needed. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman |
 | `engine` | pkg_manager |
 | `category` | Package Management |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian pacman
 
 ## Change and integration guidance
 

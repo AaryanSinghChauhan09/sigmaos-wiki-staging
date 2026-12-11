@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | desktop_core |
 | `category` | Desktop/UI |
 | `language` | rust |
-| `visibility` | private |
+| `visibility` | public |
 
 ## Dependencies
 
@@ -27,7 +27,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian desktop
 
 ## Change and integration guidance
 

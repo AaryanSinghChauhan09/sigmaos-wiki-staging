@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Log rotation manager extracted from SigmaOS-system |
+| `description` | Log rotation — logrotate + journal vacuum. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logrotation |
 | `engine` | common_lib |
 | `category` | System Services |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian logrotate
 
 ## Change and integration guidance
 

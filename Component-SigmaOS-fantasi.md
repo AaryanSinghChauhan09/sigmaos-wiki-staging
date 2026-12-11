@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -fantasi component |
+| `description` | fantasi component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fantasi |
-| `engine` | -fantasi |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | app_integration |
+| `category` | Creative |
+| `language` | cpp |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PPP |
+| `description` | PPP link management: pppd passthrough with option validation, chat script runner, live ppp interface status |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ppp |
 | `engine` | networking |
 | `category` | Networking |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian ppp
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Sticky Notes: package management, config deployment, and CLI helpers. |
+| `description` |  stickynotes component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-stickynotes |
 | `engine` | app_integration |
 | `category` | Applications |

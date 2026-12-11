@@ -11,9 +11,9 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pre-built Node.js binary distribution with version management for SigmaOS |
+| `description` |  nodejs binary component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs-binary |
-| `engine` | unknown |
+| `engine` | node_binary |
 | `category` | Developer Tools |
 | `language` | unknown |
 | `visibility` | public |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Node.js
 
 ## Change and integration guidance
 

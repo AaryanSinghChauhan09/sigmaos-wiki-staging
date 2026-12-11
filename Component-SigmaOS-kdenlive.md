@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Kdenlive video editor
+- Debian kdenlive
 
 ## Change and integration guidance
 

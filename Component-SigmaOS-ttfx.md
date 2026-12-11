@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -ttfx component |
+| `description` | ttfx component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ttfx |
-| `engine` | -ttfx |
-| `category` | sigmaos |
+| `engine` | terminal_tool |
+| `category` | Terminal |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian ttfx
 
 ## Change and integration guidance
 

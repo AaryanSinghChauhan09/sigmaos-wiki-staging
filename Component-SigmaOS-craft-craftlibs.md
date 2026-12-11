@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Craft shared media and geometry libraries for SigmaOS — asset library, sRGB/HSL color math, 2D geometry (real implementation, suite constituent of SigmaOS-craft-core) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-craftlibs |
 | `engine` | creative_suite |
 | `category` | Office |

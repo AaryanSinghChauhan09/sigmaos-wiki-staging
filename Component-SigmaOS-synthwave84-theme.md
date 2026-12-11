@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS -synthwave84-theme component |
+| `description` | synthwave84 theme component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-synthwave84-theme |
-| `engine` | -synthwave84-theme |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | theme_engine |
+| `category` | Desktop/UI |
+| `language` | toml |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian synthwave-84
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Initramfs (cpio newc) inspector: list contents, modes, sizes; extract files; verify integrity — companion to sigmaos-mkinitcpio |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lsinitcpio |
-| `engine` | -lsinitcpio |
-| `category` | initramfs |
+| `engine` | init_system |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian mkinitcpio
 
 ## Change and integration guidance
 

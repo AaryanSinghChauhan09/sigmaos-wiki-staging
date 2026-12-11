@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-ffmpegthumbnailer component |
+| `description` | Video thumbnail generator — single/batch/sprite. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpegthumbnailer |
 | `engine` | component |
 | `category` | Components |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian ffmpegthumbnailer
 
 ## Change and integration guidance
 

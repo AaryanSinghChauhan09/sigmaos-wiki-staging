@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | toqa platform GUI toolkit component |
+| `description` | Tcl/Tk UI model — widget tree, pack/grid/place, bind rules |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-toqa |
 | `engine` | gui_toolkit |
 | `category` | Platform |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Toqa
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS sandcrawler component (Arch Linux inspired) (upstream: gitlab.archlinux.org/archlinux/sandcrawler) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sandcrawler |
-| `engine` | unknown |
-| `category` | Unclassified |
+| `engine` | package_infra |
+| `category` | Package Infrastructure |
 | `language` | rust |
 | `visibility` | public |
 

@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-pci |
+| `description` | PCI/USB device inspector — tree, drivers, class filters. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pci |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |
-| `language` | rust |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian pciutils
 
 ## Change and integration guidance
 

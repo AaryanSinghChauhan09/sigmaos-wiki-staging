@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | IDE and editor configuration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ide-manager |
-| `engine` | -ide-manager |
-| `category` | development |
+| `engine` | dev_tools |
+| `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian mousepad
 
 ## Change and integration guidance
 

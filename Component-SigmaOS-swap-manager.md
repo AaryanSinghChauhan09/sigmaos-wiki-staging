@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS sigmaos-swap-manager component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-swap-manager |
-| `engine` | -swap-manager |
-| `category` | sigmaos |
+| `engine` | memory_manager |
+| `category` | Memory |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian swapon
 
 ## Change and integration guidance
 

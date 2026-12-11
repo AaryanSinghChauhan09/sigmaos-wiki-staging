@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DeepSeek Coder AI model compatibility layer for SigmaOS |
+| `description` | Scaffold stub Consolidated into SigmaOS-dev-tools (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deepseek-coder |
 | `engine` | Rust |
 | `category` | AI Framework |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- DeepSeek Coder
 
 ## Change and integration guidance
 

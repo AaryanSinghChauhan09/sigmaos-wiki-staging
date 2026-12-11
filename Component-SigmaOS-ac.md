@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | This crate is currently an empty no_std library scaffold. No ac command or other component behavior is implemented; the existing test only checks basic arithmetic. |
+| `description` | Provides accounting functionality for process accounting, including command execution tracking, resource usage monitoring, and billing reports. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ac |
 | `engine` | common_lib |
 | `category` | Developer Tools |

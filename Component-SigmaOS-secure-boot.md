@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Secure Boot integration: UEFI shim, signed kernel, lockdown, TPM2 |
+| `description` | Scaffold stub Consolidated into SigmaOS-secureboot (stub removal 2026-12-08). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-secure-boot |
 | `engine` | boot |
 | `category` | Boot |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian shim-signed
 
 ## Change and integration guidance
 

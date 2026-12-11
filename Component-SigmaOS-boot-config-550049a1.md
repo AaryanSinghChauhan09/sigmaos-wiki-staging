@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | A Rust model for boot-menu settings, kernel parameters, and boot entries. It formats command-line parameters and generates GRUB-style configuration text in memory. |
+| `description` |  boot_config component for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config |
 | `engine` | kernel_core |
 | `category` | System Services |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- kernel cmdline
 
 ## Change and integration guidance
 

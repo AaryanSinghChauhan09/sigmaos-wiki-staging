@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- PREEMPT_RT
 
 ## Change and integration guidance
 

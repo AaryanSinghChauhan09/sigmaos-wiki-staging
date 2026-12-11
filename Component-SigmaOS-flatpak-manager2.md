@@ -11,10 +11,10 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Flatpak Manager flatpak manager compatibility layer for SigmaOS |
+| `description` | Flatpak package-management model — apps, runtimes, repos plus backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-manager2 |
-| `engine` | -flatpak-manager2 |
-| `category` | sigmaos |
+| `engine` | flatpak_manager |
+| `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- flatpak
 
 ## Change and integration guidance
 

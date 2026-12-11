@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS integration component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-math |
-| `engine` | -math |
-| `category` | sigmaos |
-| `language` | rust |
+| `engine` | scientific |
+| `category` | Science |
+| `language` | toml |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- GNU Octave
 
 ## Change and integration guidance
 

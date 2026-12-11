@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | KeePass password database management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keepass |
-| `engine` | -keepass |
-| `category` | tools |
+| `engine` | security |
+| `category` | Security |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian keepassxc
 
 ## Change and integration guidance
 

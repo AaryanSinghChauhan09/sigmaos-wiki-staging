@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | JavaFX rich client GUI framework integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-javafx |
-| `engine` | -javafx |
-| `category` | platform |
+| `engine` | language_runtime |
+| `category` | Languages |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- JavaFX
 
 ## Change and integration guidance
 

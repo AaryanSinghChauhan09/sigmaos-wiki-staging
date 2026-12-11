@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Trial-period tracker for components/features. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-trial |
-| `engine` | -trial |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | component |
+| `category` | Utilities |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian tracker
 
 ## Change and integration guidance
 

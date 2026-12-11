@@ -11,11 +11,11 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigma-power - modular Rust crate for the SigmaOS system |
+| `description` | Power profile manager — powerprofilesctl, battery/AC. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-power |
 | `engine` | sigmaos_component |
 | `category` | System Services |
-| `language` | makefile |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian TLP
 
 ## Change and integration guidance
 

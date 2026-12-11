@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS welcome/cheatsheet — shows the welcome screen once per user |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-welcome |
-| `engine` | -welcome |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | desktop |
+| `category` | Desktop |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- local component
 
 ## Change and integration guidance
 

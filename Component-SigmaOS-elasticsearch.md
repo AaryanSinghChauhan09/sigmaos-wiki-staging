@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Elasticsearch/OpenSearch service manager. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-elasticsearch |
-| `engine` | -elasticsearch |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | database |
+| `category` | Databases |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian Elasticsearch
 
 ## Change and integration guidance
 

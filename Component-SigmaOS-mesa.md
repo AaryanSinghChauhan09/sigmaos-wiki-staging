@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mesa |
-| `engine` | -mesa |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | graphics |
+| `category` | Display Server |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian Mesa
 
 ## Change and integration guidance
 

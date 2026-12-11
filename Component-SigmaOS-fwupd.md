@@ -5,17 +5,17 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd](https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd.git](https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd.git)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for fwupd firmware updater: package management, config deployment, and CLI helpers. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd |
-| `engine` | app_integration |
-| `category` | Applications |
-| `language` | shell |
+| `description` | Firmware update daemon: device enumeration, firmware metadata parsing (.cab/.bin/.efi), GPG signature verification, atomic flash with rollback |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd.git |
+| `engine` | system |
+| `category` | System |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- fwupd firmware updater
+- fwupd (LVFS)
 
 ## Change and integration guidance
 

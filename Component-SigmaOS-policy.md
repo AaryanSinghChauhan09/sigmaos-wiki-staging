@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | Consolidated into SigmaOS-polkit (archived duplicate). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-policy |
 | `engine` | meta_concept |
 | `category` | Documentation |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian polkit
 
 ## Change and integration guidance
 

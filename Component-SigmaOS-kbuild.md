@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | kbuild component |
+| `description` | Kbuild Makefile parser — obj-y/m fragments, subdir traversal, flags |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kbuild |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian kbuild
 
 ## Change and integration guidance
 

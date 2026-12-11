@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | RDP Client |
+| `description` | RDP model — TPKT/X.224/MCS/GCC negotiation, connection FSM |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdp-client |
 | `engine` | cloud |
 | `category` | Cloud |
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- Debian Remmina
 
 ## Change and integration guidance
 

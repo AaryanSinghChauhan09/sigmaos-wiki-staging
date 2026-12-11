@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | XKB keyboard layout management via localectl — list layouts/variants, show current, set layout (GNOME Settings/Debian keyboard-configuration-style). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-manager |
-| `engine` | -keyboard-manager |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | accessibility |
+| `category` | Accessibility |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian keyboard-configuration
 
 ## Change and integration guidance
 

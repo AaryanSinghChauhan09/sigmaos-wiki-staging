@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-provision-owner |
-| `engine` | -provision-owner |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | installer |
+| `category` | Installer |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian adduser
 
 ## Change and integration guidance
 

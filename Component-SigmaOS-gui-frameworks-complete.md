@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | GUI frameworks detector (extended view). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gui-frameworks-complete |
-| `engine` | -gui-frameworks-complete |
-| `category` | sigmaos |
-| `language` | shell |
+| `engine` | dev_tools |
+| `category` | Developer Tools |
+| `language` | bash |
 | `visibility` | public |
 
 ## Dependencies
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- GTK
 
 ## Change and integration guidance
 

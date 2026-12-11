@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Proton/Steam Play integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-proton |
-| `engine` | -proton |
-| `category` | app-environment |
+| `engine` | game |
+| `category` | Games |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian Proton
 
 ## Change and integration guidance
 

@@ -13,8 +13,8 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | WinBoat Windows application container runtime for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-winboat |
-| `engine` | -winboat |
-| `category` | app-environment |
+| `engine` | virtualization |
+| `category` | Virtualization |
 | `language` | rust |
 | `visibility` | public |
 
@@ -24,7 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- native
+- Debian Podman
 
 ## Change and integration guidance
 
