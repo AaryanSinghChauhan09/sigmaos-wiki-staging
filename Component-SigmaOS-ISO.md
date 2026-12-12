@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Build the SigmaOS live ISO from a manifest |
+| `description` | Build the Arch installed live ISO and a separate Debian stable live desktop image |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ISO |
 | `engine` | iso_builder |
 | `category` | Utilities |
@@ -26,7 +26,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian xorriso
+- None declared.
 
 ## Change and integration guidance
 
