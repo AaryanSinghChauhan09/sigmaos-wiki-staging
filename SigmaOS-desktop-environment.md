@@ -1,29 +1,7 @@
-# SigmaOS Desktop Environment
+# SigmaOS desktop environment
 
-SigmaOS desktop environment component for graphical session management.
+The current library validates and deterministically renders desktop configuration for general settings, monitors, keybinds, and startup commands. Its binary is a small lifecycle example; the repository does not yet provide a running compositor or desktop session.
 
-## Features
-
-- Desktop session management
-- Display server integration
-- Desktop environment configuration
-
-## Build & Test
-
-```sh
-cargo build
-cargo test
-cargo clippy -- -D warnings
-cargo fmt --check
-```
-
-## License
-
-GPL-3.0-or-later
-
-## See Also
-
-Related SigmaOS **Desktop** repositories:
-
-- [SigmaOS-hyprland](../SigmaOS-hyprand/README.md) — Hyprland compositor
-- [SigmaOS-sway](../SigmaOS-sway/README.md) — Sway window manager
+- Connection: SigmaOS fleet registry.
+- Verification: formatting, clippy with warnings denied, and nine tests pass.
+- Details, agent rules, gaps, and roadmap: [repository GITHUB-WIKI.md](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-environment/blob/main/GITHUB-WIKI.md).
