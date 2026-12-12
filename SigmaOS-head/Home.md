@@ -1,0 +1,15 @@
+# SigmaOS-head
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component head — head(1)-compatible text counting/output tool
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS Home](../Home)

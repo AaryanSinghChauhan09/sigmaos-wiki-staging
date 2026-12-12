@@ -1,0 +1,16 @@
+# SigmaOS-df
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component df — df — report file system disk space usage
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+---
+
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-df](https://github.com/AaryanSinghChauhan09/SigmaOS-df)

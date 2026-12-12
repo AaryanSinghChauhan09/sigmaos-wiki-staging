@@ -1,0 +1,20 @@
+# SigmaOS-blkid
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component blkid — blkid(8)-compatible block device filesystem prober
+
+## Usage
+```bash
+blkid [-p] [-t TAG=VALUE] [-o full|export|value] [DEVICE...]
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS Home](../Home)

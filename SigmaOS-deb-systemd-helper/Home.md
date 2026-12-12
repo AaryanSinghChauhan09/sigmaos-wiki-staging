@@ -1,0 +1,20 @@
+# SigmaOS-deb-systemd-helper
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component deb-systemd-helper — deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts
+
+## Usage
+```bash
+deb-systemd-helper [--quiet] [--user|--system] ACTION [UNIT...]
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS Home](../Home)

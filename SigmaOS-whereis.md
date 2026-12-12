@@ -1,0 +1,21 @@
+# SigmaOS-whereis
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component whereis — whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u
+
+## Usage
+```bash
+whereis [-bms] [-BMS dirs -f] [-lu] [-g] name...
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+---
+
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-whereis](https://github.com/AaryanSinghChauhan09/SigmaOS-whereis)

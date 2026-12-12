@@ -1,0 +1,15 @@
+# SigmaOS-dialog
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component dialog — Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS Home](../Home)

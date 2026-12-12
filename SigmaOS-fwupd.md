@@ -1,0 +1,21 @@
+# SigmaOS-fwupd
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component fwupd — Firmware update daemon for SigmaOS — device firmware flashing and verification
+
+## Usage
+```bash
+cargo build --release
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+---
+
+Repository: [github.com/AaryanSinghChauhan09/SigmaOS-fwupd](https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd)

@@ -1,0 +1,20 @@
+# SigmaOS-dpkg-maintscript-helper
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component dpkg-maintscript-helper — dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts
+
+## Usage
+```bash
+dpkg-maintscript-helper <command> <parameter>... -- <maintainer-script-parameter>...
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS Home](../Home)

@@ -1,0 +1,20 @@
+# SigmaOS-findmnt
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component findmnt — findmnt(1)-compatible mount table tree lister
+
+## Usage
+```bash
+findmnt [TARGET] [-l] [-i] [-J] [-p] [-r] [-o COLS] [-n] [-U] [-v]
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS Home](../Home)
