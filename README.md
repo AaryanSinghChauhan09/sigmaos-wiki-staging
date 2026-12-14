@@ -37,6 +37,13 @@ This repository contains the centralized Wiki staging for SigmaOS, documenting a
 - ✅ **[SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel)** — Custom kernel configuration and packaging with SigmaOS-specific patches
 - ✅ **[SigmaOS-desktop](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop)** — Hyprland/Wayland desktop meta-package: session, bar, notifications, and defaults
 
+### Desktop Components (Phase 3)
+
+- ✅ **[SigmaOS-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-theme)** — Theme engine and style system for consistent visual identity across SigmaOS desktop
+- ✅ **[SigmaOS-network-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager)** — Network connectivity management: WiFi, Ethernet, VPN, and DNS configuration
+- ✅ **[SigmaOS-display-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager)** — Display server and monitor management: resolution, refresh rate, and multi-display support
+- ✅ **[SigmaOS-session-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-session-manager)** — Session lifecycle management: login, logout, suspend, hibernate, and power controls
+
 ### Development Tools
 
 - **[VSCode](https://github.com/AaryanSinghChauhan09/SigmaOS-vscode)** - Visual Studio Code integration

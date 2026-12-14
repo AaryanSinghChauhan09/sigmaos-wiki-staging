@@ -1,6 +1,6 @@
 # SigmaOS Component Inventory
 
-Full inventory of all implemented SigmaOS components. Last updated to reflect Wave 2 (11 improved core components).
+Full inventory of all implemented SigmaOS components. Last updated to reflect Wave 2 (11 improved core components) and Phase 3 (4 desktop components).
 
 ## Summary Table
 
@@ -17,6 +17,10 @@ Full inventory of all implemented SigmaOS components. Last updated to reflect Wa
 | SigmaOS-devscripts | Bash/Python | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-devscripts) |
 | SigmaOS-kernel | Makefile/Bash | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) |
 | SigmaOS-desktop | Bash/TOML | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop) |
+| SigmaOS-theme | Rust/CSS | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-theme) |
+| SigmaOS-network-manager | Rust | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager) |
+| SigmaOS-display-manager | Rust | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager) |
+| SigmaOS-session-manager | Rust | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-session-manager) |
 | SigmaOS-config-system (earlier) | Rust | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-config-system) |
 | SigmaOS-build-system (earlier) | Rust | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-build-system) |
 | SigmaOS-update-system (earlier) | Rust | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system) |
@@ -139,17 +143,80 @@ Full inventory of all implemented SigmaOS components. Last updated to reflect Wa
 
 ---
 
+## Phase 3 Desktop Components (4)
+
+### SigmaOS-theme
+
+- **GitHub**: https://github.com/AaryanSinghChauhan09/SigmaOS-theme
+- **Description**: Theme engine and style system for consistent visual identity across SigmaOS desktop. Manages GTK themes, icon themes, cursor themes, and color schemes. Provides runtime theme switching and fallback mechanisms.
+- **Language**: Rust / CSS
+- **SHA**: 5b6b3be3
+- **Status**: ✅ Implemented (APPROVED)
+- **Cross-references**:
+  - `consumes`: SigmaOS-config-system (theme configuration)
+  - `consumed_by`: SigmaOS-desktop (applies themes), SigmaOS-first-boot (initial theme selection)
+
+### SigmaOS-network-manager
+
+- **GitHub**: https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager
+- **Description**: Network connectivity management system. Handles WiFi connections, Ethernet configuration, VPN setup, DNS management, and network status monitoring. Provides CLI and D-Bus interfaces for system integration.
+- **Language**: Rust
+- **Status**: ✅ Implemented
+- **Cross-references**:
+  - `consumes`: SigmaOS-config-system (network configuration)
+  - `consumed_by`: SigmaOS-desktop (network status indicator), system utilities
+
+### SigmaOS-display-manager
+
+- **GitHub**: https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager
+- **Description**: Display server and monitor management system. Controls display resolution, refresh rate, brightness, gamma correction, and multi-display configuration. Integrates with Wayland for dynamic display switching.
+- **Language**: Rust
+- **Status**: ✅ Implemented
+- **Cross-references**:
+  - `consumes`: SigmaOS-config-system (display configuration), SigmaOS-desktop (Wayland integration)
+  - `consumed_by`: SigmaOS-desktop (display control), system utilities
+
+### SigmaOS-session-manager
+
+- **GitHub**: https://github.com/AaryanSinghChauhan09/SigmaOS-session-manager
+- **Description**: Session lifecycle management system. Handles user login/logout, session persistence, power management (suspend, hibernate, shutdown), screen locking, and session state recovery.
+- **Language**: Rust
+- **Status**: ✅ Implemented
+- **Cross-references**:
+  - `consumes`: SigmaOS-config-system (session configuration), SigmaOS-desktop (session integration)
+  - `consumed_by`: SigmaOS-desktop (session control), system utilities
+
+---
+
+## Component Status
+
+### Implemented (132 repositories)
+
+- Core system components — Wave 2 (11) ✅ Phase 2 Complete
+- Desktop components — Phase 3 (4) ✅ Phase 3 Complete
+- Development tools (10)
+- Language runtimes (5)
+- Virtualization (5)
+- Networking (2)
+- App environment (6)
+- DOS/legacy (1)
+- Database (7)
+- Data science (29)
+- Meta-components (4)
+- Tools (19)
+- Creative tools (7)
+- Office suite (6)
+- Gaming (7)
+
+### Wiki Only (150+ components)
+
+All components have Wiki pages in this staging repository. GitHub repositories are being created as rate limits allow.
+
+---
+
 ## Previously Implemented Components (Phase 1 / Earlier Wave)
 
 | Component | Description | Status |
 |---|---|---|
 | SigmaOS-recovery-system | System snapshots and rollback | ✅ Implemented |
 | SigmaOS-security-hardening | AppArmor, SELinux, firewall, and audit | ✅ Implemented |
-
----
-
-## Wiki-Only Components (140+)
-
-These components have staged Wiki pages in this repository. GitHub repositories are being created as rate limits allow.
-
-Refer to README.md for the full categorized list covering Development Tools, Language Runtimes, Virtualization, Networking, App Environment, DOS/Legacy, Database, Data Science, Meta-Components, Tools, Creative Tools, Office Suite, and Gaming.
