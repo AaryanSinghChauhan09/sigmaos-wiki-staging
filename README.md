@@ -23,13 +23,19 @@ This repository contains the centralized Wiki staging for SigmaOS, documenting a
 
 ## Component Categories
 
-### Core System Components
+### Core System Components (Wave 2 — Improved)
 
-- **[SigmaOS Config System](https://github.com/AaryanSinghChauhan09/SigmaOS-config-system)** - Declarative configuration system with schema validation
-- **[SigmaOS Build System](https://github.com/AaryanSinghChauhan09/SigmaOS-build-system)** - Reproducible build system with package generation
-- **[SigmaOS Update System](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system)** - Rolling release update system
-- **[SigmaOS Recovery System](https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-system)** - System snapshots and rollback
-- **[SigmaOS Security Hardening](https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening)** - AppArmor, SELinux, firewall, and audit
+- ✅ **[SigmaOS-first-boot](https://github.com/AaryanSinghChauhan09/SigmaOS-first-boot)** — First-run wizard: locale, keyboard, timezone, user, and theme setup (Rust)
+- ✅ **[SigmaOS-repo](https://github.com/AaryanSinghChauhan09/SigmaOS-repo)** — Pacman repository management: signing, staging, and publishing packages
+- ✅ **[SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)** — Live ISO build pipeline producing BIOS/UEFI images with Secure Boot support
+- ✅ **[SigmaOS-mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror)** — Mirror management and mirrorlist generation for SigmaOS package servers
+- ✅ **[SigmaOS-config-system](https://github.com/AaryanSinghChauhan09/SigmaOS-config-system)** — Declarative configuration system with TOML/JSON/YAML support and schema validation
+- ✅ **[SigmaOS-update-system](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system)** — Rolling release update manager with channels, notifications, and safe rollback
+- ✅ **[SigmaOS-arch-system-optimizer](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-system-optimizer)** — Post-install Arch tuning: kernel parameters, I/O scheduler, and service hardening
+- ✅ **[SigmaOS-build-system](https://github.com/AaryanSinghChauhan09/SigmaOS-build-system)** — Reproducible build system with multi-format package generation and verification
+- ✅ **[SigmaOS-devscripts](https://github.com/AaryanSinghChauhan09/SigmaOS-devscripts)** — Developer tooling scripts for building, linting, and releasing SigmaOS components
+- ✅ **[SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel)** — Custom kernel configuration and packaging with SigmaOS-specific patches
+- ✅ **[SigmaOS-desktop](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop)** — Hyprland/Wayland desktop meta-package: session, bar, notifications, and defaults
 
 ### Development Tools
 
@@ -175,9 +181,9 @@ This repository contains the centralized Wiki staging for SigmaOS, documenting a
 
 ## Component Status
 
-### Implemented (117 repositories)
+### Implemented (128 repositories)
 
-- Core system components (5)
+- Core system components — Wave 2 (11) ✅ Phase 2 Complete
 - Development tools (10)
 - Language runtimes (5)
 - Virtualization (5)

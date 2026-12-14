@@ -177,21 +177,50 @@ This document outlines the development plan for SigmaOS, including all software 
 - ✅ Wiki documentation
 - ✅ Component repositories
 
-### Phase 2: Core System (In Progress)
+### Phase 2: Core System ✅ COMPLETE
 
-- ✅ Declarative configuration system
-- ✅ Build system for reproducible builds
-- ✅ Update system for rolling releases
-- ✅ Recovery system for snapshots and rollback
-- ✅ Security hardening measures
+All 11 core components implemented and pushed:
+
+- ✅ First-boot wizard (`SigmaOS-first-boot`) — locale, keyboard, timezone, user, theme
+- ✅ Package repository manager (`SigmaOS-repo`) — signing, staging, publishing
+- ✅ Live ISO build pipeline (`SigmaOS-ISO`) — BIOS/UEFI, Secure Boot, split assets
+- ✅ Mirror management (`SigmaOS-mirror`) — mirrorlist generation and sync
+- ✅ Declarative configuration system (`SigmaOS-config-system`) — TOML/JSON/YAML, schema validation
+- ✅ Rolling release update manager (`SigmaOS-update-system`) — channels, notifications, rollback
+- ✅ Arch system optimizer (`SigmaOS-arch-system-optimizer`) — sysctl, I/O scheduler, service hardening
+- ✅ Reproducible build system (`SigmaOS-build-system`) — multi-format packages, verification
+- ✅ Developer scripts (`SigmaOS-devscripts`) — build, lint, release tooling
+- ✅ Custom kernel packaging (`SigmaOS-kernel`) — SigmaOS patches, signing
+- ✅ Hyprland desktop meta-package (`SigmaOS-desktop`) — compositor, bar, launcher, defaults
 
 ### Phase 3: Desktop Experience (Planned)
 
-- Desktop environment integration
-- Window management
-- Application launcher
-- System settings
-- User interface components
+**Goal**: Close the gap between the current Hyprland skeleton and a fully integrated desktop that a non-technical user can configure entirely through GUI tools.
+
+#### 3.1 Display Server Abstraction
+
+- Implement `SigmaOS-display-server`: unified session management supporting both Wayland-native and XWayland clients
+- Document the display protocol boundary and how components request GPU access
+
+#### 3.2 Wayland Compositor Layer
+
+- Implement `SigmaOS-wayland-compositor`: extend the Hyprland configuration with SigmaOS-specific plugins, gesture support, and multi-monitor layout presets
+- Provide a configuration API consumed by `SigmaOS-system-settings`
+
+#### 3.3 Desktop Environment Integration
+
+- Implement `SigmaOS-desktop-environment`: panel, file manager (Nautilus or Thunar), and XDG portal integration
+- Align with Debian GNOME / KDE packaging patterns for session startup and logout hooks
+
+#### 3.4 Application Launcher
+
+- Implement `SigmaOS-app-launcher`: frecency-ranked launcher with plugin support for calculator, clipboard history, and custom actions
+- Expose a D-Bus API for keybinding integration with the compositor
+
+#### 3.5 System Settings GUI
+
+- Implement `SigmaOS-system-settings`: single-window settings center covering display (resolution, refresh, scaling), audio (PipeWire routing), network (NetworkManager), user accounts, and appearance (theme, fonts, cursors)
+- Read and write through `SigmaOS-config-system` so changes persist across updates
 
 ### Phase 4: Application Suite (Planned)
 
@@ -213,15 +242,21 @@ This document outlines the development plan for SigmaOS, including all software 
 
 ### Completed Components
 
-- **104+ component repositories** with fully cleaned READMEs
+- **128+ component repositories** with fully cleaned READMEs
 - **260+ component Wiki pages** in centralized staging
 - **8 standalone Wiki repositories** for key components
-- **Phase 2 core system components** implemented:
-  - ✅ Config System (declarative configuration)
-  - ✅ Build System (reproducible builds)
-  - ✅ Update System (rolling releases)
-  - ✅ Recovery System (snapshots and rollback)
-  - ✅ Security Hardening (AppArmor, SELinux, firewall, audit)
+- **Phase 2 core system components** — ALL 11 implemented ✅:
+  - ✅ first-boot (first-run wizard)
+  - ✅ repo (package repository manager)
+  - ✅ ISO (live image build pipeline)
+  - ✅ mirror (mirrorlist management)
+  - ✅ config-system (declarative configuration)
+  - ✅ update-system (rolling release updates)
+  - ✅ arch-system-optimizer (post-install tuning)
+  - ✅ build-system (reproducible builds)
+  - ✅ devscripts (developer tooling)
+  - ✅ kernel (custom kernel packaging)
+  - ✅ desktop (Hyprland desktop meta-package)
 
 ### Wiki Architecture
 
@@ -238,8 +273,8 @@ This document outlines the development plan for SigmaOS, including all software 
 
 ## Next Steps
 
-1. **Complete Phase 2**: Finish remaining core system components
-2. **Phase 3**: Implement desktop experience components
+1. **Phase 2**: ✅ Complete — all 11 core system components implemented
+2. **Phase 3**: Implement desktop experience components (display server, Wayland compositor, desktop environment, app launcher, system settings GUI)
 3. **Phase 4**: Integrate application suite
 4. **Phase 5**: Add advanced features
 5. **Continuous**: Update documentation and Wiki pages
