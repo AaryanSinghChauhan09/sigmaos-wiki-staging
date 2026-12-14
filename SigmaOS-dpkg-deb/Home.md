@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-deb — 
+SigmaOS component dpkg-deb — dpkg-deb(1)-compatible .deb archive build/inspect/extract tool
 
 ## Build & Test
 ```sh
