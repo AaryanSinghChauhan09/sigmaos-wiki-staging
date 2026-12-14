@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4314 declarations**, **4314 distinct component names**, **0 names with repeated declarations**, and **4314 distinct repository URLs**.
+Registry snapshot: **4316 declarations**, **4316 distinct component names**, **0 names with repeated declarations**, and **4316 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3690,6 +3690,7 @@ Registry snapshot: **4314 declarations**, **4314 distinct component names**, **0
 - [SigmaOS-dpkg-buildpackage](Component-SigmaOS-dpkg-buildpackage.md)
 - [SigmaOS-dpkg-buildtree](Component-SigmaOS-dpkg-buildtree.md)
 - [SigmaOS-dpkg-checkbuilddeps](Component-SigmaOS-dpkg-checkbuilddeps.md)
+- [SigmaOS-dpkg-deb](Component-SigmaOS-dpkg-deb.md)
 - [SigmaOS-dpkg-distaddfile](Component-SigmaOS-dpkg-distaddfile.md)
 - [SigmaOS-dpkg-divert](Component-SigmaOS-dpkg-divert.md)
 - [SigmaOS-dpkg-genbuildinfo](Component-SigmaOS-dpkg-genbuildinfo.md)
@@ -3722,6 +3723,7 @@ Registry snapshot: **4314 declarations**, **4314 distinct component names**, **0
 - [SigmaOS-fwupd](Component-SigmaOS-fwupd.md)
 - [SigmaOS-gpu-manager](Component-SigmaOS-gpu-manager.md)
 - [SigmaOS-grep-dctrl](Component-SigmaOS-grep-dctrl.md)
+- [SigmaOS-hexdump](Component-SigmaOS-hexdump.md)
 - [SigmaOS-inittab](Component-SigmaOS-inittab.md)
 - [SigmaOS-install-info](Component-SigmaOS-install-info.md)
 - [SigmaOS-job-control](Component-SigmaOS-job-control.md)
