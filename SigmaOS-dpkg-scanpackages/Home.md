@@ -3,11 +3,16 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-scanpackages — dpkg-scanpackages-compatible Packages index generator: .deb control extraction (ar+tar+gz/xz/zst), checksums, sorted deb822 output
+SigmaOS component dpkg-scanpackages — faithful Rust port of the
+reference `dpkg-scanpackages` (dpkg 1.22.x): File::Find `.deb`
+discovery, `dpkg-deb -I` control extraction, md5/sha1/sha256
+checksums, maintainer override files, `-e` extra overrides, `-M`
+X-Medium, `--multiversion`, Getopt::Long quirks, and perl `$!`/`$?`
+diagnostic semantics.
 
 ## Usage
 ```bash
-dpkg-scanpackages binary-dir [override-file] > Packages
+dpkg-scanpackages [<option>...] <binary-path> [<override-file> [<path-prefix>]] > Packages
 ```
 
 ## Build & Test
@@ -18,3 +23,4 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [SigmaOS-dpkg-scansources](../SigmaOS-dpkg-scansources)
