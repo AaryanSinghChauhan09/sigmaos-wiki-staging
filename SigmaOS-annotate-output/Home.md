@@ -1,0 +1,20 @@
+# SigmaOS-annotate-output
+
+> Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
+
+## Overview
+SigmaOS component annotate-output — annotate-output-compatible runner that prefixes program stdout/stderr lines with timestamps (devscripts)
+
+## Usage
+```bash
+annotate-output [+FORMAT] command [args...]
+```
+
+## Build & Test
+```sh
+cargo build
+cargo test
+```
+
+## See Also
+- [SigmaOS Home](../Home)
