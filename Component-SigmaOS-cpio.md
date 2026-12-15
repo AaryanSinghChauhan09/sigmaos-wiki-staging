@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | cpio(1)-compatible newc-format archive reader and writer |
+| `description` | cpio(1)-compatible archive tool: create/extract/list/copy-pass across newc/crc/odc/bin/tar/ustar/hpodc/hpbin (GNU cpio 2.15 port, byte-identical) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cpio.git |
 | `engine` | system |
 | `category` | System |
