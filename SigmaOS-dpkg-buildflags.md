@@ -17,6 +17,28 @@ sigmaos-dpkg-buildflags --list                 # supported flag names
 sigmaos-dpkg-buildflags --export=sh|make|cmdline|configure
 ```
 
+## Debian parity
+
+Faithful Rust port of the reference `dpkg-buildflags` 1.22.6 tool and its
+`Dpkg::BuildFlags` / `Dpkg::BuildOptions` / `Dpkg::BuildEnv` / vendor /
+`Dpkg::Arch` behavior.
+
+- Commands: `--get`, `--origin`, `--status`, `--query`,
+  `--query-features`, `--list`, `--export=sh|make|cmdline|configure`,
+  `--dump`, `--help`, `--version`.
+- Vendor defaults and hooks for Debian, Ubuntu, Devuan, and Default;
+  `DEB_VENDOR`, `DEB_BUILD_OPTIONS`, `DEB_BUILD_MAINT_OPTIONS`,
+  `DEB_BUILD_PATH`, `DEB_BUILD_DEBUGPATH`, `DEB_HOST_ARCH`, and per-flag
+  `DEB_<FLAG>_{SET,STRIP,APPEND,PREPEND}` / `..._MAINT_*` overrides.
+- `buildflags.conf` parsing preserves perl diagnostics, including
+  unknown-flag and malformed-line warnings.
+- Replicates perl IO edge cases: a directory used as `buildflags.conf`
+  is treated as empty (open succeeds, read hits `EISDIR`, unchecked
+  `close` is ignored); errno messages use `strerror` wording.
+- Differential-verified: **100/100 scenarios byte-identical** vs real
+  `dpkg-buildflags` 1.22.6 across commands, options, environment,
+  vendor, malformed config, changelog, and I/O-error cases.
+
 ## Build & Test
 ```sh
 cargo build

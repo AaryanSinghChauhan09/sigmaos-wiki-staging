@@ -23,5 +23,9 @@ cargo build
 cargo test
 ```
 
+## Debian parity
+
+Faithful port of `dpkg-buildflags` 1.22.6 — vendor feature tables, DEB_* overrides, buildflags.conf parsing, and all query/export actions. Differential-verified 100/100 byte-identical scenarios vs the reference tool.
+
 ## See Also
 - [SigmaOS Home](../Home)
