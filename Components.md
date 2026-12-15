@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4319 declarations**, **4319 distinct component names**, **0 names with repeated declarations**, and **4319 distinct repository URLs**.
+Registry snapshot: **4320 declarations**, **4320 distinct component names**, **0 names with repeated declarations**, and **4320 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3677,6 +3677,7 @@ Registry snapshot: **4319 declarations**, **4319 distinct component names**, **0
 - [SigmaOS-debc](Component-SigmaOS-debc.md)
 - [SigmaOS-debclean](Component-SigmaOS-debclean.md)
 - [SigmaOS-debconf](Component-SigmaOS-debconf.md)
+- [SigmaOS-debdiff](Component-SigmaOS-debdiff.md)
 - [SigmaOS-debhelper](Component-SigmaOS-debhelper.md)
 - [SigmaOS-debian-distro-info](Component-SigmaOS-debian-distro-info.md)
 - [SigmaOS-debootstrap](Component-SigmaOS-debootstrap.md)
