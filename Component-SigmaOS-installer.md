@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  installer component for SigmaOS |
+| `description` | Consolidated into SigmaOS-install (real installer implementation; stub removal pending). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-installer |
 | `engine` | installer |
 | `category` | Utilities |

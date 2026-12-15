@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  hub component for SigmaOS |
+| `description` | Consolidated into SigmaOS-meta (connector provides the fleet hub; stub removal pending). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hub |
 | `engine` | cli |
 | `category` | System Utilities |
