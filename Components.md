@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4322 declarations**, **4322 distinct component names**, **0 names with repeated declarations**, and **4322 distinct repository URLs**.
+Registry snapshot: **4324 declarations**, **4324 distinct component names**, **0 names with repeated declarations**, and **4324 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3744,6 +3744,7 @@ Registry snapshot: **4322 declarations**, **4322 distinct component names**, **0
 - [SigmaOS-lspci](Component-SigmaOS-lspci.md)
 - [SigmaOS-m4](Component-SigmaOS-m4.md)
 - [SigmaOS-memtester](Component-SigmaOS-memtester.md)
+- [SigmaOS-mergechanges](Component-SigmaOS-mergechanges.md)
 - [SigmaOS-meta](Component-SigmaOS-meta.md)
 - [SigmaOS-mirror-sync](Component-SigmaOS-mirror-sync.md)
 - [SigmaOS-mk-build-deps](Component-SigmaOS-mk-build-deps.md)
@@ -4042,6 +4043,7 @@ Registry snapshot: **4322 declarations**, **4322 distinct component names**, **0
 - [SigmaOS-chgrp](Component-SigmaOS-chgrp.md)
 - [SigmaOS-chmod](Component-SigmaOS-chmod.md)
 - [SigmaOS-chown](Component-SigmaOS-chown.md)
+- [SigmaOS-chsh](Component-SigmaOS-chsh.md)
 - [SigmaOS-cksum](Component-SigmaOS-cksum.md)
 - [SigmaOS-comm](Component-SigmaOS-comm.md)
 - [SigmaOS-command-completion](Component-SigmaOS-command-completion.md)
@@ -4149,6 +4151,7 @@ Registry snapshot: **4322 declarations**, **4322 distinct component names**, **0
 - [SigmaOS-wc](Component-SigmaOS-wc.md)
 - [SigmaOS-who](Component-SigmaOS-who.md)
 - [SigmaOS-whoami](Component-SigmaOS-whoami.md)
+- [SigmaOS-write](Component-SigmaOS-write.md)
 - [SigmaOS-yes](Component-SigmaOS-yes.md)
 
 ## Terminal
@@ -4300,7 +4303,6 @@ Registry snapshot: **4322 declarations**, **4322 distinct component names**, **0
 - [SigmaOS-tools-command-code](Component-SigmaOS-tools-command-code.md)
 - [SigmaOS-tools-deepseek-coder](Component-SigmaOS-tools-deepseek-coder.md)
 - [SigmaOS-tools-notepadpp](Component-SigmaOS-tools-notepadpp.md)
-- [SigmaOS-write](Component-SigmaOS-write.md)
 
 ## Text Processing
 
