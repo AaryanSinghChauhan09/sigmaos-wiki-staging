@@ -13,8 +13,9 @@
 - [Hardware Support](./Hardware-Support) — Evidence-based hardware test matrix
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
+- [Plans & design notes index](./Plans-and-Design-Index.md) — standalone planning pages for future components and design notes
 
-## Component catalog (4,327 registered)
+## Component catalog (4,328 registered)
 
 - [Browse the complete component index](./Components.md) — generated from the SigmaOS registry, with one page for each registered component.
 - Component pages describe registry metadata; a listing does not by itself assert that the component is implemented or release-ready.
