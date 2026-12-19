@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | base64(1)-compatible RFC 4648 base64 encoder/decoder |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-base64 |
 | `engine` | system_tool |
 | `category` | System Utilities |

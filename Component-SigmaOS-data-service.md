@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-system-service (stub removal 2026-12-08). |
+| `description` | > Data Science Tools — Service — Data science and analytics integration. Part of the SigmaOS ecosystem. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-service |
 | `engine` | service_daemon |
 | `category` | System Services |

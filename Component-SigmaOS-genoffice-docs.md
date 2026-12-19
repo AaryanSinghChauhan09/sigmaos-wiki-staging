@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-office (office suite). |
+| `description` | SigmaOS GenOffice — Document editor component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-docs |
 | `engine` | office |
 | `category` | Office |

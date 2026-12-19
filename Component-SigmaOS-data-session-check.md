@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-data-validation (stub removal 2026-12-08). |
+| `description` | > Data Science Tools — Session Check — Data science and analytics integration. Part of the SigmaOS ecosystem. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-session-check |
 | `engine` | user_management |
 | `category` | User Management |

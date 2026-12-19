@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-sql (archived duplicate). |
+| `description` | > DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-dbearer |
 | `engine` | database |
 | `category` | Databases |

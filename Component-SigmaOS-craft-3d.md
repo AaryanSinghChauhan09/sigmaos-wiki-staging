@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-craft-core (craft suite). |
+| `description` | Craft 3D modeling and scene studio for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-3d |
 | `engine` | image_graphics |
 | `category` | Graphics |

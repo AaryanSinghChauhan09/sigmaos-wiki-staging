@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-office (office suite). |
+| `description` | SigmaOS BetterOffice — Document editor component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-documents |
 | `engine` | office |
 | `category` | Office |

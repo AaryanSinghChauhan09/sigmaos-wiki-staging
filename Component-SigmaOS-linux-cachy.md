@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-kernel (thin scaffold/placeholder; stub removal 2026-12-07). |
+| `description` | > CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-cachy |
 | `engine` | distro_reference |
 | `category` | Linux |

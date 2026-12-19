@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-craft-core (craft suite). |
+| `description` | Craft UI/UX design studio for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-design |
 | `engine` | creative_suite |
 | `category` | Office |
