@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | apt-cacher(8)-compatible configuration model |
+| `description` | apt-cacher(8)-compatible configuration model + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher.git |
 | `engine` | system |
 | `category` | System |

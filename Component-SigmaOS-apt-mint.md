@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | APT integration for Linux Mint repos in SigmaOS |
+| `description` | APT integration for Linux Mint repos in SigmaOS + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-mint |
 | `engine` | package_manager |
 | `category` | Package Management |
