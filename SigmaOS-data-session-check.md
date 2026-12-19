@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-data-session-check](https://github.com/AaryanSinghChauhan09/SigmaOS-data-session-check)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-data-session-check.md)
+- [Sub-wiki home](SigmaOS-data-session-check/Home)
+- [SigmaOS Home](Home)

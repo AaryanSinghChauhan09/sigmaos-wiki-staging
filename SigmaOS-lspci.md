@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-lspci](https://github.com/AaryanSinghChauhan09/SigmaOS-lspci)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-lspci.md)
+- [Sub-wiki home](SigmaOS-lspci/Home)
+- [SigmaOS Home](Home)

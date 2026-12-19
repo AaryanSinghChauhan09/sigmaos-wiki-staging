@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-fwupd](https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-fwupd.md)
+- [Sub-wiki home](SigmaOS-fwupd/Home)
+- [SigmaOS Home](Home)

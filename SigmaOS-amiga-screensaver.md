@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-amiga-screensaver.md)
+- [Sub-wiki home](SigmaOS-amiga-screensaver/Home)
+- [SigmaOS Home](Home)

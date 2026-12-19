@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-metrics-collection](https://github.com/AaryanSinghChauhan09/SigmaOS-metrics-collection)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-metrics-collection.md)
+- [Sub-wiki home](SigmaOS-metrics-collection/Home)
+- [SigmaOS Home](Home)

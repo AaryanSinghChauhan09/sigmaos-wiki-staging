@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-iw](https://github.com/AaryanSinghChauhan09/SigmaOS-iw)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-iw.md)
+- [Sub-wiki home](SigmaOS-iw/Home)
+- [SigmaOS Home](Home)

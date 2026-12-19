@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-agent-skills.md)
+- [Sub-wiki home](SigmaOS-agent-skills/Home)
+- [SigmaOS Home](Home)

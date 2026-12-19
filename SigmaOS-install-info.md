@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-install-info](https://github.com/AaryanSinghChauhan09/SigmaOS-install-info)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-install-info.md)
+- [Sub-wiki home](SigmaOS-install-info/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-debian-compat](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-debian-compat.md)
+- [Sub-wiki home](SigmaOS-debian-compat/Home)
+- [SigmaOS Home](Home)

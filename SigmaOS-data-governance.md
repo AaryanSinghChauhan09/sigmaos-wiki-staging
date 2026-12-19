@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-data-governance](https://github.com/AaryanSinghChauhan09/SigmaOS-data-governance)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-data-governance.md)
+- [Sub-wiki home](SigmaOS-data-governance/Home)
+- [SigmaOS Home](Home)

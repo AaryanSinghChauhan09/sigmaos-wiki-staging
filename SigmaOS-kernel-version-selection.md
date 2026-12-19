@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-kernel-version-selection](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-version-selection)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-kernel-version-selection.md)
+- [Sub-wiki home](SigmaOS-kernel-version-selection/Home)
+- [SigmaOS Home](Home)

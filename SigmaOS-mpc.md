@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-mpc](https://github.com/AaryanSinghChauhan09/SigmaOS-mpc)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mpc.md)
+- [Sub-wiki home](SigmaOS-mpc/Home)
+- [SigmaOS Home](Home)

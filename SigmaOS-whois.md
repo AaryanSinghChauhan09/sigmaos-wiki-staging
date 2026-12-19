@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-whois](https://github.com/AaryanSinghChauhan09/SigmaOS-whois)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-whois.md)
+- [Sub-wiki home](SigmaOS-whois/Home)
+- [SigmaOS Home](Home)

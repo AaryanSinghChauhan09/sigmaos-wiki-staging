@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-google-colab.md)
+- [Sub-wiki home](SigmaOS-google-colab/Home)
+- [SigmaOS Home](Home)

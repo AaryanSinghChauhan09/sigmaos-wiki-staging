@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-systemd-resource-control](https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-resource-control)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-systemd-resource-control.md)
+- [Sub-wiki home](SigmaOS-systemd-resource-control/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-printer-queue-management](https://github.com/AaryanSinghChauhan09/SigmaOS-printer-queue-management)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-printer-queue-management.md)
+- [Sub-wiki home](SigmaOS-printer-queue-management/Home)
+- [SigmaOS Home](Home)

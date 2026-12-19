@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-sigma-bootloader.md)
+- [Sub-wiki home](SigmaOS-sigma-bootloader/Home)
+- [SigmaOS Home](Home)

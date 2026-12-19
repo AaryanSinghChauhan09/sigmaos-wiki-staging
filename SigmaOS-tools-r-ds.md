@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-r-ds](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-r-ds)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-r-ds.md)
+- [Sub-wiki home](SigmaOS-tools-r-ds/Home)
+- [SigmaOS Home](Home)

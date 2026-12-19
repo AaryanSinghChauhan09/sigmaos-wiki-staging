@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-polkit](https://github.com/AaryanSinghChauhan09/SigmaOS-polkit)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-polkit.md)
+- [Sub-wiki home](SigmaOS-polkit/Home)
+- [SigmaOS Home](Home)

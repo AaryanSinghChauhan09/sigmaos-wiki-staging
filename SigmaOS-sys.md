@@ -19,3 +19,9 @@ cargo fmt --check
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-sys.md)
+- [Sub-wiki home](SigmaOS-sys/Home)
+- [SigmaOS Home](Home)

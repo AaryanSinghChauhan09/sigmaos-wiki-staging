@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dpkg-divert.md)
+- [Sub-wiki home](SigmaOS-dpkg-divert/Home)
+- [SigmaOS Home](Home)

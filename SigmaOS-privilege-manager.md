@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-privilege-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-privilege-manager)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-privilege-manager.md)
+- [Sub-wiki home](SigmaOS-privilege-manager/Home)
+- [SigmaOS Home](Home)

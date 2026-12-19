@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-desktop-startup](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-startup)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-desktop-startup.md)
+- [Sub-wiki home](SigmaOS-desktop-startup/Home)
+- [SigmaOS Home](Home)

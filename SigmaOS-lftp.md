@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-lftp](https://github.com/AaryanSinghChauhan09/SigmaOS-lftp)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-lftp.md)
+- [Sub-wiki home](SigmaOS-lftp/Home)
+- [SigmaOS Home](Home)

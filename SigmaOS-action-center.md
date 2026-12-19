@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-action-center](https://github.com/AaryanSinghChauhan09/SigmaOS-action-center)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-action-center.md)
+- [Sub-wiki home](SigmaOS-action-center/Home)
+- [SigmaOS Home](Home)

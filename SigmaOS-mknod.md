@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-mknod](https://github.com/AaryanSinghChauhan09/SigmaOS-mknod)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mknod.md)
+- [Sub-wiki home](SigmaOS-mknod/Home)
+- [SigmaOS Home](Home)

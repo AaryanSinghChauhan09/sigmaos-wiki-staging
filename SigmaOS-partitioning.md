@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-partitioning](https://github.com/AaryanSinghChauhan09/SigmaOS-partitioning)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-partitioning.md)
+- [Sub-wiki home](SigmaOS-partitioning/Home)
+- [SigmaOS Home](Home)

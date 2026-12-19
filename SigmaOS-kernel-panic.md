@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-kernel-panic](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-panic)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-kernel-panic.md)
+- [Sub-wiki home](SigmaOS-kernel-panic/Home)
+- [SigmaOS Home](Home)

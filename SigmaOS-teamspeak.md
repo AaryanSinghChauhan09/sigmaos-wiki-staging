@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-teamspeak](https://github.com/AaryanSinghChauhan09/SigmaOS-teamspeak)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-teamspeak.md)
+- [Sub-wiki home](SigmaOS-teamspeak/Home)
+- [SigmaOS Home](Home)

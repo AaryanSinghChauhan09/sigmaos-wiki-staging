@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-software-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-software-manager)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-software-manager.md)
+- [Sub-wiki home](SigmaOS-software-manager/Home)
+- [SigmaOS Home](Home)

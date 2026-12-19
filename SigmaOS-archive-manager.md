@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-archive-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-archive-manager)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-archive-manager.md)
+- [Sub-wiki home](SigmaOS-archive-manager/Home)
+- [SigmaOS Home](Home)

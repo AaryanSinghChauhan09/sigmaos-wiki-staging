@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-hermes-agent.md)
+- [Sub-wiki home](SigmaOS-hermes-agent/Home)
+- [SigmaOS Home](Home)

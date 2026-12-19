@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-worker](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-worker)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-plugin-marketplace-worker.md)
+- [Sub-wiki home](SigmaOS-plugin-marketplace-worker/Home)
+- [SigmaOS Home](Home)

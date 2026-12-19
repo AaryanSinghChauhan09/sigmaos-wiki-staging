@@ -22,3 +22,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-plain](https://github.com/AaryanSinghChauhan09/SigmaOS-plain)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-plain.md)
+- [Sub-wiki home](SigmaOS-plain/Home)
+- [SigmaOS Home](Home)

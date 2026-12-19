@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-airbyte](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-airbyte)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-airbyte.md)
+- [Sub-wiki home](SigmaOS-tools-airbyte/Home)
+- [SigmaOS Home](Home)

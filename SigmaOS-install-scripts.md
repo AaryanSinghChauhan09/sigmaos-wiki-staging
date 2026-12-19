@@ -34,3 +34,9 @@ sigmaos-install-scripts load
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-install-scripts.md)
+- [Sub-wiki home](SigmaOS-install-scripts/Home)
+- [SigmaOS Home](Home)

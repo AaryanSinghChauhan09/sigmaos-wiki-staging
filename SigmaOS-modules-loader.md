@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-modules-loader](https://github.com/AaryanSinghChauhan09/SigmaOS-modules-loader)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-modules-loader.md)
+- [Sub-wiki home](SigmaOS-modules-loader/Home)
+- [SigmaOS Home](Home)

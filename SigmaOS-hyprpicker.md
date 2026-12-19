@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-hyprpicker](https://github.com/AaryanSinghChauhan09/SigmaOS-hyprpicker)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-hyprpicker.md)
+- [Sub-wiki home](SigmaOS-hyprpicker/Home)
+- [SigmaOS Home](Home)

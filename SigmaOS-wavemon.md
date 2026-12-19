@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-wavemon](https://github.com/AaryanSinghChauhan09/SigmaOS-wavemon)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-wavemon.md)
+- [Sub-wiki home](SigmaOS-wavemon/Home)
+- [SigmaOS Home](Home)

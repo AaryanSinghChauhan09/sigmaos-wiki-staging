@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-lm-sensors](https://github.com/AaryanSinghChauhan09/SigmaOS-lm-sensors)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-lm-sensors.md)
+- [Sub-wiki home](SigmaOS-lm-sensors/Home)
+- [SigmaOS Home](Home)

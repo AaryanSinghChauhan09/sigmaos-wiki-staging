@@ -20,3 +20,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-theme-gtk](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-gtk)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-theme-gtk.md)
+- [Sub-wiki home](SigmaOS-theme-gtk/Home)
+- [SigmaOS Home](Home)

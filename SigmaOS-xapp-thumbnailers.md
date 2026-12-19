@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-xapp-thumbnailers.md)
+- [Sub-wiki home](SigmaOS-xapp-thumbnailers/Home)
+- [SigmaOS Home](Home)

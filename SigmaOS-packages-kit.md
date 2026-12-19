@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-packages-kit](https://github.com/AaryanSinghChauhan09/SigmaOS-packages-kit)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-packages-kit.md)
+- [Sub-wiki home](SigmaOS-packages-kit/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-scrot](https://github.com/AaryanSinghChauhan09/SigmaOS-scrot)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-scrot.md)
+- [Sub-wiki home](SigmaOS-scrot/Home)
+- [SigmaOS Home](Home)

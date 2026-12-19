@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goneovim](https://github.com/AaryanSinghChauhan09/SigmaOS-goneovim)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-goneovim.md)
+- [Sub-wiki home](SigmaOS-goneovim/Home)
+- [SigmaOS Home](Home)

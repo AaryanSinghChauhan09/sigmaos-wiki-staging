@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-agent-deepseek](https://github.com/AaryanSinghChauhan09/SigmaOS-agent-deepseek)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-agent-deepseek.md)
+- [Sub-wiki home](SigmaOS-agent-deepseek/Home)
+- [SigmaOS Home](Home)

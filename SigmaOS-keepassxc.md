@@ -20,3 +20,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-keepassxc.md)
+- [Sub-wiki home](SigmaOS-keepassxc/Home)
+- [SigmaOS Home](Home)

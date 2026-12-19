@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-ambient-light-sensors](https://github.com/AaryanSinghChauhan09/SigmaOS-ambient-light-sensors)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-ambient-light-sensors.md)
+- [Sub-wiki home](SigmaOS-ambient-light-sensors/Home)
+- [SigmaOS Home](Home)

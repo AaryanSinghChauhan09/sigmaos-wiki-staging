@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gluebuddy](https://github.com/AaryanSinghChauhan09/SigmaOS-gluebuddy)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gluebuddy.md)
+- [Sub-wiki home](SigmaOS-gluebuddy/Home)
+- [SigmaOS Home](Home)

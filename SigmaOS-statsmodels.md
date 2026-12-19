@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-statsmodels.md)
+- [Sub-wiki home](SigmaOS-statsmodels/Home)
+- [SigmaOS Home](Home)

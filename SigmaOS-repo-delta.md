@@ -39,3 +39,9 @@ sigmaos-repo-delta --keep /srv/repo
 Implemented and verified end-to-end: delta generation, index output,
 and `--verify` roundtrip reconstruction all tested against real
 `.pkg.tar.zst` archives.
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-repo-delta.md)
+- [Sub-wiki home](SigmaOS-repo-delta/Home)
+- [SigmaOS Home](Home)

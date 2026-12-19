@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dialog](https://github.com/AaryanSinghChauhan09/SigmaOS-dialog)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dialog.md)
+- [Sub-wiki home](SigmaOS-dialog/Home)
+- [SigmaOS Home](Home)

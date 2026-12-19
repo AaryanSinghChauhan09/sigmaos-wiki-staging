@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-accessibility-platform](https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-platform)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-accessibility-platform.md)
+- [Sub-wiki home](SigmaOS-accessibility-platform/Home)
+- [SigmaOS Home](Home)

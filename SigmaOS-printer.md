@@ -19,3 +19,9 @@ cargo fmt --check
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-printer.md)
+- [Sub-wiki home](SigmaOS-printer/Home)
+- [SigmaOS Home](Home)

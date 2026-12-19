@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-logrotation](https://github.com/AaryanSinghChauhan09/SigmaOS-logrotation)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-logrotation.md)
+- [Sub-wiki home](SigmaOS-logrotation/Home)
+- [SigmaOS Home](Home)

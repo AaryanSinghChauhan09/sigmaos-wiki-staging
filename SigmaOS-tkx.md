@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tkx](https://github.com/AaryanSinghChauhan09/SigmaOS-tkx)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tkx.md)
+- [Sub-wiki home](SigmaOS-tkx/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-autoconf](https://github.com/AaryanSinghChauhan09/SigmaOS-autoconf)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-autoconf.md)
+- [Sub-wiki home](SigmaOS-autoconf/Home)
+- [SigmaOS Home](Home)

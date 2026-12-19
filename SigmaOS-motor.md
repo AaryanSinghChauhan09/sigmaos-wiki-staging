@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-motor](https://github.com/AaryanSinghChauhan09/SigmaOS-motor)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-motor.md)
+- [Sub-wiki home](SigmaOS-motor/Home)
+- [SigmaOS Home](Home)

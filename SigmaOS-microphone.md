@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-microphone](https://github.com/AaryanSinghChauhan09/SigmaOS-microphone)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-microphone.md)
+- [Sub-wiki home](SigmaOS-microphone/Home)
+- [SigmaOS Home](Home)

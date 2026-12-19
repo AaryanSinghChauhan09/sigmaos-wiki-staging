@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-rdbms-duckdb](https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-duckdb)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-rdbms-duckdb.md)
+- [Sub-wiki home](SigmaOS-rdbms-duckdb/Home)
+- [SigmaOS Home](Home)

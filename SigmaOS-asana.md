@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-asana](https://github.com/AaryanSinghChauhan09/SigmaOS-asana)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-asana.md)
+- [Sub-wiki home](SigmaOS-asana/Home)
+- [SigmaOS Home](Home)

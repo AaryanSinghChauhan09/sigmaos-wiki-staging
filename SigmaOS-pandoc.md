@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-pandoc](https://github.com/AaryanSinghChauhan09/SigmaOS-pandoc)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-pandoc.md)
+- [Sub-wiki home](SigmaOS-pandoc/Home)
+- [SigmaOS Home](Home)

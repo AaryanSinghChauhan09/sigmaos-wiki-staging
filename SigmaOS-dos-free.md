@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dos-free](https://github.com/AaryanSinghChauhan09/SigmaOS-dos-free)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dos-free.md)
+- [Sub-wiki home](SigmaOS-dos-free/Home)
+- [SigmaOS Home](Home)

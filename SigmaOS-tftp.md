@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tftp](https://github.com/AaryanSinghChauhan09/SigmaOS-tftp)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tftp.md)
+- [Sub-wiki home](SigmaOS-tftp/Home)
+- [SigmaOS Home](Home)

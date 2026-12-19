@@ -77,3 +77,9 @@ cargo test
 ## License
 
 Apache-2.0
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-system-monitor.md)
+- [Sub-wiki home](SigmaOS-system-monitor/Home)
+- [SigmaOS Home](Home)

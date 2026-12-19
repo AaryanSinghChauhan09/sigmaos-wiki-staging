@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-themes-loops](https://github.com/AaryanSinghChauhan09/SigmaOS-themes-loops)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-themes-loops.md)
+- [Sub-wiki home](SigmaOS-themes-loops/Home)
+- [SigmaOS Home](Home)

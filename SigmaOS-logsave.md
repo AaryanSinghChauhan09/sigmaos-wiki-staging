@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-logsave](https://github.com/AaryanSinghChauhan09/SigmaOS-logsave)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-logsave.md)
+- [Sub-wiki home](SigmaOS-logsave/Home)
+- [SigmaOS Home](Home)

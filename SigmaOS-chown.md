@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-chown](https://github.com/AaryanSinghChauhan09/SigmaOS-chown)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-chown.md)
+- [Sub-wiki home](SigmaOS-chown/Home)
+- [SigmaOS Home](Home)

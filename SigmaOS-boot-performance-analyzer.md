@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-boot-performance-analyzer](https://github.com/AaryanSinghChauhan09/SigmaOS-boot-performance-analyzer)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-boot-performance-analyzer.md)
+- [Sub-wiki home](SigmaOS-boot-performance-analyzer/Home)
+- [SigmaOS Home](Home)

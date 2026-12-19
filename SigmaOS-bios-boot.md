@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-bios-boot](https://github.com/AaryanSinghChauhan09/SigmaOS-bios-boot)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-bios-boot.md)
+- [Sub-wiki home](SigmaOS-bios-boot/Home)
+- [SigmaOS Home](Home)

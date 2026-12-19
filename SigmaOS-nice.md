@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-nice](https://github.com/AaryanSinghChauhan09/SigmaOS-nice)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-nice.md)
+- [Sub-wiki home](SigmaOS-nice/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-ethtool](https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-ethtool.md)
+- [Sub-wiki home](SigmaOS-ethtool/Home)
+- [SigmaOS Home](Home)

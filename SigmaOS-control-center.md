@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-control-center](https://github.com/AaryanSinghChauhan09/SigmaOS-control-center)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-control-center.md)
+- [Sub-wiki home](SigmaOS-control-center/Home)
+- [SigmaOS Home](Home)

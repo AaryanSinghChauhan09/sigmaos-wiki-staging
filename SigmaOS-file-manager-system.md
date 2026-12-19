@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-file-manager-system](https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager-system)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-file-manager-system.md)
+- [Sub-wiki home](SigmaOS-file-manager-system/Home)
+- [SigmaOS Home](Home)

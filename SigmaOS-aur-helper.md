@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-aur-helper](https://github.com/AaryanSinghChauhan09/SigmaOS-aur-helper)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-aur-helper.md)
+- [Sub-wiki home](SigmaOS-aur-helper/Home)
+- [SigmaOS Home](Home)

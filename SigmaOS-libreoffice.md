@@ -21,3 +21,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-libreoffice.md)
+- [Sub-wiki home](SigmaOS-libreoffice/Home)
+- [SigmaOS Home](Home)

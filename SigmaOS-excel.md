@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-excel.md)
+- [Sub-wiki home](SigmaOS-excel/Home)
+- [SigmaOS Home](Home)

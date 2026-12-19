@@ -21,3 +21,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-equivs](https://github.com/AaryanSinghChauhan09/SigmaOS-equivs)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-equivs.md)
+- [Sub-wiki home](SigmaOS-equivs/Home)
+- [SigmaOS Home](Home)

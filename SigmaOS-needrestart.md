@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-needrestart](https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-needrestart.md)
+- [Sub-wiki home](SigmaOS-needrestart/Home)
+- [SigmaOS Home](Home)

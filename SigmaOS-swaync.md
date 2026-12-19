@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-swaync](https://github.com/AaryanSinghChauhan09/SigmaOS-swaync)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-swaync.md)
+- [Sub-wiki home](SigmaOS-swaync/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dhcp-client](https://github.com/AaryanSinghChauhan09/SigmaOS-dhcp-client)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dhcp-client.md)
+- [Sub-wiki home](SigmaOS-dhcp-client/Home)
+- [SigmaOS Home](Home)

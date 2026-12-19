@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-kernel-minix](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-minix)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-kernel-minix.md)
+- [Sub-wiki home](SigmaOS-kernel-minix/Home)
+- [SigmaOS Home](Home)

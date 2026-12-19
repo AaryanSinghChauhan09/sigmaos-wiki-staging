@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dirname](https://github.com/AaryanSinghChauhan09/SigmaOS-dirname)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dirname.md)
+- [Sub-wiki home](SigmaOS-dirname/Home)
+- [SigmaOS Home](Home)

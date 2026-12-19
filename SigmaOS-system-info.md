@@ -23,3 +23,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-system-info](https://github.com/AaryanSinghChauhan09/SigmaOS-system-info)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-system-info.md)
+- [Sub-wiki home](SigmaOS-system-info/Home)
+- [SigmaOS Home](Home)

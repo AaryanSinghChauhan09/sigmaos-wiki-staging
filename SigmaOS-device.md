@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-device](https://github.com/AaryanSinghChauhan09/SigmaOS-device)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-device.md)
+- [Sub-wiki home](SigmaOS-device/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-ttfx.md)
+- [Sub-wiki home](SigmaOS-ttfx/Home)
+- [SigmaOS Home](Home)

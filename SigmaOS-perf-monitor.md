@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-perf-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-perf-monitor)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-perf-monitor.md)
+- [Sub-wiki home](SigmaOS-perf-monitor/Home)
+- [SigmaOS Home](Home)

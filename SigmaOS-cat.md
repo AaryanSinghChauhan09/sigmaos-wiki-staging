@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-cat](https://github.com/AaryanSinghChauhan09/SigmaOS-cat)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-cat.md)
+- [Sub-wiki home](SigmaOS-cat/Home)
+- [SigmaOS Home](Home)

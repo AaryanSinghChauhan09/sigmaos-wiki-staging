@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-time](https://github.com/AaryanSinghChauhan09/SigmaOS-time)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-time.md)
+- [Sub-wiki home](SigmaOS-time/Home)
+- [SigmaOS Home](Home)

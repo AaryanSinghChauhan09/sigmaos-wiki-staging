@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-craft-voice.md)
+- [Sub-wiki home](SigmaOS-craft-voice/Home)
+- [SigmaOS Home](Home)

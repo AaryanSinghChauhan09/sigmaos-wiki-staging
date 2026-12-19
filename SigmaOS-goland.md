@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goland](https://github.com/AaryanSinghChauhan09/SigmaOS-goland)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-goland.md)
+- [Sub-wiki home](SigmaOS-goland/Home)
+- [SigmaOS Home](Home)

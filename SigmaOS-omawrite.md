@@ -19,3 +19,7 @@ cargo fmt --check
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-file-associations](https://github.com/AaryanSinghChauhan09/SigmaOS-file-associations)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-file-associations.md)
+- [Sub-wiki home](SigmaOS-file-associations/Home)
+- [SigmaOS Home](Home)

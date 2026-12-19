@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dns](https://github.com/AaryanSinghChauhan09/SigmaOS-dns)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dns.md)
+- [Sub-wiki home](SigmaOS-dns/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-synthwave84-theme.md)
+- [Sub-wiki home](SigmaOS-synthwave84-theme/Home)
+- [SigmaOS Home](Home)

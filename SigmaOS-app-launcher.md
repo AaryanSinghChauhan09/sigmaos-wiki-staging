@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-app-launcher](https://github.com/AaryanSinghChauhan09/SigmaOS-app-launcher)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-app-launcher.md)
+- [Sub-wiki home](SigmaOS-app-launcher/Home)
+- [SigmaOS Home](Home)

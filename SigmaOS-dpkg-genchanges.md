@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dpkg-genchanges.md)
+- [Sub-wiki home](SigmaOS-dpkg-genchanges/Home)
+- [SigmaOS Home](Home)

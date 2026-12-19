@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gui-toolkit.md)
+- [Sub-wiki home](SigmaOS-gui-toolkit/Home)
+- [SigmaOS Home](Home)

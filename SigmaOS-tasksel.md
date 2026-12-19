@@ -23,3 +23,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tasksel](https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tasksel.md)
+- [Sub-wiki home](SigmaOS-tasksel/Home)
+- [SigmaOS Home](Home)

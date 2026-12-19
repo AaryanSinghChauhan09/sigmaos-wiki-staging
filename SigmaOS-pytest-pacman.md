@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-pytest-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pytest-pacman)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-pytest-pacman.md)
+- [Sub-wiki home](SigmaOS-pytest-pacman/Home)
+- [SigmaOS Home](Home)

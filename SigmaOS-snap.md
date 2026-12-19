@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-snap](https://github.com/AaryanSinghChauhan09/SigmaOS-snap)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-snap.md)
+- [Sub-wiki home](SigmaOS-snap/Home)
+- [SigmaOS Home](Home)

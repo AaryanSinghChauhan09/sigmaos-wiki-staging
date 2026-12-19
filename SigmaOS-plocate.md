@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-plocate](https://github.com/AaryanSinghChauhan09/SigmaOS-plocate)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-plocate.md)
+- [Sub-wiki home](SigmaOS-plocate/Home)
+- [SigmaOS Home](Home)

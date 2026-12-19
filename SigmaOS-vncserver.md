@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-vncserver.md)
+- [Sub-wiki home](SigmaOS-vncserver/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-nl](https://github.com/AaryanSinghChauhan09/SigmaOS-nl)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-nl.md)
+- [Sub-wiki home](SigmaOS-nl/Home)
+- [SigmaOS Home](Home)

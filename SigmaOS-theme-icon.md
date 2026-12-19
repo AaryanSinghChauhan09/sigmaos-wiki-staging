@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-theme-icon](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-icon)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-theme-icon.md)
+- [Sub-wiki home](SigmaOS-theme-icon/Home)
+- [SigmaOS Home](Home)

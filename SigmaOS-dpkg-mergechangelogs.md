@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dpkg-mergechangelogs.md)
+- [Sub-wiki home](SigmaOS-dpkg-mergechangelogs/Home)
+- [SigmaOS Home](Home)

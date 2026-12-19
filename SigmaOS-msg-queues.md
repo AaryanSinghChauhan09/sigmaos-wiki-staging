@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-msg-queues](https://github.com/AaryanSinghChauhan09/SigmaOS-msg-queues)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-msg-queues.md)
+- [Sub-wiki home](SigmaOS-msg-queues/Home)
+- [SigmaOS Home](Home)

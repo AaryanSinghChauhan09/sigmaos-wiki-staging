@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-genoffice-sheets](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-sheets)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-genoffice-sheets.md)
+- [Sub-wiki home](SigmaOS-genoffice-sheets/Home)
+- [SigmaOS Home](Home)

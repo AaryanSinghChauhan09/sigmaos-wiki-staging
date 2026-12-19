@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-xdotool.md)
+- [Sub-wiki home](SigmaOS-xdotool/Home)
+- [SigmaOS Home](Home)

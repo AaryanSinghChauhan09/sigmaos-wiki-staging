@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-app-indicator](https://github.com/AaryanSinghChauhan09/SigmaOS-app-indicator)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-app-indicator.md)
+- [Sub-wiki home](SigmaOS-app-indicator/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-folio](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-folio)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-folio.md)
+- [Sub-wiki home](SigmaOS-tools-folio/Home)
+- [SigmaOS Home](Home)

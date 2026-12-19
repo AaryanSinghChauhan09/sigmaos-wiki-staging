@@ -20,3 +20,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-office-suites-complete.md)
+- [Sub-wiki home](SigmaOS-office-suites-complete/Home)
+- [SigmaOS Home](Home)

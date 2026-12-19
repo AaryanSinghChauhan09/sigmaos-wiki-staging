@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-desktop-portal](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-portal)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-desktop-portal.md)
+- [Sub-wiki home](SigmaOS-desktop-portal/Home)
+- [SigmaOS Home](Home)

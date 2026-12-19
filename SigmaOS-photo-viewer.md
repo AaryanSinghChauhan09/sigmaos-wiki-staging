@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-photo-viewer](https://github.com/AaryanSinghChauhan09/SigmaOS-photo-viewer)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-photo-viewer.md)
+- [Sub-wiki home](SigmaOS-photo-viewer/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-module-deps](https://github.com/AaryanSinghChauhan09/SigmaOS-module-deps)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-module-deps.md)
+- [Sub-wiki home](SigmaOS-module-deps/Home)
+- [SigmaOS Home](Home)

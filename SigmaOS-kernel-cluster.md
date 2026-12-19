@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-kernel-cluster](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-cluster)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-kernel-cluster.md)
+- [Sub-wiki home](SigmaOS-kernel-cluster/Home)
+- [SigmaOS Home](Home)

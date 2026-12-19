@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-bootloader-theme](https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader-theme)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-bootloader-theme.md)
+- [Sub-wiki home](SigmaOS-bootloader-theme/Home)
+- [SigmaOS Home](Home)

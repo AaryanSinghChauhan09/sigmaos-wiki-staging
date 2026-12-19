@@ -21,3 +21,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-bsd-ports](https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-ports)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-bsd-ports.md)
+- [Sub-wiki home](SigmaOS-bsd-ports/Home)
+- [SigmaOS Home](Home)

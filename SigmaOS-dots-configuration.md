@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dots-configuration](https://github.com/AaryanSinghChauhan09/SigmaOS-dots-configuration)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dots-configuration.md)
+- [Sub-wiki home](SigmaOS-dots-configuration/Home)
+- [SigmaOS Home](Home)

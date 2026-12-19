@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-godot](https://github.com/AaryanSinghChauhan09/SigmaOS-godot)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-godot.md)
+- [Sub-wiki home](SigmaOS-godot/Home)
+- [SigmaOS Home](Home)

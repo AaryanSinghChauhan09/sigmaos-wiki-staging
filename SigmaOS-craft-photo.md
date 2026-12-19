@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-craft-photo.md)
+- [Sub-wiki home](SigmaOS-craft-photo/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-cline.md)
+- [Sub-wiki home](SigmaOS-cline/Home)
+- [SigmaOS Home](Home)

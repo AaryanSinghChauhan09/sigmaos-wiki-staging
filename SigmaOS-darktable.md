@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-darktable.md)
+- [Sub-wiki home](SigmaOS-darktable/Home)
+- [SigmaOS Home](Home)

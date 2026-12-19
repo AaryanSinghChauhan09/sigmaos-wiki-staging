@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-monologue)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-monologue.md)
+- [Sub-wiki home](SigmaOS-tools-monologue/Home)
+- [SigmaOS Home](Home)

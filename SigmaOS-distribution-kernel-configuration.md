@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-distribution-kernel-configuration](https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-kernel-configuration)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-distribution-kernel-configuration.md)
+- [Sub-wiki home](SigmaOS-distribution-kernel-configuration/Home)
+- [SigmaOS Home](Home)

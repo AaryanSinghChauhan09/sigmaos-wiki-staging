@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-upgrade-legacy](https://github.com/AaryanSinghChauhan09/SigmaOS-upgrade-legacy)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-upgrade-legacy.md)
+- [Sub-wiki home](SigmaOS-upgrade-legacy/Home)
+- [SigmaOS Home](Home)

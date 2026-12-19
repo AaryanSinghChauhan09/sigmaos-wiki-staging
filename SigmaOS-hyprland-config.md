@@ -23,3 +23,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-hyprland-config](https://github.com/AaryanSinghChauhan09/SigmaOS-hyprland-config)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-hyprland-config.md)
+- [Sub-wiki home](SigmaOS-hyprland-config/Home)
+- [SigmaOS Home](Home)

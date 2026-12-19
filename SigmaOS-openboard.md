@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-openboard.md)
+- [Sub-wiki home](SigmaOS-openboard/Home)
+- [SigmaOS Home](Home)

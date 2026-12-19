@@ -37,3 +37,9 @@ sigmaos-deskland launch <app>
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-deskland.md)
+- [Sub-wiki home](SigmaOS-deskland/Home)
+- [SigmaOS Home](Home)

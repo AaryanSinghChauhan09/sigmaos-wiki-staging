@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-expand](https://github.com/AaryanSinghChauhan09/SigmaOS-expand)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-expand.md)
+- [Sub-wiki home](SigmaOS-expand/Home)
+- [SigmaOS Home](Home)

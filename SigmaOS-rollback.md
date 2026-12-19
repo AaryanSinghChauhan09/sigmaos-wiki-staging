@@ -34,3 +34,9 @@ sigmaos-rollback clear
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-rollback.md)
+- [Sub-wiki home](SigmaOS-rollback/Home)
+- [SigmaOS Home](Home)

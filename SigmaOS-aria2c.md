@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-aria2c](https://github.com/AaryanSinghChauhan09/SigmaOS-aria2c)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-aria2c.md)
+- [Sub-wiki home](SigmaOS-aria2c/Home)
+- [SigmaOS Home](Home)

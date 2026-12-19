@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-debconf](https://github.com/AaryanSinghChauhan09/SigmaOS-debconf)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-debconf.md)
+- [Sub-wiki home](SigmaOS-debconf/Home)
+- [SigmaOS Home](Home)

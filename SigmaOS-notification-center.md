@@ -41,3 +41,9 @@ GPL-3.0-or-later
 ## Persistence
 
 - JSON persistence with atomic writes (temp file + rename) and owner-only `0600` permissions
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-notification-center.md)
+- [Sub-wiki home](SigmaOS-notification-center/Home)
+- [SigmaOS Home](Home)

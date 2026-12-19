@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-sigma-power](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-power)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-sigma-power.md)
+- [Sub-wiki home](SigmaOS-sigma-power/Home)
+- [SigmaOS Home](Home)

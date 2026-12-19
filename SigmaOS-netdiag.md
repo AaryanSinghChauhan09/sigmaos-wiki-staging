@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-netdiag](https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-netdiag.md)
+- [Sub-wiki home](SigmaOS-netdiag/Home)
+- [SigmaOS Home](Home)

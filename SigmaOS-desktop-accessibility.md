@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-desktop-accessibility](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-accessibility)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-desktop-accessibility.md)
+- [Sub-wiki home](SigmaOS-desktop-accessibility/Home)
+- [SigmaOS Home](Home)

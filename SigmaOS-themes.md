@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-themes](https://github.com/AaryanSinghChauhan09/SigmaOS-themes)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-themes.md)
+- [Sub-wiki home](SigmaOS-themes/Home)
+- [SigmaOS Home](Home)

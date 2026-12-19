@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-smbclient](https://github.com/AaryanSinghChauhan09/SigmaOS-smbclient)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-smbclient.md)
+- [Sub-wiki home](SigmaOS-smbclient/Home)
+- [SigmaOS Home](Home)

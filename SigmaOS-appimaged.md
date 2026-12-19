@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-appimaged](https://github.com/AaryanSinghChauhan09/SigmaOS-appimaged)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-appimaged.md)
+- [Sub-wiki home](SigmaOS-appimaged/Home)
+- [SigmaOS Home](Home)

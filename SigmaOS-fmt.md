@@ -21,3 +21,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-fmt](https://github.com/AaryanSinghChauhan09/SigmaOS-fmt)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-fmt.md)
+- [Sub-wiki home](SigmaOS-fmt/Home)
+- [SigmaOS Home](Home)

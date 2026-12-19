@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-terminal](https://github.com/AaryanSinghChauhan09/SigmaOS-terminal)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-terminal.md)
+- [Sub-wiki home](SigmaOS-terminal/Home)
+- [SigmaOS Home](Home)

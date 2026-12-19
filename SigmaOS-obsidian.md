@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-obsidian](https://github.com/AaryanSinghChauhan09/SigmaOS-obsidian)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-obsidian.md)
+- [Sub-wiki home](SigmaOS-obsidian/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-folder-color-switcher](https://github.com/AaryanSinghChauhan09/SigmaOS-folder-color-switcher)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-folder-color-switcher.md)
+- [Sub-wiki home](SigmaOS-folder-color-switcher/Home)
+- [SigmaOS Home](Home)

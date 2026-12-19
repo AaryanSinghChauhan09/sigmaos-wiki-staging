@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-nixos-configuration](https://github.com/AaryanSinghChauhan09/SigmaOS-nixos-configuration)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-nixos-configuration.md)
+- [Sub-wiki home](SigmaOS-nixos-configuration/Home)
+- [SigmaOS Home](Home)

@@ -34,3 +34,9 @@ kernel = ["kernel-debian", "kernel-ubuntu", "kernel-mint"]
 - `resolve_with_fallbacks()` behaves like `resolve()` but substitutes unhealthy enabled components (per `doctor()`) with their first healthy fallback, tagging the substitution via `options.fallback_from`.
 
 This implements the stable-fallback principle: when a primary component fails, the system can run on a known-stable variant (Debian, Ubuntu, Mint, Rocky, RHEL, openSUSE Slowroll, NixOS kernel packages).
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-system-profile.md)
+- [Sub-wiki home](SigmaOS-system-profile/Home)
+- [SigmaOS Home](Home)

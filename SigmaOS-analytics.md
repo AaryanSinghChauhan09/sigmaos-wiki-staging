@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-analytics](https://github.com/AaryanSinghChauhan09/SigmaOS-analytics)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-analytics.md)
+- [Sub-wiki home](SigmaOS-analytics/Home)
+- [SigmaOS Home](Home)

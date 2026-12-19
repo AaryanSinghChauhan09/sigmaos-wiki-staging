@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-ironbar](https://github.com/AaryanSinghChauhan09/SigmaOS-ironbar)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-ironbar.md)
+- [Sub-wiki home](SigmaOS-ironbar/Home)
+- [SigmaOS Home](Home)

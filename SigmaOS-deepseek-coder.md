@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-deepseek-coder.md)
+- [Sub-wiki home](SigmaOS-deepseek-coder/Home)
+- [SigmaOS Home](Home)

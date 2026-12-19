@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-timeout](https://github.com/AaryanSinghChauhan09/SigmaOS-timeout)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-timeout.md)
+- [Sub-wiki home](SigmaOS-timeout/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-shell.md)
+- [Sub-wiki home](SigmaOS-shell/Home)
+- [SigmaOS Home](Home)

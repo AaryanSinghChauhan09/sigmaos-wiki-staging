@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-greeter](https://github.com/AaryanSinghChauhan09/SigmaOS-greeter)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-greeter.md)
+- [Sub-wiki home](SigmaOS-greeter/Home)
+- [SigmaOS Home](Home)

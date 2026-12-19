@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-lintian](https://github.com/AaryanSinghChauhan09/SigmaOS-lintian)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-lintian.md)
+- [Sub-wiki home](SigmaOS-lintian/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-zen-browser.md)
+- [Sub-wiki home](SigmaOS-zen-browser/Home)
+- [SigmaOS Home](Home)

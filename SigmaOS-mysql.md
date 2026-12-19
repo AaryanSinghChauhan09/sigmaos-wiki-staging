@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mysql.md)
+- [Sub-wiki home](SigmaOS-mysql/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-chromium.md)
+- [Sub-wiki home](SigmaOS-chromium/Home)
+- [SigmaOS Home](Home)

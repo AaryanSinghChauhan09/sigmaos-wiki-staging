@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-multi-monitor](https://github.com/AaryanSinghChauhan09/SigmaOS-multi-monitor)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-multi-monitor.md)
+- [Sub-wiki home](SigmaOS-multi-monitor/Home)
+- [SigmaOS Home](Home)

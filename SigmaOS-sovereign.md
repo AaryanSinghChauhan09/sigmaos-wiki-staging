@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-sovereign](https://github.com/AaryanSinghChauhan09/SigmaOS-sovereign)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-sovereign.md)
+- [Sub-wiki home](SigmaOS-sovereign/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-locale-generation](https://github.com/AaryanSinghChauhan09/SigmaOS-locale-generation)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-locale-generation.md)
+- [Sub-wiki home](SigmaOS-locale-generation/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-inkscape.md)
+- [Sub-wiki home](SigmaOS-inkscape/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-apache-superset.md)
+- [Sub-wiki home](SigmaOS-apache-superset/Home)
+- [SigmaOS Home](Home)

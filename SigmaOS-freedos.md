@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-freedos.md)
+- [Sub-wiki home](SigmaOS-freedos/Home)
+- [SigmaOS Home](Home)

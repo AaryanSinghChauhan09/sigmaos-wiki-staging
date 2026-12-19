@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-power-shell](https://github.com/AaryanSinghChauhan09/SigmaOS-power-shell)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-power-shell.md)
+- [Sub-wiki home](SigmaOS-power-shell/Home)
+- [SigmaOS Home](Home)

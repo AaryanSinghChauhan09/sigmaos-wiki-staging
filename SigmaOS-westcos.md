@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-westcos.md)
+- [Sub-wiki home](SigmaOS-westcos/Home)
+- [SigmaOS Home](Home)

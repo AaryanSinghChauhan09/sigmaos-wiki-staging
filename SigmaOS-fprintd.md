@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-fprintd](https://github.com/AaryanSinghChauhan09/SigmaOS-fprintd)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-fprintd.md)
+- [Sub-wiki home](SigmaOS-fprintd/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-user-quota](https://github.com/AaryanSinghChauhan09/SigmaOS-user-quota)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-user-quota.md)
+- [Sub-wiki home](SigmaOS-user-quota/Home)
+- [SigmaOS Home](Home)

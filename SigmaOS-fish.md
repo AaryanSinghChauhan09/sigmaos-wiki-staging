@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-fish.md)
+- [Sub-wiki home](SigmaOS-fish/Home)
+- [SigmaOS Home](Home)

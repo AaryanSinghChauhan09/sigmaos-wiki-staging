@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-ipc-shm](https://github.com/AaryanSinghChauhan09/SigmaOS-ipc-shm)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-ipc-shm.md)
+- [Sub-wiki home](SigmaOS-ipc-shm/Home)
+- [SigmaOS Home](Home)

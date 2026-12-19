@@ -20,3 +20,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-window-manager.md)
+- [Sub-wiki home](SigmaOS-window-manager/Home)
+- [SigmaOS Home](Home)

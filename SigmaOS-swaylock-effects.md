@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-swaylock-effects](https://github.com/AaryanSinghChauhan09/SigmaOS-swaylock-effects)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-swaylock-effects.md)
+- [Sub-wiki home](SigmaOS-swaylock-effects/Home)
+- [SigmaOS Home](Home)

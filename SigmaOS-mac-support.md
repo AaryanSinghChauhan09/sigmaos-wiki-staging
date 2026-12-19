@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-mac-support](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-support)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mac-support.md)
+- [Sub-wiki home](SigmaOS-mac-support/Home)
+- [SigmaOS Home](Home)

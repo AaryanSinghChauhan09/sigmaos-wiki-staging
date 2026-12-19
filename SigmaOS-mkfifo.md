@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-mkfifo](https://github.com/AaryanSinghChauhan09/SigmaOS-mkfifo)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mkfifo.md)
+- [Sub-wiki home](SigmaOS-mkfifo/Home)
+- [SigmaOS Home](Home)

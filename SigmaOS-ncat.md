@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-ncat](https://github.com/AaryanSinghChauhan09/SigmaOS-ncat)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-ncat.md)
+- [Sub-wiki home](SigmaOS-ncat/Home)
+- [SigmaOS Home](Home)

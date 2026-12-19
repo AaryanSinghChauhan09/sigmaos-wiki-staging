@@ -35,3 +35,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-craft.md)
+- [Sub-wiki home](SigmaOS-craft/Home)
+- [SigmaOS Home](Home)

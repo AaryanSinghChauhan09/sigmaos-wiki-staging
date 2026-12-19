@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-chsh](https://github.com/AaryanSinghChauhan09/SigmaOS-chsh)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-chsh.md)
+- [Sub-wiki home](SigmaOS-chsh/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-direct-rendering-infrastructure](https://github.com/AaryanSinghChauhan09/SigmaOS-direct-rendering-infrastructure)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-direct-rendering-infrastructure.md)
+- [Sub-wiki home](SigmaOS-direct-rendering-infrastructure/Home)
+- [SigmaOS Home](Home)

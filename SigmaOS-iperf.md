@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-iperf](https://github.com/AaryanSinghChauhan09/SigmaOS-iperf)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-iperf.md)
+- [Sub-wiki home](SigmaOS-iperf/Home)
+- [SigmaOS Home](Home)

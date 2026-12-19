@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-swap-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-swap-manager)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-swap-manager.md)
+- [Sub-wiki home](SigmaOS-swap-manager/Home)
+- [SigmaOS Home](Home)

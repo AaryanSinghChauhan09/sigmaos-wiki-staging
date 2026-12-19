@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-website.md)
+- [Sub-wiki home](SigmaOS-website/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-hypridle](https://github.com/AaryanSinghChauhan09/SigmaOS-hypridle)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-hypridle.md)
+- [Sub-wiki home](SigmaOS-hypridle/Home)
+- [SigmaOS Home](Home)

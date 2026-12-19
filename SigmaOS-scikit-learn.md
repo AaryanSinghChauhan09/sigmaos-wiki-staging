@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-scikit-learn.md)
+- [Sub-wiki home](SigmaOS-scikit-learn/Home)
+- [SigmaOS Home](Home)

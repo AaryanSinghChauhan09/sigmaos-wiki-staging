@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-socat](https://github.com/AaryanSinghChauhan09/SigmaOS-socat)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-socat.md)
+- [Sub-wiki home](SigmaOS-socat/Home)
+- [SigmaOS Home](Home)

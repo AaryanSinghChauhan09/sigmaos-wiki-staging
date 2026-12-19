@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tray-icon](https://github.com/AaryanSinghChauhan09/SigmaOS-tray-icon)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tray-icon.md)
+- [Sub-wiki home](SigmaOS-tray-icon/Home)
+- [SigmaOS Home](Home)

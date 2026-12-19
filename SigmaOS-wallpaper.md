@@ -35,3 +35,9 @@ commands:
 ## Persistence
 
 - JSON persistence with atomic writes (temp file + rename) and owner-only `0600` permissions
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-wallpaper.md)
+- [Sub-wiki home](SigmaOS-wallpaper/Home)
+- [SigmaOS Home](Home)

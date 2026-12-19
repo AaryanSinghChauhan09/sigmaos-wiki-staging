@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-defrag](https://github.com/AaryanSinghChauhan09/SigmaOS-defrag)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-defrag.md)
+- [Sub-wiki home](SigmaOS-defrag/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-emoji-font-support](https://github.com/AaryanSinghChauhan09/SigmaOS-emoji-font-support)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-emoji-font-support.md)
+- [Sub-wiki home](SigmaOS-emoji-font-support/Home)
+- [SigmaOS Home](Home)

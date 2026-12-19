@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-hfp-hsp](https://github.com/AaryanSinghChauhan09/SigmaOS-hfp-hsp)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-hfp-hsp.md)
+- [Sub-wiki home](SigmaOS-hfp-hsp/Home)
+- [SigmaOS Home](Home)

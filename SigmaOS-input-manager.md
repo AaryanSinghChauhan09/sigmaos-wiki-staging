@@ -78,3 +78,9 @@ cargo test
 - Per-device profile management
 - Gesture recognition
 - Accessibility features integration
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-input-manager.md)
+- [Sub-wiki home](SigmaOS-input-manager/Home)
+- [SigmaOS Home](Home)

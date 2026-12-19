@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tmux](https://github.com/AaryanSinghChauhan09/SigmaOS-tmux)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tmux.md)
+- [Sub-wiki home](SigmaOS-tmux/Home)
+- [SigmaOS Home](Home)

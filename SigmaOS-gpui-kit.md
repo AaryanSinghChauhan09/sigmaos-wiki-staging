@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gpui-kit](https://github.com/AaryanSinghChauhan09/SigmaOS-gpui-kit)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gpui-kit.md)
+- [Sub-wiki home](SigmaOS-gpui-kit/Home)
+- [SigmaOS Home](Home)

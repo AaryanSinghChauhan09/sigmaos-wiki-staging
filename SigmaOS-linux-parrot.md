@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-linux-parrot](https://github.com/AaryanSinghChauhan09/SigmaOS-linux-parrot)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-linux-parrot.md)
+- [Sub-wiki home](SigmaOS-linux-parrot/Home)
+- [SigmaOS Home](Home)

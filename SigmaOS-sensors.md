@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-sensors](https://github.com/AaryanSinghChauhan09/SigmaOS-sensors)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-sensors.md)
+- [Sub-wiki home](SigmaOS-sensors/Home)
+- [SigmaOS Home](Home)

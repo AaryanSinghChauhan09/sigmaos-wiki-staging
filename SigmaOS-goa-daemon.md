@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goa-daemon](https://github.com/AaryanSinghChauhan09/SigmaOS-goa-daemon)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-goa-daemon.md)
+- [Sub-wiki home](SigmaOS-goa-daemon/Home)
+- [SigmaOS Home](Home)

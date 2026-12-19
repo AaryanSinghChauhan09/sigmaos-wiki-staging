@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-app-center](https://github.com/AaryanSinghChauhan09/SigmaOS-app-center)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-app-center.md)
+- [Sub-wiki home](SigmaOS-app-center/Home)
+- [SigmaOS Home](Home)

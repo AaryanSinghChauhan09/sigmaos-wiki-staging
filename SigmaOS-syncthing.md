@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-syncthing.md)
+- [Sub-wiki home](SigmaOS-syncthing/Home)
+- [SigmaOS Home](Home)

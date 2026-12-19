@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-linux-elementaryos](https://github.com/AaryanSinghChauhan09/SigmaOS-linux-elementaryos)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-linux-elementaryos.md)
+- [Sub-wiki home](SigmaOS-linux-elementaryos/Home)
+- [SigmaOS Home](Home)

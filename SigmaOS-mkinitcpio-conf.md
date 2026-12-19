@@ -35,3 +35,9 @@ sigmaos-mkinitcpio-conf render-hooks
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mkinitcpio-conf.md)
+- [Sub-wiki home](SigmaOS-mkinitcpio-conf/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-printer-sharing](https://github.com/AaryanSinghChauhan09/SigmaOS-printer-sharing)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-printer-sharing.md)
+- [Sub-wiki home](SigmaOS-printer-sharing/Home)
+- [SigmaOS Home](Home)

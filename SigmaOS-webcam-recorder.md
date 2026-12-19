@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-webcam-recorder.md)
+- [Sub-wiki home](SigmaOS-webcam-recorder/Home)
+- [SigmaOS Home](Home)

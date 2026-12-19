@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-trim](https://github.com/AaryanSinghChauhan09/SigmaOS-trim)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-trim.md)
+- [Sub-wiki home](SigmaOS-trim/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gsettings-desktop-schemas](https://github.com/AaryanSinghChauhan09/SigmaOS-gsettings-desktop-schemas)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gsettings-desktop-schemas.md)
+- [Sub-wiki home](SigmaOS-gsettings-desktop-schemas/Home)
+- [SigmaOS Home](Home)

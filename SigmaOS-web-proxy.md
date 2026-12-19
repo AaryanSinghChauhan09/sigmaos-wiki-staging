@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-web-proxy](https://github.com/AaryanSinghChauhan09/SigmaOS-web-proxy)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-web-proxy.md)
+- [Sub-wiki home](SigmaOS-web-proxy/Home)
+- [SigmaOS Home](Home)

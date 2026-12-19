@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tlp](https://github.com/AaryanSinghChauhan09/SigmaOS-tlp)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tlp.md)
+- [Sub-wiki home](SigmaOS-tlp/Home)
+- [SigmaOS Home](Home)

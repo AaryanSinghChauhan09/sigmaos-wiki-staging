@@ -21,3 +21,9 @@ cargo fmt --check
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-patch](https://github.com/AaryanSinghChauhan09/SigmaOS-patch)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-patch.md)
+- [Sub-wiki home](SigmaOS-patch/Home)
+- [SigmaOS Home](Home)

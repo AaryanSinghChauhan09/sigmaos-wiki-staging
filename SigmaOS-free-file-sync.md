@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-free-file-sync.md)
+- [Sub-wiki home](SigmaOS-free-file-sync/Home)
+- [SigmaOS Home](Home)

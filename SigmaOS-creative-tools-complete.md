@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-creative-tools-complete.md)
+- [Sub-wiki home](SigmaOS-creative-tools-complete/Home)
+- [SigmaOS Home](Home)

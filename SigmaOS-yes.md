@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-yes](https://github.com/AaryanSinghChauhan09/SigmaOS-yes)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-yes.md)
+- [Sub-wiki home](SigmaOS-yes/Home)
+- [SigmaOS Home](Home)

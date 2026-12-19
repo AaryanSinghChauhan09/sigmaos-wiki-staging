@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-neovim.md)
+- [Sub-wiki home](SigmaOS-neovim/Home)
+- [SigmaOS Home](Home)

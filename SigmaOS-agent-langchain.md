@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-agent-langchain](https://github.com/AaryanSinghChauhan09/SigmaOS-agent-langchain)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-agent-langchain.md)
+- [Sub-wiki home](SigmaOS-agent-langchain/Home)
+- [SigmaOS Home](Home)

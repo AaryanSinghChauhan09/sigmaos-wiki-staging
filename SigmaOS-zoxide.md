@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-zoxide.md)
+- [Sub-wiki home](SigmaOS-zoxide/Home)
+- [SigmaOS Home](Home)

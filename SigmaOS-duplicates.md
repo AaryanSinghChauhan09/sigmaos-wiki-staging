@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-duplicates](https://github.com/AaryanSinghChauhan09/SigmaOS-duplicates)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-duplicates.md)
+- [Sub-wiki home](SigmaOS-duplicates/Home)
+- [SigmaOS Home](Home)

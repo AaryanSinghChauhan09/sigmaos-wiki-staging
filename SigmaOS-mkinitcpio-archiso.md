@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-archiso](https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-archiso)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mkinitcpio-archiso.md)
+- [Sub-wiki home](SigmaOS-mkinitcpio-archiso/Home)
+- [SigmaOS Home](Home)

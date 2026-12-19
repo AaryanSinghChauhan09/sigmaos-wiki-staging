@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-acpi](https://github.com/AaryanSinghChauhan09/SigmaOS-acpi)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-acpi.md)
+- [Sub-wiki home](SigmaOS-acpi/Home)
+- [SigmaOS Home](Home)

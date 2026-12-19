@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-distribution-patch-management](https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-patch-management)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-distribution-patch-management.md)
+- [Sub-wiki home](SigmaOS-distribution-patch-management/Home)
+- [SigmaOS Home](Home)

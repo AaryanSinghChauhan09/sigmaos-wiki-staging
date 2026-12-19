@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-mac-vm](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mac-vm.md)
+- [Sub-wiki home](SigmaOS-mac-vm/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-cache](https://github.com/AaryanSinghChauhan09/SigmaOS-cache)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-cache.md)
+- [Sub-wiki home](SigmaOS-cache/Home)
+- [SigmaOS Home](Home)

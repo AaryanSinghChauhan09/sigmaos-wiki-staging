@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-sfdisk](https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-sfdisk.md)
+- [Sub-wiki home](SigmaOS-sfdisk/Home)
+- [SigmaOS Home](Home)

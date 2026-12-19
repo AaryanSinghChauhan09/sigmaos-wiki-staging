@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-craft-font.md)
+- [Sub-wiki home](SigmaOS-craft-font/Home)
+- [SigmaOS Home](Home)

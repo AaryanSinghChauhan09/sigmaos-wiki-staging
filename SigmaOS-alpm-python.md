@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-alpm-python](https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-python)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-alpm-python.md)
+- [Sub-wiki home](SigmaOS-alpm-python/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-fonts](https://github.com/AaryanSinghChauhan09/SigmaOS-fonts)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-fonts.md)
+- [Sub-wiki home](SigmaOS-fonts/Home)
+- [SigmaOS Home](Home)

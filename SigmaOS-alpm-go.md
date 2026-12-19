@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-alpm-go](https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-go)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-alpm-go.md)
+- [Sub-wiki home](SigmaOS-alpm-go/Home)
+- [SigmaOS Home](Home)

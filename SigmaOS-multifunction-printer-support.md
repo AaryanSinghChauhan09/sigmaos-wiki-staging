@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-multifunction-printer-support](https://github.com/AaryanSinghChauhan09/SigmaOS-multifunction-printer-support)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-multifunction-printer-support.md)
+- [Sub-wiki home](SigmaOS-multifunction-printer-support/Home)
+- [SigmaOS Home](Home)

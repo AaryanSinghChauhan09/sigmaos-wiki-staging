@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-pkg-config](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-pkg-config.md)
+- [Sub-wiki home](SigmaOS-pkg-config/Home)
+- [SigmaOS Home](Home)

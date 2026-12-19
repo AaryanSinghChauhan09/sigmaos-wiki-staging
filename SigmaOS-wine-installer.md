@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-wine-installer.md)
+- [Sub-wiki home](SigmaOS-wine-installer/Home)
+- [SigmaOS Home](Home)

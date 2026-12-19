@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-arch-install-scripts](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-install-scripts)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-arch-install-scripts.md)
+- [Sub-wiki home](SigmaOS-arch-install-scripts/Home)
+- [SigmaOS Home](Home)

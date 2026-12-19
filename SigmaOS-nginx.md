@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-nginx](https://github.com/AaryanSinghChauhan09/SigmaOS-nginx)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-nginx.md)
+- [Sub-wiki home](SigmaOS-nginx/Home)
+- [SigmaOS Home](Home)

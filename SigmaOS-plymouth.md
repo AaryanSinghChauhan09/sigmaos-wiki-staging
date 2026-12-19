@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-plymouth](https://github.com/AaryanSinghChauhan09/SigmaOS-plymouth)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-plymouth.md)
+- [Sub-wiki home](SigmaOS-plymouth/Home)
+- [SigmaOS Home](Home)

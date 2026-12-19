@@ -21,3 +21,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-mac-pkgs](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-pkgs)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mac-pkgs.md)
+- [Sub-wiki home](SigmaOS-mac-pkgs/Home)
+- [SigmaOS Home](Home)

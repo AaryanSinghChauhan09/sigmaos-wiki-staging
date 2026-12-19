@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tempfile](https://github.com/AaryanSinghChauhan09/SigmaOS-tempfile)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tempfile.md)
+- [Sub-wiki home](SigmaOS-tempfile/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-http](https://github.com/AaryanSinghChauhan09/SigmaOS-http)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-http.md)
+- [Sub-wiki home](SigmaOS-http/Home)
+- [SigmaOS Home](Home)

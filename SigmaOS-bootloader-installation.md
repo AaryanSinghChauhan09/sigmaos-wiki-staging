@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-bootloader-installation](https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader-installation)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-bootloader-installation.md)
+- [Sub-wiki home](SigmaOS-bootloader-installation/Home)
+- [SigmaOS Home](Home)

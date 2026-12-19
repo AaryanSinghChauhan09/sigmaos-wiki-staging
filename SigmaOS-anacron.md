@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-anacron](https://github.com/AaryanSinghChauhan09/SigmaOS-anacron)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-anacron.md)
+- [Sub-wiki home](SigmaOS-anacron/Home)
+- [SigmaOS Home](Home)

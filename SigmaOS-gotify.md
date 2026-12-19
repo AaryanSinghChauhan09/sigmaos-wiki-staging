@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gotify](https://github.com/AaryanSinghChauhan09/SigmaOS-gotify)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gotify.md)
+- [Sub-wiki home](SigmaOS-gotify/Home)
+- [SigmaOS Home](Home)

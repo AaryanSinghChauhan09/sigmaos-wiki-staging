@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-wallpaper-engine.md)
+- [Sub-wiki home](SigmaOS-wallpaper-engine/Home)
+- [SigmaOS Home](Home)

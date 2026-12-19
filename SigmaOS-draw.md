@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-draw](https://github.com/AaryanSinghChauhan09/SigmaOS-draw)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-draw.md)
+- [Sub-wiki home](SigmaOS-draw/Home)
+- [SigmaOS Home](Home)

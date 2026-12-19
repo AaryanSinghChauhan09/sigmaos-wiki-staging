@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-tor](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-transport-tor)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-apt-transport-tor.md)
+- [Sub-wiki home](SigmaOS-apt-transport-tor/Home)
+- [SigmaOS Home](Home)

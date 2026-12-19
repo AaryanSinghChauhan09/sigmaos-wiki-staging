@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-craft-grid.md)
+- [Sub-wiki home](SigmaOS-craft-grid/Home)
+- [SigmaOS Home](Home)

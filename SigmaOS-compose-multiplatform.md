@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-compose-multiplatform.md)
+- [Sub-wiki home](SigmaOS-compose-multiplatform/Home)
+- [SigmaOS Home](Home)

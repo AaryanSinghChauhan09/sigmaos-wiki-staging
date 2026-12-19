@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-cron](https://github.com/AaryanSinghChauhan09/SigmaOS-cron)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-cron.md)
+- [Sub-wiki home](SigmaOS-cron/Home)
+- [SigmaOS Home](Home)

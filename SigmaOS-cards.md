@@ -21,3 +21,9 @@ make test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-cards.md)
+- [Sub-wiki home](SigmaOS-cards/Home)
+- [SigmaOS Home](Home)

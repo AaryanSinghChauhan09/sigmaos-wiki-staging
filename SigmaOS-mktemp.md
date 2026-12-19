@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-mktemp](https://github.com/AaryanSinghChauhan09/SigmaOS-mktemp)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mktemp.md)
+- [Sub-wiki home](SigmaOS-mktemp/Home)
+- [SigmaOS Home](Home)

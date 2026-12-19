@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-solaar](https://github.com/AaryanSinghChauhan09/SigmaOS-solaar)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-solaar.md)
+- [Sub-wiki home](SigmaOS-solaar/Home)
+- [SigmaOS Home](Home)

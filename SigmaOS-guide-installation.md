@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-guide-installation](https://github.com/AaryanSinghChauhan09/SigmaOS-guide-installation)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-guide-installation.md)
+- [Sub-wiki home](SigmaOS-guide-installation/Home)
+- [SigmaOS Home](Home)

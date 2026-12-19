@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-paste](https://github.com/AaryanSinghChauhan09/SigmaOS-paste)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-paste.md)
+- [Sub-wiki home](SigmaOS-paste/Home)
+- [SigmaOS Home](Home)

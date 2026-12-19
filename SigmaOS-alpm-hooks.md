@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-alpm-hooks](https://github.com/AaryanSinghChauhan09/SigmaOS-alpm-hooks)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-alpm-hooks.md)
+- [Sub-wiki home](SigmaOS-alpm-hooks/Home)
+- [SigmaOS Home](Home)

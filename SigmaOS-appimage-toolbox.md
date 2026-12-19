@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-appimage-toolbox](https://github.com/AaryanSinghChauhan09/SigmaOS-appimage-toolbox)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-appimage-toolbox.md)
+- [Sub-wiki home](SigmaOS-appimage-toolbox/Home)
+- [SigmaOS Home](Home)

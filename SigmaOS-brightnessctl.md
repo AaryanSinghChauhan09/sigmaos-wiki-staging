@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-brightnessctl](https://github.com/AaryanSinghChauhan09/SigmaOS-brightnessctl)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-brightnessctl.md)
+- [Sub-wiki home](SigmaOS-brightnessctl/Home)
+- [SigmaOS Home](Home)

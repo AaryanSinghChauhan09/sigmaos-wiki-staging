@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-fudgets](https://github.com/AaryanSinghChauhan09/SigmaOS-fudgets)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-fudgets.md)
+- [Sub-wiki home](SigmaOS-fudgets/Home)
+- [SigmaOS Home](Home)

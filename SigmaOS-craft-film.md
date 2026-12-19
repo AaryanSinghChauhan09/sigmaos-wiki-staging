@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-craft-film.md)
+- [Sub-wiki home](SigmaOS-craft-film/Home)
+- [SigmaOS Home](Home)

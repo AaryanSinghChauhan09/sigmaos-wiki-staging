@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-wayvnc](https://github.com/AaryanSinghChauhan09/SigmaOS-wayvnc)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-wayvnc.md)
+- [Sub-wiki home](SigmaOS-wayvnc/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-disk-usage](https://github.com/AaryanSinghChauhan09/SigmaOS-disk-usage)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-disk-usage.md)
+- [Sub-wiki home](SigmaOS-disk-usage/Home)
+- [SigmaOS Home](Home)

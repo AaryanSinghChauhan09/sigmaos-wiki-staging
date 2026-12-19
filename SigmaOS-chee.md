@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-chee.md)
+- [Sub-wiki home](SigmaOS-chee/Home)
+- [SigmaOS Home](Home)

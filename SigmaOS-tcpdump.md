@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tcpdump](https://github.com/AaryanSinghChauhan09/SigmaOS-tcpdump)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tcpdump.md)
+- [Sub-wiki home](SigmaOS-tcpdump/Home)
+- [SigmaOS Home](Home)

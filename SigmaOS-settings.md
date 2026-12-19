@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-settings](https://github.com/AaryanSinghChauhan09/SigmaOS-settings)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-settings.md)
+- [Sub-wiki home](SigmaOS-settings/Home)
+- [SigmaOS Home](Home)

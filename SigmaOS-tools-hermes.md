@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-hermes.md)
+- [Sub-wiki home](SigmaOS-tools-hermes/Home)
+- [SigmaOS Home](Home)

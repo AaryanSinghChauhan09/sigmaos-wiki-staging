@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gpart](https://github.com/AaryanSinghChauhan09/SigmaOS-gpart)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gpart.md)
+- [Sub-wiki home](SigmaOS-gpart/Home)
+- [SigmaOS Home](Home)

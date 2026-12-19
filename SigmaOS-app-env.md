@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-app-env.md)
+- [Sub-wiki home](SigmaOS-app-env/Home)
+- [SigmaOS Home](Home)

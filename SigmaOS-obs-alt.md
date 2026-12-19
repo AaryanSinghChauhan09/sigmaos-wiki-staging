@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-obs-alt](https://github.com/AaryanSinghChauhan09/SigmaOS-obs-alt)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-obs-alt.md)
+- [Sub-wiki home](SigmaOS-obs-alt/Home)
+- [SigmaOS Home](Home)

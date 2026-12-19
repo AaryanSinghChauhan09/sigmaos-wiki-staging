@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-display](https://github.com/AaryanSinghChauhan09/SigmaOS-display)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-display.md)
+- [Sub-wiki home](SigmaOS-display/Home)
+- [SigmaOS Home](Home)

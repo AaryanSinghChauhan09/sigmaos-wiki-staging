@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes-agent](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes-agent)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-hermes-agent.md)
+- [Sub-wiki home](SigmaOS-tools-hermes-agent/Home)
+- [SigmaOS Home](Home)

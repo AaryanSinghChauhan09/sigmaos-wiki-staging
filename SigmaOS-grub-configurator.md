@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-grub-configurator](https://github.com/AaryanSinghChauhan09/SigmaOS-grub-configurator)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-grub-configurator.md)
+- [Sub-wiki home](SigmaOS-grub-configurator/Home)
+- [SigmaOS Home](Home)

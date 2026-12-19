@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-terminal-emulator](https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-emulator)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-terminal-emulator.md)
+- [Sub-wiki home](SigmaOS-terminal-emulator/Home)
+- [SigmaOS Home](Home)

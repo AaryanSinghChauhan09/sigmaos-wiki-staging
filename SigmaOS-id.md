@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-id](https://github.com/AaryanSinghChauhan09/SigmaOS-id)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-id.md)
+- [Sub-wiki home](SigmaOS-id/Home)
+- [SigmaOS Home](Home)

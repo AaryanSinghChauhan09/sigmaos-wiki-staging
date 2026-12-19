@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-component-core](https://github.com/AaryanSinghChauhan09/SigmaOS-component-core)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-component-core.md)
+- [Sub-wiki home](SigmaOS-component-core/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dpkg-trigger](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-trigger)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dpkg-trigger.md)
+- [Sub-wiki home](SigmaOS-dpkg-trigger/Home)
+- [SigmaOS Home](Home)

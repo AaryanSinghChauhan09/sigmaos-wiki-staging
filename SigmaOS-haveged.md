@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-haveged](https://github.com/AaryanSinghChauhan09/SigmaOS-haveged)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-haveged.md)
+- [Sub-wiki home](SigmaOS-haveged/Home)
+- [SigmaOS Home](Home)

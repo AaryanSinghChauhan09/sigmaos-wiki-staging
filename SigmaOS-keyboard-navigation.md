@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-keyboard-navigation](https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-navigation)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-keyboard-navigation.md)
+- [Sub-wiki home](SigmaOS-keyboard-navigation/Home)
+- [SigmaOS Home](Home)

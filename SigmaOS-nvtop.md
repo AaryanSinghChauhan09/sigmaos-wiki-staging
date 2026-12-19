@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-nvtop](https://github.com/AaryanSinghChauhan09/SigmaOS-nvtop)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-nvtop.md)
+- [Sub-wiki home](SigmaOS-nvtop/Home)
+- [SigmaOS Home](Home)

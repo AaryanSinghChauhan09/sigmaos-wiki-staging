@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-theme-desktop-environment](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-desktop-environment)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-theme-desktop-environment.md)
+- [Sub-wiki home](SigmaOS-theme-desktop-environment/Home)
+- [SigmaOS Home](Home)

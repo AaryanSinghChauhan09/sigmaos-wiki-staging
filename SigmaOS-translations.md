@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-translations](https://github.com/AaryanSinghChauhan09/SigmaOS-translations)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-translations.md)
+- [Sub-wiki home](SigmaOS-translations/Home)
+- [SigmaOS Home](Home)

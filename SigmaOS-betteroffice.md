@@ -20,3 +20,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-betteroffice.md)
+- [Sub-wiki home](SigmaOS-betteroffice/Home)
+- [SigmaOS Home](Home)

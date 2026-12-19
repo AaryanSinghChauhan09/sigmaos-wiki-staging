@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gpu-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-gpu-manager)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gpu-manager.md)
+- [Sub-wiki home](SigmaOS-gpu-manager/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-backup-tool](https://github.com/AaryanSinghChauhan09/SigmaOS-backup-tool)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-backup-tool.md)
+- [Sub-wiki home](SigmaOS-backup-tool/Home)
+- [SigmaOS Home](Home)

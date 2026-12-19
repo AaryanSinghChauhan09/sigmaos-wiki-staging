@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-backup-deduplication](https://github.com/AaryanSinghChauhan09/SigmaOS-backup-deduplication)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-backup-deduplication.md)
+- [Sub-wiki home](SigmaOS-backup-deduplication/Home)
+- [SigmaOS Home](Home)

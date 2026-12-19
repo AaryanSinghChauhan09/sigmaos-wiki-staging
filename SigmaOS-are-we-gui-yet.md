@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-are-we-gui-yet](https://github.com/AaryanSinghChauhan09/SigmaOS-are-we-gui-yet)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-are-we-gui-yet.md)
+- [Sub-wiki home](SigmaOS-are-we-gui-yet/Home)
+- [SigmaOS Home](Home)

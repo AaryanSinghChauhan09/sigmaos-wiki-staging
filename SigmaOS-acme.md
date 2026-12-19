@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-acme](https://github.com/AaryanSinghChauhan09/SigmaOS-acme)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-acme.md)
+- [Sub-wiki home](SigmaOS-acme/Home)
+- [SigmaOS Home](Home)

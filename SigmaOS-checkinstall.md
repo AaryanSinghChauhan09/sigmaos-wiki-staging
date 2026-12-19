@@ -21,3 +21,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-checkinstall](https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-checkinstall.md)
+- [Sub-wiki home](SigmaOS-checkinstall/Home)
+- [SigmaOS Home](Home)

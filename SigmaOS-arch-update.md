@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-arch-update](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-arch-update.md)
+- [Sub-wiki home](SigmaOS-arch-update/Home)
+- [SigmaOS Home](Home)

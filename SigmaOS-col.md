@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-col](https://github.com/AaryanSinghChauhan09/SigmaOS-col)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-col.md)
+- [Sub-wiki home](SigmaOS-col/Home)
+- [SigmaOS Home](Home)

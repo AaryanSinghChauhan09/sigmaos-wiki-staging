@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-lscpu](https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-lscpu.md)
+- [Sub-wiki home](SigmaOS-lscpu/Home)
+- [SigmaOS Home](Home)

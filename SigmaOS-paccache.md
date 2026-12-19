@@ -88,3 +88,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-paccache.md)
+- [Sub-wiki home](SigmaOS-paccache/Home)
+- [SigmaOS Home](Home)

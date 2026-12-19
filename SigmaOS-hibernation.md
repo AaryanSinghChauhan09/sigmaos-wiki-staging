@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-hibernation](https://github.com/AaryanSinghChauhan09/SigmaOS-hibernation)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-hibernation.md)
+- [Sub-wiki home](SigmaOS-hibernation/Home)
+- [SigmaOS Home](Home)

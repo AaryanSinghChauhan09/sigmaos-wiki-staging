@@ -20,3 +20,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-task-automation](https://github.com/AaryanSinghChauhan09/SigmaOS-task-automation)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-task-automation.md)
+- [Sub-wiki home](SigmaOS-task-automation/Home)
+- [SigmaOS Home](Home)

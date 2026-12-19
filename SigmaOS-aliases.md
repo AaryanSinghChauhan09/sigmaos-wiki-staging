@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-aliases](https://github.com/AaryanSinghChauhan09/SigmaOS-aliases)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-aliases.md)
+- [Sub-wiki home](SigmaOS-aliases/Home)
+- [SigmaOS Home](Home)

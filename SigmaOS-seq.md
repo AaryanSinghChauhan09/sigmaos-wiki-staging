@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-seq](https://github.com/AaryanSinghChauhan09/SigmaOS-seq)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-seq.md)
+- [Sub-wiki home](SigmaOS-seq/Home)
+- [SigmaOS Home](Home)

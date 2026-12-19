@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-mako](https://github.com/AaryanSinghChauhan09/SigmaOS-mako)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-mako.md)
+- [Sub-wiki home](SigmaOS-mako/Home)
+- [SigmaOS Home](Home)

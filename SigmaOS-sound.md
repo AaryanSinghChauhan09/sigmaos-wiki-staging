@@ -26,3 +26,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-sound](https://github.com/AaryanSinghChauhan09/SigmaOS-sound)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-sound.md)
+- [Sub-wiki home](SigmaOS-sound/Home)
+- [SigmaOS Home](Home)

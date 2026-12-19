@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-amazon-prime-dl](https://github.com/AaryanSinghChauhan09/SigmaOS-amazon-prime-dl)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-amazon-prime-dl.md)
+- [Sub-wiki home](SigmaOS-amazon-prime-dl/Home)
+- [SigmaOS Home](Home)

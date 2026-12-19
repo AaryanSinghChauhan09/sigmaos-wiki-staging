@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-restart](https://github.com/AaryanSinghChauhan09/SigmaOS-restart)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-restart.md)
+- [Sub-wiki home](SigmaOS-restart/Home)
+- [SigmaOS Home](Home)

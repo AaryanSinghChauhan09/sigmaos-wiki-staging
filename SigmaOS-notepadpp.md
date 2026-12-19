@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-notepadpp.md)
+- [Sub-wiki home](SigmaOS-notepadpp/Home)
+- [SigmaOS Home](Home)

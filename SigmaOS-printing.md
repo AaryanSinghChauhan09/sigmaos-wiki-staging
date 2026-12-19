@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-printing](https://github.com/AaryanSinghChauhan09/SigmaOS-printing)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-printing.md)
+- [Sub-wiki home](SigmaOS-printing/Home)
+- [SigmaOS Home](Home)

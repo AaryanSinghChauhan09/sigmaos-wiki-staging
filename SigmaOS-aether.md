@@ -19,3 +19,9 @@ make test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-aether.md)
+- [Sub-wiki home](SigmaOS-aether/Home)
+- [SigmaOS Home](Home)

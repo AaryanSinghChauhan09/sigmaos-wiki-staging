@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-compress](https://github.com/AaryanSinghChauhan09/SigmaOS-compress)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-compress.md)
+- [Sub-wiki home](SigmaOS-compress/Home)
+- [SigmaOS Home](Home)

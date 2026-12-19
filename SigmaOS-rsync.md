@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-rsync](https://github.com/AaryanSinghChauhan09/SigmaOS-rsync)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-rsync.md)
+- [Sub-wiki home](SigmaOS-rsync/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-firmware-hub.md)
+- [Sub-wiki home](SigmaOS-firmware-hub/Home)
+- [SigmaOS Home](Home)

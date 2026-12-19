@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-system-adjustments](https://github.com/AaryanSinghChauhan09/SigmaOS-system-adjustments)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-system-adjustments.md)
+- [Sub-wiki home](SigmaOS-system-adjustments/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-codex-cli](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-codex-cli)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-codex-cli.md)
+- [Sub-wiki home](SigmaOS-tools-codex-cli/Home)
+- [SigmaOS Home](Home)

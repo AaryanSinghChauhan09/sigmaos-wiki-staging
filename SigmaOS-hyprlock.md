@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-hyprlock](https://github.com/AaryanSinghChauhan09/SigmaOS-hyprlock)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-hyprlock.md)
+- [Sub-wiki home](SigmaOS-hyprlock/Home)
+- [SigmaOS Home](Home)

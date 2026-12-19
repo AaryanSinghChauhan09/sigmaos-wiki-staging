@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-iptables](https://github.com/AaryanSinghChauhan09/SigmaOS-iptables)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-iptables.md)
+- [Sub-wiki home](SigmaOS-iptables/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-consciousness-theme-directory](https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-consciousness-theme-directory)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-emacs-3d-consciousness-theme-directory.md)
+- [Sub-wiki home](SigmaOS-emacs-3d-consciousness-theme-directory/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-aur.md)
+- [Sub-wiki home](SigmaOS-aur/Home)
+- [SigmaOS Home](Home)

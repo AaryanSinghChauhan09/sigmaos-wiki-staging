@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-agetty](https://github.com/AaryanSinghChauhan09/SigmaOS-agetty)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-agetty.md)
+- [Sub-wiki home](SigmaOS-agetty/Home)
+- [SigmaOS Home](Home)

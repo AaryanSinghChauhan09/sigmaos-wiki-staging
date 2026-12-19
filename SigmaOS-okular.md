@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-okular](https://github.com/AaryanSinghChauhan09/SigmaOS-okular)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-okular.md)
+- [Sub-wiki home](SigmaOS-okular/Home)
+- [SigmaOS Home](Home)

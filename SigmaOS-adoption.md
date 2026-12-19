@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-adoption](https://github.com/AaryanSinghChauhan09/SigmaOS-adoption)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-adoption.md)
+- [Sub-wiki home](SigmaOS-adoption/Home)
+- [SigmaOS Home](Home)

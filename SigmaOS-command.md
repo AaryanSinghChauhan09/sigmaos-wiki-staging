@@ -20,3 +20,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-command](https://github.com/AaryanSinghChauhan09/SigmaOS-command)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-command.md)
+- [Sub-wiki home](SigmaOS-command/Home)
+- [SigmaOS Home](Home)

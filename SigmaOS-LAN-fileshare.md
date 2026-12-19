@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-LAN-fileshare](https://github.com/AaryanSinghChauhan09/SigmaOS-LAN-fileshare)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-LAN-fileshare.md)
+- [Sub-wiki home](SigmaOS-LAN-fileshare/Home)
+- [SigmaOS Home](Home)

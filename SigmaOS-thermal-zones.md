@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-thermal-zones](https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-zones)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-thermal-zones.md)
+- [Sub-wiki home](SigmaOS-thermal-zones/Home)
+- [SigmaOS Home](Home)

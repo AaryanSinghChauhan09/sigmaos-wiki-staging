@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-pr](https://github.com/AaryanSinghChauhan09/SigmaOS-pr)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-pr.md)
+- [Sub-wiki home](SigmaOS-pr/Home)
+- [SigmaOS Home](Home)

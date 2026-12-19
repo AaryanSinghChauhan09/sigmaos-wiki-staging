@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-drawio.md)
+- [Sub-wiki home](SigmaOS-drawio/Home)
+- [SigmaOS Home](Home)

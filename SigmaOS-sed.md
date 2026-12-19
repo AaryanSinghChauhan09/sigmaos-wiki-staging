@@ -21,3 +21,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-sed](https://github.com/AaryanSinghChauhan09/SigmaOS-sed)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-sed.md)
+- [Sub-wiki home](SigmaOS-sed/Home)
+- [SigmaOS Home](Home)

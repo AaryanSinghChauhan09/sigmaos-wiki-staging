@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-elsewhen.md)
+- [Sub-wiki home](SigmaOS-elsewhen/Home)
+- [SigmaOS Home](Home)

@@ -20,3 +20,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-i3](https://github.com/AaryanSinghChauhan09/SigmaOS-i3)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-i3.md)
+- [Sub-wiki home](SigmaOS-i3/Home)
+- [SigmaOS Home](Home)

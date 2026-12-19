@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-keyboard-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-manager)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-keyboard-manager.md)
+- [Sub-wiki home](SigmaOS-keyboard-manager/Home)
+- [SigmaOS Home](Home)

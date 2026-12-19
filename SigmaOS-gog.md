@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gog.md)
+- [Sub-wiki home](SigmaOS-gog/Home)
+- [SigmaOS Home](Home)

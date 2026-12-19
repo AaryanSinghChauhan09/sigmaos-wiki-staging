@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-local-send.md)
+- [Sub-wiki home](SigmaOS-local-send/Home)
+- [SigmaOS Home](Home)

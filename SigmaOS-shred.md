@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-shred](https://github.com/AaryanSinghChauhan09/SigmaOS-shred)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-shred.md)
+- [Sub-wiki home](SigmaOS-shred/Home)
+- [SigmaOS Home](Home)

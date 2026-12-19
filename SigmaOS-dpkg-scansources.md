@@ -45,3 +45,9 @@ cargo fmt --check
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dpkg-scansources.md)
+- [Sub-wiki home](SigmaOS-dpkg-scansources/Home)
+- [SigmaOS Home](Home)

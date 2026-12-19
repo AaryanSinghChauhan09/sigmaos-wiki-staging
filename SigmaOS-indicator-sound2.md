@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-indicator-sound2](https://github.com/AaryanSinghChauhan09/SigmaOS-indicator-sound2)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-indicator-sound2.md)
+- [Sub-wiki home](SigmaOS-indicator-sound2/Home)
+- [SigmaOS Home](Home)

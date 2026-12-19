@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-split](https://github.com/AaryanSinghChauhan09/SigmaOS-split)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-split.md)
+- [Sub-wiki home](SigmaOS-split/Home)
+- [SigmaOS Home](Home)

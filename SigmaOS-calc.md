@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-calc.md)
+- [Sub-wiki home](SigmaOS-calc/Home)
+- [SigmaOS Home](Home)

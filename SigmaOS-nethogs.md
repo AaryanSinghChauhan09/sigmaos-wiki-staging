@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-nethogs](https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-nethogs.md)
+- [Sub-wiki home](SigmaOS-nethogs/Home)
+- [SigmaOS Home](Home)

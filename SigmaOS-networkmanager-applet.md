@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-applet](https://github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-applet)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-networkmanager-applet.md)
+- [Sub-wiki home](SigmaOS-networkmanager-applet/Home)
+- [SigmaOS Home](Home)

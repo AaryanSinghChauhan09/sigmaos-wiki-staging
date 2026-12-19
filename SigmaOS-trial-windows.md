@@ -19,3 +19,8 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Sub-wiki home](SigmaOS-trial-windows/Home)
+- [SigmaOS Home](Home)

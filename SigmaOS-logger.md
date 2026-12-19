@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-logger](https://github.com/AaryanSinghChauhan09/SigmaOS-logger)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-logger.md)
+- [Sub-wiki home](SigmaOS-logger/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-arena-chess](https://github.com/AaryanSinghChauhan09/SigmaOS-arena-chess)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-arena-chess.md)
+- [Sub-wiki home](SigmaOS-arena-chess/Home)
+- [SigmaOS Home](Home)

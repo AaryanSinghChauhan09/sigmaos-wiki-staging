@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-lynis](https://github.com/AaryanSinghChauhan09/SigmaOS-lynis)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-lynis.md)
+- [Sub-wiki home](SigmaOS-lynis/Home)
+- [SigmaOS Home](Home)

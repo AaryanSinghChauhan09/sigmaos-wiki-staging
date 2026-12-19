@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-libinput](https://github.com/AaryanSinghChauhan09/SigmaOS-libinput)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-libinput.md)
+- [Sub-wiki home](SigmaOS-libinput/Home)
+- [SigmaOS Home](Home)

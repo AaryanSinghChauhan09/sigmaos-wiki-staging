@@ -53,3 +53,9 @@ cargo fmt --check
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibdeps](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibdeps)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dpkg-shlibdeps.md)
+- [Sub-wiki home](SigmaOS-dpkg-shlibdeps/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-installation-recovery](https://github.com/AaryanSinghChauhan09/SigmaOS-installation-recovery)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-installation-recovery.md)
+- [Sub-wiki home](SigmaOS-installation-recovery/Home)
+- [SigmaOS Home](Home)

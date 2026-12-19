@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-databricks.md)
+- [Sub-wiki home](SigmaOS-databricks/Home)
+- [SigmaOS Home](Home)

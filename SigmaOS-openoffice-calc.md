@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-openoffice-calc](https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-calc)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-openoffice-calc.md)
+- [Sub-wiki home](SigmaOS-openoffice-calc/Home)
+- [SigmaOS Home](Home)

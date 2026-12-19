@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gamemode](https://github.com/AaryanSinghChauhan09/SigmaOS-gamemode)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gamemode.md)
+- [Sub-wiki home](SigmaOS-gamemode/Home)
+- [SigmaOS Home](Home)

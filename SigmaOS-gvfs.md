@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-gvfs](https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gvfs.md)
+- [Sub-wiki home](SigmaOS-gvfs/Home)
+- [SigmaOS Home](Home)

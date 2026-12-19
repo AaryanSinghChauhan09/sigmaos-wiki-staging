@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-plugin-marketplace.md)
+- [Sub-wiki home](SigmaOS-plugin-marketplace/Home)
+- [SigmaOS Home](Home)

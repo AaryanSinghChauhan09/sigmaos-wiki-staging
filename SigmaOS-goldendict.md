@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-goldendict](https://github.com/AaryanSinghChauhan09/SigmaOS-goldendict)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-goldendict.md)
+- [Sub-wiki home](SigmaOS-goldendict/Home)
+- [SigmaOS Home](Home)

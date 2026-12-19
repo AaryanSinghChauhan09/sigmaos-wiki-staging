@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-icu](https://github.com/AaryanSinghChauhan09/SigmaOS-icu)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-icu.md)
+- [Sub-wiki home](SigmaOS-icu/Home)
+- [SigmaOS Home](Home)

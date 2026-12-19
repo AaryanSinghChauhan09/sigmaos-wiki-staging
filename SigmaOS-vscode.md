@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-vscode.md)
+- [Sub-wiki home](SigmaOS-vscode/Home)
+- [SigmaOS Home](Home)

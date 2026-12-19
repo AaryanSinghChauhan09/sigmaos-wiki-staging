@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-permissions](https://github.com/AaryanSinghChauhan09/SigmaOS-permissions)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-permissions.md)
+- [Sub-wiki home](SigmaOS-permissions/Home)
+- [SigmaOS Home](Home)

@@ -89,3 +89,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-bluetooth.md)
+- [Sub-wiki home](SigmaOS-bluetooth/Home)
+- [SigmaOS Home](Home)

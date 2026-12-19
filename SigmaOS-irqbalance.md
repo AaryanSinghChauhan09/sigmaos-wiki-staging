@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-irqbalance](https://github.com/AaryanSinghChauhan09/SigmaOS-irqbalance)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-irqbalance.md)
+- [Sub-wiki home](SigmaOS-irqbalance/Home)
+- [SigmaOS Home](Home)

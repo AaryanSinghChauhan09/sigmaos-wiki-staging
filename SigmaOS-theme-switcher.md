@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-theme-switcher](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-switcher)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-theme-switcher.md)
+- [Sub-wiki home](SigmaOS-theme-switcher/Home)
+- [SigmaOS Home](Home)

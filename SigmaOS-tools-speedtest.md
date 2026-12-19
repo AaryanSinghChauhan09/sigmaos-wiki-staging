@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-speedtest](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-speedtest)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-speedtest.md)
+- [Sub-wiki home](SigmaOS-tools-speedtest/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-lamp](https://github.com/AaryanSinghChauhan09/SigmaOS-lamp)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-lamp.md)
+- [Sub-wiki home](SigmaOS-lamp/Home)
+- [SigmaOS Home](Home)

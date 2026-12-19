@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-timezone-manager.md)
+- [Sub-wiki home](SigmaOS-timezone-manager/Home)
+- [SigmaOS Home](Home)

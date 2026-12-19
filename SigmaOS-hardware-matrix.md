@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-hardware-matrix](https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-matrix)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-hardware-matrix.md)
+- [Sub-wiki home](SigmaOS-hardware-matrix/Home)
+- [SigmaOS Home](Home)

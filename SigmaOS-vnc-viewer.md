@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-vnc-viewer.md)
+- [Sub-wiki home](SigmaOS-vnc-viewer/Home)
+- [SigmaOS Home](Home)

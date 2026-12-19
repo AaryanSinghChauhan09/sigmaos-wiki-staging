@@ -46,3 +46,9 @@ cargo fmt --check
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dpkg-parsechangelog.md)
+- [Sub-wiki home](SigmaOS-dpkg-parsechangelog/Home)
+- [SigmaOS Home](Home)

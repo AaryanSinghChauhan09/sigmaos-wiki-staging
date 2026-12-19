@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-whereis](https://github.com/AaryanSinghChauhan09/SigmaOS-whereis)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-whereis.md)
+- [Sub-wiki home](SigmaOS-whereis/Home)
+- [SigmaOS Home](Home)

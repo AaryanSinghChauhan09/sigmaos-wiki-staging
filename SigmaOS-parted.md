@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-parted](https://github.com/AaryanSinghChauhan09/SigmaOS-parted)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-parted.md)
+- [Sub-wiki home](SigmaOS-parted/Home)
+- [SigmaOS Home](Home)

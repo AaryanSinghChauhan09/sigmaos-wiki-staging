@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-octopi](https://github.com/AaryanSinghChauhan09/SigmaOS-octopi)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-octopi.md)
+- [Sub-wiki home](SigmaOS-octopi/Home)
+- [SigmaOS Home](Home)

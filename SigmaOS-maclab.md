@@ -21,3 +21,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-maclab](https://github.com/AaryanSinghChauhan09/SigmaOS-maclab)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-maclab.md)
+- [Sub-wiki home](SigmaOS-maclab/Home)
+- [SigmaOS Home](Home)

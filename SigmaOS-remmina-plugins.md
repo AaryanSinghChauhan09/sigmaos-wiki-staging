@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-remmina-plugins](https://github.com/AaryanSinghChauhan09/SigmaOS-remmina-plugins)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-remmina-plugins.md)
+- [Sub-wiki home](SigmaOS-remmina-plugins/Home)
+- [SigmaOS Home](Home)

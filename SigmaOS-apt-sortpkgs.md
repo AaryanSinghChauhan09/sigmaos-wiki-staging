@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-apt-sortpkgs](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-sortpkgs)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-apt-sortpkgs.md)
+- [Sub-wiki home](SigmaOS-apt-sortpkgs/Home)
+- [SigmaOS Home](Home)

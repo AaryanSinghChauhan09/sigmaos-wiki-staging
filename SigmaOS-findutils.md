@@ -21,3 +21,9 @@ cargo fmt --check
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-findutils](https://github.com/AaryanSinghChauhan09/SigmaOS-findutils)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-findutils.md)
+- [Sub-wiki home](SigmaOS-findutils/Home)
+- [SigmaOS Home](Home)

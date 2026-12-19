@@ -22,3 +22,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-kernel-vanilla](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-vanilla)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-kernel-vanilla.md)
+- [Sub-wiki home](SigmaOS-kernel-vanilla/Home)
+- [SigmaOS Home](Home)

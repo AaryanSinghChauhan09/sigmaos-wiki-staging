@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-xinput](https://github.com/AaryanSinghChauhan09/SigmaOS-xinput)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-xinput.md)
+- [Sub-wiki home](SigmaOS-xinput/Home)
+- [SigmaOS Home](Home)

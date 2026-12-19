@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info](https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-shared-mime-info.md)
+- [Sub-wiki home](SigmaOS-shared-mime-info/Home)
+- [SigmaOS Home](Home)

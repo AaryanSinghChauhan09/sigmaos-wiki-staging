@@ -14,3 +14,9 @@ npm test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-tools](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-tools)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-plugin-marketplace-tools.md)
+- [Sub-wiki home](SigmaOS-plugin-marketplace-tools/Home)
+- [SigmaOS Home](Home)

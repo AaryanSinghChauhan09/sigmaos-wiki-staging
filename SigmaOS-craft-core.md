@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-craft-core](https://github.com/AaryanSinghChauhan09/SigmaOS-craft-core)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-craft-core.md)
+- [Sub-wiki home](SigmaOS-craft-core/Home)
+- [SigmaOS Home](Home)

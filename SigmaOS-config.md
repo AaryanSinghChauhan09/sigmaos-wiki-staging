@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-config](https://github.com/AaryanSinghChauhan09/SigmaOS-config)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-config.md)
+- [Sub-wiki home](SigmaOS-config/Home)
+- [SigmaOS Home](Home)

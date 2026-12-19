@@ -22,3 +22,9 @@ bash -n tools-sigmaos.sh
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-makepkg.md)
+- [Sub-wiki home](SigmaOS-makepkg/Home)
+- [SigmaOS Home](Home)

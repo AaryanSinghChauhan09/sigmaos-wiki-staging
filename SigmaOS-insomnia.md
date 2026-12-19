@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-insomnia](https://github.com/AaryanSinghChauhan09/SigmaOS-insomnia)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-insomnia.md)
+- [Sub-wiki home](SigmaOS-insomnia/Home)
+- [SigmaOS Home](Home)

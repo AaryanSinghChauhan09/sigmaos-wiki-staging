@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-automate](https://github.com/AaryanSinghChauhan09/SigmaOS-automate)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-automate.md)
+- [Sub-wiki home](SigmaOS-automate/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-ocean](https://github.com/AaryanSinghChauhan09/SigmaOS-ocean)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-ocean.md)
+- [Sub-wiki home](SigmaOS-ocean/Home)
+- [SigmaOS Home](Home)

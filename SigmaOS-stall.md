@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-stall](https://github.com/AaryanSinghChauhan09/SigmaOS-stall)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-stall.md)
+- [Sub-wiki home](SigmaOS-stall/Home)
+- [SigmaOS Home](Home)

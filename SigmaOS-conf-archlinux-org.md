@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-conf-archlinux-org](https://github.com/AaryanSinghChauhan09/SigmaOS-conf-archlinux-org)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-conf-archlinux-org.md)
+- [Sub-wiki home](SigmaOS-conf-archlinux-org/Home)
+- [SigmaOS Home](Home)

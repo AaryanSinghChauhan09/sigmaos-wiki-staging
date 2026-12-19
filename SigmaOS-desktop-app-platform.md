@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-desktop-app-platform](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-app-platform)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-desktop-app-platform.md)
+- [Sub-wiki home](SigmaOS-desktop-app-platform/Home)
+- [SigmaOS Home](Home)

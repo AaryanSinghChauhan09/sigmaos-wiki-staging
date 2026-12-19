@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-uninstaller](https://github.com/AaryanSinghChauhan09/SigmaOS-uninstaller)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-uninstaller.md)
+- [Sub-wiki home](SigmaOS-uninstaller/Home)
+- [SigmaOS Home](Home)

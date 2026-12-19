@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect](https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-kdeconnect.md)
+- [Sub-wiki home](SigmaOS-kdeconnect/Home)
+- [SigmaOS Home](Home)

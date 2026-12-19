@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-gui-frameworks.md)
+- [Sub-wiki home](SigmaOS-gui-frameworks/Home)
+- [SigmaOS Home](Home)

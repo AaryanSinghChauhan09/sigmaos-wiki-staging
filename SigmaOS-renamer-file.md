@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-renamer-file](https://github.com/AaryanSinghChauhan09/SigmaOS-renamer-file)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-renamer-file.md)
+- [Sub-wiki home](SigmaOS-renamer-file/Home)
+- [SigmaOS Home](Home)

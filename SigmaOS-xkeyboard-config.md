@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-xkeyboard-config.md)
+- [Sub-wiki home](SigmaOS-xkeyboard-config/Home)
+- [SigmaOS Home](Home)

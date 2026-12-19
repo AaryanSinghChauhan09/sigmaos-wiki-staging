@@ -19,3 +19,9 @@ cargo fmt --check
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-ui-tokens.md)
+- [Sub-wiki home](SigmaOS-ui-tokens/Home)
+- [SigmaOS Home](Home)

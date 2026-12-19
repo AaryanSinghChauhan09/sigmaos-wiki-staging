@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-speedtest-cli](https://github.com/AaryanSinghChauhan09/SigmaOS-speedtest-cli)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-speedtest-cli.md)
+- [Sub-wiki home](SigmaOS-speedtest-cli/Home)
+- [SigmaOS Home](Home)

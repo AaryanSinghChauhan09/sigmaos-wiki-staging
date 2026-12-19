@@ -25,3 +25,9 @@ llama.cpp engine (`scripts/fetch-engine.sh` or `SIGMAOS_FIND_LLAMA_DIR`).
 ## License
 
 GPL-3.0-or-later (see repository `LICENSE`; upstream `omafind` is MIT).
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-find.md)
+- [Sub-wiki home](SigmaOS-find/Home)
+- [SigmaOS Home](Home)

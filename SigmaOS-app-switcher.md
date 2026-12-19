@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-app-switcher](https://github.com/AaryanSinghChauhan09/SigmaOS-app-switcher)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-app-switcher.md)
+- [Sub-wiki home](SigmaOS-app-switcher/Home)
+- [SigmaOS Home](Home)

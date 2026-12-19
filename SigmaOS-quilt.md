@@ -24,3 +24,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-quilt](https://github.com/AaryanSinghChauhan09/SigmaOS-quilt)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-quilt.md)
+- [Sub-wiki home](SigmaOS-quilt/Home)
+- [SigmaOS Home](Home)

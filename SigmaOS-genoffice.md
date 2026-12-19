@@ -21,3 +21,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-genoffice.md)
+- [Sub-wiki home](SigmaOS-genoffice/Home)
+- [SigmaOS Home](Home)

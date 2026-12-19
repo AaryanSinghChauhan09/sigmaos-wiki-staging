@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-music-production-complete.md)
+- [Sub-wiki home](SigmaOS-music-production-complete/Home)
+- [SigmaOS Home](Home)

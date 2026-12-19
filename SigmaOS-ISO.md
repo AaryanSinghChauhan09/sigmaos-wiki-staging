@@ -67,3 +67,9 @@ black-screen compositor failures that boot-marker tests miss.
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-ISO.md)
+- [Sub-wiki home](SigmaOS-ISO/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-preseed](https://github.com/AaryanSinghChauhan09/SigmaOS-preseed)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-preseed.md)
+- [Sub-wiki home](SigmaOS-preseed/Home)
+- [SigmaOS Home](Home)

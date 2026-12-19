@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-zellij.md)
+- [Sub-wiki home](SigmaOS-zellij/Home)
+- [SigmaOS Home](Home)

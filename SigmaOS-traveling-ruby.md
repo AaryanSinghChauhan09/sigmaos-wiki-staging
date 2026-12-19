@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-traveling-ruby](https://github.com/AaryanSinghChauhan09/SigmaOS-traveling-ruby)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-traveling-ruby.md)
+- [Sub-wiki home](SigmaOS-traveling-ruby/Home)
+- [SigmaOS Home](Home)

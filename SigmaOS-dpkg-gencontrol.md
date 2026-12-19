@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dpkg-gencontrol.md)
+- [Sub-wiki home](SigmaOS-dpkg-gencontrol/Home)
+- [SigmaOS Home](Home)

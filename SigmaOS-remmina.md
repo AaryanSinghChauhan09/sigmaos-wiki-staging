@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-remmina](https://github.com/AaryanSinghChauhan09/SigmaOS-remmina)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-remmina.md)
+- [Sub-wiki home](SigmaOS-remmina/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-bokeh.md)
+- [Sub-wiki home](SigmaOS-bokeh/Home)
+- [SigmaOS Home](Home)

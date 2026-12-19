@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-pamac-aur](https://github.com/AaryanSinghChauhan09/SigmaOS-pamac-aur)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-pamac-aur.md)
+- [Sub-wiki home](SigmaOS-pamac-aur/Home)
+- [SigmaOS Home](Home)

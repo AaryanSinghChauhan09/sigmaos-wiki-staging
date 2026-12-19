@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-boot-dependency](https://github.com/AaryanSinghChauhan09/SigmaOS-boot-dependency)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-boot-dependency.md)
+- [Sub-wiki home](SigmaOS-boot-dependency/Home)
+- [SigmaOS Home](Home)

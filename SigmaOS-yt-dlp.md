@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-yt-dlp](https://github.com/AaryanSinghChauhan09/SigmaOS-yt-dlp)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-yt-dlp.md)
+- [Sub-wiki home](SigmaOS-yt-dlp/Home)
+- [SigmaOS Home](Home)

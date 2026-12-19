@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-ike](https://github.com/AaryanSinghChauhan09/SigmaOS-ike)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-ike.md)
+- [Sub-wiki home](SigmaOS-ike/Home)
+- [SigmaOS Home](Home)

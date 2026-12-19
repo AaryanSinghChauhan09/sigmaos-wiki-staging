@@ -31,3 +31,9 @@ commands:
 ## Links
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-welcome-screen)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-welcome-screen.md)
+- [Sub-wiki home](SigmaOS-welcome-screen/Home)
+- [SigmaOS Home](Home)

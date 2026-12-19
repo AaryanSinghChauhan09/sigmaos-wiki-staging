@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-airbyte.md)
+- [Sub-wiki home](SigmaOS-airbyte/Home)
+- [SigmaOS Home](Home)

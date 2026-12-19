@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-fan-control](https://github.com/AaryanSinghChauhan09/SigmaOS-fan-control)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-fan-control.md)
+- [Sub-wiki home](SigmaOS-fan-control/Home)
+- [SigmaOS Home](Home)

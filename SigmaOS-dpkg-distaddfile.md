@@ -22,3 +22,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dpkg-distaddfile.md)
+- [Sub-wiki home](SigmaOS-dpkg-distaddfile/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-webcam](https://github.com/AaryanSinghChauhan09/SigmaOS-webcam)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-webcam.md)
+- [Sub-wiki home](SigmaOS-webcam/Home)
+- [SigmaOS Home](Home)

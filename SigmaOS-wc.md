@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-wc](https://github.com/AaryanSinghChauhan09/SigmaOS-wc)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-wc.md)
+- [Sub-wiki home](SigmaOS-wc/Home)
+- [SigmaOS Home](Home)

@@ -20,3 +20,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-voice](https://github.com/AaryanSinghChauhan09/SigmaOS-voice)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-voice.md)
+- [Sub-wiki home](SigmaOS-voice/Home)
+- [SigmaOS Home](Home)

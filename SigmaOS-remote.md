@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-remote](https://github.com/AaryanSinghChauhan09/SigmaOS-remote)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-remote.md)
+- [Sub-wiki home](SigmaOS-remote/Home)
+- [SigmaOS Home](Home)

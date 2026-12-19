@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-subiquity](https://github.com/AaryanSinghChauhan09/SigmaOS-subiquity)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-subiquity.md)
+- [Sub-wiki home](SigmaOS-subiquity/Home)
+- [SigmaOS Home](Home)

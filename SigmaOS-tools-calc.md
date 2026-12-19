@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-calc](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-calc)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-calc.md)
+- [Sub-wiki home](SigmaOS-tools-calc/Home)
+- [SigmaOS Home](Home)

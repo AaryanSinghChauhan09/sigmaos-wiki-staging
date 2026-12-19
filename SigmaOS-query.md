@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-query](https://github.com/AaryanSinghChauhan09/SigmaOS-query)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-query.md)
+- [Sub-wiki home](SigmaOS-query/Home)
+- [SigmaOS Home](Home)

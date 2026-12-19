@@ -27,3 +27,9 @@ split: ALPM decides *what* to do, pacman decides *how*.
 
 `cargo test` — 10 AAA tests covering vercmp edge cases, both metadata
 formats, dep-spec parsing, provides resolution, ordering, cycles.
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-alpm.md)
+- [Sub-wiki home](SigmaOS-alpm/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-fs-admin](https://github.com/AaryanSinghChauhan09/SigmaOS-fs-admin)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-fs-admin.md)
+- [Sub-wiki home](SigmaOS-fs-admin/Home)
+- [SigmaOS Home](Home)

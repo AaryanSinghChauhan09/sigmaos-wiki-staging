@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tail](https://github.com/AaryanSinghChauhan09/SigmaOS-tail)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tail.md)
+- [Sub-wiki home](SigmaOS-tail/Home)
+- [SigmaOS Home](Home)

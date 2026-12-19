@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-knime](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-knime)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-knime.md)
+- [Sub-wiki home](SigmaOS-tools-knime/Home)
+- [SigmaOS Home](Home)

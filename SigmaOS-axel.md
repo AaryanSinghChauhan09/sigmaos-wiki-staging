@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-axel](https://github.com/AaryanSinghChauhan09/SigmaOS-axel)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-axel.md)
+- [Sub-wiki home](SigmaOS-axel/Home)
+- [SigmaOS Home](Home)

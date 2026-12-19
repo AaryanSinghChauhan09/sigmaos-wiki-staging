@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-greetd](https://github.com/AaryanSinghChauhan09/SigmaOS-greetd)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-greetd.md)
+- [Sub-wiki home](SigmaOS-greetd/Home)
+- [SigmaOS Home](Home)

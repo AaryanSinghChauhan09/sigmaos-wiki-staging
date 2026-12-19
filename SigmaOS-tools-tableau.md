@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-tableau](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-tableau)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-tableau.md)
+- [Sub-wiki home](SigmaOS-tools-tableau/Home)
+- [SigmaOS Home](Home)

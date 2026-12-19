@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-pager.md)
+- [Sub-wiki home](SigmaOS-pager/Home)
+- [SigmaOS Home](Home)

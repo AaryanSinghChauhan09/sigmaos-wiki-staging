@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-excalidraw.md)
+- [Sub-wiki home](SigmaOS-excalidraw/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-auto-cpufreq](https://github.com/AaryanSinghChauhan09/SigmaOS-auto-cpufreq)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-auto-cpufreq.md)
+- [Sub-wiki home](SigmaOS-auto-cpufreq/Home)
+- [SigmaOS Home](Home)

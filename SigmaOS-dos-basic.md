@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-dos-basic](https://github.com/AaryanSinghChauhan09/SigmaOS-dos-basic)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-dos-basic.md)
+- [Sub-wiki home](SigmaOS-dos-basic/Home)
+- [SigmaOS Home](Home)

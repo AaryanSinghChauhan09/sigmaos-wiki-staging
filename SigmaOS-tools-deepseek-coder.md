@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-tools-deepseek-coder](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-deepseek-coder)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-tools-deepseek-coder.md)
+- [Sub-wiki home](SigmaOS-tools-deepseek-coder/Home)
+- [SigmaOS Home](Home)

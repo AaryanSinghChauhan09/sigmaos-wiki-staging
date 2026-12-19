@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-nfs](https://github.com/AaryanSinghChauhan09/SigmaOS-nfs)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-nfs.md)
+- [Sub-wiki home](SigmaOS-nfs/Home)
+- [SigmaOS Home](Home)

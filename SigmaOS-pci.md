@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-pci](https://github.com/AaryanSinghChauhan09/SigmaOS-pci)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-pci.md)
+- [Sub-wiki home](SigmaOS-pci/Home)
+- [SigmaOS Home](Home)

@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-player](https://github.com/AaryanSinghChauhan09/SigmaOS-player)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-player.md)
+- [Sub-wiki home](SigmaOS-player/Home)
+- [SigmaOS Home](Home)

@@ -19,3 +19,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-netplan](https://github.com/AaryanSinghChauhan09/SigmaOS-netplan)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-netplan.md)
+- [Sub-wiki home](SigmaOS-netplan/Home)
+- [SigmaOS Home](Home)

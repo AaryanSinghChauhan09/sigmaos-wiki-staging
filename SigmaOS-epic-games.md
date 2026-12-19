@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-epic-games.md)
+- [Sub-wiki home](SigmaOS-epic-games/Home)
+- [SigmaOS Home](Home)

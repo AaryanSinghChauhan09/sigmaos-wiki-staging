@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-powertop](https://github.com/AaryanSinghChauhan09/SigmaOS-powertop)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-powertop.md)
+- [Sub-wiki home](SigmaOS-powertop/Home)
+- [SigmaOS Home](Home)

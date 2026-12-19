@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-hyprland-titlebars.md)
+- [Sub-wiki home](SigmaOS-hyprland-titlebars/Home)
+- [SigmaOS Home](Home)

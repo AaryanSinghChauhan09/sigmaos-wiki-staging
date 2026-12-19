@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-clock-global](https://github.com/AaryanSinghChauhan09/SigmaOS-clock-global)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-clock-global.md)
+- [Sub-wiki home](SigmaOS-clock-global/Home)
+- [SigmaOS Home](Home)

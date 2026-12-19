@@ -14,3 +14,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-thorium](https://github.com/AaryanSinghChauhan09/SigmaOS-thorium)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-thorium.md)
+- [Sub-wiki home](SigmaOS-thorium/Home)
+- [SigmaOS Home](Home)

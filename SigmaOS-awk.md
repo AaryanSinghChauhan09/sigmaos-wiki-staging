@@ -21,3 +21,9 @@ cargo fmt --check
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-awk](https://github.com/AaryanSinghChauhan09/SigmaOS-awk)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-awk.md)
+- [Sub-wiki home](SigmaOS-awk/Home)
+- [SigmaOS Home](Home)

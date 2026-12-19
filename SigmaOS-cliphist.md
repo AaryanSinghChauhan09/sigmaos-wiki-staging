@@ -19,3 +19,9 @@ bash -n tools-sigmaos.sh
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-cliphist](https://github.com/AaryanSinghChauhan09/SigmaOS-cliphist)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-cliphist.md)
+- [Sub-wiki home](SigmaOS-cliphist/Home)
+- [SigmaOS Home](Home)

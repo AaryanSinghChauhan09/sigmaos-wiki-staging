@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-whoami](https://github.com/AaryanSinghChauhan09/SigmaOS-whoami)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-whoami.md)
+- [Sub-wiki home](SigmaOS-whoami/Home)
+- [SigmaOS Home](Home)

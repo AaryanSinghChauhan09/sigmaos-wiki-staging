@@ -20,3 +20,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-what-patch](https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-what-patch.md)
+- [Sub-wiki home](SigmaOS-what-patch/Home)
+- [SigmaOS Home](Home)

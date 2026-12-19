@@ -19,3 +19,9 @@ cargo test
 ## License
 
 GPL-3.0-or-later
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-zabbix.md)
+- [Sub-wiki home](SigmaOS-zabbix/Home)
+- [SigmaOS Home](Home)

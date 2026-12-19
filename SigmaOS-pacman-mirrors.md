@@ -14,3 +14,9 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-pacman-mirrors](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-mirrors)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-pacman-mirrors.md)
+- [Sub-wiki home](SigmaOS-pacman-mirrors/Home)
+- [SigmaOS Home](Home)
