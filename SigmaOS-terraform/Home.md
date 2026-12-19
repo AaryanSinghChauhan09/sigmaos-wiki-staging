@@ -7,4 +7,5 @@ Terraform component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-terraform.md)
 - [SigmaOS Home](../Home)

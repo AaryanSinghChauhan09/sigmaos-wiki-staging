@@ -9,4 +9,5 @@ Thin Provisioning component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-thin-provisioning.md)
 - [SigmaOS Home](../Home)

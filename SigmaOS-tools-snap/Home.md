@@ -9,4 +9,5 @@ Tools snap - Wayland screenshot utility component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-snap.md)
 - [SigmaOS Home](../Home)

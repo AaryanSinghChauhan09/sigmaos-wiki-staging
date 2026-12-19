@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-gnu-shepherd.md)
 - [SigmaOS Home](../Home)

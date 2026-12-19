@@ -14,4 +14,5 @@ OpenPGP key manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-openpgpkey.md)
 - [SigmaOS Home](../Home)

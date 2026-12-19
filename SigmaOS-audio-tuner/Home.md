@@ -14,4 +14,5 @@ Audio tuner for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-audio-tuner.md)
 - [SigmaOS Home](../Home)

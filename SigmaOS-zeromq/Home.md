@@ -14,4 +14,5 @@ ZeroMQ messaging for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-zeromq.md)
 - [SigmaOS Home](../Home)

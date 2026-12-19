@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-gpu-performance-monitoring.md)
 - [SigmaOS Home](../Home)

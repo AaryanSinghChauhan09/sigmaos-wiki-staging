@@ -9,4 +9,5 @@ System update manager — update channels, available-update detection, transacti
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-sysupdate.md)
 - [SigmaOS Home](../Home)

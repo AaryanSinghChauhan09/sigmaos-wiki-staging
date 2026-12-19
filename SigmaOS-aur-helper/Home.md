@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-aur-helper.md)
 - [SigmaOS Home](../Home)

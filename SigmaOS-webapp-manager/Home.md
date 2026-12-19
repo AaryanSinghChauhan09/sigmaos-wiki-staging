@@ -13,4 +13,5 @@ Web application (PWA) launcher for SigmaOS. Register and launch sandboxed web ap
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-webapp-manager.md)
 - [SigmaOS Home](../Home)

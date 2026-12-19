@@ -14,4 +14,5 @@ System backup tool for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-timeshift.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: rustdesk
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-rustdesk](https://github.com/AaryanSinghChauhan09/SigmaOS-rustdesk)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-rustdesk.md)
+- [SigmaOS Home](../Home)

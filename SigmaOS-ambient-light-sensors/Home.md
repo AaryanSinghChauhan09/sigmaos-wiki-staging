@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-ambient-light-sensors.md)
 - [SigmaOS Home](../Home)

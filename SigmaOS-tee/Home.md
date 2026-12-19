@@ -9,4 +9,5 @@ Tee component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tee.md)
 - [SigmaOS Home](../Home)

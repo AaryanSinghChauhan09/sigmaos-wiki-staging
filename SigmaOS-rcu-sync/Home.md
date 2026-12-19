@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-rcu-sync.md)
 - [SigmaOS Home](../Home)

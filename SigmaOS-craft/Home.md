@@ -15,4 +15,5 @@ Crafting system for SigmaOS — item registry, recipes, inventory. Rust crate wi
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-craft.md)
 - [SigmaOS Home](../Home)

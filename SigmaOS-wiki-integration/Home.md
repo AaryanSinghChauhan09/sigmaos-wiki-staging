@@ -18,3 +18,8 @@ status | pull | push | sync | log [n] — git ops on sigmaos-wiki-staging
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-wiki-integration](https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-integration)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-wiki-integration.md)
+- [SigmaOS Home](../Home)

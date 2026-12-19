@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-gsettings-desktop-schemas.md)
 - [SigmaOS Home](../Home)

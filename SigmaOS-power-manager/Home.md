@@ -16,4 +16,5 @@ Power and session manager (logind/wlogout-style) for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-power-manager.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-folder-color-switcher.md)
 - [SigmaOS Home](../Home)

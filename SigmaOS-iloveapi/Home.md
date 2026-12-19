@@ -22,3 +22,8 @@ Candidates: iloveapi
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-iloveapi](https://github.com/AaryanSinghChauhan09/SigmaOS-iloveapi)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-iloveapi.md)
+- [SigmaOS Home](../Home)

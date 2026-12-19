@@ -9,4 +9,5 @@ Tools Airbyte component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-airbyte.md)
 - [SigmaOS Home](../Home)

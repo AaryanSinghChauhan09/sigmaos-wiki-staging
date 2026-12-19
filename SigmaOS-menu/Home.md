@@ -14,4 +14,5 @@ Omarchy application menu for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-menu.md)
 - [SigmaOS Home](../Home)

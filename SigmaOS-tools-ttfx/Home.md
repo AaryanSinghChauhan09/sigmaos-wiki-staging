@@ -9,4 +9,5 @@ Tools Ttfx component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-ttfx.md)
 - [SigmaOS Home](../Home)

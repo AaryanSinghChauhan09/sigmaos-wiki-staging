@@ -22,3 +22,8 @@ Candidates: electron
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-electron](https://github.com/AaryanSinghChauhan09/SigmaOS-electron)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-electron.md)
+- [SigmaOS Home](../Home)

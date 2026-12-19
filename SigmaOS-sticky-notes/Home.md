@@ -9,4 +9,5 @@ Sticky Notes component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-sticky-notes.md)
 - [SigmaOS Home](../Home)

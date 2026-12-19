@@ -9,4 +9,5 @@ Toqa component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-toqa.md)
 - [SigmaOS Home](../Home)

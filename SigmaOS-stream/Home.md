@@ -9,4 +9,5 @@ Stream component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-stream.md)
 - [SigmaOS Home](../Home)

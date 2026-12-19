@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dots-configuration.md)
 - [SigmaOS Home](../Home)

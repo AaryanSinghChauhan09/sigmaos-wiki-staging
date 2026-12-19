@@ -9,4 +9,5 @@ Chromium-family browser integration — browser detection, profile management, l
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-chromium-integration.md)
 - [SigmaOS Home](../Home)

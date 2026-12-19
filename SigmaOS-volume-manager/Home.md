@@ -14,4 +14,5 @@ Audio volume control for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-volume-manager.md)
 - [SigmaOS Home](../Home)

@@ -17,4 +17,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-lscpu.md)
 - [SigmaOS Home](../Home)

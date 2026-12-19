@@ -9,4 +9,5 @@ Systemd Startup Ordering component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-startup-ordering.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Swaync component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-swaync.md)
 - [SigmaOS Home](../Home)

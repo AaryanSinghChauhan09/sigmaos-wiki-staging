@@ -22,3 +22,8 @@ Candidates: altair
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-altair](https://github.com/AaryanSinghChauhan09/SigmaOS-altair)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-altair.md)
+- [SigmaOS Home](../Home)

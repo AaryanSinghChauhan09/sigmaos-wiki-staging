@@ -9,4 +9,5 @@ Repo Remove component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-repo-remove.md)
 - [SigmaOS Home](../Home)

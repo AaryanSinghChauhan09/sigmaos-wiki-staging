@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-official-images.md)
 - [SigmaOS Home](../Home)

@@ -14,4 +14,5 @@ Wine installation helper for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-wine-installer.md)
 - [SigmaOS Home](../Home)

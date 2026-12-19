@@ -9,4 +9,5 @@ Terminal component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-terminal.md)
 - [SigmaOS Home](../Home)

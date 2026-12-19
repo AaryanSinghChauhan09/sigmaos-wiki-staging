@@ -14,4 +14,5 @@ Snapshot manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-snapshot.md)
 - [SigmaOS Home](../Home)

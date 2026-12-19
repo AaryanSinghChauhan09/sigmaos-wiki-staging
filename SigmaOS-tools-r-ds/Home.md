@@ -9,4 +9,5 @@ Tools R Ds component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-r-ds.md)
 - [SigmaOS Home](../Home)

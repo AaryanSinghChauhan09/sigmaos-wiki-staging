@@ -18,4 +18,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-bsd-open.md)
 - [SigmaOS Home](../Home)

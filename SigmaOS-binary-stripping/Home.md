@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-binary-stripping.md)
 - [SigmaOS Home](../Home)

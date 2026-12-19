@@ -14,4 +14,5 @@ Westcos security tool for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-westcos.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-configuration-management-engine.md)
 - [SigmaOS Home](../Home)

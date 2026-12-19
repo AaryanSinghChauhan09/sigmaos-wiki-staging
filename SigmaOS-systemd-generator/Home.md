@@ -9,4 +9,5 @@ Systemd Generator component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-generator.md)
 - [SigmaOS Home](../Home)

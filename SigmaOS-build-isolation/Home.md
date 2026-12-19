@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-build-isolation.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: electrobun
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-electrobun](https://github.com/AaryanSinghChauhan09/SigmaOS-electrobun)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-electrobun.md)
+- [SigmaOS Home](../Home)

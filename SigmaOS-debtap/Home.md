@@ -12,4 +12,5 @@ DEB to Arch package converter for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-debtap.md)
 - [SigmaOS Home](../Home)

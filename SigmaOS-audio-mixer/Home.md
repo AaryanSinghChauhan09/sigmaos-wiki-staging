@@ -9,4 +9,5 @@ Audio device and mixer manager — PipeWire-style sinks/sources, volume, mute, d
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-audio-mixer.md)
 - [SigmaOS Home](../Home)

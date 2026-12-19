@@ -9,4 +9,5 @@ Tkx component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tkx.md)
 - [SigmaOS Home](../Home)

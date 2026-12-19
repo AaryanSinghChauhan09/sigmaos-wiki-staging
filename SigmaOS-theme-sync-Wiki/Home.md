@@ -7,4 +7,5 @@ Theme Sync Wiki component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-sync-Wiki.md)
 - [SigmaOS Home](../Home)

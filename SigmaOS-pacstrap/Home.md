@@ -9,4 +9,5 @@ SigmaOS component SigmaOS-pacstrap.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-pacstrap.md)
 - [SigmaOS Home](../Home)

@@ -14,4 +14,5 @@ Wallpaper manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-wallpaper.md)
 - [SigmaOS Home](../Home)

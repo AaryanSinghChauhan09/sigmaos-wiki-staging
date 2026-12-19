@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-md5sum.md)
 - [SigmaOS Home](../Home)

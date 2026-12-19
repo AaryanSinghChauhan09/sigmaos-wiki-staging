@@ -22,3 +22,8 @@ Candidates: gtk4
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-gtk4](https://github.com/AaryanSinghChauhan09/SigmaOS-gtk4)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-gtk4.md)
+- [SigmaOS Home](../Home)

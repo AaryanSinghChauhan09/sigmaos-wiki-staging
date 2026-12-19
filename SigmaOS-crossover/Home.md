@@ -22,3 +22,8 @@ Candidates: crossover
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-crossover](https://github.com/AaryanSinghChauhan09/SigmaOS-crossover)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-crossover.md)
+- [SigmaOS Home](../Home)

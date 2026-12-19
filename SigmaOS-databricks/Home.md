@@ -22,3 +22,8 @@ Candidates: databricks
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-databricks](https://github.com/AaryanSinghChauhan09/SigmaOS-databricks)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-databricks.md)
+- [SigmaOS Home](../Home)

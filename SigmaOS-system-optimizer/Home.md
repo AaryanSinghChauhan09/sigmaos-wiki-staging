@@ -9,4 +9,5 @@ System Optimizer component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-optimizer.md)
 - [SigmaOS Home](../Home)

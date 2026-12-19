@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-cups-filters.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-godot-rust.md)
 - [SigmaOS Home](../Home)

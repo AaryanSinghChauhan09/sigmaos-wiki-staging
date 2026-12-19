@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-boot-failure-recovery.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Vdpau component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-vdpau.md)
 - [SigmaOS Home](../Home)

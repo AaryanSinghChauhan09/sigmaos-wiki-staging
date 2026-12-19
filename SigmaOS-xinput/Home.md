@@ -17,4 +17,5 @@ bash -n tools-sigmaos.sh
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-xinput.md)
 - [SigmaOS Home](../Home)

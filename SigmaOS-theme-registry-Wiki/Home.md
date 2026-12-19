@@ -7,4 +7,5 @@ Theme Registry Wiki component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-registry-Wiki.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ System Tools component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-tools.md)
 - [SigmaOS Home](../Home)

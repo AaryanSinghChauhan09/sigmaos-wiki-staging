@@ -22,3 +22,8 @@ Candidates: genoffice-html
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-genoffice-html](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-html)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-genoffice-html.md)
+- [SigmaOS Home](../Home)

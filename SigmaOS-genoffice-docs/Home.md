@@ -22,3 +22,8 @@ Candidates: genoffice-docs
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-genoffice-docs](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-docs)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-genoffice-docs.md)
+- [SigmaOS Home](../Home)

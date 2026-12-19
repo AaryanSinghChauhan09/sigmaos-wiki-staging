@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-logical-volume-snapshotting.md)
 - [SigmaOS Home](../Home)

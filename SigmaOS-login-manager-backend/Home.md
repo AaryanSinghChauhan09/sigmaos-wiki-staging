@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-login-manager-backend.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Tools Gliff component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-gliff.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: iloveimg
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-iloveimg](https://github.com/AaryanSinghChauhan09/SigmaOS-iloveimg)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-iloveimg.md)
+- [SigmaOS Home](../Home)

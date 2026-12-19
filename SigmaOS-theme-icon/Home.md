@@ -9,4 +9,5 @@ Theme Icon component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-icon.md)
 - [SigmaOS Home](../Home)

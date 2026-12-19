@@ -9,4 +9,5 @@ Systemd Importd component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-importd.md)
 - [SigmaOS Home](../Home)

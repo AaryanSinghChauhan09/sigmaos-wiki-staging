@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-fast-user-switching.md)
 - [SigmaOS Home](../Home)

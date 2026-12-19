@@ -18,4 +18,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dos-reactos.md)
 - [SigmaOS Home](../Home)

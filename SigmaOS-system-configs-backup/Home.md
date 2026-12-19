@@ -9,4 +9,5 @@ System Configs Backup component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-configs-backup.md)
 - [SigmaOS Home](../Home)

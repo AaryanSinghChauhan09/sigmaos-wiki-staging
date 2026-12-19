@@ -14,4 +14,5 @@ Font manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-font-manager.md)
 - [SigmaOS Home](../Home)

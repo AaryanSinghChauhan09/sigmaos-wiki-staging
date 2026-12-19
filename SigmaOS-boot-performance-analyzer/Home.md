@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-boot-performance-analyzer.md)
 - [SigmaOS Home](../Home)

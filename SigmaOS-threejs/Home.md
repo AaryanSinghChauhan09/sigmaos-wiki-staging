@@ -9,4 +9,5 @@ Threejs component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-threejs.md)
 - [SigmaOS Home](../Home)

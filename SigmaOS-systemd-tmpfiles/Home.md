@@ -9,4 +9,5 @@ Systemd Tmpfiles component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-tmpfiles.md)
 - [SigmaOS Home](../Home)

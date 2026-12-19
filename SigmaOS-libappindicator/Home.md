@@ -9,4 +9,5 @@ SigmaOS component SigmaOS-libappindicator.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-libappindicator.md)
 - [SigmaOS Home](../Home)

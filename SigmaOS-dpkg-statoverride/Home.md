@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dpkg-statoverride.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Tools Speedtest component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-speedtest.md)
 - [SigmaOS Home](../Home)

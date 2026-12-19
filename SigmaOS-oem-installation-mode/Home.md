@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-oem-installation-mode.md)
 - [SigmaOS Home](../Home)

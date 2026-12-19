@@ -9,4 +9,5 @@ Tools Signed component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-signed.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-buffer-cache.md)
 - [SigmaOS Home](../Home)

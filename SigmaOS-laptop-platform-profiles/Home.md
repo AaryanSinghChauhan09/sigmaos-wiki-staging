@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-laptop-platform-profiles.md)
 - [SigmaOS Home](../Home)

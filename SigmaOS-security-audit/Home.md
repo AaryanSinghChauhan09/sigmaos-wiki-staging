@@ -14,4 +14,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-security-audit.md)
 - [SigmaOS Home](../Home)

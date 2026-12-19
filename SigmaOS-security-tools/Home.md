@@ -13,4 +13,5 @@ cargo test
 
 ## See Also
 - [SigmaOS-system](../SigmaOS-system/Home)
+- [Registry entry](../Component-SigmaOS-security-tools.md)
 - [SigmaOS Home](../Home)

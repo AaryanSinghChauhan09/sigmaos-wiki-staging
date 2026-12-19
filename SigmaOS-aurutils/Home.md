@@ -14,4 +14,5 @@ AUR helper utilities for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-aurutils.md)
 - [SigmaOS Home](../Home)

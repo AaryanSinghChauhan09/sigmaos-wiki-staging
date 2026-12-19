@@ -9,4 +9,5 @@ Stick component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-stick.md)
 - [SigmaOS Home](../Home)

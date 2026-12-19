@@ -9,4 +9,5 @@ User Expiration component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-user-expiration.md)
 - [SigmaOS Home](../Home)

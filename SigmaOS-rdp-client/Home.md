@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-rdp-client.md)
 - [SigmaOS Home](../Home)

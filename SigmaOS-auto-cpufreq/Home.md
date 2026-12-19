@@ -17,4 +17,5 @@ bash -n tools-sigmaos.sh
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-auto-cpufreq.md)
 - [SigmaOS Home](../Home)

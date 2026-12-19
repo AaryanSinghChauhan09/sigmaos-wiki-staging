@@ -14,4 +14,5 @@ Package lister for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-paclist.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Secret Service keyring — keyrings/collections and secret items with attributes
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-keyring-manager.md)
 - [SigmaOS Home](../Home)

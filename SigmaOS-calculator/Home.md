@@ -13,4 +13,5 @@ cargo test
 
 ## See Also
 - [SigmaOS-system](../SigmaOS-system/Home)
+- [Registry entry](../Component-SigmaOS-calculator.md)
 - [SigmaOS Home](../Home)

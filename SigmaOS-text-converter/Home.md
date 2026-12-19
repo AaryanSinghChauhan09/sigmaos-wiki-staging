@@ -9,4 +9,5 @@ Text Converter component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-text-converter.md)
 - [SigmaOS Home](../Home)

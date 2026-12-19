@@ -14,4 +14,5 @@ Prometheus metrics manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-prometheus.md)
 - [SigmaOS Home](../Home)

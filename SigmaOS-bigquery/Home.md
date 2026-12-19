@@ -22,3 +22,8 @@ Candidates: bq
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-bigquery](https://github.com/AaryanSinghChauhan09/SigmaOS-bigquery)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-bigquery.md)
+- [SigmaOS Home](../Home)

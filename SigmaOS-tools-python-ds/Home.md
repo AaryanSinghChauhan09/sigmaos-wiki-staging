@@ -9,4 +9,5 @@ Tools Python Ds component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-python-ds.md)
 - [SigmaOS Home](../Home)

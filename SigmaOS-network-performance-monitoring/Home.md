@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-network-performance-monitoring.md)
 - [SigmaOS Home](../Home)

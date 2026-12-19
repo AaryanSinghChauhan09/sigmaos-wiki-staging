@@ -7,4 +7,5 @@ Vivaldi component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-vivaldi.md)
 - [SigmaOS Home](../Home)

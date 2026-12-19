@@ -17,4 +17,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dpkg-md5sums.md)
 - [SigmaOS Home](../Home)

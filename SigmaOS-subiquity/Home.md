@@ -9,4 +9,5 @@ Subiquity component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-subiquity.md)
 - [SigmaOS Home](../Home)

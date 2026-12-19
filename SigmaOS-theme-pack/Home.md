@@ -9,4 +9,5 @@ Theme engine — color model, built-in presets (Catppuccin/Tokyo Night/Nord), pa
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-pack.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-notification-center-plugin.md)
 - [SigmaOS Home](../Home)

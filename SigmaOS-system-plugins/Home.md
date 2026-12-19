@@ -9,4 +9,5 @@ System Plugins component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-plugins.md)
 - [SigmaOS Home](../Home)

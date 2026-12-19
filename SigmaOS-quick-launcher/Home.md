@@ -9,4 +9,5 @@ Application launcher — .desktop entry parsing, fuzzy search, recency/frequency
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-quick-launcher.md)
 - [SigmaOS Home](../Home)

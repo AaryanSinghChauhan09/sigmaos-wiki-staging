@@ -13,4 +13,5 @@ cargo test
 
 ## See Also
 - [SigmaOS-system](../SigmaOS-system/Home)
+- [Registry entry](../Component-SigmaOS-mint-editor.md)
 - [SigmaOS Home](../Home)

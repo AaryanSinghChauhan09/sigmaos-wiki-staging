@@ -19,3 +19,8 @@ commands:
   parse <Project.toml>   parse a Julia project file
   deps <Project.toml>    list dependency names
 ```
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-julia.md)
+- [SigmaOS Home](../Home)

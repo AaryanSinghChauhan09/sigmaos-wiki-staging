@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-apt-ftparchive.md)
 - [SigmaOS Home](../Home)

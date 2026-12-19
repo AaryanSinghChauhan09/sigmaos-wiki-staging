@@ -22,3 +22,8 @@ Candidates: dbt
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-dbt](https://github.com/AaryanSinghChauhan09/SigmaOS-dbt)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-dbt.md)
+- [SigmaOS Home](../Home)

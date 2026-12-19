@@ -17,4 +17,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-annotate-output.md)
 - [SigmaOS Home](../Home)

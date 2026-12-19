@@ -13,4 +13,5 @@ VPN profile manager for SigmaOS. WireGuard/OpenVPN/IPsec/OpenConnect profiles wi
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-vpn-pia.md)
 - [SigmaOS Home](../Home)

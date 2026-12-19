@@ -9,4 +9,5 @@ Virt Install component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-virt-install.md)
 - [SigmaOS Home](../Home)

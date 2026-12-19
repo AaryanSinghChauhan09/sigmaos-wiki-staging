@@ -9,4 +9,5 @@ Ssh Server component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-ssh-server.md)
 - [SigmaOS Home](../Home)

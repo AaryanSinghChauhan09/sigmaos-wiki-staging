@@ -7,4 +7,5 @@ Plugin Registry Wiki component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-plugin-registry-Wiki.md)
 - [SigmaOS Home](../Home)

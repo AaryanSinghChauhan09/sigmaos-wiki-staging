@@ -9,4 +9,5 @@ SigmaOS component SigmaOS-pkgfile-speedup.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-pkgfile-speedup.md)
 - [SigmaOS Home](../Home)

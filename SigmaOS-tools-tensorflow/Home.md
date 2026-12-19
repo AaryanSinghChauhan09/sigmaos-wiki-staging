@@ -9,4 +9,5 @@ Tools Tensorflow component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-tensorflow.md)
 - [SigmaOS Home](../Home)

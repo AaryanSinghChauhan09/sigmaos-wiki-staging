@@ -14,4 +14,5 @@ Package statistics for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-pkgstats.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Toolchain component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-toolchain.md)
 - [SigmaOS Home](../Home)

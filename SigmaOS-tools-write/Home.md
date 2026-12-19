@@ -9,4 +9,5 @@ Tools write - writing and text editor component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-write.md)
 - [SigmaOS Home](../Home)

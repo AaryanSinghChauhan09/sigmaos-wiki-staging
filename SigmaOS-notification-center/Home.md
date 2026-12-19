@@ -14,4 +14,5 @@ Notification center for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-notification-center.md)
 - [SigmaOS Home](../Home)

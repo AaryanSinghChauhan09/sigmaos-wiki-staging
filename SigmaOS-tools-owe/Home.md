@@ -9,4 +9,5 @@ Tools Owe component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-owe.md)
 - [SigmaOS Home](../Home)

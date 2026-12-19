@@ -7,4 +7,5 @@ State Of Components component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-state-of-components.md)
 - [SigmaOS Home](../Home)

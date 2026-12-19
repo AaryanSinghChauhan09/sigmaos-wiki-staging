@@ -22,3 +22,8 @@ Candidates: seaborn
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-seaborn](https://github.com/AaryanSinghChauhan09/SigmaOS-seaborn)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-seaborn.md)
+- [SigmaOS Home](../Home)

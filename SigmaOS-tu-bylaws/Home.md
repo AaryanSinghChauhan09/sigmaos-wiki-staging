@@ -9,4 +9,5 @@ Tu Bylaws component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tu-bylaws.md)
 - [SigmaOS Home](../Home)

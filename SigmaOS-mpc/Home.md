@@ -17,4 +17,5 @@ bash -n tools-sigmaos.sh
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-mpc.md)
 - [SigmaOS Home](../Home)

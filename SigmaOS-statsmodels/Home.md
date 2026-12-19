@@ -22,3 +22,8 @@ Candidates: statsmodels
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-statsmodels](https://github.com/AaryanSinghChauhan09/SigmaOS-statsmodels)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-statsmodels.md)
+- [SigmaOS Home](../Home)

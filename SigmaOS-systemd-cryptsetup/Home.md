@@ -9,4 +9,5 @@ Systemd Cryptsetup component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-cryptsetup.md)
 - [SigmaOS Home](../Home)

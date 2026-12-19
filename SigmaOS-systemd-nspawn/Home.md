@@ -9,4 +9,5 @@ Systemd Nspawn component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-nspawn.md)
 - [SigmaOS Home](../Home)

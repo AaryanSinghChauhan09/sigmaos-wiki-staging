@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-bootloader-installation.md)
 - [SigmaOS Home](../Home)

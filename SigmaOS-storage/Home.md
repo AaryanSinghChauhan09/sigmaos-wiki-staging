@@ -9,4 +9,5 @@ Storage component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-storage.md)
 - [SigmaOS Home](../Home)

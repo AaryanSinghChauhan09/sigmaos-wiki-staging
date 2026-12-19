@@ -22,3 +22,8 @@ Candidates: snowsql
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-snowflake](https://github.com/AaryanSinghChauhan09/SigmaOS-snowflake)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-snowflake.md)
+- [SigmaOS Home](../Home)

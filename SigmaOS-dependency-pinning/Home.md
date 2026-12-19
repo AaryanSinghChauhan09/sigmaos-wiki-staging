@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dependency-pinning.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Systemd Sysctl component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-sysctl.md)
 - [SigmaOS Home](../Home)

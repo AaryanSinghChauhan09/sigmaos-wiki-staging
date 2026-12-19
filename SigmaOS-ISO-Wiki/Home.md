@@ -9,4 +9,5 @@ Iso Wiki component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-ISO-Wiki.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: sas
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-sas](https://github.com/AaryanSinghChauhan09/SigmaOS-sas)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-sas.md)
+- [SigmaOS Home](../Home)

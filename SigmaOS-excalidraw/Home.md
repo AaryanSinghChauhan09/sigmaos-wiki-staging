@@ -20,3 +20,8 @@ commands:
   stats <file>      element counts by type
   export <file>     print normalized JSON
 ```
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-excalidraw.md)
+- [SigmaOS Home](../Home)

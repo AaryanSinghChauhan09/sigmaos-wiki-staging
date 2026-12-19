@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-distribution-patch-management.md)
 - [SigmaOS Home](../Home)

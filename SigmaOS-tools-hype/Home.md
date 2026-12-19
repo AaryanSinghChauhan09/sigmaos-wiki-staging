@@ -9,4 +9,5 @@ Tools Hype component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-hype.md)
 - [SigmaOS Home](../Home)

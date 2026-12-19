@@ -22,3 +22,8 @@ Candidates: google-colab
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-google-colab](https://github.com/AaryanSinghChauhan09/SigmaOS-google-colab)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-google-colab.md)
+- [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Svntogit Packages component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-svntogit-packages.md)
 - [SigmaOS Home](../Home)

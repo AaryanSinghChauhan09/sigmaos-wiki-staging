@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-logsave.md)
 - [SigmaOS Home](../Home)

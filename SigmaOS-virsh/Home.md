@@ -9,4 +9,5 @@ Virsh component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-virsh.md)
 - [SigmaOS Home](../Home)

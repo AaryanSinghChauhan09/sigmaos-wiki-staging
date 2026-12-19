@@ -9,4 +9,5 @@ Systemd Homed component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-homed.md)
 - [SigmaOS Home](../Home)

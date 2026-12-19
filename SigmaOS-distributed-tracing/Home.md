@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-distributed-tracing.md)
 - [SigmaOS Home](../Home)

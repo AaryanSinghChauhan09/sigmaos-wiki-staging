@@ -9,4 +9,5 @@ Systemd Timers component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-timers.md)
 - [SigmaOS Home](../Home)

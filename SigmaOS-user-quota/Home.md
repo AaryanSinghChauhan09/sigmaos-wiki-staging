@@ -9,4 +9,5 @@ User quota component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-user-quota.md)
 - [SigmaOS Home](../Home)

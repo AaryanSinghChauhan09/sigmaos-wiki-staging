@@ -9,4 +9,5 @@ Translations component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-translations.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Telemetry component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-telemetry.md)
 - [SigmaOS Home](../Home)

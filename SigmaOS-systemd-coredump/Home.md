@@ -9,4 +9,5 @@ Systemd Coredump component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-coredump.md)
 - [SigmaOS Home](../Home)

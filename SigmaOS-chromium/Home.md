@@ -22,3 +22,8 @@ Candidates: chromium chromium-browser
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-chromium](https://github.com/AaryanSinghChauhan09/SigmaOS-chromium)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-chromium.md)
+- [SigmaOS Home](../Home)

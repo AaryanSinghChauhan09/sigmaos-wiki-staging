@@ -13,4 +13,5 @@ Thumbnailer registry for SigmaOS. MIME-type thumbnailer command templates. Rust 
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-xapp-thumbnailers.md)
 - [SigmaOS Home](../Home)

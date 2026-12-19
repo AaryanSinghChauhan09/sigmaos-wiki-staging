@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-application-permission-management.md)
 - [SigmaOS Home](../Home)

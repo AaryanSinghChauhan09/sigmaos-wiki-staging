@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-initramfs-tools.md)
 - [SigmaOS Home](../Home)

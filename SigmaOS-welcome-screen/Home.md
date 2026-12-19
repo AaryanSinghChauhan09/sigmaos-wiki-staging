@@ -14,4 +14,5 @@ Welcome screen for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-welcome-screen.md)
 - [SigmaOS Home](../Home)

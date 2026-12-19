@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-encryption.md)
 - [SigmaOS Home](../Home)

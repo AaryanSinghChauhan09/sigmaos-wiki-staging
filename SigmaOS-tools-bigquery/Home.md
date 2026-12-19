@@ -9,4 +9,5 @@ Tools Bigquery component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-bigquery.md)
 - [SigmaOS Home](../Home)

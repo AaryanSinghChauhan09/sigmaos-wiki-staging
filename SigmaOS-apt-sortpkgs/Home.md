@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-apt-sortpkgs.md)
 - [SigmaOS Home](../Home)

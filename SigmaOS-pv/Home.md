@@ -19,4 +19,5 @@ cargo fmt --check
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-pv.md)
 - [SigmaOS Home](../Home)

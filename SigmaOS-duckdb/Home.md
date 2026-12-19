@@ -16,3 +16,8 @@ DuckDB integration layer — query planner wrappers and embedded analytics in Ru
 
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-duckdb)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-duckdb.md)
+- [SigmaOS Home](../Home)

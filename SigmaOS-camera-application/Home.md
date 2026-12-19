@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-camera-application.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-pacman-mirrors.md)
 - [SigmaOS Home](../Home)

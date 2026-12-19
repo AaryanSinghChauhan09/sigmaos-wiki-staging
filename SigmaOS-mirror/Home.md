@@ -14,4 +14,5 @@ Mirror manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-mirror.md)
 - [SigmaOS Home](../Home)

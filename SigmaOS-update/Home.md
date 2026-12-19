@@ -14,4 +14,5 @@ System update tool for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-update.md)
 - [SigmaOS Home](../Home)

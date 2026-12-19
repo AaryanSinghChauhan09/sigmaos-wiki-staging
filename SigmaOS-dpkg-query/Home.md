@@ -16,4 +16,5 @@ cargo fmt --check
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dpkg-query.md)
 - [SigmaOS Home](../Home)

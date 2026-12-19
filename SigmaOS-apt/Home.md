@@ -11,3 +11,8 @@ Maturity is Alpha. CI passes 25 library tests and 1 integration test on Ubuntu a
 - Direct dependency: [SigmaOS-dpkg](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg).
 - Fleet registry: [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS).
 - The dedicated component Wiki is unavailable. See the maintained [repository Wiki fallback](https://github.com/AaryanSinghChauhan09/SigmaOS-apt/blob/main/GITHUB-WIKI.md) for API boundaries, agent rules, and remaining gaps.
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-apt.md)
+- [SigmaOS Home](../Home)

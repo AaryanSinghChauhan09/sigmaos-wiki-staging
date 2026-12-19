@@ -17,4 +17,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-debian-compat.md)
 - [SigmaOS Home](../Home)

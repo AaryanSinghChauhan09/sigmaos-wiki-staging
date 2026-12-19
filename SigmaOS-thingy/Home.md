@@ -7,4 +7,5 @@ Thingy component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-thingy.md)
 - [SigmaOS Home](../Home)

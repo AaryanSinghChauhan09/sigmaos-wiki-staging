@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-bounce-keys.md)
 - [SigmaOS Home](../Home)

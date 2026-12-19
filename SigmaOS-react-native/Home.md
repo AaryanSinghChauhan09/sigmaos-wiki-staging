@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-react-native.md)
 - [SigmaOS Home](../Home)

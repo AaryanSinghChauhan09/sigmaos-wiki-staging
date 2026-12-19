@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-efi-boot-services.md)
 - [SigmaOS Home](../Home)

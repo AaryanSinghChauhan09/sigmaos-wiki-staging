@@ -9,4 +9,5 @@ Theme Y component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-y.md)
 - [SigmaOS Home](../Home)

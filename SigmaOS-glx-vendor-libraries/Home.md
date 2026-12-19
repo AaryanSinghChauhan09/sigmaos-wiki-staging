@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-glx-vendor-libraries.md)
 - [SigmaOS Home](../Home)

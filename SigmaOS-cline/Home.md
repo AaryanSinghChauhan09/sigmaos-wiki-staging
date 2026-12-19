@@ -22,3 +22,8 @@ Candidates: cline cursor
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-cline](https://github.com/AaryanSinghChauhan09/SigmaOS-cline)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-cline.md)
+- [SigmaOS Home](../Home)

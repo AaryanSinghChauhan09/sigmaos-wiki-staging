@@ -19,4 +19,5 @@ bash -n tools-sigmaos.sh
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-bsd-ports.md)
 - [SigmaOS Home](../Home)

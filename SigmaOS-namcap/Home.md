@@ -14,4 +14,5 @@ Package linter for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-namcap.md)
 - [SigmaOS Home](../Home)

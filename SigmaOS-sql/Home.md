@@ -22,3 +22,8 @@ Candidates: sqlcmd mysql-client psql
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-sql](https://github.com/AaryanSinghChauhan09/SigmaOS-sql)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-sql.md)
+- [SigmaOS Home](../Home)

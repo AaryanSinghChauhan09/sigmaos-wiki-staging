@@ -18,4 +18,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-craft-libs.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-multifunction-printer-support.md)
 - [SigmaOS Home](../Home)

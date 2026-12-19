@@ -9,4 +9,5 @@ Systemd Mount component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-mount.md)
 - [SigmaOS Home](../Home)

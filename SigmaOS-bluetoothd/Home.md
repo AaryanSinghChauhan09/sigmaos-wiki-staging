@@ -9,4 +9,5 @@ Bluetooth device manager — adapter power/discoverable control, device discover
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-bluetoothd.md)
 - [SigmaOS Home](../Home)

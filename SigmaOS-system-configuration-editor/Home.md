@@ -9,4 +9,5 @@ System Configuration Editor component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-configuration-editor.md)
 - [SigmaOS Home](../Home)

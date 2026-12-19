@@ -18,3 +18,8 @@ LibreOffice integration and file format conversion CLI in Rust for SigmaOS.
 | `sigmaos-libreoffice list` | Binaries + suite modules |
 | `launch <module>` | writer/calc/impress/draw/base/math/global |
 | `status` | Detection status |
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-libreoffice.md)
+- [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ System Locale component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-locale.md)
 - [SigmaOS Home](../Home)

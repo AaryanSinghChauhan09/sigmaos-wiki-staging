@@ -9,4 +9,5 @@ Systemd Automount component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-automount.md)
 - [SigmaOS Home](../Home)

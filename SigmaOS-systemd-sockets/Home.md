@@ -9,4 +9,5 @@ Systemd Sockets component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-sockets.md)
 - [SigmaOS Home](../Home)

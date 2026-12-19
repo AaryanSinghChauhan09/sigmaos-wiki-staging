@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dns-over-tls.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Theme Gtk component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-gtk.md)
 - [SigmaOS Home](../Home)

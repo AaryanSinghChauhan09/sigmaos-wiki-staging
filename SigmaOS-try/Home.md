@@ -9,4 +9,5 @@ Try component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-try.md)
 - [SigmaOS Home](../Home)

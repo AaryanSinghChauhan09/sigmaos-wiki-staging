@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-removable-media-management.md)
 - [SigmaOS Home](../Home)

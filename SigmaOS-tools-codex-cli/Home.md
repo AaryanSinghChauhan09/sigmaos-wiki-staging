@@ -9,4 +9,5 @@ Tools Codex Cli component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-codex-cli.md)
 - [SigmaOS Home](../Home)

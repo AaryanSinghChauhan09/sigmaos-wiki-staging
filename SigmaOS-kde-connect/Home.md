@@ -22,3 +22,8 @@ Candidates: kdeconnect
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-kde-connect](https://github.com/AaryanSinghChauhan09/SigmaOS-kde-connect)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-kde-connect.md)
+- [SigmaOS Home](../Home)

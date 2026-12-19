@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-application-autostart-management.md)
 - [SigmaOS Home](../Home)

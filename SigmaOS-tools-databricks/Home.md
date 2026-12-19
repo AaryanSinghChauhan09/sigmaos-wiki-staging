@@ -9,4 +9,5 @@ Tools Databricks component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-databricks.md)
 - [SigmaOS Home](../Home)

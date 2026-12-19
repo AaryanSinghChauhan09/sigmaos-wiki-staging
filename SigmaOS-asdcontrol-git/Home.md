@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-asdcontrol-git.md)
 - [SigmaOS Home](../Home)

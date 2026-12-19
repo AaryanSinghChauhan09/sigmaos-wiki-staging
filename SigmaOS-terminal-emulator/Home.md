@@ -9,4 +9,5 @@ Terminal Emulator component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-terminal-emulator.md)
 - [SigmaOS Home](../Home)

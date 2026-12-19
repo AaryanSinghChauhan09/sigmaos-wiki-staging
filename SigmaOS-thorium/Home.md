@@ -9,4 +9,5 @@ Thorium component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-thorium.md)
 - [SigmaOS Home](../Home)

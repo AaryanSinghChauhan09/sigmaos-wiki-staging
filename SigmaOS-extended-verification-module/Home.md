@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-extended-verification-module.md)
 - [SigmaOS Home](../Home)

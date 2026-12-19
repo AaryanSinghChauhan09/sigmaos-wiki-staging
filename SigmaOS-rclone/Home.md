@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-rclone.md)
 - [SigmaOS Home](../Home)

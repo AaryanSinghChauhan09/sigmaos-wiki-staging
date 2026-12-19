@@ -9,4 +9,5 @@ Tool Apis component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tool-apis.md)
 - [SigmaOS Home](../Home)

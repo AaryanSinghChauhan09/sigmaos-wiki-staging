@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-alsa-subsystem.md)
 - [SigmaOS Home](../Home)

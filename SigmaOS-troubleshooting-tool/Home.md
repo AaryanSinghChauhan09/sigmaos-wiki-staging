@@ -7,4 +7,5 @@ Troubleshooting Tool component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-troubleshooting-tool.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ SigmaOS component SigmaOS-genfstab.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-genfstab.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: tableau
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-tableau](https://github.com/AaryanSinghChauhan09/SigmaOS-tableau)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-tableau.md)
+- [SigmaOS Home](../Home)

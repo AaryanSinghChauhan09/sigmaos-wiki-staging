@@ -16,3 +16,8 @@ list / launch / status — candidates: vokoscreen, wf-recorder, gpu-screen-recor
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-vokoscreen](https://github.com/AaryanSinghChauhan09/SigmaOS-vokoscreen)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-vokoscreen.md)
+- [SigmaOS Home](../Home)

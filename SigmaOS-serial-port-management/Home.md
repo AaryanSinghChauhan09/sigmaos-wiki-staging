@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-serial-port-management.md)
 - [SigmaOS Home](../Home)

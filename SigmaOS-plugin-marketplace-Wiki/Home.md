@@ -7,4 +7,5 @@ Plugin Marketplace Wiki component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-plugin-marketplace-Wiki.md)
 - [SigmaOS Home](../Home)

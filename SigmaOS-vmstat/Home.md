@@ -9,4 +9,5 @@ Vmstat component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-vmstat.md)
 - [SigmaOS Home](../Home)

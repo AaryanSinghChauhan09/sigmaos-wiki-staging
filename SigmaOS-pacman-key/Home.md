@@ -14,4 +14,5 @@ Pacman keyring manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-pacman-key.md)
 - [SigmaOS Home](../Home)

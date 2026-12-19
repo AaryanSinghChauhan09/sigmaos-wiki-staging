@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-oci-distribution-specification.md)
 - [SigmaOS Home](../Home)

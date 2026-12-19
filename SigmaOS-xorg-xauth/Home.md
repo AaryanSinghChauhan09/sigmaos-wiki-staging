@@ -16,3 +16,8 @@ list | info | add | remove | extract | merge | raw
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-xorg-xauth](https://github.com/AaryanSinghChauhan09/SigmaOS-xorg-xauth)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-xorg-xauth.md)
+- [SigmaOS Home](../Home)

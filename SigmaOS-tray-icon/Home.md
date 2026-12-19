@@ -9,4 +9,5 @@ Tray Icon component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tray-icon.md)
 - [SigmaOS Home](../Home)

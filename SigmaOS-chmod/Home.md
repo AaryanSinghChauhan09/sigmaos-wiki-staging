@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-chmod.md)
 - [SigmaOS Home](../Home)

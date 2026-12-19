@@ -9,4 +9,5 @@ Userland layer component: agents, applications, bin scripts and config for Sigma
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-userland.md)
 - [SigmaOS Home](../Home)

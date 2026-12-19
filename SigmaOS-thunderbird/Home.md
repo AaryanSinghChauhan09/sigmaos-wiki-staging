@@ -22,3 +22,8 @@ Candidates: thunderbird
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-thunderbird](https://github.com/AaryanSinghChauhan09/SigmaOS-thunderbird)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-thunderbird.md)
+- [SigmaOS Home](../Home)

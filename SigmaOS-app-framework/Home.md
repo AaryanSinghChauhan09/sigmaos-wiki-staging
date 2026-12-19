@@ -14,4 +14,5 @@ cargo test
 ## See Also
 - [SigmaOS-theme-engine](../SigmaOS-theme-engine/Home)
 - [SigmaOS-compositor](../SigmaOS-compositor/Home)
+- [Registry entry](../Component-SigmaOS-app-framework.md)
 - [SigmaOS Home](../Home)

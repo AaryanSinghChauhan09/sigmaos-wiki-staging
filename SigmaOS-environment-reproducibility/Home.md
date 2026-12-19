@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-environment-reproducibility.md)
 - [SigmaOS Home](../Home)

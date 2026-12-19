@@ -14,4 +14,5 @@ GRUB bootloader configuration manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-grub.md)
 - [SigmaOS Home](../Home)

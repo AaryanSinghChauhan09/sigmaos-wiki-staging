@@ -17,4 +17,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-deb-to-pkg.md)
 - [SigmaOS Home](../Home)

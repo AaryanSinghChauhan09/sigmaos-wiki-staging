@@ -12,4 +12,5 @@ Privilege manager (sudo/doas replacement) for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-privilege-manager.md)
 - [SigmaOS Home](../Home)

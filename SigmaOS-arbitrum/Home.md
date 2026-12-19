@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-arbitrum.md)
 - [SigmaOS Home](../Home)

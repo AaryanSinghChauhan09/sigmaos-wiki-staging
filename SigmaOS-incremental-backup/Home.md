@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-incremental-backup.md)
 - [SigmaOS Home](../Home)

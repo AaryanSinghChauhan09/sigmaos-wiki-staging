@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dependency-version-solver.md)
 - [SigmaOS Home](../Home)

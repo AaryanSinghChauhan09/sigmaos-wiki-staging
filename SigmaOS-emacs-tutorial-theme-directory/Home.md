@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-emacs-tutorial-theme-directory.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-media-codecs.md)
 - [SigmaOS Home](../Home)

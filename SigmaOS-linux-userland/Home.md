@@ -8,5 +8,6 @@
 SigmaOS component SigmaOS-linux-userland.
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-linux-userland.md)
 - [SigmaOS Home](../Home)
 

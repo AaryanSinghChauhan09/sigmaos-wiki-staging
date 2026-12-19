@@ -14,4 +14,5 @@ Package build tool for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-makepkg.md)
 - [SigmaOS Home](../Home)

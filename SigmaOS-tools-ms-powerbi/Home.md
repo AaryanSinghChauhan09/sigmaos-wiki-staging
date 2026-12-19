@@ -9,4 +9,5 @@ Tools Ms Powerbi component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-ms-powerbi.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ System services component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-services.md)
 - [SigmaOS Home](../Home)

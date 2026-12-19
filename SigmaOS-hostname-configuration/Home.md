@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-hostname-configuration.md)
 - [SigmaOS Home](../Home)

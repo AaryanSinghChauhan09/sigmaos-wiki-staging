@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-repro-status.md)
 - [SigmaOS Home](../Home)

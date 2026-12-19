@@ -9,4 +9,5 @@ Virtual Desktop component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-virtual-desktop.md)
 - [SigmaOS Home](../Home)

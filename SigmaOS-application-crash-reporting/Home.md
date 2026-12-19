@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-application-crash-reporting.md)
 - [SigmaOS Home](../Home)

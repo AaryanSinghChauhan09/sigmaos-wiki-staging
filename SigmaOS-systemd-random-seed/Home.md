@@ -9,4 +9,5 @@ Systemd Random Seed component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-random-seed.md)
 - [SigmaOS Home](../Home)

@@ -13,4 +13,5 @@ Per-application defaults for SigmaOS. Key/value defaults store scoped per applic
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-xapp.md)
 - [SigmaOS Home](../Home)

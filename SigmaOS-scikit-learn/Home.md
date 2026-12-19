@@ -22,3 +22,8 @@ Candidates: sklearn
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-scikit-learn](https://github.com/AaryanSinghChauhan09/SigmaOS-scikit-learn)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-scikit-learn.md)
+- [SigmaOS Home](../Home)

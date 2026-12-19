@@ -12,4 +12,5 @@ Swap manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-swap-manager.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: compose
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-compose-multiplatform](https://github.com/AaryanSinghChauhan09/SigmaOS-compose-multiplatform)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-compose-multiplatform.md)
+- [SigmaOS Home](../Home)

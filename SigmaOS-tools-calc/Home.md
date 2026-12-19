@@ -9,4 +9,5 @@ Tools calc - desktop calculator engine component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-calc.md)
 - [SigmaOS Home](../Home)

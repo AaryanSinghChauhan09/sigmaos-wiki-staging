@@ -9,4 +9,5 @@ Upgrade Legacy component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-upgrade-legacy.md)
 - [SigmaOS Home](../Home)

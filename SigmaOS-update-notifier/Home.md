@@ -9,4 +9,5 @@ Update Notifier component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-update-notifier.md)
 - [SigmaOS Home](../Home)

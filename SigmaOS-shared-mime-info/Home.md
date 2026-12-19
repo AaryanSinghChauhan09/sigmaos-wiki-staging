@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-shared-mime-info.md)
 - [SigmaOS Home](../Home)

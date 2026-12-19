@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-default-application-manager.md)
 - [SigmaOS Home](../Home)

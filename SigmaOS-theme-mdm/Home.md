@@ -9,4 +9,5 @@ Theme Mdm component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-mdm.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: winboat
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-winboat](https://github.com/AaryanSinghChauhan09/SigmaOS-winboat)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-winboat.md)
+- [SigmaOS Home](../Home)

@@ -7,4 +7,5 @@ Upload component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-upload.md)
 - [SigmaOS Home](../Home)

@@ -13,3 +13,8 @@ Kivy multitouch Python GUI framework integration for SigmaOS
 - Structured error handling via `thiserror`
 - Deterministic Arrange-Act-Assert unit tests
 - Environment-variable configuration only (no hardcoded credentials)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-kivy.md)
+- [SigmaOS Home](../Home)

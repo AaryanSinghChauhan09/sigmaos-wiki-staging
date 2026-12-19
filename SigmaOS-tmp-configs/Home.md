@@ -9,4 +9,5 @@ Tmp Configs component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tmp-configs.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-scanner-backend.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Tools Hadoop component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-hadoop.md)
 - [SigmaOS Home](../Home)

@@ -20,4 +20,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dpkg-distaddfile.md)
 - [SigmaOS Home](../Home)

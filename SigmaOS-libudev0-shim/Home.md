@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-libudev0-shim.md)
 - [SigmaOS Home](../Home)

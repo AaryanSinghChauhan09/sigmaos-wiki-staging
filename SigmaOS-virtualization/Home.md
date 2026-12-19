@@ -9,4 +9,5 @@ Virtualization component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-virtualization.md)
 - [SigmaOS Home](../Home)

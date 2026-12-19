@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-plymouth.md)
 - [SigmaOS Home](../Home)

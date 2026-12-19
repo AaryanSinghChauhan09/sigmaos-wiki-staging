@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-boot-dependency.md)
 - [SigmaOS Home](../Home)

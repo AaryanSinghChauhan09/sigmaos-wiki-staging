@@ -9,4 +9,5 @@ Usb component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-usb.md)
 - [SigmaOS Home](../Home)

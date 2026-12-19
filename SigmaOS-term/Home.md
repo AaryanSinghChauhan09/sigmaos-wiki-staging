@@ -7,4 +7,5 @@ Term component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-term.md)
 - [SigmaOS Home](../Home)

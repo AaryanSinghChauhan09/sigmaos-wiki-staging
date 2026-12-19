@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-distribution-identity-manager.md)
 - [SigmaOS Home](../Home)

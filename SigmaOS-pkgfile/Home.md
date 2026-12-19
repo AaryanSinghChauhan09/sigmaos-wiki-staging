@@ -14,4 +14,5 @@ File-to-package mapper for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-pkgfile.md)
 - [SigmaOS Home](../Home)

@@ -18,3 +18,8 @@ info (vulkaninfo --summary) | icd (list ICDs) | status
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-vulkan-loader](https://github.com/AaryanSinghChauhan09/SigmaOS-vulkan-loader)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-vulkan-loader.md)
+- [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ Web proxy manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-web-proxy.md)
 - [SigmaOS Home](../Home)

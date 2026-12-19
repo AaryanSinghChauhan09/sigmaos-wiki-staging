@@ -14,4 +14,5 @@ Timer/cron-like scheduler for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-timer.md)
 - [SigmaOS Home](../Home)

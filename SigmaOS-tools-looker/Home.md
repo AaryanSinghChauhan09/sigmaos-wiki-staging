@@ -9,4 +9,5 @@ Tools Looker component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-looker.md)
 - [SigmaOS Home](../Home)

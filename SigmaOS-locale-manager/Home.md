@@ -14,4 +14,5 @@ Locale manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-locale-manager.md)
 - [SigmaOS Home](../Home)

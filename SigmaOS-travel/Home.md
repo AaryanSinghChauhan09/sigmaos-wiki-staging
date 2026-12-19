@@ -9,4 +9,5 @@ Travel component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-travel.md)
 - [SigmaOS Home](../Home)

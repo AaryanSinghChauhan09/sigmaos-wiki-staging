@@ -7,4 +7,5 @@ Vit component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-vit.md)
 - [SigmaOS Home](../Home)

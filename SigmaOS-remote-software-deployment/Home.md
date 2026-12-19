@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-remote-software-deployment.md)
 - [SigmaOS Home](../Home)

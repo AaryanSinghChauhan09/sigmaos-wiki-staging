@@ -22,3 +22,8 @@ Candidates: fivetran
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-fivetran](https://github.com/AaryanSinghChauhan09/SigmaOS-fivetran)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-fivetran.md)
+- [SigmaOS Home](../Home)

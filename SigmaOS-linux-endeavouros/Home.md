@@ -18,4 +18,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-linux-endeavouros.md)
 - [SigmaOS Home](../Home)

@@ -14,4 +14,5 @@ Printer manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-printer.md)
 - [SigmaOS Home](../Home)

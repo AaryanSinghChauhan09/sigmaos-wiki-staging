@@ -14,4 +14,5 @@ Display manager (sddm/gdm/lightdm) for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-display-manager.md)
 - [SigmaOS Home](../Home)

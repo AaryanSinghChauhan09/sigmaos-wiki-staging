@@ -12,4 +12,5 @@ Sandbox manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-sandbox.md)
 - [SigmaOS Home](../Home)

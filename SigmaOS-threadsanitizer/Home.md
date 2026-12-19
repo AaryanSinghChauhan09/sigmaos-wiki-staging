@@ -9,4 +9,5 @@ Threadsanitizer component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-threadsanitizer.md)
 - [SigmaOS Home](../Home)

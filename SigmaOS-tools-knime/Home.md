@@ -9,4 +9,5 @@ Tools Knime component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-knime.md)
 - [SigmaOS Home](../Home)

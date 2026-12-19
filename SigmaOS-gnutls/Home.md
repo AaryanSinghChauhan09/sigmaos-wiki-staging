@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-gnutls.md)
 - [SigmaOS Home](../Home)

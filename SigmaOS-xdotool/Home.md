@@ -14,4 +14,5 @@ X11 automation tool for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-xdotool.md)
 - [SigmaOS Home](../Home)

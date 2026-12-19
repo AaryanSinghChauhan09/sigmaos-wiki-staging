@@ -14,4 +14,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-netplan.md)
 - [SigmaOS Home](../Home)

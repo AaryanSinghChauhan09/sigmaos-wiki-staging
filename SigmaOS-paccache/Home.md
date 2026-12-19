@@ -14,4 +14,5 @@ Package cache manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-paccache.md)
 - [SigmaOS Home](../Home)

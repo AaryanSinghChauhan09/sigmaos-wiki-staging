@@ -22,3 +22,8 @@ Candidates: hermes-agent
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-hermes-agent](https://github.com/AaryanSinghChauhan09/SigmaOS-hermes-agent)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-hermes-agent.md)
+- [SigmaOS Home](../Home)

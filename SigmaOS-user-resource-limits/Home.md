@@ -9,4 +9,5 @@ User resource limits component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-user-resource-limits.md)
 - [SigmaOS Home](../Home)

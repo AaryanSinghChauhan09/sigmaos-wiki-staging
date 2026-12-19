@@ -9,4 +9,5 @@ Systemd Sysusers component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-sysusers.md)
 - [SigmaOS Home](../Home)

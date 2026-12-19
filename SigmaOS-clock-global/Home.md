@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-clock-global.md)
 - [SigmaOS Home](../Home)

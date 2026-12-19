@@ -9,4 +9,5 @@ Top component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-top.md)
 - [SigmaOS Home](../Home)

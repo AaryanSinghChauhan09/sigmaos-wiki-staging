@@ -9,4 +9,5 @@ Theme Support component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-support.md)
 - [SigmaOS Home](../Home)

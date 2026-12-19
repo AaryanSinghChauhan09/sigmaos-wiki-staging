@@ -7,4 +7,5 @@ Teamviewer component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-teamviewer.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: crewai
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-crewai](https://github.com/AaryanSinghChauhan09/SigmaOS-crewai)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-crewai.md)
+- [SigmaOS Home](../Home)

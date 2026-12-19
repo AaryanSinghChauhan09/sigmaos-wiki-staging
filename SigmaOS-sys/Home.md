@@ -9,4 +9,5 @@ Sys component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-sys.md)
 - [SigmaOS Home](../Home)

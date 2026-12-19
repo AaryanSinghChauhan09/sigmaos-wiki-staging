@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-emacs-3d-construction-theme-directory.md)
 - [SigmaOS Home](../Home)

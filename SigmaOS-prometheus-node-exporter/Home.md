@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-prometheus-node-exporter.md)
 - [SigmaOS Home](../Home)

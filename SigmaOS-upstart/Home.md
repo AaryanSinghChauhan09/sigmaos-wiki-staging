@@ -9,4 +9,5 @@ Upstart component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-upstart.md)
 - [SigmaOS Home](../Home)

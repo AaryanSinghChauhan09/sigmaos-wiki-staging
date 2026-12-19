@@ -16,3 +16,8 @@ allowlisted xfsprogs wrapper for SigmaOS.
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-xfsprogs](https://github.com/AaryanSinghChauhan09/SigmaOS-xfsprogs)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-xfsprogs.md)
+- [SigmaOS Home](../Home)

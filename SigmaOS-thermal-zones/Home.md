@@ -9,4 +9,5 @@ Thermal Zones component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-thermal-zones.md)
 - [SigmaOS Home](../Home)

@@ -14,4 +14,5 @@ System diagnostics tool for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-doctor.md)
 - [SigmaOS Home](../Home)

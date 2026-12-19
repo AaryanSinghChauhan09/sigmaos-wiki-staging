@@ -17,4 +17,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-debian-app-runner.md)
 - [SigmaOS Home](../Home)

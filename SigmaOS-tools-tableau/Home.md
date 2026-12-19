@@ -9,4 +9,5 @@ Tools Tableau component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-tableau.md)
 - [SigmaOS Home](../Home)

@@ -18,4 +18,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-bsd-ghost.md)
 - [SigmaOS Home](../Home)

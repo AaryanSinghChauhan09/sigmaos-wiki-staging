@@ -9,4 +9,5 @@ Startup Manager component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-startup-manager.md)
 - [SigmaOS Home](../Home)

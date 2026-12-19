@@ -22,3 +22,8 @@ Candidates: R
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-r-lang](https://github.com/AaryanSinghChauhan09/SigmaOS-r-lang)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-r-lang.md)
+- [SigmaOS Home](../Home)

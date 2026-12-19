@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-configuration-drift-detection.md)
 - [SigmaOS Home](../Home)

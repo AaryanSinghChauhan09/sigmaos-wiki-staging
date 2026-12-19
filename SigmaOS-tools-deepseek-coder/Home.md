@@ -9,4 +9,5 @@ Tools Deepseek Coder component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-deepseek-coder.md)
 - [SigmaOS Home](../Home)

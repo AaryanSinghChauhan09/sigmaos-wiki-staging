@@ -20,4 +20,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dpkg-checkbuilddeps.md)
 - [SigmaOS Home](../Home)

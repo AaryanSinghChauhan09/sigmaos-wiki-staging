@@ -17,4 +17,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dpkg-gensymbols.md)
 - [SigmaOS Home](../Home)

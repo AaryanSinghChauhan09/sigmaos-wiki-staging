@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-alpm-python.md)
 - [SigmaOS Home](../Home)

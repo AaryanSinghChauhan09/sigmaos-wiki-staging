@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-pamac.md)
 - [SigmaOS Home](../Home)

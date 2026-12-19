@@ -7,4 +7,5 @@ Tempo component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tempo.md)
 - [SigmaOS Home](../Home)

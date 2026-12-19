@@ -9,4 +9,5 @@ Terminal Themes component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-terminal-themes.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-apache-data.md)
 - [SigmaOS Home](../Home)

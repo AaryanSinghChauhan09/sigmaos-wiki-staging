@@ -14,4 +14,5 @@ X display output configuration for SigmaOS — display outputs, video modes, mul
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-xorg-server.md)
 - [SigmaOS Home](../Home)

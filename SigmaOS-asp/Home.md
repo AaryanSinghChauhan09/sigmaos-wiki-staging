@@ -9,4 +9,5 @@ SigmaOS component SigmaOS-asp.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-asp.md)
 - [SigmaOS Home](../Home)

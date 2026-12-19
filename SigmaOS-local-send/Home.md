@@ -22,3 +22,8 @@ Candidates: localsend
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-local-send](https://github.com/AaryanSinghChauhan09/SigmaOS-local-send)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-local-send.md)
+- [SigmaOS Home](../Home)

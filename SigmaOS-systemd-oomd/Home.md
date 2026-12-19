@@ -9,4 +9,5 @@ Systemd Oomd component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-oomd.md)
 - [SigmaOS Home](../Home)

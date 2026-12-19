@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-conf-archlinux-org.md)
 - [SigmaOS Home](../Home)

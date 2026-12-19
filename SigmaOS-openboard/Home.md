@@ -22,3 +22,8 @@ Candidates: openboard
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-openboard](https://github.com/AaryanSinghChauhan09/SigmaOS-openboard)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-openboard.md)
+- [SigmaOS Home](../Home)

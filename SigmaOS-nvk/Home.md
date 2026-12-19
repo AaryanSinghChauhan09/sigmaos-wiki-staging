@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-nvk.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-night-light.md)
 - [SigmaOS Home](../Home)

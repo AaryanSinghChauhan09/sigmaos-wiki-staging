@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-renamer-bulk.md)
 - [SigmaOS Home](../Home)

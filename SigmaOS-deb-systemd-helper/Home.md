@@ -17,4 +17,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-deb-systemd-helper.md)
 - [SigmaOS Home](../Home)

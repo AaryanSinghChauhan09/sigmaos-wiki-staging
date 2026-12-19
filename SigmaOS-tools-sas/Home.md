@@ -9,4 +9,5 @@ Tools Sas component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-sas.md)
 - [SigmaOS Home](../Home)

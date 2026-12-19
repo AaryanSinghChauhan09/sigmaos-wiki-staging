@@ -14,4 +14,5 @@ Document reader handler registry for SigmaOS — extension->command handlers for
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-xreader.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: ilovepdf
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-ilovepdf](https://github.com/AaryanSinghChauhan09/SigmaOS-ilovepdf)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-ilovepdf.md)
+- [SigmaOS Home](../Home)

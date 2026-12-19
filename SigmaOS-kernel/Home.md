@@ -5,3 +5,8 @@ Current GitHub main builds a small in-memory start/stop executable with three te
 - Connection: SigmaOS fleet registry and integration scripts.
 - Verification: formatting, clippy with warnings denied, and three tests pass.
 - Details, agent rules, gaps, and roadmap: [repository GITHUB-WIKI.md](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel/blob/main/GITHUB-WIKI.md).
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-kernel.md)
+- [SigmaOS Home](../Home)

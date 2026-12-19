@@ -9,4 +9,5 @@ Wiki Extra component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-wiki-extra.md)
 - [SigmaOS Home](../Home)

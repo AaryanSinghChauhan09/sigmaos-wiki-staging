@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-login-shell.md)
 - [SigmaOS Home](../Home)

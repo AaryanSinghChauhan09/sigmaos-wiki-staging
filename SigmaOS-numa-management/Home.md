@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-numa-management.md)
 - [SigmaOS Home](../Home)

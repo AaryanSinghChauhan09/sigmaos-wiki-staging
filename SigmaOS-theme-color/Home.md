@@ -9,4 +9,5 @@ Theme Color component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-color.md)
 - [SigmaOS Home](../Home)

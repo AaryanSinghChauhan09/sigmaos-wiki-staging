@@ -12,4 +12,5 @@ bash -n tools-sigmaos.sh
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-kernel-suse.md)
 - [SigmaOS Home](../Home)

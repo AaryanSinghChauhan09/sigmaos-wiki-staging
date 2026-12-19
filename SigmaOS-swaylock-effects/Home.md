@@ -9,4 +9,5 @@ Swaylock Effects component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-swaylock-effects.md)
 - [SigmaOS Home](../Home)

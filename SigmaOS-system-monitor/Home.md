@@ -9,4 +9,5 @@ System monitor component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-monitor.md)
 - [SigmaOS Home](../Home)

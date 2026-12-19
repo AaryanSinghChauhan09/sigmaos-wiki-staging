@@ -22,3 +22,8 @@ Candidates: freefilesync
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-free-file-sync](https://github.com/AaryanSinghChauhan09/SigmaOS-free-file-sync)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-free-file-sync.md)
+- [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Tools Monologue component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-monologue.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-absvolume.md)
 - [SigmaOS Home](../Home)

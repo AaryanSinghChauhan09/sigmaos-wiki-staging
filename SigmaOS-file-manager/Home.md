@@ -9,4 +9,5 @@ File manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-file-manager.md)
 - [SigmaOS Home](../Home)

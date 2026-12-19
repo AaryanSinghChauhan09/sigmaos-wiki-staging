@@ -12,4 +12,5 @@ Package update checker for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-checkupdates.md)
 - [SigmaOS Home](../Home)

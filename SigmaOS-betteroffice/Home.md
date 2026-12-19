@@ -15,4 +15,5 @@ Office document model for SigmaOS — text/sheet/slides document format. Rust cr
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-betteroffice.md)
 - [SigmaOS Home](../Home)

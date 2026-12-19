@@ -8,5 +8,6 @@
 SigmaOS component SigmaOS-mirror-sync.
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-mirror-sync.md)
 - [SigmaOS Home](../Home)
 

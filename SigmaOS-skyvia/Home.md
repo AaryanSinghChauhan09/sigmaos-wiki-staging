@@ -22,3 +22,8 @@ Candidates: skyvia
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-skyvia](https://github.com/AaryanSinghChauhan09/SigmaOS-skyvia)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-skyvia.md)
+- [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Systemd Fsck component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-fsck.md)
 - [SigmaOS Home](../Home)

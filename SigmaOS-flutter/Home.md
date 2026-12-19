@@ -22,3 +22,8 @@ Candidates: flutter
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-flutter](https://github.com/AaryanSinghChauhan09/SigmaOS-flutter)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-flutter.md)
+- [SigmaOS Home](../Home)

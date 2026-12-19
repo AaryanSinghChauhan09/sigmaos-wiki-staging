@@ -14,4 +14,5 @@ Wayland clipboard manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-wl-clipboard.md)
 - [SigmaOS Home](../Home)

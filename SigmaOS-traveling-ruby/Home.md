@@ -9,4 +9,5 @@ Traveling Ruby component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-traveling-ruby.md)
 - [SigmaOS Home](../Home)

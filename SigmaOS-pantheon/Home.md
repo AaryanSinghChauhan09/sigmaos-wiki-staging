@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-pantheon.md)
 - [SigmaOS Home](../Home)

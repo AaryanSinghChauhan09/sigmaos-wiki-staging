@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-atomic-counters.md)
 - [SigmaOS Home](../Home)

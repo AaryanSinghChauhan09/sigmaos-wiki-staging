@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-direct-rendering-infrastructure.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-android-gradle.md)
 - [SigmaOS Home](../Home)

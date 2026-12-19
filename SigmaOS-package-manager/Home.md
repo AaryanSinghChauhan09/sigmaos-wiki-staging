@@ -5,3 +5,8 @@ The package manager provides an explicit APT/pacman backend interface, determini
 - Connections: SigmaOS-apt-get, SigmaOS-dpkg, SigmaOS-pacman, and SigmaOS fleet registry.
 - Verification: 79 offline tests, clippy, build, formatting, shell and dependency checks, plus fleet CI passed.
 - Details, agent rules, and roadmap: [repository GITHUB-WIKI.md](https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager/blob/main/GITHUB-WIKI.md).
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-package-manager.md)
+- [SigmaOS Home](../Home)

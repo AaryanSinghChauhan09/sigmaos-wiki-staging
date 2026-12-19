@@ -13,4 +13,5 @@ Static site builder for SigmaOS — page registry, HTML rendering. Rust crate wi
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-website.md)
 - [SigmaOS Home](../Home)

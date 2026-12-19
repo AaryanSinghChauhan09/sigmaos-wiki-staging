@@ -14,4 +14,5 @@ TLP power/thermal manager for SigmaOS — bash wrapper for TLP power/thermal man
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-thermal-manager.md)
 - [SigmaOS Home](../Home)

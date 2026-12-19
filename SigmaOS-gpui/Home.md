@@ -22,3 +22,8 @@ Candidates: gpui
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-gpui](https://github.com/AaryanSinghChauhan09/SigmaOS-gpui)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-gpui.md)
+- [SigmaOS Home](../Home)

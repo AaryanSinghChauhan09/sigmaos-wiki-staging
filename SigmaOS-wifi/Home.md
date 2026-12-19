@@ -14,4 +14,5 @@ Wi-Fi network manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-wifi.md)
 - [SigmaOS Home](../Home)

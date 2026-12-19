@@ -22,3 +22,8 @@ Candidates: drawio
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-drawio](https://github.com/AaryanSinghChauhan09/SigmaOS-drawio)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-drawio.md)
+- [SigmaOS Home](../Home)

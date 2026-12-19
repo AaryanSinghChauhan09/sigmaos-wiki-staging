@@ -9,4 +9,5 @@ Theme Engine component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-engine.md)
 - [SigmaOS Home](../Home)

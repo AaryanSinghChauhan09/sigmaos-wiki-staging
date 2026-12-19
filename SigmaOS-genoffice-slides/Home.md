@@ -22,3 +22,8 @@ Candidates: genoffice-slides
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-genoffice-slides](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-slides)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-genoffice-slides.md)
+- [SigmaOS Home](../Home)

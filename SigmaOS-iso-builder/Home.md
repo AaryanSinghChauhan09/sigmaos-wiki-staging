@@ -9,4 +9,5 @@ archiso-based ISO image builder component (upstream port) for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-iso-builder.md)
 - [SigmaOS Home](../Home)

@@ -10,4 +10,5 @@ Local on-device word-search component (lexical + cosine similarity index). Disti
 ## See Also
 
 - [SigmaOS-find](../SigmaOS-find)
+- [Registry entry](../Component-SigmaOS-tools-find.md)
 - [SigmaOS Home](../Home)

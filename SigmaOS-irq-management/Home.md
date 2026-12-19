@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-irq-management.md)
 - [SigmaOS Home](../Home)

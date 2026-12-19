@@ -9,4 +9,5 @@ SigmaOS component SigmaOS-mkinitcpio-conf.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-mkinitcpio-conf.md)
 - [SigmaOS Home](../Home)

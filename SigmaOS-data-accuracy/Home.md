@@ -18,4 +18,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-data-accuracy.md)
 - [SigmaOS Home](../Home)

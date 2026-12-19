@@ -22,3 +22,8 @@ Candidates: ilovesign
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-ilovesign](https://github.com/AaryanSinghChauhan09/SigmaOS-ilovesign)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-ilovesign.md)
+- [SigmaOS Home](../Home)

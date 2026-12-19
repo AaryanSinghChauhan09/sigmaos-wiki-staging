@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-automatic-mount-management.md)
 - [SigmaOS Home](../Home)

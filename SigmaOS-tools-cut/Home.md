@@ -9,4 +9,5 @@ Tools cut - video and audio trimming engine component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-cut.md)
 - [SigmaOS Home](../Home)

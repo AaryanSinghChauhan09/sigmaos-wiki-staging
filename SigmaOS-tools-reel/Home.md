@@ -9,4 +9,5 @@ Tools reel - screen recording engine component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-reel.md)
 - [SigmaOS Home](../Home)

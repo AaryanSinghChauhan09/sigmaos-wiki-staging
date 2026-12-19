@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-domain-blocker.md)
 - [SigmaOS Home](../Home)

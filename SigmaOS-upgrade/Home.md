@@ -7,4 +7,5 @@ Upgrade component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-upgrade.md)
 - [SigmaOS Home](../Home)

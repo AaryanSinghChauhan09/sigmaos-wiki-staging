@@ -9,4 +9,5 @@ Systemd Watchdog component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-watchdog.md)
 - [SigmaOS Home](../Home)

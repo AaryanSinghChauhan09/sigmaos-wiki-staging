@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-arch-install-scripts.md)
 - [SigmaOS Home](../Home)

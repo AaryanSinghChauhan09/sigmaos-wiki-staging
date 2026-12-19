@@ -14,4 +14,5 @@ Bluetooth manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-bluetooth.md)
 - [SigmaOS Home](../Home)

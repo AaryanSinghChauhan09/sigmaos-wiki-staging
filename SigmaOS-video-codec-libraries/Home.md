@@ -9,4 +9,5 @@ Video Codec Libraries component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-video-codec-libraries.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: fyne
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-fyne](https://github.com/AaryanSinghChauhan09/SigmaOS-fyne)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-fyne.md)
+- [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Update Manager component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-update-manager.md)
 - [SigmaOS Home](../Home)

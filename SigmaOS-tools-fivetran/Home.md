@@ -9,4 +9,5 @@ Tools Fivetran component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-fivetran.md)
 - [SigmaOS Home](../Home)

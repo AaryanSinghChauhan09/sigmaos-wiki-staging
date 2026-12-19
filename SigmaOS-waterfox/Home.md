@@ -22,3 +22,8 @@ commands:
   prefs <profile>                         render user.js
   ini                                      render profiles.ini
 ```
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-waterfox.md)
+- [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ Timezone manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-timezone-manager.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Systemd Machined component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-machined.md)
 - [SigmaOS Home](../Home)

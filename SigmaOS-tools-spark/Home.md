@@ -9,4 +9,5 @@ Tools Spark component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-spark.md)
 - [SigmaOS Home](../Home)

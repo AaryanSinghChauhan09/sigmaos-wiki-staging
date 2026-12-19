@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-openoffice-math.md)
 - [SigmaOS Home](../Home)

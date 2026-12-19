@@ -9,4 +9,5 @@ User Daemon component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-user-daemon.md)
 - [SigmaOS Home](../Home)

@@ -21,4 +21,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-apt-cacher.md)
 - [SigmaOS Home](../Home)

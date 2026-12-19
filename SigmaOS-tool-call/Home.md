@@ -9,4 +9,5 @@ Tool Call component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tool-call.md)
 - [SigmaOS Home](../Home)

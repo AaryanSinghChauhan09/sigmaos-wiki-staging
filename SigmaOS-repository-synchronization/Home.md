@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-repository-synchronization.md)
 - [SigmaOS Home](../Home)

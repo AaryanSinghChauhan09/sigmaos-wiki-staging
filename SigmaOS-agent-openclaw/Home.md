@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-agent-openclaw.md)
 - [SigmaOS Home](../Home)

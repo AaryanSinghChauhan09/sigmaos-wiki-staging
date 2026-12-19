@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-apple-music-dl.md)
 - [SigmaOS Home](../Home)

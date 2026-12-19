@@ -14,4 +14,5 @@ Pacman additional tools for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-pacman-contrib.md)
 - [SigmaOS Home](../Home)

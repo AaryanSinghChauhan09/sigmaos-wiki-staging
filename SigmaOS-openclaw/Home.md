@@ -22,3 +22,8 @@ Candidates: openclaw
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-openclaw](https://github.com/AaryanSinghChauhan09/SigmaOS-openclaw)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-openclaw.md)
+- [SigmaOS Home](../Home)

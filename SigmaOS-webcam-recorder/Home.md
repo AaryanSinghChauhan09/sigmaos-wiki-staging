@@ -14,4 +14,5 @@ Webcam recorder for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-webcam-recorder.md)
 - [SigmaOS Home](../Home)

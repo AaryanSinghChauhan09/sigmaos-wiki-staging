@@ -9,4 +9,5 @@ Tools Command Code component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-command-code.md)
 - [SigmaOS Home](../Home)

@@ -7,4 +7,5 @@ Vim component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-vim.md)
 - [SigmaOS Home](../Home)

@@ -20,4 +20,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-audacity.md)
 - [SigmaOS Home](../Home)

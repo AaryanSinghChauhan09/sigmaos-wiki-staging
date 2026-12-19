@@ -16,3 +16,8 @@ list / launch / status — candidates: vncviewer, tigervnc-viewer, remmina
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-vnc-viewer](https://github.com/AaryanSinghChauhan09/SigmaOS-vnc-viewer)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-vnc-viewer.md)
+- [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-screen-recording.md)
 - [SigmaOS Home](../Home)

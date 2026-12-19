@@ -9,4 +9,5 @@ Theme Settings component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-settings.md)
 - [SigmaOS Home](../Home)

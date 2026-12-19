@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-kernel-memory-accounting.md)
 - [SigmaOS Home](../Home)

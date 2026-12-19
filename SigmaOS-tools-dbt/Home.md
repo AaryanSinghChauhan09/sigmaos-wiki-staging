@@ -9,4 +9,5 @@ Tools Dbt component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-dbt.md)
 - [SigmaOS Home](../Home)

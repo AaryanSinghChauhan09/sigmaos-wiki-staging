@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-betteroffice-docs.md)
 - [SigmaOS Home](../Home)

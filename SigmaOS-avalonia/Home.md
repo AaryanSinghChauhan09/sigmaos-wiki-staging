@@ -22,3 +22,8 @@ Candidates: avalonia
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-avalonia](https://github.com/AaryanSinghChauhan09/SigmaOS-avalonia)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-avalonia.md)
+- [SigmaOS Home](../Home)

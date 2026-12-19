@@ -9,4 +9,5 @@ Tools Mongodb component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-mongodb.md)
 - [SigmaOS Home](../Home)

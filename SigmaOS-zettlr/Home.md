@@ -16,3 +16,8 @@ list / launch / status — candidates: zettlr
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-zettlr](https://github.com/AaryanSinghChauhan09/SigmaOS-zettlr)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-zettlr.md)
+- [SigmaOS Home](../Home)

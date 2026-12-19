@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-serenityos-kernel.md)
 - [SigmaOS Home](../Home)

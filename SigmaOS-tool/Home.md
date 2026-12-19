@@ -9,4 +9,5 @@ Tool component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tool.md)
 - [SigmaOS Home](../Home)

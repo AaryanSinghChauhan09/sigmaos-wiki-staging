@@ -12,4 +12,5 @@ Network configuration (hosts/resolver) for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-network-config.md)
 - [SigmaOS Home](../Home)

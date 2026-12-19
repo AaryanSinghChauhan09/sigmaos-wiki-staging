@@ -22,3 +22,8 @@ Candidates: deskgap
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-deskgap](https://github.com/AaryanSinghChauhan09/SigmaOS-deskgap)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-deskgap.md)
+- [SigmaOS Home](../Home)

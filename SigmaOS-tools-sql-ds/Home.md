@@ -9,4 +9,5 @@ Tools Sql Ds component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-sql-ds.md)
 - [SigmaOS Home](../Home)

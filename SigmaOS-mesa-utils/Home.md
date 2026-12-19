@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-mesa-utils.md)
 - [SigmaOS Home](../Home)

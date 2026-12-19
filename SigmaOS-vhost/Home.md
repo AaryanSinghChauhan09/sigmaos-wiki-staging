@@ -9,4 +9,5 @@ Vhost component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-vhost.md)
 - [SigmaOS Home](../Home)

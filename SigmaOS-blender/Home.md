@@ -16,3 +16,8 @@ Blender project/file manager for SigmaOS — reads `.blend` file metadata includ
 
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-blender)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-blender.md)
+- [SigmaOS Home](../Home)

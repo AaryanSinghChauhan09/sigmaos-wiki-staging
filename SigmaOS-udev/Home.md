@@ -6,4 +6,5 @@
 SigmaOS component udev — SigmaOS system component.
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-udev.md)
 - [SigmaOS Home](../Home)

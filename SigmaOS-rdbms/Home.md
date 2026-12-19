@@ -13,4 +13,5 @@ Database interoperability primitives for SigmaOS — SQL dialect quoting, connec
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-rdbms.md)
 - [SigmaOS Home](../Home)

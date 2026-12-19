@@ -18,4 +18,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-rdbms-duckdb.md)
 - [SigmaOS Home](../Home)

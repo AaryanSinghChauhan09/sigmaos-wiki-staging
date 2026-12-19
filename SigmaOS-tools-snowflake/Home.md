@@ -9,4 +9,5 @@ Tools Snowflake component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-snowflake.md)
 - [SigmaOS Home](../Home)

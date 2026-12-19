@@ -9,4 +9,5 @@ SigmaOS component SigmaOS-localectl.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-localectl.md)
 - [SigmaOS Home](../Home)

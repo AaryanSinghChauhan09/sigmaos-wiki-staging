@@ -7,4 +7,5 @@ Syslinux component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-syslinux.md)
 - [SigmaOS Home](../Home)

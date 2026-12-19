@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-auth-agents.md)
 - [SigmaOS Home](../Home)

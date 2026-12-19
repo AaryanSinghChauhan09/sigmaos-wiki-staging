@@ -14,4 +14,5 @@ Package downgrade tool for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-downgrade.md)
 - [SigmaOS Home](../Home)

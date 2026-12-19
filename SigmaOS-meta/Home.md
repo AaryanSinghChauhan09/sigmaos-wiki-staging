@@ -20,4 +20,5 @@ bash -n tools-sigmaos.sh
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-meta.md)
 - [SigmaOS Home](../Home)

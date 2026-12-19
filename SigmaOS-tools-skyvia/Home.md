@@ -9,4 +9,5 @@ Tools Skyvia component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-skyvia.md)
 - [SigmaOS Home](../Home)

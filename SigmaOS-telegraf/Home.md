@@ -7,4 +7,5 @@ Telegraf component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-telegraf.md)
 - [SigmaOS Home](../Home)

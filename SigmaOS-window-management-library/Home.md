@@ -13,4 +13,5 @@ Window placement rules for SigmaOS. Declarative window matching rules for worksp
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-window-management-library.md)
 - [SigmaOS Home](../Home)

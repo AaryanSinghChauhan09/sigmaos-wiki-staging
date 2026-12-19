@@ -14,4 +14,5 @@ Window manager controller for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-window-manager.md)
 - [SigmaOS Home](../Home)

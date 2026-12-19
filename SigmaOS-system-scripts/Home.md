@@ -9,4 +9,5 @@ System Scripts component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-scripts.md)
 - [SigmaOS Home](../Home)

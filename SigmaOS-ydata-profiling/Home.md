@@ -22,3 +22,8 @@ Candidates: ydata-profiling
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-ydata-profiling](https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-ydata-profiling.md)
+- [SigmaOS Home](../Home)

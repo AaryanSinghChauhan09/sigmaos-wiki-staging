@@ -22,3 +22,8 @@ Candidates: warp
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-warp](https://github.com/AaryanSinghChauhan09/SigmaOS-warp)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-warp.md)
+- [SigmaOS Home](../Home)

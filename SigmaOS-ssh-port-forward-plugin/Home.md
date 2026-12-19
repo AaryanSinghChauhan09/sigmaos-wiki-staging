@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-ssh-port-forward-plugin.md)
 - [SigmaOS Home](../Home)

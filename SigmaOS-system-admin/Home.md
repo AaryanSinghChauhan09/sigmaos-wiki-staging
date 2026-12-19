@@ -9,4 +9,5 @@ System Admin component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-admin.md)
 - [SigmaOS Home](../Home)

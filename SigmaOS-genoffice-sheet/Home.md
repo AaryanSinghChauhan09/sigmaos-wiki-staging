@@ -22,3 +22,8 @@ Candidates: genoffice-sheet
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-genoffice-sheet](https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-sheet)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-genoffice-sheet.md)
+- [SigmaOS Home](../Home)

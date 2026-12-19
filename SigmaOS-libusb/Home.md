@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-libusb.md)
 - [SigmaOS Home](../Home)

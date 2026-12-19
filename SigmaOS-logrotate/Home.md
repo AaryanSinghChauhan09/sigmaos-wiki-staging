@@ -14,4 +14,5 @@ Log rotation manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-logrotate.md)
 - [SigmaOS Home](../Home)

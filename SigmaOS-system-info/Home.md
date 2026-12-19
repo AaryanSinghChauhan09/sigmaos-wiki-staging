@@ -9,4 +9,5 @@ System Info component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-info.md)
 - [SigmaOS Home](../Home)

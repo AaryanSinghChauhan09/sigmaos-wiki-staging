@@ -21,3 +21,8 @@ Craft shared media and geometry libraries for SigmaOS
 | `list` | List registered craft components |
 | `status` | Show registry status |
 | `info <id>` | Show details for one component |
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-craft-craftlibs.md)
+- [SigmaOS Home](../Home)

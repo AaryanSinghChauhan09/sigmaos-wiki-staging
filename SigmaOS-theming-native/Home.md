@@ -7,4 +7,5 @@ Theming Native component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theming-native.md)
 - [SigmaOS Home](../Home)

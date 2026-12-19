@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-printenv.md)
 - [SigmaOS Home](../Home)

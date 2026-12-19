@@ -9,4 +9,5 @@ State component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-state.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-unexpand.md)
 - [SigmaOS Home](../Home)

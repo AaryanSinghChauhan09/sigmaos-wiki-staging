@@ -7,4 +7,5 @@ Svntogit Community component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-svntogit-community.md)
 - [SigmaOS Home](../Home)

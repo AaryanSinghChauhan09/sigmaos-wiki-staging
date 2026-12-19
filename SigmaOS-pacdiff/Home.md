@@ -12,4 +12,5 @@ pacnew/pacsave merger for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-pacdiff.md)
 - [SigmaOS Home](../Home)

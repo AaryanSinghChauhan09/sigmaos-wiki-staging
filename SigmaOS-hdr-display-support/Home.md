@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-hdr-display-support.md)
 - [SigmaOS Home](../Home)

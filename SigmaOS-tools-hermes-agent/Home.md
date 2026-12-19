@@ -9,4 +9,5 @@ Tools Hermes Agent component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-hermes-agent.md)
 - [SigmaOS Home](../Home)

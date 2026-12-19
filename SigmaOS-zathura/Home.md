@@ -16,3 +16,8 @@ list / launch / status — candidates: zathura, zathura-pdf-poppler
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-zathura](https://github.com/AaryanSinghChauhan09/SigmaOS-zathura)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-zathura.md)
+- [SigmaOS Home](../Home)

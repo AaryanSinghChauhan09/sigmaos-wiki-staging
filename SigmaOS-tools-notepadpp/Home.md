@@ -9,4 +9,5 @@ Tools Notepadpp component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-notepadpp.md)
 - [SigmaOS Home](../Home)

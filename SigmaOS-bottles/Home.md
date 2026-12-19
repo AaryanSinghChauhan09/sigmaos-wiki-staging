@@ -22,3 +22,8 @@ sigmaos-bottles remove <name>
 sigmaos-bottles export
 sigmaos-bottles path
 ```
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-bottles.md)
+- [SigmaOS Home](../Home)

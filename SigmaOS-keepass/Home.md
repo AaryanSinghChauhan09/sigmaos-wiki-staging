@@ -22,3 +22,8 @@ Candidates: keepassxc
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-keepass](https://github.com/AaryanSinghChauhan09/SigmaOS-keepass)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-keepass.md)
+- [SigmaOS Home](../Home)

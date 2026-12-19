@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-power-profiles-daemon.md)
 - [SigmaOS Home](../Home)

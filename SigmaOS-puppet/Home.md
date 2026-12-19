@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-puppet.md)
 - [SigmaOS Home](../Home)

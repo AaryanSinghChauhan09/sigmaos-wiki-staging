@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dm-verity.md)
 - [SigmaOS Home](../Home)

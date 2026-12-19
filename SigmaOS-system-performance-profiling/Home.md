@@ -9,4 +9,5 @@ System Performance Profiling component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-performance-profiling.md)
 - [SigmaOS Home](../Home)

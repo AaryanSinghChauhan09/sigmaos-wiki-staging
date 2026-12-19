@@ -22,3 +22,8 @@ Launcher for Notepad++ on SigmaOS.
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-notepadpp](https://github.com/AaryanSinghChauhan09/SigmaOS-notepadpp)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-notepadpp.md)
+- [SigmaOS Home](../Home)

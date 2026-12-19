@@ -22,3 +22,8 @@ Candidates: ggplot2
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-ggplot2](https://github.com/AaryanSinghChauhan09/SigmaOS-ggplot2)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-ggplot2.md)
+- [SigmaOS Home](../Home)

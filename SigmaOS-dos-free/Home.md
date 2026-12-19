@@ -18,4 +18,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-dos-free.md)
 - [SigmaOS Home](../Home)

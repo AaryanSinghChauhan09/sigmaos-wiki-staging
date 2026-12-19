@@ -7,4 +7,5 @@ Telegram component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-telegram.md)
 - [SigmaOS Home](../Home)

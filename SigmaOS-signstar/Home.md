@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-signstar.md)
 - [SigmaOS Home](../Home)

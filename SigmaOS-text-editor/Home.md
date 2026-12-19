@@ -7,4 +7,5 @@ Text Editor component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-text-editor.md)
 - [SigmaOS Home](../Home)

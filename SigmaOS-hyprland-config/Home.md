@@ -21,4 +21,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-hyprland-config.md)
 - [SigmaOS Home](../Home)

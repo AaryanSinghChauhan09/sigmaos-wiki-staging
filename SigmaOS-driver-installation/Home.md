@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-driver-installation.md)
 - [SigmaOS Home](../Home)

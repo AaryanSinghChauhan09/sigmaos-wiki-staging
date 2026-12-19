@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-icon-themes.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Try Windows component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-try-windows.md)
 - [SigmaOS Home](../Home)

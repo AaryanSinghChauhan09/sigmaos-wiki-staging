@@ -9,4 +9,5 @@ Repo Add component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-repo-add.md)
 - [SigmaOS Home](../Home)

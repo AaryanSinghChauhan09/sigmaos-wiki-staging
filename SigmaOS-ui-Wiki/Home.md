@@ -7,4 +7,5 @@ Ui Wiki component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-ui-Wiki.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Systemd Firstboot component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-firstboot.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Video Cut component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-video-cut.md)
 - [SigmaOS Home](../Home)

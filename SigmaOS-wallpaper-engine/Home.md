@@ -14,4 +14,5 @@ Wallpaper engine for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-wallpaper-engine.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ SigmaOS component SigmaOS-main.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-main.md)
 - [SigmaOS Home](../Home)

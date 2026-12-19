@@ -22,3 +22,8 @@ Candidates: gluon
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-gluon](https://github.com/AaryanSinghChauhan09/SigmaOS-gluon)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-gluon.md)
+- [SigmaOS Home](../Home)

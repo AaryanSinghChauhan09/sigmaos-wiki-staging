@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-locale-generation.md)
 - [SigmaOS Home](../Home)

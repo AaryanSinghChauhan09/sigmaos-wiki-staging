@@ -9,4 +9,5 @@ Theme Desktop Environment component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-desktop-environment.md)
 - [SigmaOS Home](../Home)

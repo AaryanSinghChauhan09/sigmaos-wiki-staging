@@ -7,4 +7,5 @@ Vagrant component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-vagrant.md)
 - [SigmaOS Home](../Home)

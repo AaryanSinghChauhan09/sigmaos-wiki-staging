@@ -9,4 +9,5 @@ SigmaOS package repository component.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-pkgs.md)
 - [SigmaOS Home](../Home)

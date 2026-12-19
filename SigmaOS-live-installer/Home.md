@@ -9,4 +9,5 @@ Live/OS installer engine — disk selection, partition planning, package selecti
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-live-installer.md)
 - [SigmaOS Home](../Home)

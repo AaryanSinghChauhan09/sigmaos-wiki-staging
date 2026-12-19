@@ -12,4 +12,5 @@ PostgreSQL manager for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-postgres.md)
 - [SigmaOS Home](../Home)

@@ -9,4 +9,5 @@ Systemd Resource Control component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-resource-control.md)
 - [SigmaOS Home](../Home)

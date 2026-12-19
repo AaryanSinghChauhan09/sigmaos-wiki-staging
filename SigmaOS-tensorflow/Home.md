@@ -22,3 +22,8 @@ Candidates: python
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-tensorflow](https://github.com/AaryanSinghChauhan09/SigmaOS-tensorflow)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-tensorflow.md)
+- [SigmaOS Home](../Home)

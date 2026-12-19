@@ -8,5 +8,6 @@
 SigmaOS component SigmaOS-ui-tokens.
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-ui-tokens.md)
 - [SigmaOS Home](../Home)
 

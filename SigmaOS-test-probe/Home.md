@@ -7,4 +7,5 @@ Test Probe component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-test-probe.md)
 - [SigmaOS Home](../Home)

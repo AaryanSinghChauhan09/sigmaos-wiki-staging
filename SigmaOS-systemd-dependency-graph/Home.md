@@ -9,4 +9,5 @@ Systemd Dependency Graph component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-dependency-graph.md)
 - [SigmaOS Home](../Home)

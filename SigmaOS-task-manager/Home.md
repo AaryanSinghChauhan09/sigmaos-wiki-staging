@@ -9,4 +9,5 @@ Task Manager component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-task-manager.md)
 - [SigmaOS Home](../Home)

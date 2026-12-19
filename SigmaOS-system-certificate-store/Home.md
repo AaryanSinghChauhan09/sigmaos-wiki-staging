@@ -9,4 +9,5 @@ System Certificate Store component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-certificate-store.md)
 - [SigmaOS Home](../Home)

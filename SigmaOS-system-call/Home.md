@@ -9,4 +9,5 @@ System Call component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-call.md)
 - [SigmaOS Home](../Home)

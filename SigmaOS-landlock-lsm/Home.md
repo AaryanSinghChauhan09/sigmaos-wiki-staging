@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-landlock-lsm.md)
 - [SigmaOS Home](../Home)

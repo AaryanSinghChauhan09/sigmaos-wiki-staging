@@ -22,3 +22,8 @@ Candidates: freedos
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-freedos](https://github.com/AaryanSinghChauhan09/SigmaOS-freedos)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-freedos.md)
+- [SigmaOS Home](../Home)

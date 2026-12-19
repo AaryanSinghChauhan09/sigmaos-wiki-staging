@@ -9,4 +9,5 @@ Theme Manager component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-manager.md)
 - [SigmaOS Home](../Home)

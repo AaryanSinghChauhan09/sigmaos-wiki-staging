@@ -9,4 +9,5 @@ Theme Switcher component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-theme-switcher.md)
 - [SigmaOS Home](../Home)

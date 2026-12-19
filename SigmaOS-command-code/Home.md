@@ -22,3 +22,8 @@ Candidates: command-code
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-command-code](https://github.com/AaryanSinghChauhan09/SigmaOS-command-code)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-command-code.md)
+- [SigmaOS Home](../Home)

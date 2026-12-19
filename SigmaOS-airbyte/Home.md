@@ -22,3 +22,8 @@ Candidates: airbyte
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-airbyte](https://github.com/AaryanSinghChauhan09/SigmaOS-airbyte)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-airbyte.md)
+- [SigmaOS Home](../Home)

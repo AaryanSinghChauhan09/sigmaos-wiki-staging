@@ -14,4 +14,5 @@ Terminal multiplexer for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-zellij.md)
 - [SigmaOS Home](../Home)

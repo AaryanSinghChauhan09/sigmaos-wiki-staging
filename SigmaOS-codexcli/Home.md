@@ -22,3 +22,8 @@ Candidates: codexcli
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-codexcli](https://github.com/AaryanSinghChauhan09/SigmaOS-codexcli)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-codexcli.md)
+- [SigmaOS Home](../Home)

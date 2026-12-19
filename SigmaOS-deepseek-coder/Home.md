@@ -22,3 +22,8 @@ Candidates: deepseek-coder
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-deepseek-coder](https://github.com/AaryanSinghChauhan09/SigmaOS-deepseek-coder)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-deepseek-coder.md)
+- [SigmaOS Home](../Home)

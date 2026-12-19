@@ -14,4 +14,5 @@ Package search tool for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-pacsearch.md)
 - [SigmaOS Home](../Home)

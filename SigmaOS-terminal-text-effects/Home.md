@@ -9,4 +9,5 @@ Terminal Text Effects component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-terminal-text-effects.md)
 - [SigmaOS Home](../Home)

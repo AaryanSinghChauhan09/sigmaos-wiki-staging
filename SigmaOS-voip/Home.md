@@ -9,4 +9,5 @@ Voip component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-voip.md)
 - [SigmaOS Home](../Home)

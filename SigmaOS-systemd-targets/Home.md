@@ -9,4 +9,5 @@ Systemd Targets component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-targets.md)
 - [SigmaOS Home](../Home)

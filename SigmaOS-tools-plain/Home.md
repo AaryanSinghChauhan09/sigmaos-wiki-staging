@@ -9,4 +9,5 @@ Tools Plain component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-plain.md)
 - [SigmaOS Home](../Home)

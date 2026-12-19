@@ -22,3 +22,8 @@ Candidates: imgui
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-imgui](https://github.com/AaryanSinghChauhan09/SigmaOS-imgui)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-imgui.md)
+- [SigmaOS Home](../Home)

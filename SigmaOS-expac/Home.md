@@ -14,4 +14,5 @@ Package info query tool for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-expac.md)
 - [SigmaOS Home](../Home)

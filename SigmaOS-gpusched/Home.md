@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-gpusched.md)
 - [SigmaOS Home](../Home)

@@ -12,3 +12,8 @@ OnlyOffice Document Server integration in Rust for SigmaOS.
 
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-onlyoffice.md)
+- [SigmaOS Home](../Home)

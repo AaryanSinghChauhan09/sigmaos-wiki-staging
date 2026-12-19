@@ -22,3 +22,8 @@ Candidates: scala scalac
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-scala](https://github.com/AaryanSinghChauhan09/SigmaOS-scala)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-scala.md)
+- [SigmaOS Home](../Home)

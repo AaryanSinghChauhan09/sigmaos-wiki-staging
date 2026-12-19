@@ -9,4 +9,5 @@ Systemd Notifications component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-notifications.md)
 - [SigmaOS Home](../Home)

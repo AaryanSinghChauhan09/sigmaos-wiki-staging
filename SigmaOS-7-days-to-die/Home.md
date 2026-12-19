@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-7-days-to-die.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ System logger for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-system-logger.md)
 - [SigmaOS Home](../Home)

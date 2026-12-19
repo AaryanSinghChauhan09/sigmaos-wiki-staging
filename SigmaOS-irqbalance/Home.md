@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-irqbalance.md)
 - [SigmaOS Home](../Home)

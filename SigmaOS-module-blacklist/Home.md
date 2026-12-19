@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-module-blacklist.md)
 - [SigmaOS Home](../Home)

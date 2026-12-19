@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-cairo-dock.md)
 - [SigmaOS Home](../Home)

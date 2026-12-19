@@ -14,4 +14,5 @@ Service discovery (mDNS/zeroconf) for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-service-discovery.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-rebuilderd-website.md)
 - [SigmaOS Home](../Home)

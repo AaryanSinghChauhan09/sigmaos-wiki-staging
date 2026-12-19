@@ -22,3 +22,8 @@ Candidates: flink
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-flink](https://github.com/AaryanSinghChauhan09/SigmaOS-flink)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-flink.md)
+- [SigmaOS Home](../Home)

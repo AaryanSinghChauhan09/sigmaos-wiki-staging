@@ -13,4 +13,5 @@ Python application registry for SigmaOS. Register Python scripts and launch them
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-xapp-python.md)
 - [SigmaOS Home](../Home)

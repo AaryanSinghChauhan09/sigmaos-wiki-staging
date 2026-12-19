@@ -14,4 +14,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-clipboard-manager.md)
 - [SigmaOS Home](../Home)

@@ -19,4 +19,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-nmap.md)
 - [SigmaOS Home](../Home)

@@ -22,3 +22,8 @@ Candidates: basic
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-basic](https://github.com/AaryanSinghChauhan09/SigmaOS-basic)
+
+## See Also
+
+- [Registry entry](../Component-SigmaOS-basic.md)
+- [SigmaOS Home](../Home)

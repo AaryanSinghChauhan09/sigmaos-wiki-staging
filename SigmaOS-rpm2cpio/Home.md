@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-rpm2cpio.md)
 - [SigmaOS Home](../Home)

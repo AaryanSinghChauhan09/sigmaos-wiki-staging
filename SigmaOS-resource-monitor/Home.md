@@ -9,4 +9,5 @@ System resource monitor — CPU/memory/swap/load/uptime/disk/network/temperature
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-resource-monitor.md)
 - [SigmaOS Home](../Home)

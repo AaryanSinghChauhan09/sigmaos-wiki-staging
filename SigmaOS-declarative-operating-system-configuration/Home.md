@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-declarative-operating-system-configuration.md)
 - [SigmaOS Home](../Home)

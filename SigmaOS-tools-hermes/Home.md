@@ -9,4 +9,5 @@ Tools Hermes component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-hermes.md)
 - [SigmaOS Home](../Home)

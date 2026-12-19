@@ -9,4 +9,5 @@ Tools Folio component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-tools-folio.md)
 - [SigmaOS Home](../Home)

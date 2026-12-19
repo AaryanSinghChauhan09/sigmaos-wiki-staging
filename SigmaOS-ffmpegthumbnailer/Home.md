@@ -17,4 +17,5 @@ bash -n tools-sigmaos.sh
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-ffmpegthumbnailer.md)
 - [SigmaOS Home](../Home)

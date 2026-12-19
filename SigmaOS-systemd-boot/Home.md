@@ -9,4 +9,5 @@ Systemd Boot component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-boot.md)
 - [SigmaOS Home](../Home)

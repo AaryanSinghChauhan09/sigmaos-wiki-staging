@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-emoji-font-support.md)
 - [SigmaOS Home](../Home)

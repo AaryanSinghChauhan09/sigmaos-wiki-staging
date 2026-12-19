@@ -9,4 +9,5 @@ Sysroot component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-sysroot.md)
 - [SigmaOS Home](../Home)

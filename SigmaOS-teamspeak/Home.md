@@ -9,4 +9,5 @@ Teamspeak component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-teamspeak.md)
 - [SigmaOS Home](../Home)

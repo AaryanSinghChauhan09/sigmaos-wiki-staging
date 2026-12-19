@@ -7,4 +7,5 @@ Vlan component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-vlan.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-sandcrawler.md)
 - [SigmaOS Home](../Home)

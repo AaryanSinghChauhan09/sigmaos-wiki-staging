@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-app-center.md)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](../Component-SigmaOS-networkmanager-applet.md)
 - [SigmaOS Home](../Home)

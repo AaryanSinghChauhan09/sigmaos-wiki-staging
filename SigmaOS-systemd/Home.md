@@ -9,4 +9,5 @@ Systemd component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd.md)
 - [SigmaOS Home](../Home)

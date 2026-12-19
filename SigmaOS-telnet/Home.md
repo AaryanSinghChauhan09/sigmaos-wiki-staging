@@ -7,4 +7,5 @@ Telnet component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-telnet.md)
 - [SigmaOS Home](../Home)

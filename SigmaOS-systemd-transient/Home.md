@@ -9,4 +9,5 @@ Systemd Transient component for SigmaOS.
 
 ## See Also
 
+- [Registry entry](../Component-SigmaOS-systemd-transient.md)
 - [SigmaOS Home](../Home)
