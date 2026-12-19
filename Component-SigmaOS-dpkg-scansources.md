@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-scansources-compatible Sources index generator: .dsc parsing, Source->Package rename, Directory/checksum synthesis (verified byte-identical vs dpkg 1.22) |
+| `description` | dpkg-scansources-compatible Sources index generator: .dsc parsing, Source->Package rename, Directory/checksum synthesis (verified byte-identical vs dpkg 1.22) + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources.git |
 | `engine` | system |
 | `category` | System |

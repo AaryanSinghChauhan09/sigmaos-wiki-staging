@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | apt-rdepends(1)-compatible recursive dependency walker |
+| `description` | apt-rdepends(1)-compatible recursive dependency walker + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-rdepends.git |
 | `engine` | system |
 | `category` | System |

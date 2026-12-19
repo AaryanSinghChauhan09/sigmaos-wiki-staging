@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-divert-compatible file diversion database manager |
+| `description` | dpkg-divert-compatible file diversion database manager + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert.git |
 | `engine` | packaging |
 | `category` | System |

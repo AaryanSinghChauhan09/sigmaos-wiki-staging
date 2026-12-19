@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | debc-compatible display of .deb/.udeb contents from a .changes file: changelog discovery, --debs-dir/--multi, package filtering, dpkg-deb delegation, errno-faithful exit codes (35/35 differential cases byte-identical) |
+| `description` | debc-compatible display of .deb/.udeb contents from a .changes file: changelog discovery, --debs-dir/--multi, package filtering, dpkg-deb delegation, errno-faithful exit codes (35/35 differential cases byte-identical) + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debc.git |
 | `engine` | packaging |
 | `category` | System |

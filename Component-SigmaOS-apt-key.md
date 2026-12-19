@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GPG keyring fingerprint manager: add/remove/list keys, trust levels (apt-key-inspired). |
+| `description` | GPG keyring fingerprint manager: add/remove/list keys, trust levels (apt-key-inspired). + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-key |
 | `engine` | package_manager |
 | `category` | Package Management |

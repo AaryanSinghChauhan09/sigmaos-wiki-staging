@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-vendor-compatible Debian vendor identification tool |
+| `description` | dpkg-vendor-compatible Debian vendor identification tool + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor.git |
 | `engine` | packaging |
 | `category` | System |

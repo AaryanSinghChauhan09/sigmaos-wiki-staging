@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | uscan-compatible debian/watch parser, upstream version extraction, and dpkg version comparison |
+| `description` | uscan-compatible debian/watch parser, upstream version extraction, and dpkg version comparison + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-uscan.git |
 | `engine` | system |
 | `category` | System |

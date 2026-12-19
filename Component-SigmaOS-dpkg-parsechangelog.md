@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-parsechangelog-compatible Debian changelog parser (entries, trailer epoch, JSON/deb822) |
+| `description` | dpkg-parsechangelog-compatible Debian changelog parser (entries, trailer epoch, JSON/deb822) + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog.git |
 | `engine` | packaging |
 | `category` | System |

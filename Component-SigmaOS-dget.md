@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dget-compatible Debian source fetcher: spec parsing, .dsc/.changes Files: extraction, pool-path candidates |
+| `description` | dget-compatible Debian source fetcher: spec parsing, .dsc/.changes Files: extraction, Sources-index resolution, download mode, Checksums-*/Files: + .asc/gpgv verification, dpkg-deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dget.git |
 | `engine` | system |
 | `category` | System |

@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4327 declarations**, **4327 distinct component names**, **0 names with repeated declarations**, and **4327 distinct repository URLs**.
+Registry snapshot: **4328 declarations**, **4328 distinct component names**, **0 names with repeated declarations**, and **4328 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3755,6 +3755,7 @@ Registry snapshot: **4327 declarations**, **4327 distinct component names**, **0
 - [SigmaOS-perf-monitor](Component-SigmaOS-perf-monitor.md)
 - [SigmaOS-pkg-config](Component-SigmaOS-pkg-config.md)
 - [SigmaOS-pkgs](Component-SigmaOS-pkgs.md)
+- [SigmaOS-pkgs-deb](Component-SigmaOS-pkgs-deb.md)
 - [SigmaOS-pwgen](Component-SigmaOS-pwgen.md)
 - [SigmaOS-quilt](Component-SigmaOS-quilt.md)
 - [SigmaOS-reprepro](Component-SigmaOS-reprepro.md)

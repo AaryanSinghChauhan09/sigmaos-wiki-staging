@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | debhelper-style dh_* sequencer for debian/rules (plan + overrides) |
+| `description` | debhelper-style dh_* sequencer for debian/rules (plan + overrides) + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper.git |
 | `engine` | packaging |
 | `category` | System |

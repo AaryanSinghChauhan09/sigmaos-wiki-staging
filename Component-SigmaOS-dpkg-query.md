@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-query(1)-compatible package database query tool: -l/-W/--showformat/-s/-S/-L against a dpkg admindir |
+| `description` | dpkg-query(1)-compatible package database query tool: -l/-W/--showformat/-s/-S/-L against a dpkg admindir + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query.git |
 | `engine` | system |
 | `category` | System |

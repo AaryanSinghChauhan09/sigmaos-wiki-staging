@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Inspects ELF objects, resolves shared-library paths, and parses symbol metadata |
+| `description` | Inspects ELF objects, resolves shared-library paths, and parses symbol metadata + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibs |
 | `engine` | shared_library_metadata |
 | `category` | Core Utilities |

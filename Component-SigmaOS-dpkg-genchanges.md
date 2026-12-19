@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-genchanges-compatible .changes file generator (deb-changes(5): Changes/Files/Checksums fields) |
+| `description` | dpkg-genchanges-compatible .changes file generator (deb-changes(5): Changes/Files/Checksums fields) + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges.git |
 | `engine` | packaging |
 | `category` | System |

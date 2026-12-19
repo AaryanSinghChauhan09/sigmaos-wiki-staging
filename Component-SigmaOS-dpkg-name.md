@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-name-compatible .deb/.udeb renamer to the underscores convention |
+| `description` | dpkg-name-compatible .deb/.udeb renamer to the underscores convention + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name.git |
 | `engine` | packaging |
 | `category` | System |

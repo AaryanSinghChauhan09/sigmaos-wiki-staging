@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts |
+| `description` | dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper.git |
 | `engine` | system |
 | `category` | System |

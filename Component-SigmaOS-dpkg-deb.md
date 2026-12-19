@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-deb(1)-compatible .deb archive tool: -b/-c/-I/-f/-W/-e/-x/-X/-R, tarfile ops, compression |
+| `description` | dpkg-deb(1)-compatible .deb archive tool: -b/-c/-I/-f/-W/-e/-x/-X/-R, tarfile ops, compression + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb.git |
 | `engine` | system |
 | `category` | System |

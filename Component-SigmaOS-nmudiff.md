@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | nmudiff-compatible Debian metadata differ for .dsc/.changes files |
+| `description` | nmudiff-compatible Debian metadata differ for .dsc/.changes files + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff.git |
 | `engine` | system |
 | `category` | System |

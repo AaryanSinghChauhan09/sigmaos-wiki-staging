@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Build the SigmaOS live ISO from a manifest |
+| `description` | Build the SigmaOS live ISOs (Arch archiso + Debian trixie live-build) from manifests |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ISO |
 | `engine` | iso_builder |
 | `category` | Utilities |

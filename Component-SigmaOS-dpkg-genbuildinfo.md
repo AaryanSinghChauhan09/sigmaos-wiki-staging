@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-genbuildinfo-compatible .buildinfo generator (checksums, tainted-by, installed build-deps) |
+| `description` | dpkg-genbuildinfo-compatible .buildinfo generator (checksums, tainted-by, installed build-deps) + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuildinfo.git |
 | `engine` | packaging |
 | `category` | System |
