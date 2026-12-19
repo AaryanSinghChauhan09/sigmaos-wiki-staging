@@ -1,5 +1,7 @@
 # SigmaOS-audio-tuner
 
+- Full component guide: [SigmaOS-audio-tuner](../SigmaOS-audio-tuner)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

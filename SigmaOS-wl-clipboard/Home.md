@@ -1,5 +1,7 @@
 # SigmaOS-wl-clipboard
 
+- Full component guide: [SigmaOS-wl-clipboard](../SigmaOS-wl-clipboard)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

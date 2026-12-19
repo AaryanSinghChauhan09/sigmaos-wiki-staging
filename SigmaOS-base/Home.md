@@ -1,5 +1,7 @@
 # SigmaOS-base
 
+- Full component guide: [SigmaOS-base](../SigmaOS-base)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

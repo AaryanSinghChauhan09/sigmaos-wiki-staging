@@ -1,5 +1,7 @@
 # SigmaOS-yay
 
+- Full component guide: [SigmaOS-yay](../SigmaOS-yay)
+
 AUR helper inspired by yay/paru for SigmaOS.
 
 ## Features

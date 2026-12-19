@@ -1,5 +1,7 @@
 # SigmaOS-pacman-keyring
 
+- Full component guide: [SigmaOS-pacman-keyring](../SigmaOS-pacman-keyring)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-tools-calc
 
+- Full component guide: [SigmaOS-tools-calc](../SigmaOS-tools-calc)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

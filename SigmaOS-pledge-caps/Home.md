@@ -1,5 +1,7 @@
 # SigmaOS-pledge-caps
 
+- Full component guide: [SigmaOS-pledge-caps](../SigmaOS-pledge-caps)
+
 > pledge-caps
 
 ## Status

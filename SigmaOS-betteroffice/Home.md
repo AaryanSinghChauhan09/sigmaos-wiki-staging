@@ -1,5 +1,7 @@
 # SigmaOS-betteroffice
 
+- Full component guide: [SigmaOS-betteroffice](../SigmaOS-betteroffice)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

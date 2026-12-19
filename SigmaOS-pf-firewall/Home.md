@@ -1,5 +1,7 @@
 # SigmaOS-pf-firewall
 
+- Full component guide: [SigmaOS-pf-firewall](../SigmaOS-pf-firewall)
+
 > SigmaOS-pf-firewall
 
 ## Status

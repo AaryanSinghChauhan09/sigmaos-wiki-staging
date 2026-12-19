@@ -1,5 +1,7 @@
 # SigmaOS-ssh-server
 
+- Full component guide: [SigmaOS-ssh-server](../SigmaOS-ssh-server)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

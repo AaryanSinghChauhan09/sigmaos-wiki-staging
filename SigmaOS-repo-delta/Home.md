@@ -1,5 +1,7 @@
 # SigmaOS-repo-delta
 
+- Full component guide: [SigmaOS-repo-delta](../SigmaOS-repo-delta)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

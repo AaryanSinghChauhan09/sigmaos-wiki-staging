@@ -1,5 +1,7 @@
 # SigmaOS Boot Manager
 
+- Full component guide: [SigmaOS-boot-manager](../SigmaOS-boot-manager)
+
 Boot manager component for SigmaOS: boot entry discovery, selection, and handoff.
 
 ## Overview

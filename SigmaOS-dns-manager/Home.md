@@ -1,5 +1,7 @@
 # SigmaOS-dns-manager
 
+- Full component guide: [SigmaOS-dns-manager](../SigmaOS-dns-manager)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

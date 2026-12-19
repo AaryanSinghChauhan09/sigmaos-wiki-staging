@@ -1,5 +1,7 @@
 # SigmaOS-process-manager
 
+- Full component guide: [SigmaOS-process-manager](../SigmaOS-process-manager)
+
 > process-manager
 
 ## Status

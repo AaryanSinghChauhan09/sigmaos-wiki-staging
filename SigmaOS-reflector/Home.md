@@ -1,5 +1,7 @@
 # SigmaOS-reflector
 
+- Full component guide: [SigmaOS-reflector](../SigmaOS-reflector)
+
 Mirrorlist optimization tool for SigmaOS.
 
 ## Features

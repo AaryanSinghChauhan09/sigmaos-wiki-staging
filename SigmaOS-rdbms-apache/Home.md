@@ -1,5 +1,7 @@
 # SigmaOS-rdbms-apache
 
+- Full component guide: [SigmaOS-rdbms-apache](../SigmaOS-rdbms-apache)
+
 > Apache ecosystem RDBMS connectors & analytics bridges for SigmaOS
 
 ## Status

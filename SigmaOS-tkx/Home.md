@@ -1,5 +1,7 @@
 # SigmaOS-tkx
 
+- Full component guide: [SigmaOS-tkx](../SigmaOS-tkx)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

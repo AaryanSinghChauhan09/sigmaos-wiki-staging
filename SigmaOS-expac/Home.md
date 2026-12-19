@@ -1,5 +1,7 @@
 # SigmaOS-expac
 
+- Full component guide: [SigmaOS-expac](../SigmaOS-expac)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

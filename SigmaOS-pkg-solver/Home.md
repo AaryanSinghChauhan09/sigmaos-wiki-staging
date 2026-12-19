@@ -1,5 +1,7 @@
 # SigmaOS-pkg-solver
 
+- Full component guide: [SigmaOS-pkg-solver](../SigmaOS-pkg-solver)
+
 > pkg-solver
 
 ## Status

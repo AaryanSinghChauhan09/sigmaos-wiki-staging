@@ -1,5 +1,7 @@
 # SigmaOS-backup-manager
 
+- Full component guide: [SigmaOS-backup-manager](../SigmaOS-backup-manager)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

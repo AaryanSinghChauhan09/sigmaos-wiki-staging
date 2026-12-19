@@ -1,5 +1,7 @@
 # SigmaOS-system-monitor
 
+- Full component guide: [SigmaOS-system-monitor](../SigmaOS-system-monitor)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-evolution
 
+- Full component guide: [SigmaOS-evolution](../SigmaOS-evolution)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

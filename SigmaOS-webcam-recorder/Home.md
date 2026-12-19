@@ -1,5 +1,7 @@
 # SigmaOS-webcam-recorder
 
+- Full component guide: [SigmaOS-webcam-recorder](../SigmaOS-webcam-recorder)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

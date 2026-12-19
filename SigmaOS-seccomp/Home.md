@@ -1,5 +1,7 @@
 # SigmaOS-seccomp
 
+- Full component guide: [SigmaOS-seccomp](../SigmaOS-seccomp)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

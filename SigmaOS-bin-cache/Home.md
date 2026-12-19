@@ -1,5 +1,7 @@
 # SigmaOS-bin-cache
 
+- Full component guide: [SigmaOS-bin-cache](../SigmaOS-bin-cache)
+
 > bin-cache
 
 ## Status

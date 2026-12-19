@@ -1,5 +1,7 @@
 # SigmaOS-swaync
 
+- Full component guide: [SigmaOS-swaync](../SigmaOS-swaync)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

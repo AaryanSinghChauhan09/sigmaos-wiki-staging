@@ -1,5 +1,7 @@
 # SigmaOS-rdbms-superset
 
+- Full component guide: [SigmaOS-rdbms-superset](../SigmaOS-rdbms-superset)
+
 > SigmaOS RDBMS Superset - Apache Superset dashboard and chart engine
 
 ## Status

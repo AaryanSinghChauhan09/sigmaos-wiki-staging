@@ -1,5 +1,7 @@
 # SigmaOS-virt-install
 
+- Full component guide: [SigmaOS-virt-install](../SigmaOS-virt-install)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

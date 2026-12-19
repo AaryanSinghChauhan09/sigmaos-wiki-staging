@@ -1,5 +1,7 @@
 # SigmaOS-efi-boot
 
+- Full component guide: [SigmaOS-efi-boot](../SigmaOS-efi-boot)
+
 > efi-boot
 
 ## Status

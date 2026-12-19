@@ -1,5 +1,7 @@
 # SigmaOS-install-scripts
 
+- Full component guide: [SigmaOS-install-scripts](../SigmaOS-install-scripts)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

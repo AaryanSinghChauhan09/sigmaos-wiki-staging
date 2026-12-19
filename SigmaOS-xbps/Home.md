@@ -1,5 +1,7 @@
 # SigmaOS-xbps
 
+- Full component guide: [SigmaOS-xbps](../SigmaOS-xbps)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

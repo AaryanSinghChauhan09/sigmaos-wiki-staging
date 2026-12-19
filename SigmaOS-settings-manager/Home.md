@@ -1,5 +1,7 @@
 # SigmaOS-settings-manager
 
+- Full component guide: [SigmaOS-settings-manager](../SigmaOS-settings-manager)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

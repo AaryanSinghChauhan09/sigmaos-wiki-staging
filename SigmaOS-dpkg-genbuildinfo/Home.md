@@ -1,5 +1,7 @@
 # SigmaOS-dpkg-genbuildinfo
 
+- Full component guide: [SigmaOS-dpkg-genbuildinfo](../SigmaOS-dpkg-genbuildinfo)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

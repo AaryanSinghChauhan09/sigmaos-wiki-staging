@@ -1,5 +1,7 @@
 # SigmaOS-pkgstats
 
+- Full component guide: [SigmaOS-pkgstats](../SigmaOS-pkgstats)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

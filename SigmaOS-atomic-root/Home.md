@@ -1,5 +1,7 @@
 # SigmaOS-atomic-root
 
+- Full component guide: [SigmaOS-atomic-root](../SigmaOS-atomic-root)
+
 > atomic-root
 
 ## Status

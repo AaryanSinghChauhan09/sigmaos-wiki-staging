@@ -1,5 +1,7 @@
 # SigmaOS-craft
 
+- Full component guide: [SigmaOS-craft](../SigmaOS-craft)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-timesync
 
+- Full component guide: [SigmaOS-timesync](../SigmaOS-timesync)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

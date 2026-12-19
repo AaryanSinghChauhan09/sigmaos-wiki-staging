@@ -1,5 +1,7 @@
 # SigmaOS-dpkg-buildflags
 
+- Full component guide: [SigmaOS-dpkg-buildflags](../SigmaOS-dpkg-buildflags)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

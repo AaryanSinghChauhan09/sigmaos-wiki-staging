@@ -1,5 +1,7 @@
 # SigmaOS-traveling-ruby
 
+- Full component guide: [SigmaOS-traveling-ruby](../SigmaOS-traveling-ruby)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

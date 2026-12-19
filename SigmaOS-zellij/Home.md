@@ -1,5 +1,7 @@
 # SigmaOS-zellij
 
+- Full component guide: [SigmaOS-zellij](../SigmaOS-zellij)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-wallpaper
 
+- Full component guide: [SigmaOS-wallpaper](../SigmaOS-wallpaper)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

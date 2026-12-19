@@ -1,5 +1,7 @@
 # SigmaOS-menu
 
+- Full component guide: [SigmaOS-menu](../SigmaOS-menu)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

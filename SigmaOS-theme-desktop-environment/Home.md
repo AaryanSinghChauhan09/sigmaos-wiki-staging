@@ -1,5 +1,7 @@
 # SigmaOS-theme-desktop-environment
 
+- Full component guide: [SigmaOS-theme-desktop-environment](../SigmaOS-theme-desktop-environment)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

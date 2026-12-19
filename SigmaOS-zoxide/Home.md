@@ -1,5 +1,7 @@
 # SigmaOS-zoxide
 
+- Full component guide: [SigmaOS-zoxide](../SigmaOS-zoxide)
+
 SigmaOS component repository.
 
 ## Overview

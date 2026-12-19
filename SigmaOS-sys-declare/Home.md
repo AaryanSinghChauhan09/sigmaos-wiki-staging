@@ -1,5 +1,7 @@
 # SigmaOS-sys-declare
 
+- Full component guide: [SigmaOS-sys-declare](../SigmaOS-sys-declare)
+
 > sys-declare
 
 ## Status

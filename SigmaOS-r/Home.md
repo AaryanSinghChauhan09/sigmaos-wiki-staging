@@ -1,5 +1,7 @@
 # SigmaOS-r
 
+- Full component guide: [SigmaOS-r](../SigmaOS-r)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

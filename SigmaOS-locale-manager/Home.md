@@ -1,5 +1,7 @@
 # SigmaOS-locale-manager
 
+- Full component guide: [SigmaOS-locale-manager](../SigmaOS-locale-manager)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

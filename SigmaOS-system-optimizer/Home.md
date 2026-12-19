@@ -1,5 +1,7 @@
 # SigmaOS-system-optimizer
 
+- Full component guide: [SigmaOS-system-optimizer](../SigmaOS-system-optimizer)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

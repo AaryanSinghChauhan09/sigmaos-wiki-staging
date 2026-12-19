@@ -1,5 +1,7 @@
 # SigmaOS-audacity
 
+- Full component guide: [SigmaOS-audacity](../SigmaOS-audacity)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

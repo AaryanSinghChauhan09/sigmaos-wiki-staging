@@ -1,5 +1,7 @@
 # SigmaOS-onlyoffice-pdf
 
+- Full component guide: [SigmaOS-onlyoffice-pdf](../SigmaOS-onlyoffice-pdf)
+
 > SigmaOS OnlyOffice component - Rust implementation with AAA tests
 
 ## Status

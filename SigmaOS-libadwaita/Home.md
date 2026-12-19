@@ -1,5 +1,7 @@
 # SigmaOS-libadwaita
 
+- Full component guide: [SigmaOS-libadwaita](../SigmaOS-libadwaita)
+
 > SigmaOS-libadwaita
 
 ## Status

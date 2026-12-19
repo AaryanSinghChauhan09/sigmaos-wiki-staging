@@ -1,5 +1,7 @@
 # SigmaOS-talend
 
+- Full component guide: [SigmaOS-talend](../SigmaOS-talend)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

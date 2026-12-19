@@ -1,5 +1,7 @@
 # SigmaOS-snapshot
 
+- Full component guide: [SigmaOS-snapshot](../SigmaOS-snapshot)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

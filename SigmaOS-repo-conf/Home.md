@@ -1,5 +1,7 @@
 # SigmaOS-repo-conf
 
+- Full component guide: [SigmaOS-repo-conf](../SigmaOS-repo-conf)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

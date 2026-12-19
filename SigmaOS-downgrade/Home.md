@@ -1,5 +1,7 @@
 # SigmaOS-downgrade
 
+- Full component guide: [SigmaOS-downgrade](../SigmaOS-downgrade)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

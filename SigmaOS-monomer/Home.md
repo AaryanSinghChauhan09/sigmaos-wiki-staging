@@ -1,5 +1,7 @@
 # SigmaOS-monomer
 
+- Full component guide: [SigmaOS-monomer](../SigmaOS-monomer)
+
 > SigmaOS-monomer
 
 ## Status

@@ -1,5 +1,7 @@
 # SigmaOS-theme-gtk
 
+- Full component guide: [SigmaOS-theme-gtk](../SigmaOS-theme-gtk)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-pm
 
+- Full component guide: [SigmaOS-pm](../SigmaOS-pm)
+
 > pm
 
 ## Status

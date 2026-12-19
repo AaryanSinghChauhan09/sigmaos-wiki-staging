@@ -1,5 +1,7 @@
 # SigmaOS-dpkg-shlibdeps
 
+- Full component guide: [SigmaOS-dpkg-shlibdeps](../SigmaOS-dpkg-shlibdeps)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

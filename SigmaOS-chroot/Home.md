@@ -1,5 +1,7 @@
 # SigmaOS-chroot
 
+- Full component guide: [SigmaOS-chroot](../SigmaOS-chroot)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

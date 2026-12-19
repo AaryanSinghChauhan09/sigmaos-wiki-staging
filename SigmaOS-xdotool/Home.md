@@ -1,5 +1,7 @@
 # SigmaOS-xdotool
 
+- Full component guide: [SigmaOS-xdotool](../SigmaOS-xdotool)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-firewall-manager
 
+- Full component guide: [SigmaOS-firewall-manager](../SigmaOS-firewall-manager)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

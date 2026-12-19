@@ -1,5 +1,7 @@
 # SigmaOS-wallpaper-engine
 
+- Full component guide: [SigmaOS-wallpaper-engine](../SigmaOS-wallpaper-engine)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

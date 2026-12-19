@@ -1,5 +1,7 @@
 # SigmaOS-luks
 
+- Full component guide: [SigmaOS-luks](../SigmaOS-luks)
+
 LUKS disk encryption manager for SigmaOS.
 
 ## Features

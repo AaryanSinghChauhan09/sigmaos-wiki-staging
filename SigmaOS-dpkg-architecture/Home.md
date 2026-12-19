@@ -1,5 +1,7 @@
 # SigmaOS-dpkg-architecture
 
+- Full component guide: [SigmaOS-dpkg-architecture](../SigmaOS-dpkg-architecture)
+
 SigmaOS-dpkg-architecture is a faithful Rust port of `dpkg-architecture`
 — resolves build, host, and target architectures, GNU tuples, multiarch
 paths, ABI attributes, and architecture wildcard filters via the

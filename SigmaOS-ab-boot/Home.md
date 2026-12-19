@@ -1,5 +1,7 @@
 # SigmaOS-ab-boot
 
+- Full component guide: [SigmaOS-ab-boot](../SigmaOS-ab-boot)
+
 > ab-boot
 
 ## Status

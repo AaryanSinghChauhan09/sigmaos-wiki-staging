@@ -1,5 +1,7 @@
 # SigmaOS-zeromq
 
+- Full component guide: [SigmaOS-zeromq](../SigmaOS-zeromq)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

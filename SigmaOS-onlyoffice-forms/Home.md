@@ -1,5 +1,7 @@
 # SigmaOS-onlyoffice-forms
 
+- Full component guide: [SigmaOS-onlyoffice-forms](../SigmaOS-onlyoffice-forms)
+
 > SigmaOS OnlyOffice component - Rust implementation with AAA tests
 
 ## Status

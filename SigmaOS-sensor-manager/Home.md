@@ -1,5 +1,7 @@
 # SigmaOS-sensor-manager
 
+- Full component guide: [SigmaOS-sensor-manager](../SigmaOS-sensor-manager)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-news
 
+- Full component guide: [SigmaOS-news](../SigmaOS-news)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

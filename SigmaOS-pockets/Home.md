@@ -1,5 +1,7 @@
 # SigmaOS-pockets
 
+- Full component guide: [SigmaOS-pockets](../SigmaOS-pockets)
+
 > pockets
 
 ## Status

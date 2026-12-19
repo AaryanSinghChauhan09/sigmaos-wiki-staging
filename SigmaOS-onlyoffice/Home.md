@@ -1,5 +1,7 @@
 # SigmaOS-onlyoffice
 
+- Full component guide: [SigmaOS-onlyoffice](../SigmaOS-onlyoffice)
+
 OnlyOffice Document Server integration in Rust for SigmaOS.
 
 ## Overview

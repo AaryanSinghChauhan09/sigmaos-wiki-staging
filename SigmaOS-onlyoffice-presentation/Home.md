@@ -1,5 +1,7 @@
 # SigmaOS-onlyoffice-presentation
 
+- Full component guide: [SigmaOS-onlyoffice-presentation](../SigmaOS-onlyoffice-presentation)
+
 > SigmaOS-onlyoffice-presentation
 
 ## Status

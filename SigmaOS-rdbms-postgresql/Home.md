@@ -1,5 +1,7 @@
 # SigmaOS-rdbms-postgresql
 
+- Full component guide: [SigmaOS-rdbms-postgresql](../SigmaOS-rdbms-postgresql)
+
 > SigmaOS PostgreSQL RDBMS component - Rust implementation with AAA tests
 
 ## Status

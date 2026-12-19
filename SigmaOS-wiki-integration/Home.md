@@ -1,5 +1,7 @@
 # SigmaOS-wiki-integration
 
+- Full component guide: [SigmaOS-wiki-integration](../SigmaOS-wiki-integration)
+
 wiki staging repo manager for SigmaOS.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-systemd-watchdog
 
+- Full component guide: [SigmaOS-systemd-watchdog](../SigmaOS-systemd-watchdog)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

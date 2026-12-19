@@ -1,5 +1,7 @@
 # SigmaOS-jails
 
+- Full component guide: [SigmaOS-jails](../SigmaOS-jails)
+
 > SigmaOS-jails
 
 ## Status

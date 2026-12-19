@@ -1,5 +1,7 @@
 # SigmaOS-psutil
 
+- Full component guide: [SigmaOS-psutil](../SigmaOS-psutil)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

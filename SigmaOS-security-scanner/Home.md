@@ -1,5 +1,7 @@
 # SigmaOS-security-scanner
 
+- Full component guide: [SigmaOS-security-scanner](../SigmaOS-security-scanner)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-bootctl
 
+- Full component guide: [SigmaOS-bootctl](../SigmaOS-bootctl)
+
 systemd-boot utility wrapper for SigmaOS.
 
 ## Features

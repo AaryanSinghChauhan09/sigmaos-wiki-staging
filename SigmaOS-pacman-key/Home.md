@@ -1,5 +1,7 @@
 # SigmaOS-pacman-key
 
+- Full component guide: [SigmaOS-pacman-key](../SigmaOS-pacman-key)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

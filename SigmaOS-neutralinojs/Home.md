@@ -1,5 +1,7 @@
 # SigmaOS-neutralinojs
 
+- Full component guide: [SigmaOS-neutralinojs](../SigmaOS-neutralinojs)
+
 > SigmaOS-neutralinojs
 
 ## Status

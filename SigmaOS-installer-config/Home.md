@@ -1,5 +1,7 @@
 # SigmaOS-installer-config
 
+- Full component guide: [SigmaOS-installer-config](../SigmaOS-installer-config)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

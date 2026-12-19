@@ -1,5 +1,7 @@
 # SigmaOS-wayland-portal
 
+- Full component guide: [SigmaOS-wayland-portal](../SigmaOS-wayland-portal)
+
 > wayland-portal
 
 ## Status

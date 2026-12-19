@@ -1,5 +1,7 @@
 # SigmaOS-travel
 
+- Full component guide: [SigmaOS-travel](../SigmaOS-travel)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

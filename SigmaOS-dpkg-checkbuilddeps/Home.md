@@ -1,5 +1,7 @@
 # SigmaOS-dpkg-checkbuilddeps
 
+- Full component guide: [SigmaOS-dpkg-checkbuilddeps](../SigmaOS-dpkg-checkbuilddeps)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-grub
 
+- Full component guide: [SigmaOS-grub](../SigmaOS-grub)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

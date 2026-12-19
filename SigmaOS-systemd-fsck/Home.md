@@ -1,5 +1,7 @@
 # SigmaOS-systemd-fsck
 
+- Full component guide: [SigmaOS-systemd-fsck](../SigmaOS-systemd-fsck)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

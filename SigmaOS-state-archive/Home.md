@@ -1,5 +1,7 @@
 # SigmaOS-state-archive
 
+- Full component guide: [SigmaOS-state-archive](../SigmaOS-state-archive)
+
 > System state backup/restore — timestamped compressed archives with rotation
 
 ## Status

@@ -1,5 +1,7 @@
 # SigmaOS-volume-manager
 
+- Full component guide: [SigmaOS-volume-manager](../SigmaOS-volume-manager)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

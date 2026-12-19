@@ -1,5 +1,7 @@
 # SigmaOS-nativephp
 
+- Full component guide: [SigmaOS-nativephp](../SigmaOS-nativephp)
+
 > SigmaOS-nativephp
 
 ## Status

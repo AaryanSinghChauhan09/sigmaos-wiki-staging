@@ -1,5 +1,7 @@
 # SigmaOS-app-manager
 
+- Full component guide: [SigmaOS-app-manager](../SigmaOS-app-manager)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

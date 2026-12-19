@@ -1,5 +1,7 @@
 # SigmaOS-ffmpeg
 
+- Full component guide: [SigmaOS-ffmpeg](../SigmaOS-ffmpeg)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

@@ -1,5 +1,7 @@
 # SigmaOS-prometheus
 
+- Full component guide: [SigmaOS-prometheus](../SigmaOS-prometheus)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

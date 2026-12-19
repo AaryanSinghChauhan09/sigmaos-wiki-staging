@@ -1,5 +1,7 @@
 # SigmaOS-flatpak
 
+- Full component guide: [SigmaOS-flatpak](../SigmaOS-flatpak)
+
 Flatpak wrapper with solver tracking for SigmaOS.
 
 ## Features

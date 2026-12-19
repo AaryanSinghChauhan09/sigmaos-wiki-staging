@@ -1,5 +1,7 @@
 # SigmaOS-user-manager
 
+- Full component guide: [SigmaOS-user-manager](../SigmaOS-user-manager)
+
 > user-manager
 
 ## Status

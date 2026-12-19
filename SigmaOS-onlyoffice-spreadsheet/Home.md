@@ -1,5 +1,7 @@
 # SigmaOS-onlyoffice-spreadsheet
 
+- Full component guide: [SigmaOS-onlyoffice-spreadsheet](../SigmaOS-onlyoffice-spreadsheet)
+
 > SigmaOS-onlyoffice-spreadsheet
 
 ## Status

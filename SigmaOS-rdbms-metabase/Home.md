@@ -1,5 +1,7 @@
 # SigmaOS-rdbms-metabase
 
+- Full component guide: [SigmaOS-rdbms-metabase](../SigmaOS-rdbms-metabase)
+
 > SigmaOS RDBMS Metabase - Metabase analytics query engine integration
 
 ## Status

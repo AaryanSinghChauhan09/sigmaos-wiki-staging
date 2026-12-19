@@ -1,5 +1,7 @@
 # SigmaOS-makepkg
 
+- Full component guide: [SigmaOS-makepkg](../SigmaOS-makepkg)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

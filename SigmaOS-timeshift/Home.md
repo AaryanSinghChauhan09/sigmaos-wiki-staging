@@ -1,5 +1,7 @@
 # SigmaOS-timeshift
 
+- Full component guide: [SigmaOS-timeshift](../SigmaOS-timeshift)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

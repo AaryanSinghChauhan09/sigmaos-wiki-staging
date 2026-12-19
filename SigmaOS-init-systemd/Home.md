@@ -1,5 +1,7 @@
 # SigmaOS-init-systemd
 
+- Full component guide: [SigmaOS-init-systemd](../SigmaOS-init-systemd)
+
 > init-systemd
 
 ## Status

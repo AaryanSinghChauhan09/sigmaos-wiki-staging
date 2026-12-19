@@ -1,5 +1,7 @@
 # SigmaOS-system-configuration-editor
 
+- Full component guide: [SigmaOS-system-configuration-editor](../SigmaOS-system-configuration-editor)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

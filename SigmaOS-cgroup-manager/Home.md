@@ -1,5 +1,7 @@
 # SigmaOS-cgroup-manager
 
+- Full component guide: [SigmaOS-cgroup-manager](../SigmaOS-cgroup-manager)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

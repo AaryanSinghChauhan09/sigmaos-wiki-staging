@@ -1,5 +1,7 @@
 # SigmaOS-nodegui
 
+- Full component guide: [SigmaOS-nodegui](../SigmaOS-nodegui)
+
 > SigmaOS-nodegui
 
 ## Status

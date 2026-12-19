@@ -1,5 +1,7 @@
 # SigmaOS-timer
 
+- Full component guide: [SigmaOS-timer](../SigmaOS-timer)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

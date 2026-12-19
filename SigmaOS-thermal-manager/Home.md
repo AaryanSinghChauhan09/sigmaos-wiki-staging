@@ -1,5 +1,7 @@
 # SigmaOS-thermal-manager
 
+- Full component guide: [SigmaOS-thermal-manager](../SigmaOS-thermal-manager)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

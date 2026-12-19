@@ -1,5 +1,7 @@
 # SigmaOS-photino
 
+- Full component guide: [SigmaOS-photino](../SigmaOS-photino)
+
 > SigmaOS-photino
 
 ## Status

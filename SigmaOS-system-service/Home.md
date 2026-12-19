@@ -1,5 +1,7 @@
 # SigmaOS-system-service
 
+- Full component guide: [SigmaOS-system-service](../SigmaOS-system-service)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview

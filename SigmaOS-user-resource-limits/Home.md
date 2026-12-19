@@ -1,5 +1,7 @@
 # SigmaOS-user-resource-limits
 
+- Full component guide: [SigmaOS-user-resource-limits](../SigmaOS-user-resource-limits)
+
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
