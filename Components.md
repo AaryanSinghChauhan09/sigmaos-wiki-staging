@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4324 declarations**, **4324 distinct component names**, **0 names with repeated declarations**, and **4324 distinct repository URLs**.
+Registry snapshot: **4327 declarations**, **4327 distinct component names**, **0 names with repeated declarations**, and **4327 distinct repository URLs**.
 
 ## Accessibility
 
@@ -2673,6 +2673,7 @@ Registry snapshot: **4324 declarations**, **4324 distinct component names**, **0
 - [SigmaOS-i18n](Component-SigmaOS-i18n.md)
 - [SigmaOS-locale-manager](Component-SigmaOS-locale-manager.md)
 - [SigmaOS-localectl](Component-SigmaOS-localectl.md)
+- [SigmaOS-msgfmt](Component-SigmaOS-msgfmt.md)
 
 ## Init System
 
@@ -3761,6 +3762,7 @@ Registry snapshot: **4324 declarations**, **4324 distinct component names**, **0
 - [SigmaOS-run-parts](Component-SigmaOS-run-parts.md)
 - [SigmaOS-runlevel](Component-SigmaOS-runlevel.md)
 - [SigmaOS-schroot](Component-SigmaOS-schroot.md)
+- [SigmaOS-script](Component-SigmaOS-script.md)
 - [SigmaOS-sensors](Component-SigmaOS-sensors.md)
 - [SigmaOS-sfdisk](Component-SigmaOS-sfdisk.md)
 - [SigmaOS-shared-mime-info](Component-SigmaOS-shared-mime-info.md)
@@ -3782,6 +3784,7 @@ Registry snapshot: **4324 declarations**, **4324 distinct component names**, **0
 - [SigmaOS-usbutils](Component-SigmaOS-usbutils.md)
 - [SigmaOS-uscan](Component-SigmaOS-uscan.md)
 - [SigmaOS-utmpdump](Component-SigmaOS-utmpdump.md)
+- [SigmaOS-what-patch](Component-SigmaOS-what-patch.md)
 - [SigmaOS-whereis](Component-SigmaOS-whereis.md)
 - [SigmaOS-which](Component-SigmaOS-which.md)
 - [SigmaOS-zip](Component-SigmaOS-zip.md)
