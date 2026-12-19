@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-mesg](../SigmaOS-mesg)
 - [SigmaOS Home](../Home)

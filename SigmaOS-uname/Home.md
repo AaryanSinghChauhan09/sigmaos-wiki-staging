@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-uname](../SigmaOS-uname)
 - [SigmaOS Home](../Home)

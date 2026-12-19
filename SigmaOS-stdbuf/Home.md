@@ -19,4 +19,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-stdbuf](../SigmaOS-stdbuf)
 - [SigmaOS Home](../Home)

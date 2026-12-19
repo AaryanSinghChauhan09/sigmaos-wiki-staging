@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-base32](../SigmaOS-base32)
 - [SigmaOS Home](../Home)

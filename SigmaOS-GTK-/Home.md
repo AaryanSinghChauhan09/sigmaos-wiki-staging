@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-GTK-](../SigmaOS-GTK-)
 - [SigmaOS Home](../Home)

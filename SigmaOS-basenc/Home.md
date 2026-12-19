@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-basenc](../SigmaOS-basenc)
 - [SigmaOS Home](../Home)

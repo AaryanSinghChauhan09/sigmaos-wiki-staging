@@ -13,4 +13,5 @@ cargo test
 
 ## See Also
 - [SigmaOS-system](../SigmaOS-system/Home)
+- Full component guide: [SigmaOS-bar-widgets](../SigmaOS-bar-widgets)
 - [SigmaOS Home](../Home)

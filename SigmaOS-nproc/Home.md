@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-nproc](../SigmaOS-nproc)
 - [SigmaOS Home](../Home)

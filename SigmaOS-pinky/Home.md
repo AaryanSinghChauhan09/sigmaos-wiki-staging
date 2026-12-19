@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-pinky](../SigmaOS-pinky)
 - [SigmaOS Home](../Home)

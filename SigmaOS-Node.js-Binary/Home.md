@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-Node.js-Binary](../SigmaOS-Node.js-Binary)
 - [SigmaOS Home](../Home)

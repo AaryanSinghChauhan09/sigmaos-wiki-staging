@@ -22,3 +22,8 @@ Candidates: gtk3 gtk4
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-GTK](https://github.com/AaryanSinghChauhan09/SigmaOS-GTK)
+
+## See Also
+
+- Full component guide: [SigmaOS-GTK](../SigmaOS-GTK)
+- [SigmaOS Home](../Home)

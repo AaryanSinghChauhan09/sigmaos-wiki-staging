@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-wall](../SigmaOS-wall)
 - [SigmaOS Home](../Home)

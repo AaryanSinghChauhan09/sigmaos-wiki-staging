@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-chfn](../SigmaOS-chfn)
 - [SigmaOS Home](../Home)

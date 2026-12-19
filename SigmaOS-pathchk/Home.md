@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-pathchk](../SigmaOS-pathchk)
 - [SigmaOS Home](../Home)

@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-pwd](../SigmaOS-pwd)
 - [SigmaOS Home](../Home)

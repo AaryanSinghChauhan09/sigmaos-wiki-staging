@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-sleep](../SigmaOS-sleep)
 - [SigmaOS Home](../Home)

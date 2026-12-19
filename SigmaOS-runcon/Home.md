@@ -12,4 +12,5 @@ cargo test
 ```
 
 ## See Also
+- Full component guide: [SigmaOS-runcon](../SigmaOS-runcon)
 - [SigmaOS Home](../Home)
