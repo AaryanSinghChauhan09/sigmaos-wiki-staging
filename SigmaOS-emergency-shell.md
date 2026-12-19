@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component emergency-shell — No GitHub description is set; component scope remains unclassified.
+Emergency shell environment manager model.
 
 ## Build & Test
 ```sh

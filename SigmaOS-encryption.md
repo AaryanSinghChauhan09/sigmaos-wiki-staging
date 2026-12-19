@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component encryption — No GitHub description is set; component scope remains unclassified.
+AEAD encryption primitives (ChaCha20-Poly1305, AES-256-GCM, PBKDF2) and volume/key management
 
 ## Build & Test
 ```sh

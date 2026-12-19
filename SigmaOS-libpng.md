@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component libpng — No GitHub description is set; component scope remains unclassified.
+Models PNG images, chunks, color types, compression, filtering, and metadata handling.
 
 ## Build & Test
 ```sh

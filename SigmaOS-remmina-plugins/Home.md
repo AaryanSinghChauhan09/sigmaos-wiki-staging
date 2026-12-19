@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component remmina-plugins — No GitHub description is set; component scope remains unclassified.
+Plugin registry: name-keyed plugins behind a trait object, fail-fast duplicate/missing.
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component linux-debian — No GitHub description is set; component scope remains unclassified.
+Real Debian packaging, control-file and dpkg compatibility core.
 
 ## Usage
 ```bash

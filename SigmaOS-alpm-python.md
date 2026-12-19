@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component alpm-python — GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
 
 ## Build & Test
 ```sh

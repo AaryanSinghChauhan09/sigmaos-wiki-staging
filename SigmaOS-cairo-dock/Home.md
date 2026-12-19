@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cairo-dock — GitHub description is a placeholder; component scope remains unclassified.
+Cairo-dock panel applet: position and config model.
 
 ## Build & Test
 ```sh

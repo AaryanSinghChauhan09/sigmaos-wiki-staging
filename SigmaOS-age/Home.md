@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component age — GitHub description is a placeholder; component scope remains unclassified.
+Provides age encryption functionality for file and data encryption, including key generation, encryption, decryption, and recipient management.
 
 ## Build & Test
 ```sh

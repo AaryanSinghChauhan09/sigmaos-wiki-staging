@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component libinput — No GitHub description is set; component scope remains unclassified.
+Libinput-style abstraction over evdev for keyboards, mice, touchpads, touchscreens, and tablets
 
 ## Build & Test
 ```sh

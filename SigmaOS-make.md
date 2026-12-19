@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component make — No GitHub description is set; component scope remains unclassified.
+Models makefiles, targets, dependencies, rules, variables, pattern rules, and build execution.
 
 ## Build & Test
 ```sh

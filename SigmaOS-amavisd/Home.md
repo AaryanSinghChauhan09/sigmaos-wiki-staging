@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component amavisd — GitHub description is a placeholder; component scope remains unclassified.
+Amavisd-new email scanner model.
 
 ## Build & Test
 ```sh

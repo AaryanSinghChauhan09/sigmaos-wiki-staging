@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ly — No GitHub description is set; component scope remains unclassified.
+Ly TTY display-manager config (ly.cfg) parser.
 
 ## Build & Test
 ```sh

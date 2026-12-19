@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component hyprctl — No GitHub description is set; component scope remains unclassified.
+Hyprland IPC socket client (hyprctl command model).
 
 ## Build & Test
 ```sh

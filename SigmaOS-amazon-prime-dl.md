@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component amazon-prime-dl — GitHub description is a placeholder; component scope remains unclassified.
+Amazon Prime video downloader model.
 
 ## Build & Test
 ```sh

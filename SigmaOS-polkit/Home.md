@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component polkit — No GitHub description is set; component scope remains unclassified.
+Polkit action and defaults authorization model.
 
 ## Build & Test
 ```sh

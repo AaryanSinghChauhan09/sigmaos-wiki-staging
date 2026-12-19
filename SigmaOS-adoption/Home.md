@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component adoption — GitHub description is a placeholder; component scope remains unclassified.
+Provides technology adoption tracking for monitoring feature usage, user adoption metrics, and technology lifecycle management.
 
 ## Build & Test
 ```sh

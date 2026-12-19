@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component agile — GitHub description is a placeholder; component scope remains unclassified.
+Agile methodology model.
 
 ## Build & Test
 ```sh

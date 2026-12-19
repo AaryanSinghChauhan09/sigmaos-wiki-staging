@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ammo — GitHub description is a placeholder; component scope remains unclassified.
+Ammunition game model.
 
 ## Build & Test
 ```sh

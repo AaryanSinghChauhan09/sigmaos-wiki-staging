@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component app-launcher — No GitHub description is set; component scope remains unclassified.
+.desktop entry parser and application launcher model.
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component appcode — No GitHub description is set; component scope remains unclassified.
+JetBrains AppCode IDE model.
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component data-validity — GitHub description is a placeholder; component scope remains unclassified.
+Data validity model.
 
 ## Usage
 ```bash

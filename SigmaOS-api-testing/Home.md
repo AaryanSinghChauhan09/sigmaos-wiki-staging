@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component api-testing — No GitHub description is set; component scope remains unclassified.
+API testing model.
 
 ## Build & Test
 ```sh

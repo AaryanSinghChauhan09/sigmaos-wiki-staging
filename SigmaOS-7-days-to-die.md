@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component 7-days-to-die — No GitHub description is set; component scope remains unclassified.
+Survival game model.
 
 ## Build & Test
 ```sh

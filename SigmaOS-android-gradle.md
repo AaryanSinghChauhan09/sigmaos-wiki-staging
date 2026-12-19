@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component android-gradle — GitHub description is a placeholder; component scope remains unclassified.
+Android Gradle build model.
 
 ## Build & Test
 ```sh
