@@ -23,5 +23,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Office** repositories:
 
-- [SigmaOS-libreoffice](../SigmaOS-libreoffice/README.md) — LibreOffice integration
-- [SigmaOS-writer](../SigmaOS-writer/README.md) — Writer integration
+- [SigmaOS-libreoffice](SigmaOS-libreoffice/Home) — LibreOffice integration
+- [SigmaOS-writer](SigmaOS-writer/Home) — Writer integration

@@ -14,8 +14,8 @@ Requires Jupyter.
 
 ## See Also
 
-- [SigmaOS-python](../SigmaOS-python/README.md) — Python runtime
-- [SigmaOS-google-colab](../SigmaOS-google-colab/README.md) — Google Colab
+- [SigmaOS-python](SigmaOS-python/Home) — Python runtime
+- [SigmaOS-google-colab](SigmaOS-google-colab/Home) — Google Colab
 
 ## CLI — `sigmaos-notebooks`
 

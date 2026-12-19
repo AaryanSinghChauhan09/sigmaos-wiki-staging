@@ -24,4 +24,4 @@ Requires OnlyOffice Desktop Editors.
 
 ## See Also
 
-- [SigmaOS-libreoffice-impress](../SigmaOS-libreoffice-impress/README.md) — LibreOffice Impress
+- [SigmaOS-libreoffice-impress](SigmaOS-libreoffice-impress/Home) — LibreOffice Impress

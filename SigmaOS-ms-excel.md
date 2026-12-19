@@ -14,5 +14,5 @@ Requires MS Excel (via Wine/CrossOver) or LibreOffice Calc as alternative.
 
 ## See Also
 
-- [SigmaOS-libreoffice-calc](../SigmaOS-libreoffice-calc/README.md) — LibreOffice Calc
-- [SigmaOS-crossover](../SigmaOS-crossover/README.md) — CrossOver compatibility layer
+- [SigmaOS-libreoffice-calc](SigmaOS-libreoffice-calc/Home) — LibreOffice Calc
+- [SigmaOS-crossover](SigmaOS-crossover/Home) — CrossOver compatibility layer

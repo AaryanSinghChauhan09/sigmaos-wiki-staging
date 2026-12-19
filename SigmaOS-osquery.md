@@ -25,5 +25,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Security** repositories:
 
-- [SigmaOS-audit-log](../SigmaOS-audit-log/README.md) — Audit logging
-- [SigmaOS-fail2ban](../SigmaOS-fail2ban/README.md) — Fail2ban integration
+- [SigmaOS-audit-log](SigmaOS-audit-log/Home) — Audit logging
+- [SigmaOS-fail2ban](SigmaOS-fail2ban/Home) — Fail2ban integration

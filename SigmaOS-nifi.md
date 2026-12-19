@@ -24,4 +24,4 @@ Requires Apache NiFi.
 
 ## See Also
 
-- [SigmaOS-airflow](../SigmaOS-airflow/README.md) — Airflow DAG runner
+- [SigmaOS-airflow](SigmaOS-airflow/Home) — Airflow DAG runner

@@ -14,4 +14,4 @@ Requires Raven tool.
 
 ## See Also
 
-- [SigmaOS-monologue](../SigmaOS-monologue/README.md) — Monologue tool
+- [SigmaOS-monologue](SigmaOS-monologue/Home) — Monologue tool

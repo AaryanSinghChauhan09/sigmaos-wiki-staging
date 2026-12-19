@@ -14,4 +14,4 @@ Requires Python and NiceGUI.
 
 ## See Also
 
-- [SigmaOS-python](../SigmaOS-python/README.md) — Python runtime
+- [SigmaOS-python](SigmaOS-python/Home) — Python runtime

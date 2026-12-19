@@ -24,5 +24,5 @@ Requires Photino CLI.
 
 ## See Also
 
-- [SigmaOS-electron](../SigmaOS-electron/README.md) — Electron framework
-- [SigmaOS-nwjs](../SigmaOS-nwjs/README.md) — NW.js
+- [SigmaOS-electron](SigmaOS-electron/Home) — Electron framework
+- [SigmaOS-nwjs](SigmaOS-nwjs/Home) — NW.js

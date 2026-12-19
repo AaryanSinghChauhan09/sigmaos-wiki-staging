@@ -25,4 +25,4 @@ GPL-3.0-or-later
 
 Related SigmaOS **Desktop** repositories:
 
-- [SigmaOS-text-editor](../SigmaOS-text-editor/README.md) — Text editor
+- [SigmaOS-text-editor](SigmaOS-text-editor/Home) — Text editor

@@ -24,4 +24,4 @@ Requires OnlyOffice Desktop Editors.
 
 ## See Also
 
-- [SigmaOS-libreoffice-calc](../SigmaOS-libreoffice-calc/README.md) — LibreOffice Calc
+- [SigmaOS-libreoffice-calc](SigmaOS-libreoffice-calc/Home) — LibreOffice Calc

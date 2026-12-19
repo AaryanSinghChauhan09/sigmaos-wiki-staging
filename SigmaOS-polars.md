@@ -14,4 +14,4 @@ Requires Python and Polars.
 
 ## See Also
 
-- [SigmaOS-pandas](../SigmaOS-pandas/README.md) — pandas data analysis
+- [SigmaOS-pandas](SigmaOS-pandas/Home) — pandas data analysis

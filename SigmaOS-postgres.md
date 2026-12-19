@@ -14,4 +14,4 @@ Requires PostgreSQL server/client.
 
 ## See Also
 
-- [SigmaOS-rdbms-postgresql](../SigmaOS-rdbms-postgresql/README.md) — PostgreSQL RDBMS wrapper
+- [SigmaOS-rdbms-postgresql](SigmaOS-rdbms-postgresql/Home) — PostgreSQL RDBMS wrapper

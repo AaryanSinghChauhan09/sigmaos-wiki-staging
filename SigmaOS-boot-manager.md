@@ -29,6 +29,6 @@ GPL-3.0-or-later
 
 Related SigmaOS **Boot** repositories:
 
-- [SigmaOS-grub](../SigmaOS-grub/README.md) — GRUB bootloader configuration
-- [SigmaOS-sigma-bootloader](../SigmaOS-sigma-bootloader/README.md) — Modular Rust bootloader
-- [SigmaOS-secureboot](../SigmaOS-secureboot/README.md) — Secure Boot integration
+- [SigmaOS-grub](SigmaOS-grub/Home) — GRUB bootloader configuration
+- [SigmaOS-sigma-bootloader](SigmaOS-sigma-bootloader/Home) — Modular Rust bootloader
+- [SigmaOS-secureboot](SigmaOS-secureboot/Home) — Secure Boot integration

@@ -25,6 +25,6 @@ GPL-3.0-or-later
 
 Related SigmaOS **Data Science** repositories:
 
-- [SigmaOS-python](../SigmaOS-python/README.md) — Python toolchain
-- [SigmaOS-julia](../SigmaOS-julia/README.md) — Julia toolchain
-- [SigmaOS-pandas](../SigmaOS-pandas/README.md) — Pandas integration
+- [SigmaOS-python](SigmaOS-python/Home) — Python toolchain
+- [SigmaOS-julia](SigmaOS-julia/Home) — Julia toolchain
+- [SigmaOS-pandas](SigmaOS-pandas/Home) — Pandas integration

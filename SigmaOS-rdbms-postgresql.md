@@ -24,4 +24,4 @@ Requires PostgreSQL server/client.
 
 ## See Also
 
-- [SigmaOS-postgres](../SigmaOS-postgres/README.md) — PostgreSQL tools
+- [SigmaOS-postgres](SigmaOS-postgres/Home) — PostgreSQL tools

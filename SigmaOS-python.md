@@ -24,5 +24,5 @@ Requires Python 3.
 
 ## See Also
 
-- [SigmaOS-pandas](../SigmaOS-pandas/README.md) — pandas data analysis
-- [SigmaOS-matplotlib](../SigmaOS-matplotlib/README.md) — Matplotlib plotting
+- [SigmaOS-pandas](SigmaOS-pandas/Home) — pandas data analysis
+- [SigmaOS-matplotlib](SigmaOS-matplotlib/Home) — Matplotlib plotting

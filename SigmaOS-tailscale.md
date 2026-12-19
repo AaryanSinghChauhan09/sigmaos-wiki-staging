@@ -24,5 +24,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Networking** repositories:
 
-- [SigmaOS-openvpn](../SigmaOS-openvpn/README.md) — OpenVPN integration
-- [SigmaOS-wireguard](../SigmaOS-wireguard/README.md) — WireGuard integration
+- [SigmaOS-openvpn](SigmaOS-openvpn/Home) — OpenVPN integration
+- [SigmaOS-wireguard](SigmaOS-wireguard/Home) — WireGuard integration

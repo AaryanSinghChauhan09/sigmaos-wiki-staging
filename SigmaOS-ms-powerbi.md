@@ -14,5 +14,5 @@ Requires MS PowerBI (via Wine/CrossOver) or web-based PowerBI.
 
 ## See Also
 
-- [SigmaOS-lookerstudio](../SigmaOS-lookerstudio/README.md) — Looker Studio
-- [SigmaOS-tableau](../SigmaOS-tableau/README.md) — Tableau
+- [SigmaOS-lookerstudio](SigmaOS-lookerstudio/Home) — Looker Studio
+- [SigmaOS-tableau](SigmaOS-tableau/Home) — Tableau

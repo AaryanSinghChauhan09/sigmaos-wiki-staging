@@ -24,5 +24,5 @@ Requires Python and pandas.
 
 ## See Also
 
-- [SigmaOS-matplotlib](../SigmaOS-matplotlib/README.md) — Matplotlib plotting
-- [SigmaOS-polars](../SigmaOS-polars/README.md) — Polars dataframes
+- [SigmaOS-matplotlib](SigmaOS-matplotlib/Home) — Matplotlib plotting
+- [SigmaOS-polars](SigmaOS-polars/Home) — Polars dataframes

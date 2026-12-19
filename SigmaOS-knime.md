@@ -14,4 +14,4 @@ Requires Knime Analytics Platform.
 
 ## See Also
 
-- [SigmaOS-tableau](../SigmaOS-tableau/README.md) — Tableau BI tool
+- [SigmaOS-tableau](SigmaOS-tableau/Home) — Tableau BI tool

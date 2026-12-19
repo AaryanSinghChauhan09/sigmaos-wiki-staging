@@ -24,5 +24,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **ETL** repositories:
 
-- [SigmaOS-airflow](../SigmaOS-airflow/README.md) — Airflow integration
-- [SigmaOS-nifi](../SigmaOS-nifi/README.md) — NiFi integration
+- [SigmaOS-airflow](SigmaOS-airflow/Home) — Airflow integration
+- [SigmaOS-nifi](SigmaOS-nifi/Home) — NiFi integration

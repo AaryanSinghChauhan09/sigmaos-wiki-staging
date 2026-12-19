@@ -14,5 +14,5 @@ Requires Lightdash.
 
 ## See Also
 
-- [SigmaOS-lookerstudio](../SigmaOS-lookerstudio/README.md) — Looker Studio
-- [SigmaOS-metabase](../SigmaOS-rdbms-metabase/README.md) — Metabase
+- [SigmaOS-lookerstudio](SigmaOS-lookerstudio/Home) — Looker Studio
+- [SigmaOS-metabase](SigmaOS-rdbms-metabase/Home) — Metabase

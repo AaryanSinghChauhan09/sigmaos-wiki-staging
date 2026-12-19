@@ -14,4 +14,4 @@ Requires Python and Plotly.
 
 ## See Also
 
-- [SigmaOS-matplotlib](../SigmaOS-matplotlib/README.md) — Matplotlib plotting
+- [SigmaOS-matplotlib](SigmaOS-matplotlib/Home) — Matplotlib plotting

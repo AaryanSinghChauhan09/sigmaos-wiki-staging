@@ -24,5 +24,5 @@ Requires NodeGUI CLI.
 
 ## See Also
 
-- [SigmaOS-electron](../SigmaOS-electron/README.md) — Electron framework
-- [SigmaOS-neutralinojs](../SigmaOS-neutralinojs/README.md) — NeutralinoJS
+- [SigmaOS-electron](SigmaOS-electron/Home) — Electron framework
+- [SigmaOS-neutralinojs](SigmaOS-neutralinojs/Home) — NeutralinoJS

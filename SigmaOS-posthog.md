@@ -14,4 +14,4 @@ Requires PostHog.
 
 ## See Also
 
-- [SigmaOS-mongodb](../SigmaOS-mongodb/README.md) — MongoDB database
+- [SigmaOS-mongodb](SigmaOS-mongodb/Home) — MongoDB database

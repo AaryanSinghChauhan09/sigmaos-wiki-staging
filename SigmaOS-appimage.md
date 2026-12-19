@@ -24,4 +24,4 @@ GPL-3.0-or-later
 
 Related SigmaOS **Packaging** repositories:
 
-- [SigmaOS-flatpak](../SigmaOS-flatpak/README.md) — Flatpak integration
+- [SigmaOS-flatpak](SigmaOS-flatpak/Home) — Flatpak integration

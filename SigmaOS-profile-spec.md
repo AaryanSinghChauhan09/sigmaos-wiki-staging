@@ -15,4 +15,4 @@ JSON schema specification for SigmaOS declarative system profiles.
 ## See Also
 
 - [SigmaOS-system-profile](SigmaOS-system-profile) — Profile resolver
-- [SigmaOS-installer](SigmaOS-installer) — Installation wizard
+- [SigmaOS-installer](SigmaOS-installer/Home) — Installation wizard

@@ -14,4 +14,4 @@ Requires Redash.
 
 ## See Also
 
-- [SigmaOS-rdbms-metabase](../SigmaOS-rdbms-metabase/README.md) — Metabase
+- [SigmaOS-rdbms-metabase](SigmaOS-rdbms-metabase/Home) — Metabase

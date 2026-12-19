@@ -24,5 +24,5 @@ Requires Metabase.
 
 ## See Also
 
-- [SigmaOS-lightdash](../SigmaOS-lightdash/README.md) — Lightdash BI
-- [SigmaOS-rdbms-superset](../SigmaOS-rdbms-superset/README.md) — Apache Superset
+- [SigmaOS-lightdash](SigmaOS-lightdash/Home) — Lightdash BI
+- [SigmaOS-rdbms-superset](SigmaOS-rdbms-superset/Home) — Apache Superset

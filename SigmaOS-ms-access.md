@@ -14,5 +14,5 @@ Requires MS Access (via Wine/CrossOver).
 
 ## See Also
 
-- [SigmaOS-ms-excel](../SigmaOS-ms-excel/README.md) — MS Excel
-- [SigmaOS-crossover](../SigmaOS-crossover/README.md) — CrossOver compatibility layer
+- [SigmaOS-ms-excel](SigmaOS-ms-excel/Home) — MS Excel
+- [SigmaOS-crossover](SigmaOS-crossover/Home) — CrossOver compatibility layer

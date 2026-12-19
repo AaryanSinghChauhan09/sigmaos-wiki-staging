@@ -25,5 +25,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Kernel** repositories:
 
-- [SigmaOS-kernel](../SigmaOS-kernel/README.md) — Kernel design documentation
-- [SigmaOS-scheduler](../SigmaOS-scheduler/README.md) — Process scheduler
+- [SigmaOS-kernel](SigmaOS-kernel/Home) — Kernel design documentation
+- [SigmaOS-scheduler](SigmaOS-scheduler/Home) — Process scheduler

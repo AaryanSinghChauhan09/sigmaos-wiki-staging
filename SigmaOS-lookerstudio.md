@@ -14,4 +14,4 @@ Requires Looker Studio (web-based).
 
 ## See Also
 
-- [SigmaOS-lightdash](../SigmaOS-lightdash/README.md) — Lightdash BI
+- [SigmaOS-lightdash](SigmaOS-lightdash/Home) — Lightdash BI

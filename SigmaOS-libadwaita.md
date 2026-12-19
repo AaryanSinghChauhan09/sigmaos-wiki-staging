@@ -24,4 +24,4 @@ Requires libadwaita development libraries.
 
 ## See Also
 
-- [SigmaOS-gtk-rs](../SigmaOS-gtk-rs/README.md) — GTK bindings
+- [SigmaOS-gtk-rs](SigmaOS-gtk-rs/Home) — GTK bindings

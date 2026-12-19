@@ -25,5 +25,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Kernel** repositories:
 
-- [SigmaOS-kernel](../SigmaOS-kernel/README.md) — Kernel design documentation
-- [SigmaOS-drivers](../SigmaOS-drivers/README.md) — Driver implementations
+- [SigmaOS-kernel](SigmaOS-kernel/Home) — Kernel design documentation
+- [SigmaOS-drivers](SigmaOS-drivers/Home) — Driver implementations

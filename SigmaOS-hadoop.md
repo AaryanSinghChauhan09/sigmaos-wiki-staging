@@ -14,4 +14,4 @@ Requires Apache Hadoop.
 
 ## See Also
 
-- [SigmaOS-pkg-solver](../SigmaOS-pkg-solver/README.md) — Package dependency solver
+- [SigmaOS-pkg-solver](SigmaOS-pkg-solver/Home) — Package dependency solver

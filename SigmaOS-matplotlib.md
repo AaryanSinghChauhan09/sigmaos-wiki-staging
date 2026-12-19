@@ -14,5 +14,5 @@ Requires Python and matplotlib.
 
 ## See Also
 
-- [SigmaOS-pandas](../SigmaOS-pandas/README.md) — pandas data analysis
-- [SigmaOS-plotly](../SigmaOS-plotly/README.md) — Plotly
+- [SigmaOS-pandas](SigmaOS-pandas/Home) — pandas data analysis
+- [SigmaOS-plotly](SigmaOS-plotly/Home) — Plotly

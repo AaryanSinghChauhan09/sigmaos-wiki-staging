@@ -29,6 +29,6 @@ Hardware detection and driver recommendation for SigmaOS. Scans PCI/USB devices,
 - `test_multiple_drivers_registered_aaa`
 
 ## See Also
-- [SigmaOS-installer](SigmaOS-installer)
+- [SigmaOS-installer](SigmaOS-installer/Home)
 - [SigmaOS-efi-boot](SigmaOS-efi-boot)
 - [SigmaOS-sigma-kernel](SigmaOS-sigma-kernel)

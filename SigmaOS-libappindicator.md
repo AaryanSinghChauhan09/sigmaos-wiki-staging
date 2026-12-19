@@ -25,4 +25,4 @@ GPL-3.0-or-later
 
 Related SigmaOS **Desktop** repositories:
 
-- [SigmaOS-desktop-environment](../SigmaOS-desktop-environment/README.md) — Desktop environment
+- [SigmaOS-desktop-environment](SigmaOS-desktop-environment/Home) — Desktop environment

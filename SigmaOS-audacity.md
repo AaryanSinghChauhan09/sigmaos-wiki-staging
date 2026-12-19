@@ -25,4 +25,4 @@ GPL-3.0-or-later
 
 Related SigmaOS **Audio** repositories:
 
-- [SigmaOS-audio-tuner](../SigmaOS-audio-tuner/README.md) — Audio tuner
+- [SigmaOS-audio-tuner](SigmaOS-audio-tuner/Home) — Audio tuner

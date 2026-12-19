@@ -14,4 +14,4 @@ Requires monologue tool.
 
 ## See Also
 
-- [SigmaOS-screenshot](../SigmaOS-screenshot/README.md) — Screenshot tool
+- [SigmaOS-screenshot](SigmaOS-screenshot/Home) — Screenshot tool

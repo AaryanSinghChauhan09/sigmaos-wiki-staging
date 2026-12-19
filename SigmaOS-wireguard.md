@@ -24,5 +24,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Networking** repositories:
 
-- [SigmaOS-openvpn](../SigmaOS-openvpn/README.md) — OpenVPN integration
-- [SigmaOS-tailscale](../SigmaOS-tailscale/README.md) — Tailscale integration
+- [SigmaOS-openvpn](SigmaOS-openvpn/Home) — OpenVPN integration
+- [SigmaOS-tailscale](SigmaOS-tailscale/Home) — Tailscale integration

@@ -24,5 +24,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Graphics** repositories:
 
-- [SigmaOS-gimp](../SigmaOS-gimp/README.md) — GIMP integration
-- [SigmaOS-inkscape](../SigmaOS-inkscape/README.md) — Inkscape integration
+- [SigmaOS-gimp](SigmaOS-gimp/Home) — GIMP integration
+- [SigmaOS-inkscape](SigmaOS-inkscape/Home) — Inkscape integration

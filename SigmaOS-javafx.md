@@ -14,4 +14,4 @@ Requires JavaFX SDK.
 
 ## See Also
 
-- [SigmaOS-java](../SigmaOS-java/README.md) — Java runtime (if exists)
+- [SigmaOS-java](SigmaOS-java/Home) — Java runtime (if exists)

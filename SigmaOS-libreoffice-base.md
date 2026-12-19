@@ -14,4 +14,4 @@ Requires LibreOffice.
 
 ## See Also
 
-- [SigmaOS-libreoffice](../SigmaOS-libreoffice/README.md) — LibreOffice suite
+- [SigmaOS-libreoffice](SigmaOS-libreoffice/Home) — LibreOffice suite

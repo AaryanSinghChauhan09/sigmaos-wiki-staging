@@ -24,5 +24,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Networking** repositories:
 
-- [SigmaOS-wireguard](../SigmaOS-wireguard/README.md) — WireGuard integration
-- [SigmaOS-tailscale](../SigmaOS-tailscale/README.md) — Tailscale integration
+- [SigmaOS-wireguard](SigmaOS-wireguard/Home) — WireGuard integration
+- [SigmaOS-tailscale](SigmaOS-tailscale/Home) — Tailscale integration

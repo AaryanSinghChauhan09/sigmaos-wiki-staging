@@ -24,4 +24,4 @@ Requires OnlyOffice Desktop Editors.
 
 ## See Also
 
-- [SigmaOS-libreoffice-writer](../SigmaOS-libreoffice-writer/README.md) — LibreOffice Writer
+- [SigmaOS-libreoffice-writer](SigmaOS-libreoffice-writer/Home) — LibreOffice Writer

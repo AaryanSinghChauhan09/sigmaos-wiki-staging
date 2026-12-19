@@ -14,4 +14,4 @@ Requires OWE support in network stack.
 
 ## See Also
 
-- [SigmaOS-wifi](../SigmaOS-wifi/README.md) — Wi-Fi management
+- [SigmaOS-wifi](SigmaOS-wifi/Home) — Wi-Fi management

@@ -25,6 +25,6 @@ GPL-3.0-or-later
 
 Related SigmaOS **System** repositories:
 
-- [SigmaOS-init-systemd](../SigmaOS-init-systemd/README.md) — Systemd service units
-- [SigmaOS-init-openrc](../SigmaOS-init-openrc/README.md) — OpenRC init scripts
-- [SigmaOS-init-runit](../SigmaOS-init-runit/README.md) — Runit service directories
+- [SigmaOS-init-systemd](SigmaOS-init-systemd/Home) — Systemd service units
+- [SigmaOS-init-openrc](SigmaOS-init-openrc/Home) — OpenRC init scripts
+- [SigmaOS-init-runit](SigmaOS-init-runit/Home) — Runit service directories

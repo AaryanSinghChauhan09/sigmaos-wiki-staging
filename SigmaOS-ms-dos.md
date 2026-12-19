@@ -14,4 +14,4 @@ Requires DOSBox.
 
 ## See Also
 
-- [SigmaOS-freedos](../SigmaOS-freedos/README.md) — FreeDOS
+- [SigmaOS-freedos](SigmaOS-freedos/Home) — FreeDOS

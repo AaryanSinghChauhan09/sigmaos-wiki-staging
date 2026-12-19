@@ -23,5 +23,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Office** repositories:
 
-- [SigmaOS-libreoffice](../SigmaOS-libreoffice/README.md) — LibreOffice integration
-- [SigmaOS-calc](../SigmaOS-calc/README.md) — Spreadsheet integration
+- [SigmaOS-libreoffice](SigmaOS-libreoffice/Home) — LibreOffice integration
+- [SigmaOS-calc](SigmaOS-calc/Home) — Spreadsheet integration

@@ -14,4 +14,4 @@ Requires Mailspring email client.
 
 ## See Also
 
-- [SigmaOS-thunderbird](../SigmaOS-thunderbird/README.md) — Thunderbird email client
+- [SigmaOS-thunderbird](SigmaOS-thunderbird/Home) — Thunderbird email client

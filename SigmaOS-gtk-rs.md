@@ -14,4 +14,4 @@ Requires GTK development libraries.
 
 ## See Also
 
-- [SigmaOS-libadwaita](../SigmaOS-libadwaita/README.md) — libadwaita UI toolkit
+- [SigmaOS-libadwaita](SigmaOS-libadwaita/Home) — libadwaita UI toolkit

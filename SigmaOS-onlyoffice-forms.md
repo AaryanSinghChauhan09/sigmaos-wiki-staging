@@ -24,4 +24,4 @@ Requires OnlyOffice Desktop Editors.
 
 ## See Also
 
-- [SigmaOS-onlyoffice-document](../SigmaOS-onlyoffice-document/README.md) — OnlyOffice Document
+- [SigmaOS-onlyoffice-document](SigmaOS-onlyoffice-document/Home) — OnlyOffice Document

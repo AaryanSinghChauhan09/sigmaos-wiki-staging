@@ -24,4 +24,4 @@ Requires OnlyOffice Desktop Editors.
 
 ## See Also
 
-- [SigmaOS-zathura](../SigmaOS-zathura/README.md) — Zathura PDF viewer
+- [SigmaOS-zathura](SigmaOS-zathura/Home) — Zathura PDF viewer

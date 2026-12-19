@@ -84,5 +84,5 @@ The component stores its state in `$XDG_STATE_HOME/sigmaos/arch-installer.json` 
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-repo-conf](SigmaOS-repo-conf.md)
-- [SigmaOS-installer](SigmaOS-installer.md)
+- [SigmaOS-installer](SigmaOS-installer/Home)
 - [SigmaOS-localectl](SigmaOS-localectl.md)

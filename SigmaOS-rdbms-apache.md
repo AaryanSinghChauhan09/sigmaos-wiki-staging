@@ -24,4 +24,4 @@ Requires Apache HTTPD.
 
 ## See Also
 
-- [SigmaOS-rdbms-postgresql](../SigmaOS-rdbms-postgresql/README.md) — PostgreSQL
+- [SigmaOS-rdbms-postgresql](SigmaOS-rdbms-postgresql/Home) — PostgreSQL

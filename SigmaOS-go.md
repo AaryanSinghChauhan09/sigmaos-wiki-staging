@@ -25,5 +25,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **Development** repositories:
 
-- [SigmaOS-rust](../SigmaOS-rust/README.md) — Rust toolchain
-- [SigmaOS-python](../SigmaOS-python/README.md) — Python toolchain
+- [SigmaOS-rust](SigmaOS-rust/Home) — Rust toolchain
+- [SigmaOS-python](SigmaOS-python/Home) — Python toolchain

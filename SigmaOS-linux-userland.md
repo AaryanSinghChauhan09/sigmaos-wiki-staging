@@ -25,4 +25,4 @@ GPL-3.0-or-later
 
 Related SigmaOS **System** repositories:
 
-- [SigmaOS-coreutils](../SigmaOS-coreutils/README.md) — Core utilities
+- [SigmaOS-coreutils](SigmaOS-coreutils/Home) — Core utilities
