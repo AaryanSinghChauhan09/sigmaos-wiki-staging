@@ -127,7 +127,7 @@
 - [SigmaOS-skyvia](./SigmaOS-skyvia.md)
 - [SigmaOS-snowflake](./SigmaOS-snowflake.md)
 - [SigmaOS-redis](./SigmaOS-redis)
-- [SigmaOS-rabbitmq](./SigmaOS-rabbitmq)
+- [SigmaOS-rabbitmq](Component-SigmaOS-rabbitmq.md)
 
 ### Runtimes (10)
 - [SigmaOS-java](./SigmaOS-java/Home)
@@ -137,7 +137,7 @@
 - [SigmaOS-r-lang](./SigmaOS-r-lang.md)
 - [SigmaOS-scala](./SigmaOS-scala.md)
 - [SigmaOS-julia](./SigmaOS-julia)
-- [SigmaOS-php](./SigmaOS-php)
+- [SigmaOS-php](Component-SigmaOS-php.md)
 - [SigmaOS-ruby](./SigmaOS-ruby)
 - [SigmaOS-go](./SigmaOS-go)
 

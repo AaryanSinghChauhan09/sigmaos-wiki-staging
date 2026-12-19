@@ -26,5 +26,5 @@ sigmaos-update-manager path                       Show state path
 ## See Also
 
 - [SigmaOS-package-manager](SigmaOS-package-manager.md)
-- [SigmaOS-system-update](SigmaOS-system-update.md)
+- [SigmaOS-system-update](Component-SigmaOS-system-update.md)
 - [SigmaOS-rollback](SigmaOS-rollback.md)

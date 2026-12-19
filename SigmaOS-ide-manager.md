@@ -28,4 +28,4 @@ sigmaos-ide-manager path
 
 - [SigmaOS-vscode](SigmaOS-vscode.md)
 - [SigmaOS-neovim](SigmaOS-neovim.md)
-- [SigmaOS-emacs](SigmaOS-emacs.md)
+- [SigmaOS-emacs](Component-SigmaOS-emacs.md)

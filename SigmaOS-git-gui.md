@@ -25,4 +25,3 @@ GPL-3.0-or-later
 
 Related SigmaOS **Development** repositories:
 
-- [SigmaOS-git](../SigmaOS-git/README.md) — Git command-line wrapper

@@ -23,6 +23,6 @@ sigmaos-accessibility-manager path
 
 ## See Also
 
-- [SigmaOS-screen-reader](SigmaOS-screen-reader.md)
-- [SigmaOS-voice-control](SigmaOS-voice-control.md)
+- [SigmaOS-screen-reader](Component-SigmaOS-screen-reader.md)
+- [SigmaOS-voice-control](Component-SigmaOS-voice-control.md)
 - [SigmaOS-braille](SigmaOS-braille.md)
