@@ -15,6 +15,7 @@
 - [[Rolling-Release]]
 - [[Hardware-Support]]
 - [[Distro-Comparison]]
+- [[handbook/index|User handbook]] — install, FAQ, hardware, Debian-migration guides
 
 ## Editions & Packaging
 
