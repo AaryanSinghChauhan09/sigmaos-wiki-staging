@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | debconf wire protocol (frontend/backend + ConfModule client), selections + question databases, full debconf tool suite |
+| `description` | debconf wire protocol (frontend/backend + ConfModule client), selections + question databases, full debconf tool suite + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debconf.git |
 | `engine` | config |
 | `category` | System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts |
+| `description` | deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper.git |
 | `engine` | system |
 | `category` | System |

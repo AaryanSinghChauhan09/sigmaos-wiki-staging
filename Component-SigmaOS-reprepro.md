@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | reprepro-compatible Debian archive manager: reprepro.conf parser, pool/dists layout, Release header model |
+| `description` | reprepro-compatible Debian archive manager: reprepro.conf parser, pool/dists layout, Release header model, includedeb/includedsc/includechanges ingestion, Packages/Sources/Contents indices + pdiffs, by-hash, GPG signing, conf/override component resolution |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-reprepro.git |
 | `engine` | system |
 | `category` | System |

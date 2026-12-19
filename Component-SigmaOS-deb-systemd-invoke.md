@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d |
+| `description` | deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d + .deb overlay packaging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke.git |
 | `engine` | system |
 | `category` | System |
