@@ -1,4 +1,4 @@
-# SigmaOS Component Inventory
+# Component Inventory
 
 Full inventory of all implemented SigmaOS components. Last updated to reflect Wave 2 (11 improved core components) and Phase 3 (4 desktop components).
 
