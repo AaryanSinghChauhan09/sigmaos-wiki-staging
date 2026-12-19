@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-distribution-testing-infrastructure (legacy pre-rename stub; repo archived). |
+| `description` | SigmaOS component repository |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOps-tdd |
 | `engine` | testing |
 | `category` | System Services |

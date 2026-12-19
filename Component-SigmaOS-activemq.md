@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-msg-queues (archived duplicate). |
+| `description` | Part of SigmaOS multi-repository architecture |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-activemq |
 | `engine` | common_lib |
 | `category` | Developer Tools |

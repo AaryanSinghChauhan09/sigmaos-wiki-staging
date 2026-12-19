@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-linux-userland (archived duplicate). |
+| `description` | SigmaOS component SigmaOS-linux-mint |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-mint |
 | `engine` | distro_reference |
 | `category` | Linux |

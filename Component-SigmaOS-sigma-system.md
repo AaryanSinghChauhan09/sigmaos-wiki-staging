@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-init (archived duplicate). |
+| `description` | SigmaOS sigma-system - modular Rust crate for the SigmaOS system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-system |
 | `engine` | sigmaos_component |
 | `category` | System Services |

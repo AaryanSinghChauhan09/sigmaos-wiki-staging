@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-craft-core (thin scaffold/placeholder; stub removal 2026-12-07). |
+| `description` | Vector drawing app |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-draw2 |
 | `engine` | image_graphics |
 | `category` | Graphics |

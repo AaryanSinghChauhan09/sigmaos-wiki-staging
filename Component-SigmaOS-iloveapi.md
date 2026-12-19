@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-launch (stub removal 2026-12-08). |
+| `description` | SigmaOS component: iloveapi |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iloveapi |
 | `engine` | app_integration |
 | `category` | Applications |

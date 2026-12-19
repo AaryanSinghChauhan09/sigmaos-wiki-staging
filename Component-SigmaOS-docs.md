@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-api-documentation (thin scaffold/placeholder; stub removal 2026-12-07). |
+| `description` | User manual, installation, troubleshooting, architecture, and release guides |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-docs |
 | `engine` | documentation |
 | `category` | Documentation |

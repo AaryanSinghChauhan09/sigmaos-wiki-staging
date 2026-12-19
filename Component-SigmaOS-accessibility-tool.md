@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-accessibility (archived duplicate). |
+| `description` | Accessibility tools: screen reader, magnifier, on-screen keyboard, Orca integration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-tool |
 | `engine` | accessibility |
 | `category` | Accessibility |

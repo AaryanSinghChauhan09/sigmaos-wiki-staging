@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | udev device manager daemon placeholder: device event processing, rules, persistent naming |
+| `description` | SigmaOS device event processor, udev rules engine, and persistent device naming CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-udev.git |
 | `engine` | system |
 | `category` | System |

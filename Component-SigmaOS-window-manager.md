@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-window-management-library (archived duplicate). |
+| `description` | Tiling and stacking window manager for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager |
 | `engine` | window_manager |
 | `category` | Desktop/UI |

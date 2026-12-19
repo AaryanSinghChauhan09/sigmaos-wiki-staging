@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-craft-core (craft suite). |
+| `description` | SigmaOS component SigmaOS-craft-voice |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-voice |
 | `engine` | accessibility |
 | `category` | Accessibility |

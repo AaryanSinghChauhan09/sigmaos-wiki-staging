@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-brand (stub removal 2026-12-08). |
+| `description` | Part of SigmaOS multi-repository architecture |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-branding |
 | `engine` | brand_logo |
 | `category` | Desktop/UI |

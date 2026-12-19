@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-install (thin scaffold/placeholder; stub removal 2026-12-07). |
+| `description` | Alternate installer (ubiquity-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-install2 |
 | `engine` | installer |
 | `category` | Installer |

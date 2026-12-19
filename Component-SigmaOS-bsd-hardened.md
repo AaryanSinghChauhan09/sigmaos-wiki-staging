@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07). |
+| `description` | SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-hardened |
 | `engine` | distro_reference |
 | `category` | BSD |
