@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component agent-policy — GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS component agent-policy — Consolidated into [SigmaOS-auth-agents](../Component-SigmaOS-auth-agents).
 
 ## Build & Test
 ```sh

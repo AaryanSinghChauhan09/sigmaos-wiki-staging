@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component agent-crewai — GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS component agent-crewai — Consolidated into [SigmaOS-herdr](../Component-SigmaOS-herdr).
 
 ## Build & Test
 ```sh

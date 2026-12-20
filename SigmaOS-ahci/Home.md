@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ahci — GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS component ahci — Consolidated into [SigmaOS-kernel](../Component-SigmaOS-kernel).
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component GTK- — GitHub repository has no published branch; component scope remains unclassified.
+SigmaOS component GTK- — Consolidated into [SigmaOS-gtk4](../Component-SigmaOS-gtk4).
 
 ## Build & Test
 ```sh

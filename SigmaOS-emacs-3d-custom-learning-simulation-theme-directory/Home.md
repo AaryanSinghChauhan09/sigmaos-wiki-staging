@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component emacs-3d-custom-learning-simulation-theme-directory — GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS component emacs-3d-custom-learning-simulation-theme-directory — Consolidated into [SigmaOS-emacs-config-directory](../Component-SigmaOS-emacs-config-directory).
 
 ## Build & Test
 ```sh

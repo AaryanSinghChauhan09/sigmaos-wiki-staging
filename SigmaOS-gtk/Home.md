@@ -15,5 +15,5 @@ GTK native toolkit integration for SigmaOS
 - Environment-variable configuration only (no hardcoded credentials)
 
 ## See Also
-- [Full component guide](../SigmaOS-gtk)
+- [Full component guide](../SigmaOS-GTK)
 - [SigmaOS Home](../Home)

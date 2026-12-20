@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component authentication — No GitHub description is set; component scope remains unclassified.
+SigmaOS component authentication — Consolidated into [SigmaOS-auth-agents](../Component-SigmaOS-auth-agents).
 
 ## Build & Test
 ```sh

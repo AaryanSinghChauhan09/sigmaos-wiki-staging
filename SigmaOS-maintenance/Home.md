@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component maintenance — No GitHub description is set; component scope remains unclassified.
+SigmaOS component maintenance — Consolidated into [SigmaOS-cleaner](../Component-SigmaOS-cleaner).
 
 ## Build & Test
 ```sh

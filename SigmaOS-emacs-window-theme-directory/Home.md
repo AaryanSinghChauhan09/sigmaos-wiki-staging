@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component emacs-window-theme-directory — No GitHub description is set; component scope remains unclassified.
+SigmaOS component emacs-window-theme-directory — Consolidated into [SigmaOS-emacs-config-directory](../Component-SigmaOS-emacs-config-directory).
 
 ## Build & Test
 ```sh
