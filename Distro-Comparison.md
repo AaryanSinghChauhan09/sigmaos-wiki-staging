@@ -51,7 +51,6 @@ SigmaOS combines the rolling freshness of Arch, the curated Wayland desktop poli
 - [SigmaOS-rollback](./SigmaOS-rollback)
 - [SigmaOS-jails](./SigmaOS-jails)
 - [SigmaOS-pf-firewall](./SigmaOS-pf-firewall)
-- [SigmaOS-container-engine](./SigmaOS-container-engine)
 
 
 ## Feature Matrix

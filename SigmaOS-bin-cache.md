@@ -25,4 +25,3 @@ Signed reproducible binary package cache — the binary half of SigmaOS's source
 - [SigmaOS-ports](SigmaOS-ports) — ports tree
 - [SigmaOS-build-system](SigmaOS-build-system) — package build system
 - [SigmaOS-pkg-solver](SigmaOS-pkg-solver) — dependency solver
-- [SigmaOS-crypto-keys](SigmaOS-crypto-keys) — key management

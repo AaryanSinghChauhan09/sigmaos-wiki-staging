@@ -20,6 +20,5 @@ Locale, timezone, and i18n configuration for SigmaOS (`#![forbid(unsafe_code)]`)
 - `test_no_locale_set_returns_none_aaa`
 
 ## See Also
-- [SigmaOS-time-sync](SigmaOS-time-sync)
 - [SigmaOS-input-manager](SigmaOS-input-manager)
 - [SigmaOS-sys-declare](SigmaOS-sys-declare)

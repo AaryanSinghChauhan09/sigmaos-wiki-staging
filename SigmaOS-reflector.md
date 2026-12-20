@@ -27,6 +27,5 @@ sigmaos-reflector path                      Show state path
 
 ## See Also
 
-- [SigmaOS-pkg-mirror](SigmaOS-pkg-mirror.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-checkupdates](SigmaOS-checkupdates.md)
