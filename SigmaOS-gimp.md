@@ -25,4 +25,3 @@ GPL-3.0-or-later
 
 Related SigmaOS **Graphics** repositories:
 
-- [SigmaOS-image-editor](../SigmaOS-image-editor/README.md) — Image editor

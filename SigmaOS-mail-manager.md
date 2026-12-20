@@ -26,6 +26,4 @@ sigmaos-mail-manager path
 
 ## See Also
 
-- [SigmaOS-email-client](SigmaOS-email-client.md)
 - [SigmaOS-thunderbird](SigmaOS-thunderbird.md)
-- [SigmaOS-claws-mail](SigmaOS-claws-mail.md)

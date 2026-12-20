@@ -78,9 +78,6 @@ cargo fmt --check
 ```
 
 ## See Also
-- [SigmaOS Home](../Home)
-- [SigmaOS-dpkg-shlibs](../SigmaOS-dpkg-shlibs)
-- [SigmaOS-dpkg-buildapi](../SigmaOS-dpkg-buildapi)
 
 ---
 

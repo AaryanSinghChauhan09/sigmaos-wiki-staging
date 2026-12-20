@@ -16,5 +16,5 @@ the dpkg database, `#MINVER#` version templating, substvars output.
   hash-order debug lines differ).
 
 ## See Also
-- [SigmaOS Home](../../Home)
-- [Component index](../../Component-SigmaOS-dpkg-shlibdeps)
+- [SigmaOS Home](../Home)
+- [Component index](../Component-SigmaOS-dpkg-shlibdeps)

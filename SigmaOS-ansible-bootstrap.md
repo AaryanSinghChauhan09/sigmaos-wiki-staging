@@ -25,4 +25,3 @@ GPL-3.0-or-later
 
 Related SigmaOS **Configuration** repositories:
 
-- [SigmaOS-config-manager](../SigmaOS-config-manager/README.md) — Configuration management

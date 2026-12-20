@@ -137,7 +137,6 @@
 - [SigmaOS-scala](./SigmaOS-scala.md)
 - [SigmaOS-julia](./SigmaOS-julia)
 - [SigmaOS-php](Component-SigmaOS-php.md)
-- [SigmaOS-ruby](./SigmaOS-ruby)
 - [SigmaOS-go](./SigmaOS-go)
 
 ### Suites (4)

@@ -26,4 +26,3 @@ GPL-3.0-or-later
 Related SigmaOS **System** repositories:
 
 - [SigmaOS-utils](SigmaOS-utils/Home) — System utilities
-- [SigmaOS-fileutils](../SigmaOS-fileutils/README.md) — File utilities

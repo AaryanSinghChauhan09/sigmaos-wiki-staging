@@ -49,5 +49,3 @@ cargo fmt --check
 ```
 
 ## See Also
-- [SigmaOS Home](../Home)
-- [SigmaOS-dpkg-scansources](../SigmaOS-dpkg-scansources)

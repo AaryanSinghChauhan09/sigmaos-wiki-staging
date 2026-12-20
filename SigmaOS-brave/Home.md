@@ -41,8 +41,8 @@ Binary detection scans PATH for `brave`, `brave-browser`, `brave-beta`.
 `cargo test` — AAA tests for launch args, duplicate rejection, and policy rendering.
 
 ## See Also
-- [SigmaOS-browser](SigmaOS-browser) — generic browser launcher
-- [SigmaOS-chromium](SigmaOS-chromium) — Chromium component
+- [SigmaOS-browser](../SigmaOS-browser) — generic browser launcher
+- [SigmaOS-chromium](../SigmaOS-chromium) — Chromium component
 - [Registry entry](../Component-SigmaOS-brave)
 - [Full component guide](../SigmaOS-brave)
 - [SigmaOS Home](../Home)

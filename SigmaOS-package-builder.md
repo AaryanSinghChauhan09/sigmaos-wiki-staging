@@ -26,6 +26,5 @@ sigmaos-package-builder path
 
 ## See Also
 
-- [SigmaOS-pkg-mgr](SigmaOS-pkg-mgr.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-apt](SigmaOS-apt.md)

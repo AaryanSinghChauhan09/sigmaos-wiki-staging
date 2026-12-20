@@ -25,6 +25,4 @@ sigmaos-build-manager path
 
 ## See Also
 
-- [SigmaOS-cmake](SigmaOS-cmake.md)
 - [SigmaOS-make](SigmaOS-make.md)
-- [SigmaOS-ninja](SigmaOS-ninja.md)

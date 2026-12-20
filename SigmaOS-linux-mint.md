@@ -25,4 +25,3 @@ GPL-3.0-or-later
 
 Related SigmaOS **Distribution** repositories:
 
-- [SigmaOS-ubuntu](../SigmaOS-ubuntu/README.md) — Ubuntu compatibility

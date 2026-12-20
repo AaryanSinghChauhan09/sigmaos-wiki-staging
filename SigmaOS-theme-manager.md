@@ -24,6 +24,4 @@ sigmaos-theme-manager path
 
 ## See Also
 
-- [SigmaOS-desktop-theme](SigmaOS-desktop-theme.md)
-- [SigmaOS-gtk-settings](SigmaOS-gtk-settings.md)
 - [SigmaOS-icon-theme](Component-SigmaOS-icon-theme.md)

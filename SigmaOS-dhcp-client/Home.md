@@ -56,7 +56,7 @@ GPL-3.0-or-later
 
 ## See Also
 - [SigmaOS Home](../Home)
-- [SigmaOS-network-manager](./SigmaOS-network-manager/Home)
+- [SigmaOS-network-manager](../SigmaOS-network-manager/Home)
 - [Registry entry](../Component-SigmaOS-dhcp-client)
 - [Full component guide](../SigmaOS-dhcp-client)
 

@@ -26,4 +26,3 @@ sigmaos-pacman-conf path
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-reflector](SigmaOS-reflector.md)
-- [SigmaOS-mirrorlist](SigmaOS-mirrorlist.md)

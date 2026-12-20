@@ -25,4 +25,3 @@ GPL-3.0-or-later
 
 Related SigmaOS **Big Data** repositories:
 
-- [SigmaOS-distributed-computing](../SigmaOS-distributed-computing/README.md) — Distributed computing framework
