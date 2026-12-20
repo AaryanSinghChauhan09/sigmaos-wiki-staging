@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - diff2patches (devscripts)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-diff2patches)
+- [Component sub-wiki](SigmaOS-diff2patches/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

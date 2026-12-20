@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4340 declarations**, **4340 distinct component names**, **0 names with repeated declarations**, and **4340 distinct repository URLs**.
+Registry snapshot: **4341 declarations**, **4341 distinct component names**, **0 names with repeated declarations**, and **4341 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3699,6 +3699,7 @@ Registry snapshot: **4340 declarations**, **4340 distinct component names**, **0
 - [SigmaOS-dpkg-deb](Component-SigmaOS-dpkg-deb.md)
 - [SigmaOS-dpkg-distaddfile](Component-SigmaOS-dpkg-distaddfile.md)
 - [SigmaOS-dpkg-divert](Component-SigmaOS-dpkg-divert.md)
+- [SigmaOS-dpkg-genbuilddeps](Component-SigmaOS-dpkg-genbuilddeps.md)
 - [SigmaOS-dpkg-genbuildinfo](Component-SigmaOS-dpkg-genbuildinfo.md)
 - [SigmaOS-dpkg-genchanges](Component-SigmaOS-dpkg-genchanges.md)
 - [SigmaOS-dpkg-gencontrol](Component-SigmaOS-dpkg-gencontrol.md)
