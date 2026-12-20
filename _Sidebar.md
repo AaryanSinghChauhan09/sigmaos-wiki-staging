@@ -1,7 +1,7 @@
 ## SigmaOS
 
 - [[Home]]
-- [[Components.md|Component index]] — generated component index (4,328 entries)
+- [[Components.md|Component index]] — generated component index (4,342 entries)
 - [[Component-Map]] — visual dependency map
 - [[Development-Log]] — milestones and verification evidence
 - [[PARITY_MATRIX]] — capability status vs Arch/Omarchy
