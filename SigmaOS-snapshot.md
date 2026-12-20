@@ -42,4 +42,3 @@ sigmaos-snapshot <action> [options]
 - [SigmaOS-timeshift](SigmaOS-timeshift)
 - [SigmaOS-ab-boot](SigmaOS-ab-boot)
 - [SigmaOS-generations](SigmaOS-generations)
-- [[SigmaOS-snapshot-scheduler]]
