@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4328 declarations**, **4328 distinct component names**, **0 names with repeated declarations**, and **4328 distinct repository URLs**.
+Registry snapshot: **4339 declarations**, **4339 distinct component names**, **0 names with repeated declarations**, and **4339 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3917,6 +3917,7 @@ Registry snapshot: **4328 declarations**, **4328 distinct component names**, **0
 - [SigmaOS-job-manager](Component-SigmaOS-job-manager.md)
 - [SigmaOS-kernel](Component-SigmaOS-kernel.md)
 - [SigmaOS-kernel-apis](Component-SigmaOS-kernel-apis.md)
+- [SigmaOS-kernel-arch](Component-SigmaOS-kernel-arch.md)
 - [SigmaOS-kernel-builder](Component-SigmaOS-kernel-builder.md)
 - [SigmaOS-kernel-call](Component-SigmaOS-kernel-call.md)
 - [SigmaOS-kernel-headers](Component-SigmaOS-kernel-headers.md)
@@ -4040,10 +4041,13 @@ Registry snapshot: **4328 declarations**, **4328 distinct component names**, **0
 - [SigmaOS-b2sum](Component-SigmaOS-b2sum.md)
 - [SigmaOS-balooctl](Component-SigmaOS-balooctl.md)
 - [SigmaOS-baobab](Component-SigmaOS-baobab.md)
+- [SigmaOS-base32](Component-SigmaOS-base32.md)
 - [SigmaOS-base64](Component-SigmaOS-base64.md)
 - [SigmaOS-basename](Component-SigmaOS-basename.md)
+- [SigmaOS-basenc](Component-SigmaOS-basenc.md)
 - [SigmaOS-brightness-control](Component-SigmaOS-brightness-control.md)
 - [SigmaOS-cat](Component-SigmaOS-cat.md)
+- [SigmaOS-chfn](Component-SigmaOS-chfn.md)
 - [SigmaOS-chgrp](Component-SigmaOS-chgrp.md)
 - [SigmaOS-chmod](Component-SigmaOS-chmod.md)
 - [SigmaOS-chown](Component-SigmaOS-chown.md)
@@ -4102,9 +4106,11 @@ Registry snapshot: **4328 declarations**, **4328 distinct component names**, **0
 - [SigmaOS-newgrp](Component-SigmaOS-newgrp.md)
 - [SigmaOS-nice](Component-SigmaOS-nice.md)
 - [SigmaOS-nohup](Component-SigmaOS-nohup.md)
+- [SigmaOS-nproc](Component-SigmaOS-nproc.md)
 - [SigmaOS-numfmt](Component-SigmaOS-numfmt.md)
 - [SigmaOS-od](Component-SigmaOS-od.md)
 - [SigmaOS-paste](Component-SigmaOS-paste.md)
+- [SigmaOS-pathchk](Component-SigmaOS-pathchk.md)
 - [SigmaOS-pr](Component-SigmaOS-pr.md)
 - [SigmaOS-printenv](Component-SigmaOS-printenv.md)
 - [SigmaOS-printf](Component-SigmaOS-printf.md)
@@ -4112,6 +4118,7 @@ Registry snapshot: **4328 declarations**, **4328 distinct component names**, **0
 - [SigmaOS-psmisc](Component-SigmaOS-psmisc.md)
 - [SigmaOS-psutil](Component-SigmaOS-psutil.md)
 - [SigmaOS-ptx](Component-SigmaOS-ptx.md)
+- [SigmaOS-pwd](Component-SigmaOS-pwd.md)
 - [SigmaOS-readlink](Component-SigmaOS-readlink.md)
 - [SigmaOS-realpath](Component-SigmaOS-realpath.md)
 - [SigmaOS-renice](Component-SigmaOS-renice.md)
@@ -4120,15 +4127,18 @@ Registry snapshot: **4328 declarations**, **4328 distinct component names**, **0
 - [SigmaOS-rl-probe-2207](Component-SigmaOS-rl-probe-2207.md)
 - [SigmaOS-rm](Component-SigmaOS-rm.md)
 - [SigmaOS-rmdir](Component-SigmaOS-rmdir.md)
+- [SigmaOS-runcon](Component-SigmaOS-runcon.md)
 - [SigmaOS-runuser](Component-SigmaOS-runuser.md)
 - [SigmaOS-seq](Component-SigmaOS-seq.md)
 - [SigmaOS-shell-autocompletion-framework](Component-SigmaOS-shell-autocompletion-framework.md)
 - [SigmaOS-shred](Component-SigmaOS-shred.md)
 - [SigmaOS-shuf](Component-SigmaOS-shuf.md)
+- [SigmaOS-sleep](Component-SigmaOS-sleep.md)
 - [SigmaOS-sort](Component-SigmaOS-sort.md)
 - [SigmaOS-split](Component-SigmaOS-split.md)
 - [SigmaOS-stall](Component-SigmaOS-stall.md)
 - [SigmaOS-stat](Component-SigmaOS-stat.md)
+- [SigmaOS-stdbuf](Component-SigmaOS-stdbuf.md)
 - [SigmaOS-stty](Component-SigmaOS-stty.md)
 - [SigmaOS-sum](Component-SigmaOS-sum.md)
 - [SigmaOS-sync](Component-SigmaOS-sync.md)
@@ -4145,6 +4155,7 @@ Registry snapshot: **4328 declarations**, **4328 distinct component names**, **0
 - [SigmaOS-tsort](Component-SigmaOS-tsort.md)
 - [SigmaOS-tty](Component-SigmaOS-tty.md)
 - [SigmaOS-umask](Component-SigmaOS-umask.md)
+- [SigmaOS-uname](Component-SigmaOS-uname.md)
 - [SigmaOS-uniq](Component-SigmaOS-uniq.md)
 - [SigmaOS-unlink](Component-SigmaOS-unlink.md)
 - [SigmaOS-uptime](Component-SigmaOS-uptime.md)
