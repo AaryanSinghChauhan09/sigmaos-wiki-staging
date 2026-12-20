@@ -1,5 +1,7 @@
 # Missing Components Status
 
+> **Dated snapshot (Wave 2/3 era).** Several "missing" entries below have since shipped: `SigmaOS-theme` now has a live repository, and the installer entry point is `SigmaOS-live-installer` (there is no `SigmaOS-installer` repo). For current component status see the generated [Components](Components.md) index and each component's `Component-*` page.
+
 ## Wave 2 Core System Components — ✅ ALL IMPLEMENTED
 
 The following 11 components received focused improvement in Wave 2 and are now fully implemented:

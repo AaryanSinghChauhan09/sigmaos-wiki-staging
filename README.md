@@ -214,7 +214,7 @@ All components have Wiki pages in this staging repository. GitHub repositories a
 - **[Development Plan](DEVELOPMENT_PLAN.md)** - Comprehensive development roadmap
 - **[Categories](CATEGORIES.md)** - Component categorization
 - **[Missing Components](MISSING_COMPONENTS.md)** - Status tracking
-- **[Component List](Component-Inventory.md)** - Complete component inventory
+- **[Component List](Component-Inventory.md)** - Early implementation inventory (historical; see [Components](Components.md) for the full registry)
 
 ## Contributing
 

@@ -1,5 +1,7 @@
 # Component Inventory
 
+> **Historical snapshot.** This page reflects the early Wave 1–3 implementation inventory (~30 hand-built components). The registry now tracks **4,328 components** — for the complete, generated catalog see [Components](Components.md) and the per-component [Component-*](Component-SigmaOS-0ad.md) pages. Component maturity is not implied by registry membership; check each component repository's CI and release evidence.
+
 Full inventory of all implemented SigmaOS components. Last updated to reflect Wave 2 (11 improved core components) and Phase 3 (4 desktop components).
 
 ## Summary Table

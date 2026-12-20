@@ -1,5 +1,7 @@
 # SigmaOS Component Categories
 
+> **Early snapshot.** This categorization covers the first ~100 hand-picked components. The registry now tracks **4,328 components** across generated categories — see [Components](Components.md) for the complete index.
+
 ## Core System (5 components - IMPLEMENTED)
 
 - **[Config System](https://github.com/AaryanSinghChauhan09/SigmaOS-config-system)** - Declarative configuration
