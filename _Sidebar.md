@@ -1,31 +1,31 @@
 ## SigmaOS
 
-- [[Home]]
+- [Home](Home.md)
 - [[Components.md|Component index]] — generated component index (4,342 entries)
-- [[Component-Map]] — visual dependency map
-- [[Development-Log]] — milestones and verification evidence
-- [[PARITY_MATRIX]] — capability status vs Arch/Omarchy
-- [[STATUS]]
+- [Component-Map](Component-Map.md) — visual dependency map
+- [Development-Log](Development-Log.md) — milestones and verification evidence
+- [PARITY_MATRIX](PARITY_MATRIX.md) — capability status vs Arch/Omarchy
+- [STATUS](STATUS.md)
 
 ## Guides
 
-- [[Architecture]]
-- [[Development-Guidelines]]
-- [[Security]]
-- [[Rolling-Release]]
-- [[Hardware-Support]]
-- [[Distro-Comparison]]
+- [Architecture](Architecture.md)
+- [Development-Guidelines](Development-Guidelines.md)
+- [Security](Security.md)
+- [Rolling-Release](Rolling-Release.md)
+- [Hardware-Support](Hardware-Support.md)
+- [Distro-Comparison](Distro-Comparison.md)
 - [[handbook/index|User handbook]] — install, FAQ, hardware, Debian-migration guides
 
 ## Editions & Packaging
 
-- [[Distribution-Gap-Plan]]
-- [[Package-Repository]]
-- [[Installation]]
+- [Distribution-Gap-Plan](Distribution-Gap-Plan.md)
+- [Package-Repository](Package-Repository.md)
+- [Installation](Installation.md)
 
 ## Planning
 
-- [[FUTURE_LINUX_BSD_PLAN]]
-- [[Plans-and-Design-Index]]
-- [[FUTURE_COMPONENT_PLAN]]
-- [[DISTRO_INSPIRATION_PLAN]]
+- [FUTURE_LINUX_BSD_PLAN](FUTURE_LINUX_BSD_PLAN.md)
+- [Plans-and-Design-Index](Plans-and-Design-Index.md)
+- [FUTURE_COMPONENT_PLAN](FUTURE_COMPONENT_PLAN.md)
+- [DISTRO_INSPIRATION_PLAN](DISTRO_INSPIRATION_PLAN.md)
