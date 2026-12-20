@@ -1,18 +1,10 @@
 # SigmaOS postgres
 
-> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+> **Status:** registry-declared component — repository not yet published; this page is a placeholder; no implementation, commands, or packages exist yet.
 
 PostgreSQL component for SigmaOS.
 
-## Commands
 
-- `list` - List detected PostgreSQL installations
-- `status` - Check PostgreSQL availability
-- `launch` - Launch PostgreSQL tools
-
-## Installation
-
-Requires PostgreSQL server/client.
 
 ## See Also
 - [Registry entry](Component-SigmaOS-postgres)
