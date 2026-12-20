@@ -30,7 +30,7 @@ sigmaos-update reboot-needed # exit status reflects pending reboot
 ## See Also
 - [Registry entry](Component-SigmaOS-update)
 
-- [[SigmaOS-update-system]]
-- [[SigmaOS-update-notifier]]
-- [[SigmaOS-checkupdates]]
-- [[SigmaOS-doctor]]
+- [SigmaOS-update-system](SigmaOS-update-system)
+- [SigmaOS-update-notifier](SigmaOS-update-notifier)
+- [SigmaOS-checkupdates](SigmaOS-checkupdates)
+- [SigmaOS-doctor](SigmaOS-doctor)

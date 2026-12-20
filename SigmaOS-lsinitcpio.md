@@ -19,5 +19,5 @@ hardlink/symlink targets, compute per-kind stats, and detect the
 ## See Also
 - [Registry entry](Component-SigmaOS-lsinitcpio)
 
-- [[SigmaOS-mkinitcpio]] — initramfs image builder
-- [[SigmaOS-ISO]] — archiso profile wiring
+- [SigmaOS-mkinitcpio](SigmaOS-mkinitcpio) — initramfs image builder
+- [SigmaOS-ISO](SigmaOS-ISO) — archiso profile wiring

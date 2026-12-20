@@ -39,7 +39,7 @@ sigmaos-doctor --help   # show usage
 ## See Also
 - [Registry entry](Component-SigmaOS-doctor)
 
-- [[SigmaOS-update-system]]
-- [[SigmaOS-pkg-solver]]
-- [[SigmaOS-luks]]
-- [[SigmaOS-tpm]]
+- [SigmaOS-update-system](SigmaOS-update-system)
+- [SigmaOS-pkg-solver](SigmaOS-pkg-solver)
+- [SigmaOS-luks](SigmaOS-luks)
+- [SigmaOS-tpm](SigmaOS-tpm)

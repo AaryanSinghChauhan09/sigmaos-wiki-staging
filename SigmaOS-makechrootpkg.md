@@ -21,6 +21,6 @@ reproducible build environment.
 ## See Also
 - [Registry entry](Component-SigmaOS-makechrootpkg)
 
-- [[SigmaOS-abs]] — repo-level build ordering
-- [[SigmaOS-makepkg]] — single-package build
-- [[SigmaOS-container-runtime]] — container isolation alternative
+- [SigmaOS-abs](SigmaOS-abs) — repo-level build ordering
+- [SigmaOS-makepkg](SigmaOS-makepkg) — single-package build
+- [SigmaOS-container-runtime](SigmaOS-container-runtime) — container isolation alternative

@@ -43,8 +43,8 @@ sigmaos-downgrade --dry-run firefox
 
 ## See Also
 - [Registry entry](Component-SigmaOS-downgrade)
-- [[SigmaOS-update-system]]
-- [[SigmaOS-generations]]
-- [[SigmaOS-pacman]]
-- [[SigmaOS-btrfs-subvols]]
-- [[SigmaOS-zfs-snapshots]]
+- [SigmaOS-update-system](SigmaOS-update-system)
+- [SigmaOS-generations](SigmaOS-generations)
+- [SigmaOS-pacman](SigmaOS-pacman)
+- [SigmaOS-btrfs-subvols](SigmaOS-btrfs-subvols)
+- [SigmaOS-zfs-snapshots](SigmaOS-zfs-snapshots)

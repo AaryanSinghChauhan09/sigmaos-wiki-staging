@@ -18,5 +18,5 @@ sigmaos-luks status
 ```
 
 ## See Also
-- [[SigmaOS-system-profile]]
-- [[SigmaOS-snapshot]]
+- [SigmaOS-system-profile](../SigmaOS-system-profile)
+- [SigmaOS-snapshot](../SigmaOS-snapshot)

@@ -41,6 +41,6 @@ sigmaos-expac '%n\t%v\t%l' --installed
 
 ## See Also
 - [Registry entry](Component-SigmaOS-expac)
-- [[SigmaOS-pacman]]
-- [[SigmaOS-pkg-solver]]
-- [[SigmaOS-pkgfile]]
+- [SigmaOS-pacman](SigmaOS-pacman)
+- [SigmaOS-pkg-solver](SigmaOS-pkg-solver)
+- [SigmaOS-pkgfile](SigmaOS-pkgfile)

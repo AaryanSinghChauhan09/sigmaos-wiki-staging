@@ -12,5 +12,5 @@ TPM 2.0 utility wrapper for SigmaOS.
 
 ## See Also
 - [Registry entry](Component-SigmaOS-tpm)
-- [[SigmaOS-secureboot]]
-- [[SigmaOS-kernel-generic]]
+- [SigmaOS-secureboot](SigmaOS-secureboot)
+- [SigmaOS-kernel-generic](SigmaOS-kernel-generic)

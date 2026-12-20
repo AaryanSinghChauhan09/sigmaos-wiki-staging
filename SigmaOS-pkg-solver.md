@@ -95,7 +95,7 @@ Package record:
 
 ## See Also
 - [Registry entry](Component-SigmaOS-pkg-solver)
-- [[SigmaOS-pkg-core]]
-- [[SigmaOS-pm]]
-- [[SigmaOS-pacman]]
-- [[SigmaOS-apt]]
+- [SigmaOS-pkg-core](SigmaOS-pkg-core)
+- [SigmaOS-pm](SigmaOS-pm)
+- [SigmaOS-pacman](SigmaOS-pacman)
+- [SigmaOS-apt](SigmaOS-apt)

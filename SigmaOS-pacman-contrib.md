@@ -37,6 +37,6 @@ sigmaos-pacman-contrib pacdiff
 
 ## See Also
 - [Registry entry](Component-SigmaOS-pacman-contrib)
-- [[SigmaOS-pacman]]
-- [[SigmaOS-makepkg]]
-- [[SigmaOS-namcap]]
+- [SigmaOS-pacman](SigmaOS-pacman)
+- [SigmaOS-makepkg](SigmaOS-makepkg)
+- [SigmaOS-namcap](SigmaOS-namcap)

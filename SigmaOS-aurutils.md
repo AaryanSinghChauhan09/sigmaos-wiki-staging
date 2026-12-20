@@ -41,6 +41,6 @@ sigmaos-aurutils -Qm
 
 ## See Also
 - [Registry entry](Component-SigmaOS-aurutils)
-- [[SigmaOS-yay]]
-- [[SigmaOS-pacman]]
-- [[SigmaOS-makepkg]]
+- [SigmaOS-yay](SigmaOS-yay)
+- [SigmaOS-pacman](SigmaOS-pacman)
+- [SigmaOS-makepkg](SigmaOS-makepkg)

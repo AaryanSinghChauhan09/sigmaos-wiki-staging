@@ -20,6 +20,6 @@ generation for GRUB, systemd-boot, syslinux, and limine.
 ## See Also
 - [Registry entry](Component-SigmaOS-kernel-install)
 
-- [[SigmaOS-mkinitcpio]] — initramfs production
-- [[SigmaOS-boot-manager]] — boot entry registration
-- [[SigmaOS-kernel]] — kernel builds
+- [SigmaOS-mkinitcpio](SigmaOS-mkinitcpio) — initramfs production
+- [SigmaOS-boot-manager](SigmaOS-boot-manager) — boot entry registration
+- [SigmaOS-kernel](SigmaOS-kernel) — kernel builds

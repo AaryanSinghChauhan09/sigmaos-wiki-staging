@@ -18,5 +18,5 @@ sigmaos-bootctl list
 ```
 
 ## See Also
-- [[SigmaOS-kernel-generic]]
-- [[SigmaOS-init-systemd]]
+- [SigmaOS-kernel-generic](../SigmaOS-kernel-generic)
+- [SigmaOS-init-systemd](../SigmaOS-init-systemd)

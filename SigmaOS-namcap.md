@@ -36,6 +36,6 @@ sigmaos-namcap --rules deps,scripts /path/to/package.pkg.tar.zst
 
 ## See Also
 - [Registry entry](Component-SigmaOS-namcap)
-- [[SigmaOS-makepkg]]
-- [[SigmaOS-pacman-contrib]]
-- [[SigmaOS-pkg-solver]]
+- [SigmaOS-makepkg](SigmaOS-makepkg)
+- [SigmaOS-pacman-contrib](SigmaOS-pacman-contrib)
+- [SigmaOS-pkg-solver](SigmaOS-pkg-solver)

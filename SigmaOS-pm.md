@@ -33,12 +33,12 @@ Tracks installed packages in the SigmaOS solver DB at
 
 ## See Also
 - [Registry entry](Component-SigmaOS-pm)
-- [[SigmaOS-pkg-solver]]
-- [[SigmaOS-pkg-core]]
-- [[SigmaOS-pacman]]
-- [[SigmaOS-apt]]
-- [[SigmaOS-dnf]]
-- [[SigmaOS-emerge]]
-- [[SigmaOS-xbps]]
-- [[SigmaOS-zypper]]
-- [[SigmaOS-pkgsrc]]
+- [SigmaOS-pkg-solver](SigmaOS-pkg-solver)
+- [SigmaOS-pkg-core](SigmaOS-pkg-core)
+- [SigmaOS-pacman](SigmaOS-pacman)
+- [SigmaOS-apt](SigmaOS-apt)
+- [SigmaOS-dnf](SigmaOS-dnf)
+- [SigmaOS-emerge](SigmaOS-emerge)
+- [SigmaOS-xbps](SigmaOS-xbps)
+- [SigmaOS-zypper](SigmaOS-zypper)
+- [SigmaOS-pkgsrc](SigmaOS-pkgsrc)

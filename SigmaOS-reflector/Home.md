@@ -18,6 +18,6 @@ sigmaos-reflector update
 ```
 
 ## See Also
-- [[SigmaOS-apt]]
-- [[SigmaOS-pacman]]
-- [[SigmaOS-dnf]]
+- [SigmaOS-apt](../SigmaOS-apt)
+- [SigmaOS-pacman](../SigmaOS-pacman)
+- [SigmaOS-dnf](../SigmaOS-dnf)

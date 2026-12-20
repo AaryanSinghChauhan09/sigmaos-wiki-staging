@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | [[SigmaOS-pm]] - Package manager dispatcher [[SigmaOS-pkg-solver]] - Dependency solver |
+| `description` | [SigmaOS-pm](SigmaOS-pm) - Package manager dispatcher [SigmaOS-pkg-solver](SigmaOS-pkg-solver) - Dependency solver |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg |
 | `engine` | package_manager |
 | `category` | Package Management |

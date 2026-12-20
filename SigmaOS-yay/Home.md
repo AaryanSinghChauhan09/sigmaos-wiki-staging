@@ -19,5 +19,5 @@ sigmaos-yay install <package>
 
 ## See Also
 - [[SigmaOS-sigma-aur]]
-- [[SigmaOS-pkg-solver]]
-- [[SigmaOS-pm]]
+- [SigmaOS-pkg-solver](../SigmaOS-pkg-solver)
+- [SigmaOS-pm](../SigmaOS-pm)

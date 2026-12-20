@@ -38,5 +38,5 @@ sigmaos-menu --update
 ## See Also
 - [Registry entry](Component-SigmaOS-menu)
 - [[SigmaOS-theme-picker]]
-- [[SigmaOS-update-system]]
-- [[SigmaOS-system-profile]]
+- [SigmaOS-update-system](SigmaOS-update-system)
+- [SigmaOS-system-profile](SigmaOS-system-profile)

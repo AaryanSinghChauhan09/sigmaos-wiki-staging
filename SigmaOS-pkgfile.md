@@ -42,6 +42,6 @@ sigmaos-pkgfile --list firefox
 
 ## See Also
 - [Registry entry](Component-SigmaOS-pkgfile)
-- [[SigmaOS-pacman]]
-- [[SigmaOS-pm]]
-- [[SigmaOS-pkg-solver]]
+- [SigmaOS-pacman](SigmaOS-pacman)
+- [SigmaOS-pm](SigmaOS-pm)
+- [SigmaOS-pkg-solver](SigmaOS-pkg-solver)
