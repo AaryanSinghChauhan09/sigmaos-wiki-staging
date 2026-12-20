@@ -41,6 +41,7 @@ sigmaos-pkgfile --list firefox
 | `--repo <name>` | Search specific repository |
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pkgfile)
 - [[SigmaOS-pacman]]
 - [[SigmaOS-pm]]
 - [[SigmaOS-pkg-solver]]

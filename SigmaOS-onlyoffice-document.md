@@ -7,6 +7,7 @@ OnlyOffice Document — collaborative document editing.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-onlyoffice-document)
 - [SigmaOS Home](Home)
 # SigmaOS onlyoffice-document
 

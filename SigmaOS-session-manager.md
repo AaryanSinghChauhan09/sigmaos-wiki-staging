@@ -21,6 +21,7 @@ Login session and multi-seat management for SigmaOS (`#![forbid(unsafe_code)]`).
 - `test_multi_seat_isolation_aaa`
 
 ## See Also
+- [Registry entry](Component-SigmaOS-session-manager)
 - [SigmaOS-user-manager](SigmaOS-user-manager)
 - [SigmaOS-screensaver](SigmaOS-screensaver)
 - [SigmaOS-power-manager](SigmaOS-power-manager)

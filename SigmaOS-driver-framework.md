@@ -22,6 +22,7 @@ cargo fmt --check
 GPL-3.0-or-later
 
 ## See Also
+- [Registry entry](Component-SigmaOS-driver-framework)
 
 Related SigmaOS **Kernel** repositories:
 

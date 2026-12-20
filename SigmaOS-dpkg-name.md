@@ -24,6 +24,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-dpkg-name)
 - [SigmaOS-dpkg-scan](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan)
 - [SigmaOS-dpkg-architecture](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture)
 

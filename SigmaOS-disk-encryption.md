@@ -23,5 +23,6 @@ sigmaos-disk-encryption path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-disk-encryption)
 
 - [SigmaOS-luks](SigmaOS-luks.md)

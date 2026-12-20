@@ -27,6 +27,7 @@ Unified EFI boot entry manager with generation-aware ordering. Maintains `BootEn
 ## Tests: 6 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-efi-boot)
 - [SigmaOS-atomic-root](SigmaOS-atomic-root)
 - [SigmaOS-rollback](SigmaOS-rollback)
 - [SigmaOS-initramfs](SigmaOS-initramfs)

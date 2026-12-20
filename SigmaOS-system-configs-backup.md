@@ -12,6 +12,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-system-configs-backup)
 - [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system)
 
 ---

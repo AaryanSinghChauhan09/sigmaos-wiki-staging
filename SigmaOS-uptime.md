@@ -26,6 +26,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-uptime)
 - [SigmaOS-thermal-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-manager)
 - [SigmaOS-process-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-process-manager)
 - [SigmaOS-audit-log](https://github.com/AaryanSinghChauhan09/SigmaOS-audit-log)

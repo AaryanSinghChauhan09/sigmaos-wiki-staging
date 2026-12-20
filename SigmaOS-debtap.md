@@ -14,6 +14,7 @@ sigmaos-debtap --help
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-debtap)
 
 - [Home](Home.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)

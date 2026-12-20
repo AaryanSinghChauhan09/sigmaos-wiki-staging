@@ -24,5 +24,6 @@ sigmaos-build-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-build-manager)
 
 - [SigmaOS-make](SigmaOS-make.md)

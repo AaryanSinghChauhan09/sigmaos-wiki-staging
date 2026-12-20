@@ -26,6 +26,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-battery)
 - [SigmaOS-thermal-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-manager)
 - [SigmaOS-powertop](https://github.com/AaryanSinghChauhan09/SigmaOS-powertop)
 - [SigmaOS-uptime](https://github.com/AaryanSinghChauhan09/SigmaOS-uptime)

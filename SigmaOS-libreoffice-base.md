@@ -13,5 +13,6 @@ LibreOffice Base component for SigmaOS.
 Requires LibreOffice.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-libreoffice-base)
 
 - [SigmaOS-libreoffice](SigmaOS-libreoffice/Home) — LibreOffice suite

@@ -13,5 +13,6 @@ LibreOffice Impress component for SigmaOS.
 Requires LibreOffice.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-libreoffice-impress)
 
 - [SigmaOS-libreoffice](SigmaOS-libreoffice/Home) — LibreOffice suite

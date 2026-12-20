@@ -31,6 +31,7 @@ sigmaos-changelog path
 GPL-3.0-or-later
 
 ## See Also
+- [Registry entry](Component-SigmaOS-changelog)
 
 Related SigmaOS **System** repositories:
 

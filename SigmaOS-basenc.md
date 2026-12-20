@@ -16,6 +16,7 @@ cargo test
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-basenc](https://github.com/AaryanSinghChauhan09/SigmaOS-basenc)
 
 ## See Also
+- [Registry entry](Component-SigmaOS-basenc)
 
 - [Sub-wiki home](SigmaOS-basenc/Home)
 - [SigmaOS Home](Home)

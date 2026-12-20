@@ -28,6 +28,7 @@ sigmaos-battery-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-battery-manager)
 
 - [SigmaOS-power-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager)
 - [SigmaOS-upower](https://github.com/AaryanSinghChauhan09/SigmaOS-upower)

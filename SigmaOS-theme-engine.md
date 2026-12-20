@@ -21,6 +21,7 @@ Theme and color scheme management for SigmaOS desktop (`#![forbid(unsafe_code)]`
 - `test_no_active_theme_returns_none_aaa`
 
 ## See Also
+- [Registry entry](Component-SigmaOS-theme-engine)
 - [SigmaOS-font-manager](SigmaOS-font-manager)
 - [SigmaOS-display-manager](SigmaOS-display-manager)
 - [SigmaOS-themes-intros](SigmaOS-themes-intros)

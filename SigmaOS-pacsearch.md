@@ -42,6 +42,7 @@ With no `pacman` on PATH, searches run against
 case-insensitive description match). `--info` prints full records.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pacsearch)
 
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
 - [SigmaOS-expac](SigmaOS-expac.md)

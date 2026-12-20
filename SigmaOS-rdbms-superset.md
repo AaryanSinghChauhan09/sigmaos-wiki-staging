@@ -7,6 +7,7 @@ RDBMS Superset — visual analytics on relational databases.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-rdbms-superset)
 - [SigmaOS Home](Home)
 # SigmaOS rdbms-superset
 

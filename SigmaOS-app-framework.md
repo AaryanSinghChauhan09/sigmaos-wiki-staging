@@ -12,6 +12,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-app-framework)
 - [SigmaOS-theme-engine](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-engine)
 - [SigmaOS-compositor](https://github.com/AaryanSinghChauhan09/SigmaOS-compositor)
 

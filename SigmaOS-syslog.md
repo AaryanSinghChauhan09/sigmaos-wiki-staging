@@ -31,6 +31,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-syslog)
 - [SigmaOS-audit-log](https://github.com/AaryanSinghChauhan09/SigmaOS-audit-log)
 - [SigmaOS-logrotate](https://github.com/AaryanSinghChauhan09/SigmaOS-logrotate)
 - [SigmaOS-system-logger](https://github.com/AaryanSinghChauhan09/SigmaOS-system-logger)

@@ -19,3 +19,8 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-sosreport](https://github.com/AaryanSinghChauhan09/SigmaOS-sosreport)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-sosreport)
+- [SigmaOS Home](Home)

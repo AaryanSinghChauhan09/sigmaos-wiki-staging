@@ -6,6 +6,7 @@
 SigmaOS component theme-sync-Wiki — Wiki documentation repository for SigmaOS-theme-sync
 
 ## See Also
+- [Registry entry](Component-SigmaOS-theme-sync-Wiki)
 - [SigmaOS-theme-sync](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-sync)
 
 ---

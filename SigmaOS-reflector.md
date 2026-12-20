@@ -26,6 +26,7 @@ sigmaos-reflector path                      Show state path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-reflector)
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-checkupdates](SigmaOS-checkupdates.md)

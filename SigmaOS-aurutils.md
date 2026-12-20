@@ -40,6 +40,7 @@ sigmaos-aurutils -Qm
 | `-Rns` | Remove AUR package |
 
 ## See Also
+- [Registry entry](Component-SigmaOS-aurutils)
 - [[SigmaOS-yay]]
 - [[SigmaOS-pacman]]
 - [[SigmaOS-makepkg]]

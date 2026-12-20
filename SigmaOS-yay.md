@@ -22,6 +22,7 @@ sigmaos-yay path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-yay)
 
 - [SigmaOS-aur](SigmaOS-aur.md)
 - [SigmaOS-aurutils](SigmaOS-aurutils.md)

@@ -26,6 +26,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-netcat)
 - [SigmaOS-nmap](https://github.com/AaryanSinghChauhan09/SigmaOS-nmap)
 - [SigmaOS-pf-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-pf-firewall)
 - [SigmaOS-network-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager)

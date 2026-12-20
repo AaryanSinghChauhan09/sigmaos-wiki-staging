@@ -81,6 +81,7 @@ The component stores its state in `$XDG_STATE_HOME/sigmaos/arch-installer.json` 
 - `f2fs` - Flash-friendly filesystem
 
 ## See Also
+- [Registry entry](Component-SigmaOS-installer-config)
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-repo-conf](SigmaOS-repo-conf.md)

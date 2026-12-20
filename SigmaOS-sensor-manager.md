@@ -30,6 +30,7 @@ sigmaos-sensor-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-sensor-manager)
 
 - [SigmaOS-hwmon](https://github.com/AaryanSinghChauhan09/SigmaOS-hwmon)
 - [SigmaOS-lm-sensors](https://github.com/AaryanSinghChauhan09/SigmaOS-lm-sensors)

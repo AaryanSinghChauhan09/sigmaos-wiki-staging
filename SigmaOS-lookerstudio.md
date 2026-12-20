@@ -13,5 +13,6 @@ Looker Studio component for SigmaOS.
 Requires Looker Studio (web-based).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-lookerstudio)
 
 - [SigmaOS-lightdash](SigmaOS-lightdash/Home) — Lightdash BI

@@ -29,6 +29,7 @@ sigmaos-audit-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-audit-manager)
 
 - [SigmaOS-system-logger](https://github.com/AaryanSinghChauhan09/SigmaOS-system-logger)
 - [SigmaOS-security-scanner](https://github.com/AaryanSinghChauhan09/SigmaOS-security-scanner)

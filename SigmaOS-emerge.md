@@ -25,6 +25,7 @@ sigmaos-emerge depclean               Remove unused dependencies
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-emerge)
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-apt](SigmaOS-apt.md)

@@ -13,5 +13,6 @@ LibreOffice Math component for SigmaOS.
 Requires LibreOffice.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-libreoffice-math)
 
 - [SigmaOS-libreoffice](SigmaOS-libreoffice/Home) — LibreOffice suite

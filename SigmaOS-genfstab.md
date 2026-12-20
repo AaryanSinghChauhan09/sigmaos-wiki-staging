@@ -52,6 +52,7 @@ sigmaos-genfstab render
 - `ntfs` - NTFS filesystem
 
 ## See Also
+- [Registry entry](Component-SigmaOS-genfstab)
 
 - [SigmaOS-chroot](SigmaOS-chroot.md)
 - [SigmaOS-installer-config](SigmaOS-installer-config.md)

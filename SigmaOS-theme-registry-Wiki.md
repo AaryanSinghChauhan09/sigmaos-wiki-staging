@@ -6,6 +6,7 @@
 SigmaOS component theme-registry-Wiki — Wiki documentation repository for SigmaOS-theme-registry
 
 ## See Also
+- [Registry entry](Component-SigmaOS-theme-registry-Wiki)
 - [SigmaOS-theme-registry](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry)
 
 ---

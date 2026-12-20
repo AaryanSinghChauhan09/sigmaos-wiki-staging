@@ -36,6 +36,7 @@ sigmaos-menu --update
 - SigmaOS tools (optional but recommended)
 
 ## See Also
+- [Registry entry](Component-SigmaOS-menu)
 - [[SigmaOS-theme-picker]]
 - [[SigmaOS-update-system]]
 - [[SigmaOS-system-profile]]

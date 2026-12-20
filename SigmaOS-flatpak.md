@@ -31,6 +31,7 @@ applications in the SigmaOS solver database.
 - Exit codes: `0` success, `1` failure, `2` usage error.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-flatpak)
 
 - [[SigmaOS-pkg-solver]]
 - [[SigmaOS-pm]]

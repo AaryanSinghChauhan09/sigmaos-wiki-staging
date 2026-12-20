@@ -74,6 +74,7 @@ The component manages the following locale variables:
 - `LC_TIME` - Time/date formatting
 
 ## See Also
+- [Registry entry](Component-SigmaOS-localectl)
 
 - [SigmaOS-installer-config](SigmaOS-installer-config.md)
 - [SigmaOS-pacman-keyring](SigmaOS-pacman-keyring.md)

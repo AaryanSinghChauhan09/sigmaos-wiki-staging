@@ -12,6 +12,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-live-installer)
 - [SigmaOS-filesystem](https://github.com/AaryanSinghChauhan09/SigmaOS-filesystem)
 - [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system)
 

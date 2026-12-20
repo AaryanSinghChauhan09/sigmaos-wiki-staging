@@ -18,6 +18,7 @@ generation for GRUB, systemd-boot, syslinux, and limine.
 - `render_entry()` — per-bootloader entry text
 
 ## See Also
+- [Registry entry](Component-SigmaOS-kernel-install)
 
 - [[SigmaOS-mkinitcpio]] — initramfs production
 - [[SigmaOS-boot-manager]] — boot entry registration

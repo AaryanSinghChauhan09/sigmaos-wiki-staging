@@ -23,6 +23,7 @@ Declarative capability-based privilege reduction. After initialization, a proces
 ## Tests: 5 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pledge-caps)
 - [SigmaOS-jails](SigmaOS-jails)
 - [SigmaOS-pf-firewall](SigmaOS-pf-firewall)
 - [SigmaOS-atomic-root](SigmaOS-atomic-root)

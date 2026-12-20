@@ -19,6 +19,7 @@ reproducible build environment.
 - `plan_summary()` — deterministic dry-run output
 
 ## See Also
+- [Registry entry](Component-SigmaOS-makechrootpkg)
 
 - [[SigmaOS-abs]] — repo-level build ordering
 - [[SigmaOS-makepkg]] — single-package build

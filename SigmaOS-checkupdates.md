@@ -14,6 +14,7 @@ sigmaos-checkupdates --help
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-checkupdates)
 
 - [Home](Home.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)

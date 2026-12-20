@@ -13,5 +13,6 @@ Knime analytics platform component for SigmaOS.
 Requires Knime Analytics Platform.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-knime)
 
 - [SigmaOS-tableau](SigmaOS-tableau/Home) — Tableau BI tool

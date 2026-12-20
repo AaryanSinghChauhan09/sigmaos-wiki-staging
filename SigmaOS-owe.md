@@ -13,5 +13,6 @@ OWE (Opportunistic Wireless Encryption) protocol component for SigmaOS.
 Requires OWE support in network stack.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-owe)
 
 - [SigmaOS-wifi](SigmaOS-wifi/Home) — Wi-Fi management

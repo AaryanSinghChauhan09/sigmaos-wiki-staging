@@ -24,6 +24,7 @@ sigmaos-thermal-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-thermal-manager)
 
 - [SigmaOS-sensor-manager](SigmaOS-sensor-manager.md)
 - [SigmaOS-fan-control](SigmaOS-fan-control.md)

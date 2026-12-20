@@ -26,6 +26,7 @@ cargo fmt --check
 GPL-3.0-or-later
 
 ## See Also
+- [Registry entry](Component-SigmaOS-boot-manager)
 
 Related SigmaOS **Boot** repositories:
 

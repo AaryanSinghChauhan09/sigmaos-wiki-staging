@@ -28,6 +28,7 @@ sigmaos-update reboot-needed # exit status reflects pending reboot
   `reboot-needed`.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-update)
 
 - [[SigmaOS-update-system]]
 - [[SigmaOS-update-notifier]]

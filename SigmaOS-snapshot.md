@@ -36,6 +36,7 @@ sigmaos-snapshot <action> [options]
 - `btrfs-progs`; `rsync` recommended for file-level operations
 
 ## See Also
+- [Registry entry](Component-SigmaOS-snapshot)
 
 - [[SigmaOS-btrfs-subvols]]
 - [[SigmaOS-timeshift]]

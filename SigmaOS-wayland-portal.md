@@ -18,6 +18,7 @@ Sandboxed desktop portal. Applications inside SigmaOS jails communicate with the
 ## Tests: 6 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-wayland-portal)
 - [SigmaOS-jails](SigmaOS-jails)
 - [SigmaOS-pledge-caps](SigmaOS-pledge-caps)
 - [SigmaOS-pf-firewall](SigmaOS-pf-firewall)

@@ -26,6 +26,7 @@ sigmaos-dnf history                 Show transaction history
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-dnf)
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-apt](SigmaOS-apt.md)

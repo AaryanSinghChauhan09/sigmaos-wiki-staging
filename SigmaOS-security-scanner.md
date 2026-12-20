@@ -27,6 +27,7 @@ sigmaos-security-scanner path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-security-scanner)
 
 - [SigmaOS-audit-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-audit-manager)
 - [SigmaOS-firewall-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-firewall-manager)

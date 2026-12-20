@@ -19,6 +19,7 @@ Generic SigmaOS desktop theme with neutral grey palette.
 - `waybar.css` — Waybar status bar styling
 
 ## See Also
+- [Registry entry](Component-SigmaOS-theme-generic)
 
 - [SigmaOS-theme-arch](SigmaOS-theme-arch) — Arch-optimized theme
 - [SigmaOS-theme-debian](SigmaOS-theme-debian) — Debian-optimized theme

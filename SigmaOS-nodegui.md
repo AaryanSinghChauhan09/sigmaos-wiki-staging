@@ -7,6 +7,7 @@ NodeGUI — build native desktop apps with Node.js and Qt.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-nodegui)
 - [SigmaOS Home](Home)
 # SigmaOS nodegui
 

@@ -9,6 +9,7 @@ User and group management (`UserDb`, `User`, `Group`) with unique UID enforcemen
 ## Tests: 6 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-user-manager)
 - [SigmaOS-pledge-caps](SigmaOS-pledge-caps)
 - [SigmaOS-audit-log](SigmaOS-audit-log)
 - [SigmaOS-jails](SigmaOS-jails)

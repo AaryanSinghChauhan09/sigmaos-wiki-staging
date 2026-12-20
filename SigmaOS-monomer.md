@@ -7,6 +7,7 @@ Monomer — declarative cross-platform GUI framework.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-monomer)
 - [SigmaOS Home](Home)
 # SigmaOS monomer
 

@@ -14,6 +14,7 @@ SigmaOS kernel component for zorin-based systems. Provides kernel configuration 
 - `stability`: active
 
 ## See Also
+- [Registry entry](Component-SigmaOS-kernel-zorin)
 
 - [SigmaOS-sigma-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-kernel) — Core kernel implementation
 - [SigmaOS-kernel-generic](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-generic) — Generic kernel fallback

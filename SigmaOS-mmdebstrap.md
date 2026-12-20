@@ -17,6 +17,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-mmdebstrap)
 - [SigmaOS-apt](https://github.com/AaryanSinghChauhan09/SigmaOS-apt)
 - [SigmaOS-dpkg](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg)
 

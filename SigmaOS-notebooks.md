@@ -13,6 +13,7 @@ Notebooks component for SigmaOS.
 Requires Jupyter.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-notebooks)
 
 - [SigmaOS-python](SigmaOS-python/Home) — Python runtime
 - [SigmaOS-google-colab](SigmaOS-google-colab/Home) — Google Colab

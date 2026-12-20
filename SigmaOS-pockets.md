@@ -47,6 +47,7 @@ sigmaos-pkg-solver --repo repo.json solve firefox 'kernel>=6.0'
 10 AAA unit tests: default ordering, pin override, security-update priority, policy listing, glob pins, version-scoped pins, save/load round-trip, whole-db candidate view.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pockets)
 
 - [SigmaOS-pkg-core](SigmaOS-pkg-core) — package database & records
 - [SigmaOS-pkg-solver](SigmaOS-pkg-solver) — dependency solver

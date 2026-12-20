@@ -12,6 +12,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-3d-renderer)
 - [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system)
 
 ---

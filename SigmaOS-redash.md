@@ -13,5 +13,6 @@ Redash component for SigmaOS.
 Requires Redash.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-redash)
 
 - [SigmaOS-rdbms-metabase](SigmaOS-rdbms-metabase/Home) — Metabase

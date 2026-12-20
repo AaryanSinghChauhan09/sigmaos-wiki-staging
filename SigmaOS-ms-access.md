@@ -13,6 +13,7 @@ MS Access component for SigmaOS.
 Requires MS Access (via Wine/CrossOver).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-ms-access)
 
 - [SigmaOS-ms-excel](SigmaOS-ms-excel/Home) — MS Excel
 - [SigmaOS-crossover](SigmaOS-crossover/Home) — CrossOver compatibility layer

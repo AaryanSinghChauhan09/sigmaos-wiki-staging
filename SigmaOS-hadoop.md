@@ -13,5 +13,6 @@ Hadoop tools component for SigmaOS.
 Requires Apache Hadoop.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-hadoop)
 
 - [SigmaOS-pkg-solver](SigmaOS-pkg-solver/Home) — Package dependency solver

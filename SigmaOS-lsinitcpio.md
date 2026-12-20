@@ -17,6 +17,7 @@ hardlink/symlink targets, compute per-kind stats, and detect the
 - `build_cpio(&[CpioFile])` — writer used by tests and image builders
 
 ## See Also
+- [Registry entry](Component-SigmaOS-lsinitcpio)
 
 - [[SigmaOS-mkinitcpio]] — initramfs image builder
 - [[SigmaOS-ISO]] — archiso profile wiring

@@ -43,6 +43,7 @@ sigmaos-repo-conf remove core
 The component stores its state in `$XDG_STATE_HOME/sigmaos/arch-repo-add.json` (typically `~/.local/state/sigmaos/arch-repo-add.json`). This can be overridden with the `SIGMAOS_ARCH_REPO_FILE` environment variable.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-repo-conf)
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-reflector](SigmaOS-reflector.md)

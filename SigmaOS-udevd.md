@@ -25,6 +25,7 @@ sigmaos-udevd path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-udevd)
 
 - [SigmaOS-device-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-device-manager)
 - [SigmaOS-hardware-detection](https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-detection)

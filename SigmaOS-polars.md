@@ -13,5 +13,6 @@ Polars dataframe component for SigmaOS.
 Requires Python and Polars.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-polars)
 
 - [SigmaOS-pandas](SigmaOS-pandas/Home) — pandas data analysis

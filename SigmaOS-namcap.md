@@ -35,6 +35,7 @@ sigmaos-namcap --rules deps,scripts /path/to/package.pkg.tar.zst
 - **Metadata**: Missing or incorrect package metadata
 
 ## See Also
+- [Registry entry](Component-SigmaOS-namcap)
 - [[SigmaOS-makepkg]]
 - [[SigmaOS-pacman-contrib]]
 - [[SigmaOS-pkg-solver]]

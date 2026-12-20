@@ -13,5 +13,6 @@ Raven component for SigmaOS.
 Requires Raven tool.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-raven)
 
 - [SigmaOS-monologue](SigmaOS-monologue/Home) — Monologue tool

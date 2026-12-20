@@ -16,6 +16,7 @@ cargo test
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-pwd](https://github.com/AaryanSinghChauhan09/SigmaOS-pwd)
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pwd)
 
 - [Sub-wiki home](SigmaOS-pwd/Home)
 - [SigmaOS Home](Home)

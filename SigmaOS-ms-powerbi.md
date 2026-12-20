@@ -13,6 +13,7 @@ MS PowerBI component for SigmaOS.
 Requires MS PowerBI (via Wine/CrossOver) or web-based PowerBI.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-ms-powerbi)
 
 - [SigmaOS-lookerstudio](SigmaOS-lookerstudio/Home) — Looker Studio
 - [SigmaOS-tableau](SigmaOS-tableau/Home) — Tableau

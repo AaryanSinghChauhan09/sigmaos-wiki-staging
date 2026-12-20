@@ -19,6 +19,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-fail2ban)
 - [SigmaOS-pf-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-pf-firewall)
 - [SigmaOS-security-hardening](https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening)
 - [SigmaOS-audit-log](https://github.com/AaryanSinghChauhan09/SigmaOS-audit-log)

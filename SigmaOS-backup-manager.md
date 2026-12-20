@@ -31,6 +31,7 @@ sigmaos-backup-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-backup-manager)
 
 - [SigmaOS-snapshot](https://github.com/AaryanSinghChauhan09/SigmaOS-snapshot)
 - [SigmaOS-btrfs](https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs)

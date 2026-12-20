@@ -60,6 +60,7 @@ Server = file:///srv/repo
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-repo-add)
 
 - [SigmaOS-pacman](SigmaOS-pacman.md) - Pacman wrapper
 - [SigmaOS-makepkg](SigmaOS-makepkg.md) - Package builder

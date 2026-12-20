@@ -16,6 +16,7 @@ cargo test
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-base32](https://github.com/AaryanSinghChauhan09/SigmaOS-base32)
 
 ## See Also
+- [Registry entry](Component-SigmaOS-base32)
 
 - [Sub-wiki home](SigmaOS-base32/Home)
 - [SigmaOS Home](Home)

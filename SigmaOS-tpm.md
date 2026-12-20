@@ -11,5 +11,6 @@ TPM 2.0 utility wrapper for SigmaOS.
 - `nv-write <index> <value>` — Write NV index
 
 ## See Also
+- [Registry entry](Component-SigmaOS-tpm)
 - [[SigmaOS-secureboot]]
 - [[SigmaOS-kernel-generic]]

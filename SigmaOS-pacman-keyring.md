@@ -46,6 +46,7 @@ sigmaos-pacman-keyring remove 12345678
 The component stores its state in `$XDG_STATE_HOME/sigmaos/arch-keyring.json` (typically `~/.local/state/sigmaos/arch-keyring.json`). This can be overridden with the `SIGMAOS_ARCH_KEYRING_FILE` environment variable.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pacman-keyring)
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-repo-conf](SigmaOS-repo-conf.md)

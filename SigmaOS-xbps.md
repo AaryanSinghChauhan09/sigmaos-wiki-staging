@@ -52,6 +52,7 @@ sigmaos-xbps autoremove
 - **Autoremove**: Unused dependency removal with `xbps-remove -o`
 
 ## See Also
+- [Registry entry](Component-SigmaOS-xbps)
 
 - [Home](Home.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)

@@ -13,6 +13,7 @@ ReactOS component for SigmaOS.
 Requires ReactOS (via QEMU/VirtualBox).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-reactos)
 
 - [SigmaOS-qemu](SigmaOS-qemu/Home) — QEMU emulator
 - [SigmaOS-virtualbox](SigmaOS-virtualbox/Home) — VirtualBox

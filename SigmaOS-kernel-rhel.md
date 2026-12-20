@@ -11,6 +11,7 @@ SigmaOS kernel variant providing boot parameters and default configuration for r
 Registered in `system.toml` under `[fallbacks]` so a failed primary kernel can be substituted by a stable variant (debian, ubuntu, mint, rocky, rhel, suse, nixos).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-kernel-rhel)
 
 - [Home](Home.md)
 - [SigmaOS-kernel](SigmaOS-kernel.md)

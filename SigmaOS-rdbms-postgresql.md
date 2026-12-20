@@ -7,6 +7,7 @@ RDBMS PostgreSQL — PostgreSQL database management and querying.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-rdbms-postgresql)
 - [SigmaOS Home](Home)
 # SigmaOS rdbms-postgresql
 

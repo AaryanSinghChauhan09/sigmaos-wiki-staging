@@ -19,6 +19,7 @@ Structured security audit logging with tamper-evident SHA-256 event chaining (`A
 ## Tests: 6 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-audit-log)
 - [SigmaOS-pledge-caps](SigmaOS-pledge-caps)
 - [SigmaOS-pf-firewall](SigmaOS-pf-firewall)
 - [SigmaOS-generations](SigmaOS-generations)

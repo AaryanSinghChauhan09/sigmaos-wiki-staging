@@ -35,6 +35,7 @@ cargo fmt --check
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-last)
 - [SigmaOS-utmpdump](SigmaOS-utmpdump.md) — utmp dump/replay tool
 - [SigmaOS Home](Home)
 

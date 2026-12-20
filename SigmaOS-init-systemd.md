@@ -19,6 +19,7 @@ systemd init system component for SigmaOS. Provides systemd service units for Si
 - `sigmaos-snapshot.timer` — Timer for scheduled snapshots
 
 ## See Also
+- [Registry entry](Component-SigmaOS-init-systemd)
 
 - [SigmaOS-system-profile](SigmaOS-system-profile) — Declarative configuration
 - [SigmaOS-btrfs-subvols](SigmaOS-btrfs-subvols) — Snapshot management

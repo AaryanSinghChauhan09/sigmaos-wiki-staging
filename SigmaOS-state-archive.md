@@ -36,6 +36,7 @@ bash -n sigmaos-state-archive
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-state-archive)
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
 - [SigmaOS-snapshot](https://github.com/AaryanSinghChauhan09/SigmaOS-snapshot)
 - [SigmaOS-timeshift](https://github.com/AaryanSinghChauhan09/SigmaOS-timeshift)

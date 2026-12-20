@@ -25,5 +25,6 @@ sigmaos-mail-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-mail-manager)
 
 - [SigmaOS-thunderbird](SigmaOS-thunderbird.md)

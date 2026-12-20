@@ -12,6 +12,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-aptdaemon)
 - [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system)
 
 ---

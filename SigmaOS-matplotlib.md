@@ -13,6 +13,7 @@ Matplotlib plotting component for SigmaOS.
 Requires Python and matplotlib.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-matplotlib)
 
 - [SigmaOS-pandas](SigmaOS-pandas/Home) — pandas data analysis
 - [SigmaOS-plotly](SigmaOS-plotly/Home) — Plotly

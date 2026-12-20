@@ -18,6 +18,7 @@ BSD-ports-inspired ports tree index — the metadata layer over `sigmaos-ports`.
 7 AAA unit tests: add/get, duplicate rejection, categories, search, duplicates, moves, save/load.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-ports-tree)
 
 - [SigmaOS-ports](SigmaOS-ports) — ports build engine
 - [SigmaOS-pkg-core](SigmaOS-pkg-core) — package database

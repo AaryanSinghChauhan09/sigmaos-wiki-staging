@@ -18,6 +18,7 @@ OpenRC init system component for SigmaOS. Provides service scripts for SigmaOS s
 - `sigmaos-snapshot` — Btrfs snapshot service
 
 ## See Also
+- [Registry entry](Component-SigmaOS-init-openrc)
 
 - [SigmaOS-system-profile](SigmaOS-system-profile) — Declarative configuration
 - [SigmaOS-btrfs-subvols](SigmaOS-btrfs-subvols) — Snapshot management

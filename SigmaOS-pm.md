@@ -32,6 +32,7 @@ Tracks installed packages in the SigmaOS solver DB at
 `~/.local/share/sigmaos/pm/repo.json` using sigmaos-pkg-solver.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pm)
 - [[SigmaOS-pkg-solver]]
 - [[SigmaOS-pkg-core]]
 - [[SigmaOS-pacman]]

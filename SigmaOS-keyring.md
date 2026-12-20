@@ -20,5 +20,6 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-keyring)
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
 - [SigmaOS-pacman-keyring](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-keyring)

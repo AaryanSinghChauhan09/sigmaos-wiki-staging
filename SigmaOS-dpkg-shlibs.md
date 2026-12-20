@@ -20,6 +20,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-dpkg-shlibs)
 - [SigmaOS-dpkg-architecture](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture)
 - [SigmaOS-dpkg](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg)
 

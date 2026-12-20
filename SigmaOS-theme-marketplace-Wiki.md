@@ -6,6 +6,7 @@
 SigmaOS component theme-marketplace-Wiki — Wiki documentation repository for SigmaOS-theme-marketplace
 
 ## See Also
+- [Registry entry](Component-SigmaOS-theme-marketplace-Wiki)
 - [SigmaOS-theme-marketplace](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace)
 
 ---

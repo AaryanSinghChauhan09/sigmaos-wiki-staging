@@ -58,6 +58,7 @@ sigmaos-chroot unmount-all
 - `bind` - Bind mount
 
 ## See Also
+- [Registry entry](Component-SigmaOS-chroot)
 
 - [SigmaOS-installer-config](SigmaOS-installer-config.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)

@@ -40,6 +40,7 @@ sigmaos-expac '%n\t%v\t%l' --installed
 | `%o` | Origin repo |
 
 ## See Also
+- [Registry entry](Component-SigmaOS-expac)
 - [[SigmaOS-pacman]]
 - [[SigmaOS-pkg-solver]]
 - [[SigmaOS-pkgfile]]

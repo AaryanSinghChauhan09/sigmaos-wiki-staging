@@ -13,5 +13,6 @@ Monologue tool component for SigmaOS.
 Requires monologue tool.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-monologue)
 
 - [SigmaOS-screenshot](SigmaOS-screenshot/Home) — Screenshot tool

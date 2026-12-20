@@ -7,6 +7,7 @@ NeutralinoJS — build lightweight desktop apps with web technologies.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-neutralinojs)
 - [SigmaOS Home](Home)
 # SigmaOS neutralinojs
 

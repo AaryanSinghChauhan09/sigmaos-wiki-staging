@@ -13,5 +13,6 @@ LibreOffice Writer component for SigmaOS.
 Requires LibreOffice.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-libreoffice-writer)
 
 - [SigmaOS-libreoffice](SigmaOS-libreoffice/Home) — LibreOffice suite

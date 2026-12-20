@@ -16,6 +16,7 @@ cargo test
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-nproc](https://github.com/AaryanSinghChauhan09/SigmaOS-nproc)
 
 ## See Also
+- [Registry entry](Component-SigmaOS-nproc)
 
 - [Sub-wiki home](SigmaOS-nproc/Home)
 - [SigmaOS Home](Home)

@@ -7,6 +7,7 @@ SigmaOS component: **SigmaOS-kernel-debian**.
 SigmaOS-kernel-debian is a SigmaOS component providing package management or system configuration functionality.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-kernel-debian)
 
 - [Home](Home.md)
 - [SigmaOS-ISO](SigmaOS-ISO.md)

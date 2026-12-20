@@ -22,6 +22,7 @@ rendering CSS variables and Hyprland colors, and theme registry/cycling.
 - `sigmaos-wallpaper-set` — set wallpaper + derived theme
 
 ## See Also
+- [Registry entry](Component-SigmaOS-theme)
 
 - [[SigmaOS-theme-engine]]
 - [[SigmaOS-theme-registry]]

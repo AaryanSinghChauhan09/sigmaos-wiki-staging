@@ -23,6 +23,7 @@ sigmaos-proxy-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-proxy-manager)
 
 - [SigmaOS-network-config](SigmaOS-network-config.md)
 - [SigmaOS-vpn-manager](SigmaOS-vpn-manager.md)

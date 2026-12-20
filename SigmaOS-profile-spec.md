@@ -13,6 +13,7 @@ JSON schema specification for SigmaOS declarative system profiles.
 - **Profile inheritance** — Support for parent profiles
 
 ## See Also
+- [Registry entry](Component-SigmaOS-profile-spec)
 
 - [SigmaOS-system-profile](SigmaOS-system-profile) — Profile resolver
 - [SigmaOS-installer](SigmaOS-installer/Home) — Installation wizard

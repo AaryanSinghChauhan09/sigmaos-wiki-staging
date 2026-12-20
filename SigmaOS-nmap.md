@@ -20,6 +20,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-nmap)
 - [SigmaOS-pf-firewall](https://github.com/AaryanSinghChauhan09/SigmaOS-pf-firewall)
 - [SigmaOS-fail2ban](https://github.com/AaryanSinghChauhan09/SigmaOS-fail2ban)
 - [SigmaOS-security-hardening](https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening)

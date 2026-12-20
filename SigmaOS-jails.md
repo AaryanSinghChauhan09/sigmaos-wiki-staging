@@ -7,6 +7,7 @@ Lightweight process, filesystem, and capability isolation for SigmaOS—providin
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-jails)
 - [SigmaOS Home](Home)
 - [SigmaOS-recovery-system](SigmaOS-recovery-system)
 - [SigmaOS-rollback](SigmaOS-rollback)

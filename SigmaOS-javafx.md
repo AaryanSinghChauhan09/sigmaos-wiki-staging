@@ -13,5 +13,6 @@ JavaFX component for SigmaOS.
 Requires JavaFX SDK.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-javafx)
 
 - [SigmaOS-java](SigmaOS-java/Home) — Java runtime (if exists)

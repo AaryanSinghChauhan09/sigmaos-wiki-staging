@@ -13,5 +13,6 @@ PostgreSQL component for SigmaOS.
 Requires PostgreSQL server/client.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-postgres)
 
 - [SigmaOS-rdbms-postgresql](SigmaOS-rdbms-postgresql/Home) — PostgreSQL RDBMS wrapper

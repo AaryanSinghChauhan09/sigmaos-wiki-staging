@@ -22,6 +22,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-dpkg-split)
 - [SigmaOS-dpkg](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg)
 
 ---

@@ -40,6 +40,7 @@ sigmaos-pkgstats --export stats.json --format json
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pkgstats)
 
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
 - [SigmaOS-paclist](SigmaOS-paclist.md)

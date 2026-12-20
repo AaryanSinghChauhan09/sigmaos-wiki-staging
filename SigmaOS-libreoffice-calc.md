@@ -13,5 +13,6 @@ LibreOffice Calc component for SigmaOS.
 Requires LibreOffice.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-libreoffice-calc)
 
 - [SigmaOS-libreoffice](SigmaOS-libreoffice/Home) — LibreOffice suite

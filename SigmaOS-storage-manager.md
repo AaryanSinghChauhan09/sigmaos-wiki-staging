@@ -30,6 +30,7 @@ sigmaos-storage-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-storage-manager)
 
 - [SigmaOS-btrfs](https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs)
 - [SigmaOS-zfs](https://github.com/AaryanSinghChauhan09/SigmaOS-zfs)

@@ -13,5 +13,6 @@ Kivy UI toolkit component for SigmaOS.
 Requires Python and Kivy.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-kivy)
 
 - [SigmaOS-python](SigmaOS-python/Home) — Python runtime

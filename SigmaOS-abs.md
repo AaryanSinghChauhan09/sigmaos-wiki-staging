@@ -18,6 +18,7 @@ pkgnames and dependency cycles; external deps are ignored.
 - `plan_repo(root)` — scan + plan convenience
 
 ## See Also
+- [Registry entry](Component-SigmaOS-abs)
 
 - [[SigmaOS-pacman]] — package manager consuming built packages
 - [[SigmaOS-alpm]] — low-level package library

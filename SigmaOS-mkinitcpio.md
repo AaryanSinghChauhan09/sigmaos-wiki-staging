@@ -25,6 +25,7 @@ sigmaos-mkinitcpio path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-mkinitcpio)
 
 - [SigmaOS-initramfs](SigmaOS-initramfs.md)
 - [SigmaOS-dracut](SigmaOS-dracut.md)

@@ -18,6 +18,7 @@ Declarative system configuration with diff-and-apply semantics. Describe the des
 ## Tests: 6 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-sys-declare)
 - [SigmaOS-rollback](SigmaOS-rollback)
 - [SigmaOS-config-system](SigmaOS-config-system)
 - [SigmaOS-pkg-core](SigmaOS-pkg-core)

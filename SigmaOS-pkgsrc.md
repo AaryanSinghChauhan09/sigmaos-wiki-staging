@@ -52,6 +52,7 @@ sigmaos-pkgsrc autoremove
 - **Autoremove**: Unused dependency removal with `pkgin autoremove`
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pkgsrc)
 
 - [Home](Home.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)

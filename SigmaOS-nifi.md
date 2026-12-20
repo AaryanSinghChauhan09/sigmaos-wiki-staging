@@ -7,6 +7,7 @@ Apache NiFi — automated and scalable dataflow management.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-nifi)
 - [SigmaOS Home](Home)
 # SigmaOS nifi
 

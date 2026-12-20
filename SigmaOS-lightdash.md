@@ -13,6 +13,7 @@ Lightdash BI component for SigmaOS.
 Requires Lightdash.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-lightdash)
 
 - [SigmaOS-lookerstudio](SigmaOS-lookerstudio/Home) — Looker Studio
 - [SigmaOS-metabase](SigmaOS-rdbms-metabase/Home) — Metabase

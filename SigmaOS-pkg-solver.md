@@ -94,6 +94,7 @@ Package record:
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pkg-solver)
 - [[SigmaOS-pkg-core]]
 - [[SigmaOS-pm]]
 - [[SigmaOS-pacman]]

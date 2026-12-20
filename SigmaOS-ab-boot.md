@@ -28,6 +28,7 @@ A/B bootloader slot manager for SigmaOS — ChromeOS/Android-style dual-slot boo
 8 AAA unit tests: staging, good-confirm + peer reset, rollback, try-budget retries, slot validation, boot-slot selection, save/load round-trip.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-ab-boot)
 
 - [SigmaOS-atomic-root](SigmaOS-atomic-root) — atomic root updates
 - [SigmaOS-efi-boot](SigmaOS-efi-boot) — EFI boot integration

@@ -16,6 +16,7 @@ cargo test
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-runcon](https://github.com/AaryanSinghChauhan09/SigmaOS-runcon)
 
 ## See Also
+- [Registry entry](Component-SigmaOS-runcon)
 
 - [Sub-wiki home](SigmaOS-runcon/Home)
 - [SigmaOS Home](Home)

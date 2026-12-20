@@ -13,5 +13,6 @@ Mailspring email client component for SigmaOS.
 Requires Mailspring email client.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-mailspring)
 
 - [SigmaOS-thunderbird](SigmaOS-thunderbird/Home) — Thunderbird email client

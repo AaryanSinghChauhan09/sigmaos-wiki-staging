@@ -13,5 +13,6 @@ Plotly plotting component for SigmaOS.
 Requires Python and Plotly.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-plotly)
 
 - [SigmaOS-matplotlib](SigmaOS-matplotlib/Home) — Matplotlib plotting

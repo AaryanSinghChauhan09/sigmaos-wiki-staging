@@ -7,6 +7,7 @@ Pandas — fast, expressive tabular data structures and analysis.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pandas)
 - [SigmaOS Home](Home)
 # SigmaOS pandas
 

@@ -28,6 +28,7 @@ Active slot is tracked in `SlotManager`. `atomic_switch_root()` flips it safely.
 ## Tests: 6 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-atomic-root)
 - [SigmaOS-rollback](SigmaOS-rollback)
 - [SigmaOS-efi-boot](SigmaOS-efi-boot)
 - [SigmaOS-initramfs](SigmaOS-initramfs)

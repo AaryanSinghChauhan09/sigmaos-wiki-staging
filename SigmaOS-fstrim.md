@@ -27,6 +27,7 @@ sigmaos-fstrim path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-fstrim)
 
 - [SigmaOS-btrfs](https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs)
 - [SigmaOS-zfs](https://github.com/AaryanSinghChauhan09/SigmaOS-zfs)

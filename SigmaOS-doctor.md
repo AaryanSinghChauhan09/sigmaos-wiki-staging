@@ -37,6 +37,7 @@ sigmaos-doctor --help   # show usage
 - `2` — failures found (review `[FAIL]` items)
 
 ## See Also
+- [Registry entry](Component-SigmaOS-doctor)
 
 - [[SigmaOS-update-system]]
 - [[SigmaOS-pkg-solver]]

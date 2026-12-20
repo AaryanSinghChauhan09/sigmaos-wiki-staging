@@ -7,6 +7,7 @@ libadwaita — GNOME Human Interface Guidelines modern widget library.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-libadwaita)
 - [SigmaOS Home](Home)
 # SigmaOS libadwaita
 

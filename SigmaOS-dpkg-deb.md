@@ -35,6 +35,7 @@ cargo fmt --check
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-dpkg-deb)
 - [SigmaOS-dpkg-query](SigmaOS-dpkg-query.md) — package database query tool
 - [SigmaOS-dpkg](SigmaOS-dpkg.md) — package manager core
 - [SigmaOS Home](Home)

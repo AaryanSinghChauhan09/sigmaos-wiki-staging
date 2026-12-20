@@ -25,6 +25,7 @@ sigmaos-package-builder path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-package-builder)
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-apt](SigmaOS-apt.md)

@@ -16,6 +16,7 @@ cargo test
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-pathchk](https://github.com/AaryanSinghChauhan09/SigmaOS-pathchk)
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pathchk)
 
 - [Sub-wiki home](SigmaOS-pathchk/Home)
 - [SigmaOS Home](Home)

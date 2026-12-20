@@ -9,6 +9,7 @@ Process lifecycle supervision with restart policies (`Never`, `Always`, `OnFailu
 ## Tests: 6 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-process-manager)
 - [SigmaOS-jails](SigmaOS-jails)
 - [SigmaOS-pledge-caps](SigmaOS-pledge-caps)
 - [SigmaOS-generations](SigmaOS-generations)

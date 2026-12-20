@@ -23,6 +23,7 @@ cargo fmt --check
 GPL-3.0-or-later
 
 ## See Also
+- [Registry entry](Component-SigmaOS-memory-manager)
 
 Related SigmaOS **Kernel** repositories:
 

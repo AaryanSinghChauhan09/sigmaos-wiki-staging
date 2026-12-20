@@ -13,5 +13,6 @@ MS-DOS component for SigmaOS.
 Requires DOSBox.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-ms-dos)
 
 - [SigmaOS-freedos](SigmaOS-freedos/Home) — FreeDOS

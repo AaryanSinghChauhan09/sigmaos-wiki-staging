@@ -13,5 +13,6 @@ GTK bindings component for SigmaOS.
 Requires GTK development libraries.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-gtk-rs)
 
 - [SigmaOS-libadwaita](SigmaOS-libadwaita/Home) — libadwaita UI toolkit

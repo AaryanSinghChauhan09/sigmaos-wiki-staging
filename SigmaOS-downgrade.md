@@ -42,6 +42,7 @@ sigmaos-downgrade --dry-run firefox
 | `--repo <name>` | Specify repository |
 
 ## See Also
+- [Registry entry](Component-SigmaOS-downgrade)
 - [[SigmaOS-update-system]]
 - [[SigmaOS-generations]]
 - [[SigmaOS-pacman]]

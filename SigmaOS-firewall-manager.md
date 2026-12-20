@@ -32,6 +32,7 @@ sigmaos-firewall-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-firewall-manager)
 
 - [SigmaOS-network-config](https://github.com/AaryanSinghChauhan09/SigmaOS-network-config)
 - [SigmaOS-web-proxy](https://github.com/AaryanSinghChauhan09/SigmaOS-web-proxy)

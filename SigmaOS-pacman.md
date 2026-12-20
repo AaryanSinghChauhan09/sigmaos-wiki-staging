@@ -26,6 +26,7 @@ sigmaos-pacman clean                  Clean package cache
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pacman)
 
 - [SigmaOS-apt](SigmaOS-apt.md)
 - [SigmaOS-dnf](SigmaOS-dnf.md)

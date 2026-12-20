@@ -30,6 +30,7 @@ sigmaos-key-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-key-manager)
 
 - [SigmaOS-openssl](https://github.com/AaryanSinghChauhan09/SigmaOS-openssl)
 - [SigmaOS-gnupg](https://github.com/AaryanSinghChauhan09/SigmaOS-gnupg)

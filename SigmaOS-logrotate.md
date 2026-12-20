@@ -65,6 +65,7 @@ sigmaos-logrotate path
 - `lz4` — LZ4 compression
 
 ## See Also
+- [Registry entry](Component-SigmaOS-logrotate)
 
 - [SigmaOS-system-logger](./SigmaOS-system-logger/Home)
 - [SigmaOS-system-monitor](./SigmaOS-system-monitor.md)

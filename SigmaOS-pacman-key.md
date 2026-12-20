@@ -31,6 +31,7 @@ Most operations require `sudo`. Exact subcommands are shown by
 `sigmaos-pacman-key --help`.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pacman-key)
 
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
 - [SigmaOS-repo-add](SigmaOS-repo-add.md)

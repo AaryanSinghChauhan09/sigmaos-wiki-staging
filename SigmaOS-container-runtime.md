@@ -40,6 +40,7 @@ sigmaos-container-runtime path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-container-runtime)
 
 - [SigmaOS-podman](https://github.com/AaryanSinghChauhan09/SigmaOS-podman)
 - [SigmaOS-docker](https://github.com/AaryanSinghChauhan09/SigmaOS-docker)

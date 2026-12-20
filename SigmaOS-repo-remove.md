@@ -44,6 +44,7 @@ sigmaos-repo-remove --repo /custom/repo package.pkg.tar.zst
 | `-h, --help` | Show this help |
 
 ## See Also
+- [Registry entry](Component-SigmaOS-repo-remove)
 
 - [SigmaOS-pacman](SigmaOS-pacman.md) - Pacman wrapper
 - [SigmaOS-repo-add](SigmaOS-repo-add.md) - Add packages to repository

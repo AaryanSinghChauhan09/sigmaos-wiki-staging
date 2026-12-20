@@ -16,6 +16,7 @@ Declarative stateful packet filter and default-deny network policy engine for Si
 ## Tests: 4 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pf-firewall)
 - [SigmaOS-jails](SigmaOS-jails)
 - [SigmaOS-pledge-caps](SigmaOS-pledge-caps)
 - [SigmaOS-wayland-portal](SigmaOS-wayland-portal)

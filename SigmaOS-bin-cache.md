@@ -21,6 +21,7 @@ Signed reproducible binary package cache — the binary half of SigmaOS's source
 7 AAA unit tests: round-trip, key uniqueness, corruption eviction, signature policy, find/package queries, save/load, evict.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-bin-cache)
 
 - [SigmaOS-ports](SigmaOS-ports) — ports tree
 - [SigmaOS-build-system](SigmaOS-build-system) — package build system

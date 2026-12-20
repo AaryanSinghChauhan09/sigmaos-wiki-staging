@@ -16,6 +16,7 @@ Immutable system generation tracking with atomic activation and rollback. Each g
 ## Tests: 6 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-generations)
 - [SigmaOS-rollback](SigmaOS-rollback)
 - [SigmaOS-atomic-root](SigmaOS-atomic-root)
 - [SigmaOS-efi-boot](SigmaOS-efi-boot)

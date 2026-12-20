@@ -13,5 +13,6 @@ PostHog analytics component for SigmaOS.
 Requires PostHog.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-posthog)
 
 - [SigmaOS-mongodb](SigmaOS-mongodb/Home) — MongoDB database

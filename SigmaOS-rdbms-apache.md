@@ -7,6 +7,7 @@ RDBMS Apache — Apache database integrations (Derby, Hive, etc.).
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-rdbms-apache)
 - [SigmaOS Home](Home)
 # SigmaOS rdbms-apache
 

@@ -7,6 +7,7 @@ RDBMS Metabase — BI and analytics over relational databases.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-rdbms-metabase)
 - [SigmaOS Home](Home)
 # SigmaOS rdbms-metabase
 

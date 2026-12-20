@@ -21,6 +21,7 @@ Clipboard history manager for SigmaOS Wayland sessions (`#![forbid(unsafe_code)]
 - `test_mime_type_text_default_aaa`
 
 ## See Also
+- [Registry entry](Component-SigmaOS-clipboard-manager)
 - [SigmaOS-wayland-portal](SigmaOS-wayland-portal)
 - [SigmaOS-session-manager](SigmaOS-session-manager)
 - [SigmaOS-input-manager](SigmaOS-input-manager)

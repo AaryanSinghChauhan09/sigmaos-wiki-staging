@@ -29,6 +29,7 @@ sigmaos-cgroup-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-cgroup-manager)
 
 - [SigmaOS-systemd](https://github.com/AaryanSinghChauhan09/SigmaOS-systemd)
 - [SigmaOS-process-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-process-manager)

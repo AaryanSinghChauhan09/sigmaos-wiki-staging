@@ -14,6 +14,7 @@ Generic Linux kernel configuration for SigmaOS. Provides baseline x86_64 support
 - **Essential drivers** — Storage, network, USB, graphics
 
 ## See Also
+- [Registry entry](Component-SigmaOS-kernel-generic)
 
 - [SigmaOS-kernel-arch](SigmaOS-kernel-arch) — Arch-optimized kernel
 - [SigmaOS-kernel-debian](SigmaOS-kernel-debian) — Debian-optimized kernel

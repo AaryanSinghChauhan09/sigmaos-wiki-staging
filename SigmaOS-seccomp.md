@@ -32,6 +32,7 @@ sigmaos-seccomp path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-seccomp)
 
 - [SigmaOS-selinux](https://github.com/AaryanSinghChauhan09/SigmaOS-selinux)
 - [SigmaOS-apparmor](https://github.com/AaryanSinghChauhan09/SigmaOS-apparmor)

@@ -13,6 +13,7 @@ NW.js component for SigmaOS.
 Requires NW.js SDK.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-nwjs)
 
 - [SigmaOS-electron](SigmaOS-electron/Home) — Electron framework
 - [SigmaOS-neutralinojs](SigmaOS-neutralinojs/Home) — NeutralinoJS

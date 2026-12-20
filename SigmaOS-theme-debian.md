@@ -14,6 +14,7 @@ SigmaOS visual theme for debian-based systems. Provides Hyprland configuration, 
 - `stability`: active
 
 ## See Also
+- [Registry entry](Component-SigmaOS-theme-debian)
 
 - [SigmaOS-theme-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-arch) — Arch theme variant
 - [SigmaOS-theme-fedora](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-fedora) — Fedora theme variant

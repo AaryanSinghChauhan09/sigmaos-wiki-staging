@@ -23,6 +23,7 @@ sigmaos-bootctl path                      Show state path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-bootctl)
 
 - [SigmaOS-systemd-boot](SigmaOS-systemd-boot.md)
 - [SigmaOS-grub](SigmaOS-grub.md)

@@ -40,6 +40,7 @@ sigmaos-paclist --deps       # pulled in as dependencies
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-paclist)
 
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
 - [SigmaOS-pacman-contrib](SigmaOS-pacman-contrib.md)

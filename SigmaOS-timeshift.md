@@ -61,6 +61,7 @@ Requires `sudo` for system paths, `rsync` preferred, `jq` for config
 and manifest parsing.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-timeshift)
 
 - [SigmaOS-snapshot](https://github.com/AaryanSinghChauhan09/SigmaOS-init-openrc)
 - [SigmaOS-ab-boot](https://github.com/AaryanSinghChauhan09/SigmaOS-ab-boot)

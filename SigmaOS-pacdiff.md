@@ -14,6 +14,7 @@ sigmaos-pacdiff --help
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pacdiff)
 
 - [Home](Home.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)

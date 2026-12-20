@@ -20,3 +20,8 @@ cargo test
 ---
 
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-diff2patches](https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches)
+
+## See Also
+
+- [Registry entry](Component-SigmaOS-diff2patches)
+- [SigmaOS Home](Home)

@@ -16,6 +16,7 @@ cargo test
 Repository: [github.com/AaryanSinghChauhan09/SigmaOS-uname](https://github.com/AaryanSinghChauhan09/SigmaOS-uname)
 
 ## See Also
+- [Registry entry](Component-SigmaOS-uname)
 
 - [Sub-wiki home](SigmaOS-uname/Home)
 - [SigmaOS Home](Home)

@@ -29,6 +29,7 @@ sigmaos-vpn-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-vpn-manager)
 
 - [SigmaOS-network-config](https://github.com/AaryanSinghChauhan09/SigmaOS-network-config)
 - [SigmaOS-wireguard](https://github.com/AaryanSinghChauhan09/SigmaOS-wireguard)

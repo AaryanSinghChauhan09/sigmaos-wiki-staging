@@ -13,5 +13,6 @@ MongoDB component for SigmaOS.
 Requires MongoDB server/client.
 
 ## See Also
+- [Registry entry](Component-SigmaOS-mongodb)
 
 - [SigmaOS-rdbms-postgresql](SigmaOS-rdbms-postgresql/Home) — PostgreSQL

@@ -21,6 +21,7 @@ Display and monitor configuration manager for SigmaOS (`#![forbid(unsafe_code)]`
 - `test_rotation_default_is_normal_aaa`
 
 ## See Also
+- [Registry entry](Component-SigmaOS-display-manager)
 - [SigmaOS-wayland-portal](SigmaOS-wayland-portal)
 - [SigmaOS-input-manager](SigmaOS-input-manager)
 - [SigmaOS-theme-engine](SigmaOS-theme-engine)

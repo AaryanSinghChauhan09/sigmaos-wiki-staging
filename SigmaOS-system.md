@@ -12,6 +12,7 @@ cargo test
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-system)
 - [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel)
 
 ---

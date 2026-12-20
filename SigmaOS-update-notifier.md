@@ -14,6 +14,7 @@ sigmaos-update-notifier --help
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-update-notifier)
 
 - [Home](Home.md)
 - [SigmaOS-pacman](SigmaOS-pacman.md)

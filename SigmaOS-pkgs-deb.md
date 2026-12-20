@@ -23,6 +23,7 @@ bash -n tools-sigmaos.sh
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pkgs-deb)
 - [SigmaOS-dget](https://github.com/AaryanSinghChauhan09/SigmaOS-dget)
 
 ---

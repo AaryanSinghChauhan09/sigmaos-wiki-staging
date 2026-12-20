@@ -21,6 +21,7 @@ Font discovery, loading, and fallback configuration for SigmaOS (`#![forbid(unsa
 - `test_multiple_weights_in_family_aaa`
 
 ## See Also
+- [Registry entry](Component-SigmaOS-font-manager)
 - [SigmaOS-theme-engine](SigmaOS-theme-engine)
 - [SigmaOS-display-manager](SigmaOS-display-manager)
 - [SigmaOS-locale-manager](SigmaOS-locale-manager)

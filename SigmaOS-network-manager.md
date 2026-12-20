@@ -9,6 +9,7 @@ Declarative network interface and routing configuration (`NetInterface`, `Route`
 ## Tests: 6 AAA
 
 ## See Also
+- [Registry entry](Component-SigmaOS-network-manager)
 - [SigmaOS-pf-firewall](SigmaOS-pf-firewall)
 - [SigmaOS-wayland-portal](SigmaOS-wayland-portal)
 - [SigmaOS-sys-declare](SigmaOS-sys-declare)

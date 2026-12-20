@@ -39,6 +39,7 @@ cargo fmt --check
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-dpkg-query)
 - [SigmaOS-dpkg-deb](SigmaOS-dpkg-deb.md) — `.deb` archive tool
 - [SigmaOS-dpkg](SigmaOS-dpkg.md) — package manager core
 - [SigmaOS Home](Home)

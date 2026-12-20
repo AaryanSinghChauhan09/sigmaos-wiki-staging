@@ -35,6 +35,7 @@ sigmaos-app-manager path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-app-manager)
 
 - [SigmaOS-desktop-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-manager)
 - [SigmaOS-window-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager)

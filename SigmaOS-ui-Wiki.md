@@ -6,6 +6,7 @@
 SigmaOS component ui-Wiki — Wiki documentation repository for SigmaOS-ui
 
 ## See Also
+- [Registry entry](Component-SigmaOS-ui-Wiki)
 - [SigmaOS-ui](https://github.com/AaryanSinghChauhan09/SigmaOS-ui)
 
 ---

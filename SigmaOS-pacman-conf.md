@@ -23,6 +23,7 @@ sigmaos-pacman-conf path
 ```
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pacman-conf)
 
 - [SigmaOS-pacman](SigmaOS-pacman.md)
 - [SigmaOS-reflector](SigmaOS-reflector.md)

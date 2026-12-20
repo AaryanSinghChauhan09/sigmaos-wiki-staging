@@ -21,5 +21,6 @@ Power profile and sleep/hibernate management for SigmaOS (`#![forbid(unsafe_code
 - `test_setting_store_and_retrieve_aaa`
 
 ## See Also
+- [Registry entry](Component-SigmaOS-power-manager)
 - [SigmaOS-session-manager](SigmaOS-session-manager)
 - [SigmaOS-process-manager](SigmaOS-process-manager)

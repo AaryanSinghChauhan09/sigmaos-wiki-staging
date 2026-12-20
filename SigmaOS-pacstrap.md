@@ -33,6 +33,7 @@ sigmaos-pacstrap list
 - `path` - Show state file path
 
 ## See Also
+- [Registry entry](Component-SigmaOS-pacstrap)
 
 - [SigmaOS-chroot](SigmaOS-chroot.md)
 - [SigmaOS-installer-config](SigmaOS-installer-config.md)

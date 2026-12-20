@@ -7,6 +7,7 @@ Python — managed Python runtime and isolated virtual environment bridge.
 Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
 
 ## See Also
+- [Registry entry](Component-SigmaOS-python)
 - [SigmaOS Home](Home)
 # SigmaOS python
 
