@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component stty — stty — change and print terminal line settings
+SigmaOS component stty — stty(1)-compatible terminal line-settings tool
 
 ## Build & Test
 ```sh

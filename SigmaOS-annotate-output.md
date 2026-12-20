@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component annotate-output — annotate-output-compatible runner that prefixes program stdout/stderr lines with timestamps (devscripts)
+SigmaOS component annotate-output — annotate-output-compatible runner: prefixes program stdout/stderr lines with +FORMAT timestamps (O:/E:/I: markers); dash-wrapper builtin fidelity incl. special-builtin pipeline-break quirk (23/23 differential cases byte-identical)
 
 ## Usage
 ```bash

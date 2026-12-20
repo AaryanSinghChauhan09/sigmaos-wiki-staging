@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-folio — SigmaOS Tools folio - Fast native file manager (AaryanSinghChauhan09/folio parity)
+SigmaOS component tools-folio — SigmaOS Tools folio - Fast native file manager (omacom/folio parity) (upstream: omacom/folio)
 
 ## Build & Test
 ```sh

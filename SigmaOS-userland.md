@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component userland — SigmaOS sigmaos-userland component
+SigmaOS component userland — SigmaOS userland component
 
 ## Build & Test
 ```sh

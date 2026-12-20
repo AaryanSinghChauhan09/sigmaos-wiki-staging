@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rdbms-dbearer — No GitHub description is set; component scope remains unclassified.
+SigmaOS component rdbms-dbearer — > DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem.
 
 ## Usage
 ```bash

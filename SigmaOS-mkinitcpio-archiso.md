@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mkinitcpio-archiso — SigmaOS mkinitcpio-archiso component (SigmaOS inspired)
+SigmaOS component mkinitcpio-archiso — SigmaOS mkinitcpio-archiso component (Arch Linux inspired) (upstream: archlinux/mkinitcpio-archiso)
 
 ## Build & Test
 ```sh

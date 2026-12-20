@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bi-analytics — Define metrics over JSON record datasets, compute aggregations
+SigmaOS component bi-analytics — bi analytics component for SigmaOS
 
 ## Build & Test
 ```sh

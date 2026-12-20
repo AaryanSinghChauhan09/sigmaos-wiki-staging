@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component systemd-fsck — systemd fsck
+SigmaOS component systemd-fsck —  systemd fsck
 
 ## Build & Test
 ```sh

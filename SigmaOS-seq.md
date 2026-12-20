@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component seq — seq(1)-compatible checksum/sequence tool
+SigmaOS component seq — seq(1)-compatible sequence generator
 
 ## Build & Test
 ```sh

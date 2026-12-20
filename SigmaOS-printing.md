@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component printing — CUPS printer management — list printers, default queue, jobs, add IPP/IPLS/LPD printers, cancel jobs (system-config-printer-style).
+SigmaOS component printing — CUPS printer management — status/jobs/add/cancel.
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-hype — SigmaOS Tools hype - Markdown presentation engine (AaryanSinghChauhan09/hype parity)
+SigmaOS component tools-hype — SigmaOS Tools hype - Markdown presentation engine (omacom/hype parity) (upstream: omacom/hype)
 
 ## Build & Test
 ```sh

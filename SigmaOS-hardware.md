@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component hardware — Hardware inventory — system summary, USB/PCI trees, battery health (lshw/lsusb/lspci).
+SigmaOS component hardware — Hardware inventory — summary, USB/PCI, battery.
 
 ## Usage
 ```bash

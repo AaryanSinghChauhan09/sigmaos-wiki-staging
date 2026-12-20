@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component setup — Post-install setup (omamac-style)
+SigmaOS component setup — Post-install setup (mac-style)
 
 ## Build & Test
 ```sh

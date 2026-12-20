@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component chsh — chsh(1)-compatible login shell changer
+SigmaOS component chsh — chsh(1)-compatible login shell changer: faithful shadow chsh port — -R chroot, getopt_long, /etc/shells rules, PAM auth, pwio passwd update
 
 ## Usage
 ```bash

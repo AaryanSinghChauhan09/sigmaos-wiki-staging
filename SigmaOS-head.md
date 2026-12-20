@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component head — head(1)-compatible text counting/output tool
+SigmaOS component head — head(1)-compatible file head printer
 
 ## Build & Test
 ```sh

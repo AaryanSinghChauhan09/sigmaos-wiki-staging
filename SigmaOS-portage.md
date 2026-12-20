@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component portage — Gentoo Portage package management compatibility layer with ebuild support, USE flags, and source-based compilation
+SigmaOS component portage — Portage package-db model — /var/db/pkg, .ebuild atoms, emerge sets
 
 ## Build & Test
 ```sh

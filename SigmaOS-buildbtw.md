@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component buildbtw — SigmaOS buildbtw component (SigmaOS inspired)
+SigmaOS component buildbtw — SigmaOS buildbtw component (Arch Linux inspired) (upstream: archlinux/buildbtw)
 
 ## Build & Test
 ```sh

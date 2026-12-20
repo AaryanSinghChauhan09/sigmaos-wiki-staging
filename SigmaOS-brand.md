@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component brand — and desktop persona assets for SigmaOS
+SigmaOS component brand — Visual identity, logos, themes, screenshots, and product assets
 
 ## Build & Test
 ```sh

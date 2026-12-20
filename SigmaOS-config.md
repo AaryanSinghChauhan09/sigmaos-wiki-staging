@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component config — Config inspector — locate/show/edit/diff SigmaOS config files with backups.
+SigmaOS component config — Config inspector — locate/show/edit/diff SigmaOS configs.
 
 ## Usage
 ```bash

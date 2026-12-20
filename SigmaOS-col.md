@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component col — filter reverse linefeeds/backspaces into overstrike columns
+SigmaOS component col — col(1)-compatible filter: reverse linefeeds/backspaces into overstrike columns
 
 ## Build & Test
 ```sh

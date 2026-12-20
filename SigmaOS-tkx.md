@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tkx — tkx platform GUI toolkit component
+SigmaOS component tkx — Tk widget tree, geometry managers, Tcl command/substitution parser
 
 ## Build & Test
 ```sh

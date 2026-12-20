@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component start-stop-daemon — Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics.
+SigmaOS component start-stop-daemon — Start/stop/status/restart daemons via pidfiles with background exec and TERM/KILL escalation
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component autoconf — Autoconf
+SigmaOS component autoconf — Autoconf model — configure.ac directives, .m4 macro registry, config.h.in templates
 
 ## Build & Test
 ```sh

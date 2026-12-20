@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component vdpau — VDPAU
+SigmaOS component vdpau — VDPAU driver registry, wrapper config, backend dispatch
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component guide-installation — Installation guide validator and partition recipe generator for SigmaOS
+SigmaOS component guide-installation — Installation guide
 
 ## Build & Test
 ```sh

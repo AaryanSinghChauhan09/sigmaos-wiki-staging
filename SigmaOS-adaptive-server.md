@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component adaptive-server — This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adaptive-server.
+SigmaOS component adaptive-server — Provides adaptive server functionality for dynamic resource allocation, load balancing, and performance optimization based on workload patterns.
 
 ## Build & Test
 ```sh

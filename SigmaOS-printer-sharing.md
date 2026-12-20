@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component printer-sharing — Printer Sharing
+SigmaOS component printer-sharing — CUPS model — cupsd.conf directives, printers.conf, PPD handling
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-parsechangelog — a Rust reimplementation of Debian's
+SigmaOS component dpkg-parsechangelog — dpkg-parsechangelog-compatible Debian changelog parser (entries, trailer epoch, JSON/deb822) + .deb overlay packaging
 `dpkg-parsechangelog` (dpkg-dev). Parses Debian changelog files
 (`debian/changelog` style and RFC 822 style, auto-detected) and emits
 deb822/JSON-style field output.

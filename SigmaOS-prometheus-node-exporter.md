@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component prometheus-node-exporter — Prometheus Node Exporter
+SigmaOS component prometheus-node-exporter — Prometheus exposition parser + collector registry model
 
 ## Build & Test
 ```sh

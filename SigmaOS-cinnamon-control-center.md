@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cinnamon-control-center — Cinnamon control center component for SigmaOS
+SigmaOS component cinnamon-control-center — Part of SigmaOS multi-repository architecture
 
 ## Build & Test
 ```sh

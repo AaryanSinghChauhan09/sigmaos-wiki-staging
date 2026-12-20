@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component layer-6 — OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicalization codecs
+SigmaOS component layer-6 — SigmaOS sigmaos-layer-6 component
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component data-wrangling — Declarative pipelines over JSON records: filter, map, aggregate,
+SigmaOS component data-wrangling — SigmaOS-data-wrangling component
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tee — tee(1)-compatible utility
+SigmaOS component tee — tee(1)-compatible pipe duplicator
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component virt-install — virt-install component
+SigmaOS component virt-install — virt-install CLI model — install options to domain XML
 
 ## Build & Test
 ```sh

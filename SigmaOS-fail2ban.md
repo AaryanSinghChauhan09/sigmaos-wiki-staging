@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component fail2ban — intrusion prevention system inspired by fail2ban with log monitoring and IP blocking.
+SigmaOS component fail2ban — SigmaOS fail2ban-inspired intrusion prevention system with log monitoring and IP blocking
 
 ## Features
 - Log file monitoring with regex pattern matching

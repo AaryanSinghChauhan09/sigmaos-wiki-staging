@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-cut — SigmaOS Tools omacut - Video and audio trimming engine (AaryanSinghChauhan09/omacut parity)
+SigmaOS component tools-cut — SigmaOS Tools cut - Video and audio trimming engine (omacom/omacut parity) (upstream: omacom/omacut)
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component buildroot — Buildroot
+SigmaOS component buildroot — Buildroot defconfig/config-fragment merge model plus backend dispatch
 
 ## Build & Test
 ```sh

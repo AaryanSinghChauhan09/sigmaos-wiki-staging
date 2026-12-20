@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component nmudiff — nmudiff-compatible Debian metadata differ: deb822/.dsc/.changes parser with multiline Files/Checksums fields, field-level diff (added/removed/changed), file-list row comparison
+SigmaOS component nmudiff — nmudiff-compatible Debian metadata differ for .dsc/.changes files + .deb overlay packaging
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rev — util-linux rev — reverse lines characterwise
+SigmaOS component rev — rev(1)-compatible line reversal filter
 
 ## Build & Test
 ```sh

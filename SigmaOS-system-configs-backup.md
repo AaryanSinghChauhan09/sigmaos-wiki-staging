@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component system-configs-backup — System configs backup for SigmaOS SigmaOS-native component
+SigmaOS component system-configs-backup — System configs backup for SigmaOS
 
 ## Build & Test
 ```sh

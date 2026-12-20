@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component iso-builder — SigmaOS sigmaos-iso-builder component
+SigmaOS component iso-builder — Bootable ISO builder
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component chfn — env sanitization, -R/--root chroot handling, getpwnam/getpwuid lookup,
+SigmaOS component chfn — chfn(1)-compatible finger information changer
 
 ## Build & Test
 ```sh

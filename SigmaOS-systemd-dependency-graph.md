@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component systemd-dependency-graph — systemd dependency graph
+SigmaOS component systemd-dependency-graph —  systemd dependency graph
 
 ## Build & Test
 ```sh

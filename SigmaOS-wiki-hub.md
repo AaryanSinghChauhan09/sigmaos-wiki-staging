@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component wiki-hub — Builds a searchable index of component Wiki pages (markdown files),
+SigmaOS component wiki-hub — wiki hub component for SigmaOS
 
 ## Build & Test
 ```sh

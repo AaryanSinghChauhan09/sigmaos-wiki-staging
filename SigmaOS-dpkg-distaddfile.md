@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-distaddfile — dpkg-distaddfile-compatible debian/files dist-list entry manager
+SigmaOS component dpkg-distaddfile — dpkg-distaddfile-compatible debian/files dist-list entry manager + .deb overlay packaging
 
 ## Usage
 ```bash

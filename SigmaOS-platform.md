@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component platform — Reads /proc, /sys, and os-release to report CPU, memory, GPU hints,
+SigmaOS component platform — platform component for SigmaOS
 
 ## Build & Test
 ```sh

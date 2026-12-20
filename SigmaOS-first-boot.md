@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component first-boot — Ordered execution plan: validated steps executed fail-fast, first error aborts
+SigmaOS component first-boot — SigmaOS Post-Installation & First-Boot Wizard
 
 ## Build & Test
 ```sh

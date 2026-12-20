@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component resource-monitor — System resource monitor
+SigmaOS component resource-monitor — Resource monitor for SigmaOS
 
 ## Build & Test
 ```sh

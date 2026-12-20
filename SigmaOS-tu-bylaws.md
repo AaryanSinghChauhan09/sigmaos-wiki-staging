@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tu-bylaws — SigmaOS tu-bylaws component (SigmaOS inspired)
+SigmaOS component tu-bylaws — SigmaOS tu-bylaws component (Arch Linux inspired) (upstream: archlinux/tu-bylaws)
 
 ## Build & Test
 ```sh

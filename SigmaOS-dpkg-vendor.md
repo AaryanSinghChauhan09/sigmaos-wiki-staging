@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-vendor — dpkg-vendor-compatible Debian vendor identification tool
+SigmaOS component dpkg-vendor — dpkg-vendor-compatible Debian vendor identification tool + .deb overlay packaging
 
 ## Usage
 ```bash

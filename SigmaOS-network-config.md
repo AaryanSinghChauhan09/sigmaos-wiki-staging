@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component network-config — SigmaOS sigmaos-network-config component
+SigmaOS component network-config — Network config component for SigmaOS
 
 ## Build & Test
 ```sh

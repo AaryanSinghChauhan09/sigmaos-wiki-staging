@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mktemp — mktemp(1)-compatible filesystem operation
+SigmaOS component mktemp — mktemp(1)-compatible temporary file/dir creator
 
 ## Build & Test
 ```sh

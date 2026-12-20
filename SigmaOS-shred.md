@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component shred — shred — overwrite file contents before deletion (or in place)
+SigmaOS component shred — shred(1)-compatible secure file overwrite/removal
 
 ## Build & Test
 ```sh

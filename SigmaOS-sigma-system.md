@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sigma-system — GitHub repository has no published branch; component scope remains unclassified.
+SigmaOS component sigma-system — SigmaOS sigma-system - modular Rust crate for the SigmaOS system
 
 ## Build & Test
 ```sh

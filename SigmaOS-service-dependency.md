@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component service-dependency — service dependency
+SigmaOS component service-dependency —  service dependency
 
 ## Build & Test
 ```sh

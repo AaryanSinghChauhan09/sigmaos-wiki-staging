@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component removable-media-management — Removable Media Management
+SigmaOS component removable-media-management — Removable media inventory — lsblk/udisksctl parsing
 
 ## Build & Test
 ```sh

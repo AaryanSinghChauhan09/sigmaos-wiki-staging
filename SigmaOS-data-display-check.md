@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component data-display-check — GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS component data-display-check — > Data Science Tools — Display Check — Data science and analytics integration. Part of the SigmaOS ecosystem.
 
 ## Usage
 ```bash

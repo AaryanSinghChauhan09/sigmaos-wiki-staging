@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-speedtest — SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity)
+SigmaOS component tools-speedtest — SigmaOS Tools speedtest - Network speed test client (omacom/omarchy-speedtest parity) (upstream: omacom/omarchy-speedtest)
 
 ## Build & Test
 ```sh

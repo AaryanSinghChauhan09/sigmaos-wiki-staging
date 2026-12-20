@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-hermes-agent — No GitHub description is set; component scope remains unclassified.
+SigmaOS component tools-hermes-agent — > Hermes Agent — AI Runtime — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem.
 
 ## Usage
 ```bash

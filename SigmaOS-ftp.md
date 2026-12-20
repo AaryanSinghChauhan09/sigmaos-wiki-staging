@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ftp — FTP server manager for proftpd/vsftpd/pure-ftpd
+SigmaOS component ftp — FTP server manager — proftpd/vsftpd/pure-ftpd status/config.
 
 ## Usage
 ```bash

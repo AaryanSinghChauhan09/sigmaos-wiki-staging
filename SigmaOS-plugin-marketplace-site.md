@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component plugin-marketplace-site — SigmaOS Plugin Marketplace Site (ARCHIVED)
+SigmaOS component plugin-marketplace-site — plugin marketplace site component for SigmaOS
 
 ## Build & Test
 ```sh

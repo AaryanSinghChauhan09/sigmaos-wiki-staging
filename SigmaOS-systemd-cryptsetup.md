@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component systemd-cryptsetup — systemd cryptsetup
+SigmaOS component systemd-cryptsetup —  systemd cryptsetup
 
 ## Build & Test
 ```sh

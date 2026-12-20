@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component terminal — Critical system infrastructure component for SigmaOS,
+SigmaOS component terminal — Terminal component for SigmaOS
 
 ## Build & Test
 ```sh

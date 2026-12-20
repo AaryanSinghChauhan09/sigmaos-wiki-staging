@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component alsa-subsystem — ALSA sound subsystem: PCM and control devices
+SigmaOS component alsa-subsystem — ALSA kernel-interface access layer (aplay/amixer-style control) plus backend dispatch
 
 ## Build & Test
 ```sh

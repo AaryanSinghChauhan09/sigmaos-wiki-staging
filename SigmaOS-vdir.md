@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component vdir — vdir — list directory contents (long-format `-b` variant of ls)
+SigmaOS component vdir — vdir(1)-compatible directory listing (ls -l -b variant)
 
 ## Build & Test
 ```sh

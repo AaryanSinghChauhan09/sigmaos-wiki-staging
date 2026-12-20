@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component findmnt — findmnt(1)-compatible mount table tree lister
+SigmaOS component findmnt — findmnt(8)-compatible mount table tree lister
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component plain — Sigmaos Plain
+SigmaOS component plain — Plaintext notes vault (omacom/plain port) — tags, wiki-links, backlinks, search
 
 ## Usage
 ```bash

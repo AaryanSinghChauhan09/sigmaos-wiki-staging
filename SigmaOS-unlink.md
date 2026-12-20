@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component unlink — unlink(1)-compatible filesystem operation
+SigmaOS component unlink — unlink(1)-compatible single-link remover
 
 ## Build & Test
 ```sh

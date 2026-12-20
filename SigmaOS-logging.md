@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component logging — SigmaOS structured logging and observability framework
+SigmaOS component logging — SigmaOS logging: RFC3164 syslog parser, kernel dmesg ring buffer, in-memory log manager
 
 ## Build & Test
 ```sh

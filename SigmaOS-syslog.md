@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component syslog — system logging daemon with severity levels and facility codes.
+SigmaOS component syslog — SigmaOS system logging daemon with severity levels and facility codes
 
 ## Features
 - Severity levels (Emergency, Alert, Critical, Error, Warning, Notice, Info, Debug)

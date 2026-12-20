@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component subiquity — Subiquity
+SigmaOS component subiquity — Curtin storage config parser — storage.config rows, curtin commands
 
 ## Build & Test
 ```sh

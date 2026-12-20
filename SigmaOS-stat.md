@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component stat — stat — display file or filesystem status (GNU-compatible layout)
+SigmaOS component stat — stat(1)-compatible file status reporter
 
 ## Build & Test
 ```sh

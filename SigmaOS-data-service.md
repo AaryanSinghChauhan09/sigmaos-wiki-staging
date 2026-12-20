@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component data-service — No GitHub description is set; component scope remains unclassified.
+SigmaOS component data-service — > Data Science Tools — Service — Data science and analytics integration. Part of the SigmaOS ecosystem.
 
 ## Usage
 ```bash

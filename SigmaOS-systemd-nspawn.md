@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component systemd-nspawn — systemd nspawn
+SigmaOS component systemd-nspawn —  systemd nspawn
 
 ## Build & Test
 ```sh

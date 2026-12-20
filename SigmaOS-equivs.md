@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component equivs — equivs-style metapackage .deb builder from a control file
+SigmaOS component equivs — equivs-style metapackage .deb builder from control files (ar/tar/gzip writer)
 
 ## Usage
 ```bash

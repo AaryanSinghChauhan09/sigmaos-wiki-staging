@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ada — This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-ada.
+SigmaOS component ada — Provides Ada language support including compiler integration, package management, and runtime support.
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kernel-object — kernel object component
+SigmaOS component kernel-object — Kernel object model — ELF symbol tables, modinfo, modalias matching
 
 ## Build & Test
 ```sh

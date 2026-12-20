@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component http — HTTP server helper — python3/darkhttpd/busybox serve, status, stop, LAN url.
+SigmaOS component http — HTTP server helper — serve/status/stop/LAN url.
 
 ## Usage
 ```bash

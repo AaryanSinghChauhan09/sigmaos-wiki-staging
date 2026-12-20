@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component video-codec-libraries — Video Codec Libraries
+SigmaOS component video-codec-libraries — Codec registry — fourcc/RFC6381/ffmpeg tags, stream probing
 
 ## Build & Test
 ```sh

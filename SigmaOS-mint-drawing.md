@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mint-drawing — Drawing Tool for SigmaOS SigmaOS-native component
+SigmaOS component mint-drawing — Drawing document model — layered pressure strokes, annotations, undo
 
 ## Build & Test
 ```sh

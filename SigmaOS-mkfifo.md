@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mkfifo — mkfifo(1)-compatible filesystem operation
+SigmaOS component mkfifo — mkfifo(1)-compatible FIFO creator
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component themes-loops — SigmaOS themes-loops
+SigmaOS component themes-loops — themes loops component for SigmaOS
 
 ## Build & Test
 ```sh

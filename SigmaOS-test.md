@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component test — test — evaluate file tests and string expressions (POSIX test/[)
+SigmaOS component test — test(1)/[ compatible conditional evaluator
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component system-info — System information display — OS, kernel, session, CPU, memory, disk, GPU, theme (fastfetch/neofetch-style, SigmaOS-native).
+SigmaOS component system-info — System information display — OS/kernel/CPU/RAM/disk/session/GPU/theme (fastfetch-style).
 
 ## Usage
 ```bash

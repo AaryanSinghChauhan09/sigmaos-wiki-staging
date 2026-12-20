@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component screen-recording — screen recording
+SigmaOS component screen-recording — Screen-capture manager model plus backend dispatch
 
 ## Build & Test
 ```sh

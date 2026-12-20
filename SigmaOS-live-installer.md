@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component live-installer — System installer
+SigmaOS component live-installer — Live installer component for SigmaOS
 
 ## Build & Test
 ```sh

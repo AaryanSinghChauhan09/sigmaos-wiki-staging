@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bash — SigmaOS integration for Bash shell integration: package management, config deployment, and CLI helpers.
+SigmaOS component bash — BASH shell compatibility layer with shell scripting and command execution
 
 ## Build & Test
 ```sh

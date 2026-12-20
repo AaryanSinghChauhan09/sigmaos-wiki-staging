@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component state-archive — system state backup/restore with tar/borg/restic backend support.
+SigmaOS component state-archive — SigmaOS system state backup/restore — timestamped compressed archives with rotation.
 
 ## Features
 - Creates compressed tar archives of system state (configs, package lists, unit files)

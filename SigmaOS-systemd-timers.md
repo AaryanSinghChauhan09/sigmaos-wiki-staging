@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component systemd-timers — systemd timers
+SigmaOS component systemd-timers —  systemd timers
 
 ## Build & Test
 ```sh

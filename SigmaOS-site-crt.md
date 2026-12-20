@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component site-crt — SigmaOS site-crt
+SigmaOS component site-crt — site crt component for SigmaOS
 
 ## Usage
 ```bash

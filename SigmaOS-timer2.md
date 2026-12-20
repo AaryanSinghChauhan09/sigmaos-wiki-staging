@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component timer2 — SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers.
+SigmaOS component timer2 — Systemd timer manager — list/status/create/run/enable user timers.
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component layer-2 — OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding
+SigmaOS component layer-2 — SigmaOS sigmaos-layer-2 component
 
 ## Build & Test
 ```sh

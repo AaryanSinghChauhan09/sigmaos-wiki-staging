@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component layer-5 — OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting
+SigmaOS component layer-5 — SigmaOS sigmaos-layer-5 component
 
 ## Build & Test
 ```sh

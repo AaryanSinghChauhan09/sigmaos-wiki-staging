@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component meta — Central sovereign operating system umbrella repository linking all ecosystem components
+SigmaOS component meta — Connector/control-plane repo — component registry, hub scripts, fleet audits.
 
 ## Usage
 ```bash

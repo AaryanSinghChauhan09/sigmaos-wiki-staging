@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component linux-aether — SigmaOS Linux Aether - Native theming engine (AaryanSinghChauhan09/aether parity)
+SigmaOS component linux-aether — SigmaOS Linux Aether - Native theming engine (omacom/aether parity) (upstream: omacom/aether)
 
 ## Build & Test
 ```sh

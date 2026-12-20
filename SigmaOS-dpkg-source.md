@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-source — dpkg-source-compatible Debian source package builder (.dsc + tarballs)
+SigmaOS component dpkg-source — dpkg-source-compatible source package builder (.dsc + tar.xz, 3.0 native/quilt) + .deb overlay packaging
 
 ## Usage
 ```bash

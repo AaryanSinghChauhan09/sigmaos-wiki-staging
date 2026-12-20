@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component svntogit-packages — SigmaOS svntogit-packages component (SigmaOS inspired)
+SigmaOS component svntogit-packages — SigmaOS svntogit-packages component (Arch Linux inspired) (upstream: archlinux/svntogit-packages)
 
 ## Build & Test
 ```sh

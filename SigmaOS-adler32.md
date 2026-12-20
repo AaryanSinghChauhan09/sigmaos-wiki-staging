@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component adler32 — This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adler32.
+SigmaOS component adler32 — Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats.
 
 ## Build & Test
 ```sh

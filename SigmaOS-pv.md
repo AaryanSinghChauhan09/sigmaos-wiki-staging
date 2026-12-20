@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pv — Pipe progress monitor (pv-inspired): rate, ETA, percentage through stdin/stdout with human-readable stats.
+SigmaOS component pv — Pipe progress monitor: rate, ETA, percentage through stdin/stdout with human-readable stats
 
 ## Usage
 ```bash

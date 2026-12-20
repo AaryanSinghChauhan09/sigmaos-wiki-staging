@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component earlyoom — earlyoom OOM-daemon wrapper — status/logs/config/service control.
+SigmaOS component earlyoom — earlyoom OOM-daemon wrapper — status/logs/config/control.
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component debootstrap — Base system builder: Packages index resolution, .deb download/extract, apt sources
+SigmaOS component debootstrap — Base-system builder: Packages index resolution, dependency closure, .deb fetch/extract, apt sources
 
 ## Build & Test
 ```sh

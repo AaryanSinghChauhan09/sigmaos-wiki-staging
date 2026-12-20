@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-scansources — a faithful Rust port of the reference
+SigmaOS component dpkg-scansources — dpkg-scansources-compatible Sources index generator: .dsc parsing, Source->Package rename, Directory/checksum synthesis (verified byte-identical vs dpkg 1.22) + .deb overlay packaging
 `dpkg-scansources` perl tool (dpkg 1.22.x): scans a directory tree for
 `.dsc` files and emits a Debian Sources index on stdout.
 

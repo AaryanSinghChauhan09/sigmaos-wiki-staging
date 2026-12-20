@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pkgs — SigmaOS sigmaos-pkgs component
+SigmaOS component pkgs — Omarchy package set model (omacom/sigmaos-pkgs port)
 
 ## Usage
 ```bash

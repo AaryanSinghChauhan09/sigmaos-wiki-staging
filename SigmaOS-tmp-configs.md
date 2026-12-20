@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tmp-configs — TMP configs component for SigmaOS
+SigmaOS component tmp-configs — systemd-tmpfiles.d model — rule types, age specs, expiry/removal
 
 ## Build & Test
 ```sh

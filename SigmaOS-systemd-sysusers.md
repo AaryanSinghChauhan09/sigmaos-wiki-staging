@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component systemd-sysusers — systemd sysusers
+SigmaOS component systemd-sysusers —  systemd sysusers
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component systemd-repart — systemd repart
+SigmaOS component systemd-repart — systemd-repart model — .repart definitions, size specs, GPT types
 
 ## Build & Test
 ```sh

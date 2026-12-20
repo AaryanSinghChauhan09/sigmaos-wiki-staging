@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mac-vm — SigmaOS-mac-vm
+SigmaOS component mac-vm — mac vm component for SigmaOS
 
 ## Build & Test
 ```sh

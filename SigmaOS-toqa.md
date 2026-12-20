@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component toqa — toqa platform GUI toolkit component
+SigmaOS component toqa — Tcl/Tk UI model — widget tree, pack/grid/place, bind rules
 
 ## Build & Test
 ```sh

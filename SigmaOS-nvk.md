@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component nvk — NVK
+SigmaOS component nvk — NVK (NVIDIA Vulkan) driver model — GPU architecture device tables
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component lftp — lftp mirror/transfer helper over FTP/SFTP/HTTP
+SigmaOS component lftp — lftp mirror/transfer helper — get/put/ls/mirror.
 
 ## Usage
 ```bash

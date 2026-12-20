@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rootfs-mount — rootfs mount component
+SigmaOS component rootfs-mount — fstab(5) parsing and mount-order planning
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component maclab — SigmaOS maclab
+SigmaOS component maclab — maclab component for SigmaOS
 
 ## Usage
 ```bash

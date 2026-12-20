@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component services — Manages the lifecycle, health checks, dependency ordering, and restart
+SigmaOS component services — Network, audio, Bluetooth, power, authentication, storage, and backup services
 
 ## Usage
 ```bash

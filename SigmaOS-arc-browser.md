@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component arc-browser — Arc browser compatibility layer for SigmaOS
+SigmaOS component arc-browser — Browser argv[0] compat layer — family detection, arg translation, UA strings
 
 ## Build & Test
 ```sh

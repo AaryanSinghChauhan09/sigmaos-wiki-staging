@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component upstart — SigmaOS integration for Upstart init system: package management, config deployment, and CLI helpers.
+SigmaOS component upstart — Upstart init system compatibility layer with event-based init and job management
 
 ## Usage
 ```bash

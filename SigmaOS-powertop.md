@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component powertop — powerTOP wrapper — measure/calibrate/auto-tune tunables, discharge stats.
+SigmaOS component powertop — powerTOP wrapper — measure/calibrate/auto-tune.
 
 ## Usage
 ```bash

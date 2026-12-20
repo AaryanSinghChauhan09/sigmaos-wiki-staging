@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component threejs — Three.js graphics runtime compatibility layer for SigmaOS
+SigmaOS component threejs — three.js scene-graph model — nodes, transforms, materials, geometries
 
 ## Build & Test
 ```sh

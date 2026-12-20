@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component data-session-check — No GitHub description is set; component scope remains unclassified.
+SigmaOS component data-session-check — > Data Science Tools — Session Check — Data science and analytics integration. Part of the SigmaOS ecosystem.
 
 ## Usage
 ```bash

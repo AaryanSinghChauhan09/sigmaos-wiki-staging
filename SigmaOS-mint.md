@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mint — Mint distribution compatibility layer for SigmaOS
+SigmaOS component mint — Linux Mint update-manager model — apt sources, upgrade candidates, actions
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component fwupd — Firmware update daemon for SigmaOS — device firmware flashing and verification
+SigmaOS component fwupd — Firmware update daemon: device enumeration, firmware metadata parsing (.cab/.bin/.efi), GPG signature verification, atomic flash with rollback
 
 ## Usage
 ```bash

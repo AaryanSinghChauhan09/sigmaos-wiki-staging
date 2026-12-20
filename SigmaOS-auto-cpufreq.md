@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component auto-cpufreq — auto-cpufreq wrapper — daemon status, freq stats, monitor, service control.
+SigmaOS component auto-cpufreq — auto-cpufreq wrapper — daemon status, freq stats, monitor.
 
 ## Usage
 ```bash

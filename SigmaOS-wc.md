@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component wc — wc(1)-compatible text counting/output tool
+SigmaOS component wc — wc(1)-compatible line/word/byte counter
 
 ## Build & Test
 ```sh

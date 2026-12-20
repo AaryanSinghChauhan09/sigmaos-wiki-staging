@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component virtual-desktop — virtual desktop
+SigmaOS component virtual-desktop —  virtual desktop
 
 ## Build & Test
 ```sh

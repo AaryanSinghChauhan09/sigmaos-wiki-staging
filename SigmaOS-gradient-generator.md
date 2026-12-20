@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gradient-generator — Gradient generator component for SigmaOS
+SigmaOS component gradient-generator — Real SVG/CSS gradient generator — color stops, linear/radial, svg/css/stops CLI
 
 ## Build & Test
 ```sh

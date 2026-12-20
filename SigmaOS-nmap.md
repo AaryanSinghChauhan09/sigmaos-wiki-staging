@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component nmap — network scanning and discovery tool inspired by nmap with port scanning and service detection.
+SigmaOS component nmap — Nmap network scanner compatibility layer for SigmaOS
 
 ## Features
 - TCP connect port scanning

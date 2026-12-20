@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mv — mv — move (rename) files
+SigmaOS component mv — mv(1)-compatible file move/rename
 
 ## Build & Test
 ```sh

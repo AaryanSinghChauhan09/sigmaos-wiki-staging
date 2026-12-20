@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cpio — cpio(1)-compatible newc-format archive reader and writer
+SigmaOS component cpio — cpio(1)-compatible archive tool: create/extract/list/copy-pass across newc/crc/odc/bin/tar/ustar/hpodc/hpbin (GNU cpio 2.15 port, byte-identical)
 
 ## Build & Test
 ```sh

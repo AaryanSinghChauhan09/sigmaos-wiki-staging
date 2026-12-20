@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component android-emulator — SigmaOS integration for Android emulator: package management, config deployment, and CLI helpers.
+SigmaOS component android-emulator — Android emulator profile manager with device specs and CPU architecture options
 
 ## Usage
 ```bash

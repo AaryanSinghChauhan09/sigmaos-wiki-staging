@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component systemd-mount — systemd mount
+SigmaOS component systemd-mount —  systemd mount
 
 ## Build & Test
 ```sh

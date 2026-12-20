@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component startup-manager — Startup manager component for SigmaOS
+SigmaOS component startup-manager — Startup manager — boot/startup application inventory plus dispatch
 
 ## Build & Test
 ```sh

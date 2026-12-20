@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dircolors — dircolors — output commands to set LS_COLORS
+SigmaOS component dircolors — dircolors(1)-compatible LS_COLORS database generator
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-shlibs — Inspects ELF objects, resolves shared-library paths, and parses symbol metadata
+SigmaOS component dpkg-shlibs — Inspects ELF objects, resolves shared-library paths, and parses symbol metadata + .deb overlay packaging
 
 ## Usage
 ```bash

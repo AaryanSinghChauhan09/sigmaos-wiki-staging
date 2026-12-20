@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component vhost-user — vhost-user component
+SigmaOS component vhost-user — vhost-user backend model — message model, feature bits, state FSM
 
 ## Build & Test
 ```sh

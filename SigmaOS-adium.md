@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component adium — This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adium.
+SigmaOS component adium — Provides instant messaging functionality including chat protocols, contact management, message history, and multi-protocol support.
 
 ## Build & Test
 ```sh

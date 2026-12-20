@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rm — rm — remove files or directories
+SigmaOS component rm — rm(1)-compatible file remover
 
 ## Build & Test
 ```sh

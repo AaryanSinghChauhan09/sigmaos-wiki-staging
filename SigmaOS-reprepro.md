@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component reprepro — reprepro-compatible Debian archive manager: reprepro.conf parser (top-level fields, Update/Pull stanzas), pool/first-letter layout, dists/ index paths, Release header model
+SigmaOS component reprepro — reprepro-compatible Debian archive manager: reprepro.conf parser, pool/dists layout, Release header model, includedeb/includedsc/includechanges/update ingestion+fetch, Packages/Sources/Contents indices + pdiffs, by-hash, GPG signing, conf/override component resolution
 
 ## Usage
 ```bash

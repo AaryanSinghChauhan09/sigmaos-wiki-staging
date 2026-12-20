@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component theme-settings — Mint theme settings port for SigmaOS
+SigmaOS component theme-settings — Mint/GTK theme model — index.theme, gtk.css, color schemes
 
 ## Build & Test
 ```sh

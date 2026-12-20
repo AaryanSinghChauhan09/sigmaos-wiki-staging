@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component neoasknot — SigmaOS neoasknot component (SigmaOS inspired)
+SigmaOS component neoasknot — SigmaOS neoasknot component (Arch Linux inspired) (upstream: archlinux/neoasknot)
 
 ## Build & Test
 ```sh

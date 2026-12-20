@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-split — dpkg-split(1)-compatible .deb archive splitter/joiner (-s/-j/-I/-a/-l/-d)
+SigmaOS component dpkg-split — dpkg-split(1)-compatible .deb archive splitter/joiner: -s/-j/-I/-a/-l/-d, depot accumulation, --partsize/--msdos + .deb overlay packaging
 
 ## Usage
 ```bash

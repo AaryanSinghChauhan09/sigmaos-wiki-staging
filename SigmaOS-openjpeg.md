@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component openjpeg — SigmaOS integration for OpenJPEG JPEG2000: package management, config deployment, and CLI helpers.
+SigmaOS component openjpeg — SigmaOS SigmaOS-openjpeg2 component
 
 ## Usage
 ```bash

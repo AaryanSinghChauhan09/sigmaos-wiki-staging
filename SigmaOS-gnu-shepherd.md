@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gnu-shepherd — GNU Shepherd init system compatibility layer with Guile-based configuration and provision-based dependencies
+SigmaOS component gnu-shepherd — GNU Shepherd service model — status parsing, dependency graph
 
 ## Build & Test
 ```sh

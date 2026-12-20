@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component netcat — network diagnostics tool inspired by netcat with TCP/UDP connections and data transfer.
+SigmaOS component netcat — SigmaOS netcat-inspired network diagnostics tool with TCP/UDP connections and data transfer
 
 ## Features
 - TCP client and server modes

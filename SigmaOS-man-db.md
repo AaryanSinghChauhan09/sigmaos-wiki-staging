@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component man-db — Manual page system: mandb index, man page lookup, roff-subset renderer, whatis/apropos.
+SigmaOS component man-db — Manual page system: mandb index over gzipped man pages, man/whatis/apropos, roff-subset renderer
 
 ## Usage
 ```bash

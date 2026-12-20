@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-snap — SigmaOS Tools omasnap - Wayland screenshot utility (AaryanSinghChauhan09/omasnap parity)
+SigmaOS component tools-snap — SigmaOS Tools snap - Wayland screenshot utility (omacom/omasnap parity) (upstream: omacom/omasnap)
 
 ## Build & Test
 ```sh

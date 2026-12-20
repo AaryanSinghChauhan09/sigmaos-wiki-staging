@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component text-converter — Text converter component for SigmaOS
+SigmaOS component text-converter — Text converter — charset registry, UTF-16/32 codecs, markup convert
 
 ## Build & Test
 ```sh

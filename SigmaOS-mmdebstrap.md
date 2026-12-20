@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mmdebstrap — Builds a Debian-compatible root filesystem by acquiring and installing a selected base package set
+SigmaOS component mmdebstrap — Builds a Debian-compatible root filesystem by acquiring and installing a selected base package set.
 
 ## Usage
 ```bash

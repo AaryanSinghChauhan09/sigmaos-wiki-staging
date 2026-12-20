@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cinnamon-screensaver — Cinnamon screensaver component for SigmaOS
+SigmaOS component cinnamon-screensaver — Part of SigmaOS multi-repository architecture
 
 ## Build & Test
 ```sh

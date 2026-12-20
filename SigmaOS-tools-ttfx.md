@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-ttfx — SigmaOS Tools ttfx - Terminal text animation effects (AaryanSinghChauhan09/ttfx parity)
+SigmaOS component tools-ttfx — SigmaOS Tools ttfx - Terminal text animation effects (omacom/ttfx parity) (upstream: omacom/ttfx)
 
 ## Build & Test
 ```sh

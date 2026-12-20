@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component auditd — System audit inspection — auditctl/ausearch wrapper: status, recent events, file watches.
+SigmaOS component auditd — Audit framework helper — auditctl/ausearch.
 
 ## Usage
 ```bash

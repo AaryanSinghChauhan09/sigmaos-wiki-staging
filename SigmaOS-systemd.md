@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component systemd — Service unit manager (start/enable/mask/status)
+SigmaOS component systemd — systemd unit manager: units, targets, dependencies
 
 ## Build & Test
 ```sh

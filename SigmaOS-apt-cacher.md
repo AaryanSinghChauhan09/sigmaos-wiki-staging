@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component apt-cacher — apt-cacher(8)-compatible configuration model
+SigmaOS component apt-cacher — apt-cacher(8)-compatible configuration model + .deb overlay packaging
 
 ## Usage
 ```bash

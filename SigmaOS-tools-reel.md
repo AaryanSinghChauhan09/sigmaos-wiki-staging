@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-reel — SigmaOS Tools omareel - Screen recording engine (AaryanSinghChauhan09/omareel parity)
+SigmaOS component tools-reel — SigmaOS Tools reel - Screen recording engine (omacom/omareel parity) (upstream: omacom/omareel)
 
 ## Build & Test
 ```sh

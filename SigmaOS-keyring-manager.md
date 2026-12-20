@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component keyring-manager — Secure credential storage with hardware-backed keyring support
+SigmaOS component keyring-manager — Keyring manager for SigmaOS
 
 ## Build & Test
 ```sh

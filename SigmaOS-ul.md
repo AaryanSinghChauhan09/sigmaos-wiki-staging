@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ul — util-linux ul text filter — nroff overstrike/underline filter with compiled-terminfo reader
+SigmaOS component ul — ul(1)-compatible nroff overstrike/underline filter with compiled-terminfo reader
 
 ## Build & Test
 ```sh

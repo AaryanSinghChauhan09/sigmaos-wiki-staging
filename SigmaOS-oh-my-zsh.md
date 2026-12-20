@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component oh-my-zsh — Oh My Zsh component for SigmaOS
+SigmaOS component oh-my-zsh — Oh My Zsh model — .zshrc settings, plugins/themes, prompt escape tokenizer
 
 ## Build & Test
 ```sh

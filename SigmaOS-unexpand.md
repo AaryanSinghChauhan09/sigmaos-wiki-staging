@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component unexpand — unexpand(1)-compatible blank-to-tab converter (-a/--first-only/-t; byte-identical vs GNU unexpand)
+SigmaOS component unexpand — unexpand(1)-compatible blank-to-tab converter with configurable tab stops
 
 ## Build & Test
 ```sh

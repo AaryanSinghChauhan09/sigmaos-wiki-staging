@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component security — Privilege separation, mandatory access control (MAC) policy engine, and CVE vulnerability auditor
+SigmaOS component security — Privilege separation, LSM hooks, secure defaults
 
 ## Build & Test
 ```sh

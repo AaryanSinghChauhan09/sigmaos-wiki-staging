@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rebuild-order — SigmaOS rebuild-order component — Arch package rebuild order from pacman syncdbs, reverse-dep graph + DFS post-order (archlinux/arch-rebuild-order inspired)
+SigmaOS component rebuild-order — SigmaOS arch-rebuild-order component (Arch Linux inspired) (upstream: archlinux/arch-rebuild-order)
 
 ## Build & Test
 ```sh

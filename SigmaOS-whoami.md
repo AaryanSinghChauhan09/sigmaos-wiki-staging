@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component whoami — whoami(1)-compatible user/group identity tool
+SigmaOS component whoami — whoami(1)-compatible effective user name printer
 
 ## Build & Test
 ```sh

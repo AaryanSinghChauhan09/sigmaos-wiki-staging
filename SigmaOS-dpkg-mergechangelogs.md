@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-mergechangelogs — dpkg-mergechangelogs-compatible 3-way Debian changelog merger
+SigmaOS component dpkg-mergechangelogs — dpkg-mergechangelogs-compatible 3-way Debian changelog merger + .deb overlay packaging
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component labwc — labwc component
+SigmaOS component labwc — labwc rc.xml model — Openbox-style XML config parsing
 
 ## Build & Test
 ```sh

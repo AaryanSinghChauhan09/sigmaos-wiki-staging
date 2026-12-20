@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tlp — TLP power-management wrapper — service control, config, tlp-stat discharge/charge.
+SigmaOS component tlp — TLP power-management wrapper — service control, config, stats.
 
 ## Usage
 ```bash

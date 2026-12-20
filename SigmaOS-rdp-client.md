@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rdp-client — RDP Client
+SigmaOS component rdp-client — RDP model — TPKT/X.224/MCS/GCC negotiation, connection FSM
 
 ## Build & Test
 ```sh

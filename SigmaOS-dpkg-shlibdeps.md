@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-shlibdeps — a faithful Rust port of upstream
+SigmaOS component dpkg-shlibdeps — dpkg-shlibdeps-compatible shared library dependency resolver: analyses ELF binaries, resolves NEEDED libs via shlibs/symbols files, writes shlibs:Depends into debian/substvars + .deb overlay packaging
 `dpkg-shlibdeps.pl` (dpkg 1.22.6ubuntu6.6). Analyses ELF binaries for
 `DT_NEEDED` entries, resolves each soname through the local shlibs file
 (`-L`), the package `.symbols` file, package `shlibs` files, and the dpkg

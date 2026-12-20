@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sed — sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches
+SigmaOS component sed — sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches, in-place edit
 
 ## Usage
 ```bash

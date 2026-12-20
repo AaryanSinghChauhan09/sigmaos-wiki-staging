@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component threadsanitizer — ThreadSanitizer
+SigmaOS component threadsanitizer — ThreadSanitizer model — report parsing, suppression files
 
 ## Build & Test
 ```sh

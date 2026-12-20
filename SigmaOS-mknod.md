@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mknod — mknod(1)-compatible filesystem operation
+SigmaOS component mknod — mknod(1)-compatible special file creator
 
 ## Build & Test
 ```sh

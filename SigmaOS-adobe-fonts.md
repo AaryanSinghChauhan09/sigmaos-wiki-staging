@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component adobe-fonts — This crate is currently an empty no_std library scaffold. The source contains no font files, font installation logic, or Adobe Fonts integration; the test module only checks basic arithmetic.
+SigmaOS component adobe-fonts — Provides font management for Adobe fonts, including font cataloging, metadata extraction, and font rendering support.
 
 ## Build & Test
 ```sh

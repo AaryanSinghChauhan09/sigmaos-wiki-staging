@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component traveling-ruby — traveling-ruby platform GUI toolkit component
+SigmaOS component traveling-ruby — Ruby toolchain — Gemfile/lock parsing, version requirements, resolver
 
 ## Build & Test
 ```sh

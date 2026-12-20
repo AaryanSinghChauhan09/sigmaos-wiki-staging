@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cron — Crontab manager — list/edit/add/remove entries, system cron.d inspection, expr validation.
+SigmaOS component cron — Crontab manager — list/edit/add/remove.
 
 ## Usage
 ```bash

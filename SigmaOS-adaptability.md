@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component adaptability — This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-adaptability.
+SigmaOS component adaptability — Provides adaptability assessment for systems, applications, and organizations, including flexibility metrics, adaptation strategies, and resilience analysis.
 
 ## Build & Test
 ```sh

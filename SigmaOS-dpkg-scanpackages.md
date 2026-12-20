@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-scanpackages — a faithful Rust port of the reference
+SigmaOS component dpkg-scanpackages — dpkg-scanpackages-compatible Packages index generator: .deb control extraction (ar+tar+gz/xz/zst), MD5/SHA1/SHA256 checksums, sorted deb822 output (verified byte-identical vs dpkg 1.22) + .deb overlay packaging
 `dpkg-scanpackages` perl tool (dpkg 1.22.x): scans a directory tree for
 `.deb` binary packages and emits a Debian Packages index on stdout.
 

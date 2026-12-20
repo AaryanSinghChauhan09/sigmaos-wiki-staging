@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ppp — PPP
+SigmaOS component ppp — PPP link management: pppd passthrough with option validation, chat script runner, live ppp interface status
 
 ## Build & Test
 ```sh

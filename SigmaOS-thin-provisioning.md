@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component thin-provisioning — Thin Provisioning
+SigmaOS component thin-provisioning — LVM thin-provisioning model — sparse chunk mapping, thin IDs
 
 ## Build & Test
 ```sh
