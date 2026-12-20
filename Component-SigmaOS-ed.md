@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - ed (GNU ed)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ed)
+- [Component sub-wiki](SigmaOS-ed/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

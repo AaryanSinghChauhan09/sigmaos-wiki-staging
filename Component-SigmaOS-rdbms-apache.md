@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Apache Derby
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rdbms-apache)
+- [Component sub-wiki](SigmaOS-rdbms-apache/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

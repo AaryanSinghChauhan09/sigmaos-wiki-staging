@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Epic Games launcher
 
+## Wiki pages
+
+- [Component guide](SigmaOS-epic-games)
+- [Component sub-wiki](SigmaOS-epic-games/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

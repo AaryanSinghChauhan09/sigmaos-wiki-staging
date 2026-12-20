@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian rclone
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rclone)
+- [Component sub-wiki](SigmaOS-rclone/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

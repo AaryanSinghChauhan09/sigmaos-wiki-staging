@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/arch-rebuild-order
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rebuild-order)
+- [Component sub-wiki](SigmaOS-rebuild-order/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

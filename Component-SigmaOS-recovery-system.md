@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Timeshift
 
+## Wiki pages
+
+- [Component guide](SigmaOS-recovery-system)
+- [Component sub-wiki](SigmaOS-recovery-system/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

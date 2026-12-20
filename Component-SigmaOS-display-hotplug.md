@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - udev
 
+## Wiki pages
+
+- [Component guide](SigmaOS-display-hotplug)
+- [Component sub-wiki](SigmaOS-display-hotplug/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

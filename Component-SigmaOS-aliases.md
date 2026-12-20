@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian sxhkd
 
+## Wiki pages
+
+- [Component guide](SigmaOS-aliases)
+- [Component sub-wiki](SigmaOS-aliases/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

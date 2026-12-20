@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian coreboot
 
+## Wiki pages
+
+- [Component guide](SigmaOS-bios-boot)
+- [Component sub-wiki](SigmaOS-bios-boot/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

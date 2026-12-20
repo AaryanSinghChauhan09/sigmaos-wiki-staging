@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian locales
 
+## Wiki pages
+
+- [Component guide](SigmaOS-locale-generation)
+- [Component sub-wiki](SigmaOS-locale-generation/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

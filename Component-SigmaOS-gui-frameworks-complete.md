@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GTK
 
+## Wiki pages
+
+- [Component guide](SigmaOS-gui-frameworks-complete)
+- [Component sub-wiki](SigmaOS-gui-frameworks-complete/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

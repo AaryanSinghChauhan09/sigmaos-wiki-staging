@@ -27,6 +27,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Thunar
 
+## Wiki pages
+
+- [Component guide](SigmaOS-file-manager-system)
+- [Component sub-wiki](SigmaOS-file-manager-system/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

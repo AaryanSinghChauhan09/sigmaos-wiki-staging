@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian krita
 
+## Wiki pages
+
+- [Component guide](SigmaOS-krita)
+- [Component sub-wiki](SigmaOS-krita/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

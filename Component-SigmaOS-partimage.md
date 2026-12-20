@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian partimage
 
+## Wiki pages
+
+- [Component guide](SigmaOS-partimage)
+- [Component sub-wiki](SigmaOS-partimage/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

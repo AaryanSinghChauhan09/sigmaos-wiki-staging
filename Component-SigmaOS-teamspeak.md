@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - TeamSpeak
 
+## Wiki pages
+
+- [Component guide](SigmaOS-teamspeak)
+- [Component sub-wiki](SigmaOS-teamspeak/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

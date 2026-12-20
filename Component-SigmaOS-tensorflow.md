@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - TensorFlow
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tensorflow)
+- [Component sub-wiki](SigmaOS-tensorflow/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

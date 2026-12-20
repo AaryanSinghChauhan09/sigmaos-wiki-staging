@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian ubuntu-drivers
 
+## Wiki pages
+
+- [Component guide](SigmaOS-drivers-detector)
+- [Component sub-wiki](SigmaOS-drivers-detector/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

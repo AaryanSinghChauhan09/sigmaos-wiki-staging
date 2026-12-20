@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian apt-listchanges
 
+## Wiki pages
+
+- [Component guide](SigmaOS-apt-listchanges)
+- [Component sub-wiki](SigmaOS-apt-listchanges/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian wl-clipboard
 
+## Wiki pages
+
+- [Component guide](SigmaOS-wl-clipboard)
+- [Component sub-wiki](SigmaOS-wl-clipboard/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

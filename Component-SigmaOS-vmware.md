@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - VMware
 
+## Wiki pages
+
+- [Component guide](SigmaOS-vmware)
+- [Component sub-wiki](SigmaOS-vmware/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - genfstab
 
+## Wiki pages
+
+- [Component guide](SigmaOS-genfstab)
+- [Component sub-wiki](SigmaOS-genfstab/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

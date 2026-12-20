@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - script (util-linux)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-script)
+- [Component sub-wiki](SigmaOS-script/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

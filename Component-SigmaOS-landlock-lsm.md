@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Landlock
 
+## Wiki pages
+
+- [Component guide](SigmaOS-landlock-lsm)
+- [Component sub-wiki](SigmaOS-landlock-lsm/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

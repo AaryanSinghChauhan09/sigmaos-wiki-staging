@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian GNOME Tweaks
 
+## Wiki pages
+
+- [Component guide](SigmaOS-theme-sync)
+- [Component sub-wiki](SigmaOS-theme-sync/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

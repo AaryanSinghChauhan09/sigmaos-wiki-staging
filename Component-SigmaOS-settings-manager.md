@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gnome-control-center
 
+## Wiki pages
+
+- [Component guide](SigmaOS-settings-manager)
+- [Component sub-wiki](SigmaOS-settings-manager/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

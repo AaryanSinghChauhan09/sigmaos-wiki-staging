@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian pipewire
 
+## Wiki pages
+
+- [Component guide](SigmaOS-audio)
+- [Component sub-wiki](SigmaOS-audio/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

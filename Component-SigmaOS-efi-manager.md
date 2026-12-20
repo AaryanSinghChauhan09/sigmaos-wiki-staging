@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian efibootmgr
 
+## Wiki pages
+
+- [Component guide](SigmaOS-efi-manager)
+- [Component sub-wiki](SigmaOS-efi-manager/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

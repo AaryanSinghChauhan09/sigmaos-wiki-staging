@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - lspci (pciutils)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-lspci)
+- [Component sub-wiki](SigmaOS-lspci/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

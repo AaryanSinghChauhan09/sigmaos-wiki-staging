@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Android A/B
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ab-boot-slot)
+- [Component sub-wiki](SigmaOS-ab-boot-slot/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

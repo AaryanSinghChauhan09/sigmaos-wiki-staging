@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian screenlets
 
+## Wiki pages
+
+- [Component guide](SigmaOS-sticky-notes)
+- [Component sub-wiki](SigmaOS-sticky-notes/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

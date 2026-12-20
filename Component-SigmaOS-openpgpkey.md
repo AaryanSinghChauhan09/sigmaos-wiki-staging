@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GnuPG
 
+## Wiki pages
+
+- [Component guide](SigmaOS-openpgpkey)
+- [Component sub-wiki](SigmaOS-openpgpkey/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

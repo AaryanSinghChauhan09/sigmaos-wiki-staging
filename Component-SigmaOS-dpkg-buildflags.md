@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - dpkg-buildflags (dpkg)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dpkg-buildflags)
+- [Component sub-wiki](SigmaOS-dpkg-buildflags/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

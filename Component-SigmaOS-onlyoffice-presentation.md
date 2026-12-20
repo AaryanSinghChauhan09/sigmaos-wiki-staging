@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian ONLYOFFICE
 
+## Wiki pages
+
+- [Component guide](SigmaOS-onlyoffice-presentation)
+- [Component sub-wiki](SigmaOS-onlyoffice-presentation/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

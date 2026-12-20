@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - local component
 
+## Wiki pages
+
+- [Component guide](SigmaOS-themes-intros)
+- [Component sub-wiki](SigmaOS-themes-intros/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

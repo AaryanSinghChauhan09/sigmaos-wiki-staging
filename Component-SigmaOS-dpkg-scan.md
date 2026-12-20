@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - dpkg-dev (Debian)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dpkg-scan)
+- [Component sub-wiki](SigmaOS-dpkg-scan/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

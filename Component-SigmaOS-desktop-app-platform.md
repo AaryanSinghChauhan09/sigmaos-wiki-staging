@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian CopyQ
 
+## Wiki pages
+
+- [Component guide](SigmaOS-desktop-app-platform)
+- [Component sub-wiki](SigmaOS-desktop-app-platform/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

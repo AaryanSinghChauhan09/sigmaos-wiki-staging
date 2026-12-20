@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gsettings-desktop-schemas
 
+## Wiki pages
+
+- [Component guide](SigmaOS-gsettings-desktop-schemas)
+- [Component sub-wiki](SigmaOS-gsettings-desktop-schemas/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

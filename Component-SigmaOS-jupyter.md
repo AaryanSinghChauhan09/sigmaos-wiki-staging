@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian jupyter
 
+## Wiki pages
+
+- [Component guide](SigmaOS-jupyter)
+- [Component sub-wiki](SigmaOS-jupyter/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

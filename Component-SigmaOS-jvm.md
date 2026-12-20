@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - OpenJDK
 
+## Wiki pages
+
+- [Component guide](SigmaOS-jvm)
+- [Component sub-wiki](SigmaOS-jvm/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian rofi
 
+## Wiki pages
+
+- [Component guide](SigmaOS-iloveapi)
+- [Component sub-wiki](SigmaOS-iloveapi/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

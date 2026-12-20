@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian coreutils
 
+## Wiki pages
+
+- [Component guide](SigmaOS-chgrp)
+- [Component sub-wiki](SigmaOS-chgrp/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

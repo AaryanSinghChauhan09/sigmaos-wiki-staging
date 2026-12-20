@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian aria2
 
+## Wiki pages
+
+- [Component guide](SigmaOS-aria2)
+- [Component sub-wiki](SigmaOS-aria2/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

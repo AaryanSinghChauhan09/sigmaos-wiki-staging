@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Metabase
 
+## Wiki pages
+
+- [Component guide](SigmaOS-bi-analytics)
+- [Component sub-wiki](SigmaOS-bi-analytics/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -27,6 +27,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian indicator-sound
 
+## Wiki pages
+
+- [Component guide](SigmaOS-indicator-sound)
+- [Component sub-wiki](SigmaOS-indicator-sound/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

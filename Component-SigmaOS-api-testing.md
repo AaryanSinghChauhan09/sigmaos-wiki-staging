@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Postman
 
+## Wiki pages
+
+- [Component guide](SigmaOS-api-testing)
+- [Component sub-wiki](SigmaOS-api-testing/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

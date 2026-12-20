@@ -27,6 +27,11 @@ The linked component repository owns implementation details; this page records i
 
 - arch-update (Arch Linux)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-arch-update)
+- [Component sub-wiki](SigmaOS-arch-update/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

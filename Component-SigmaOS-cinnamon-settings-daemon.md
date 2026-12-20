@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian cinnamon-settings-daemon
 
+## Wiki pages
+
+- [Component guide](SigmaOS-cinnamon-settings-daemon)
+- [Component sub-wiki](SigmaOS-cinnamon-settings-daemon/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

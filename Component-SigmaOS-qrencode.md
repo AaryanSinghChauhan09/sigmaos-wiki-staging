@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian qrencode
 
+## Wiki pages
+
+- [Component guide](SigmaOS-qrencode)
+- [Component sub-wiki](SigmaOS-qrencode/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

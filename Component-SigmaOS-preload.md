@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian preload
 
+## Wiki pages
+
+- [Component guide](SigmaOS-preload)
+- [Component sub-wiki](SigmaOS-preload/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

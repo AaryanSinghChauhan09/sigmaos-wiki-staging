@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian mkinitcpio
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mkinitcpio)
+- [Component sub-wiki](SigmaOS-mkinitcpio/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

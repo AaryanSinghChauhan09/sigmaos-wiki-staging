@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian aptitude
 
+## Wiki pages
+
+- [Component guide](SigmaOS-aptitude)
+- [Component sub-wiki](SigmaOS-aptitude/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

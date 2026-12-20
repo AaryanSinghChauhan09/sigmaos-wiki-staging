@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian nvme-cli
 
+## Wiki pages
+
+- [Component guide](SigmaOS-nvme)
+- [Component sub-wiki](SigmaOS-nvme/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

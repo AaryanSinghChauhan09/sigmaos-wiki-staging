@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - libevdev
 
+## Wiki pages
+
+- [Component guide](SigmaOS-evdev)
+- [Component sub-wiki](SigmaOS-evdev/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

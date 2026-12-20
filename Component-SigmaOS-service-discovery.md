@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian avahi
 
+## Wiki pages
+
+- [Component guide](SigmaOS-service-discovery)
+- [Component sub-wiki](SigmaOS-service-discovery/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

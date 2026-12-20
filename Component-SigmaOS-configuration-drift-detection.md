@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Ansible
 
+## Wiki pages
+
+- [Component guide](SigmaOS-configuration-drift-detection)
+- [Component sub-wiki](SigmaOS-configuration-drift-detection/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

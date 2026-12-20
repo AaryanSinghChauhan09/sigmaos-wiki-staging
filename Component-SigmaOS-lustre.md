@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian lustre
 
+## Wiki pages
+
+- [Component guide](SigmaOS-lustre)
+- [Component sub-wiki](SigmaOS-lustre/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

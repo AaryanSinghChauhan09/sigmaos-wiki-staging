@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Prometheus
 
+## Wiki pages
+
+- [Component guide](SigmaOS-apm-agent)
+- [Component sub-wiki](SigmaOS-apm-agent/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

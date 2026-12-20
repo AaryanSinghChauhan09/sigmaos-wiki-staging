@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - dpkg-genchanges (dpkg-dev)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dpkg-genchanges)
+- [Component sub-wiki](SigmaOS-dpkg-genchanges/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

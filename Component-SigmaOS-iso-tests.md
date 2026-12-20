@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian IMA
 
+## Wiki pages
+
+- [Component guide](SigmaOS-iso-tests)
+- [Component sub-wiki](SigmaOS-iso-tests/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

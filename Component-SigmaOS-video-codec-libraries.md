@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GStreamer
 
+## Wiki pages
+
+- [Component guide](SigmaOS-video-codec-libraries)
+- [Component sub-wiki](SigmaOS-video-codec-libraries/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

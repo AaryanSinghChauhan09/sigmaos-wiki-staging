@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - dpkg-repack (Debian)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dpkg-repack)
+- [Component sub-wiki](SigmaOS-dpkg-repack/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

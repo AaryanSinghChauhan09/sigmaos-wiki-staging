@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian xfce4-panel
 
+## Wiki pages
+
+- [Component guide](SigmaOS-panels)
+- [Component sub-wiki](SigmaOS-panels/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

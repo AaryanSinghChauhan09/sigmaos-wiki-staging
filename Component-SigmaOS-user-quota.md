@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian quota
 
+## Wiki pages
+
+- [Component guide](SigmaOS-user-quota)
+- [Component sub-wiki](SigmaOS-user-quota/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

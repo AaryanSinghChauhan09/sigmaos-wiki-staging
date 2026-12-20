@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian debootstrap
 
+## Wiki pages
+
+- [Component guide](SigmaOS-debootstrap)
+- [Component sub-wiki](SigmaOS-debootstrap/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

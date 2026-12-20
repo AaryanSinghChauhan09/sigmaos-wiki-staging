@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - dbt
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dbt)
+- [Component sub-wiki](SigmaOS-dbt/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

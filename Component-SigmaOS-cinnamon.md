@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian cinnamon
 
+## Wiki pages
+
+- [Component guide](SigmaOS-cinnamon)
+- [Component sub-wiki](SigmaOS-cinnamon/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - xdg-user-dirs
 
+## Wiki pages
+
+- [Component guide](SigmaOS-user-configs)
+- [Component sub-wiki](SigmaOS-user-configs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

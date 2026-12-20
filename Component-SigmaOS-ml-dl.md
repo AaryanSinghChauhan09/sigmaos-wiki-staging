@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - scikit-learn
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ml-dl)
+- [Component sub-wiki](SigmaOS-ml-dl/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

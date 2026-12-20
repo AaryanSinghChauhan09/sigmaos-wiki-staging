@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - PyQt
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pyqt)
+- [Component sub-wiki](SigmaOS-pyqt/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

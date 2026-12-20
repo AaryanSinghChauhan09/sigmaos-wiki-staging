@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - reprepro
 
+## Wiki pages
+
+- [Component guide](SigmaOS-release-engineering)
+- [Component sub-wiki](SigmaOS-release-engineering/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

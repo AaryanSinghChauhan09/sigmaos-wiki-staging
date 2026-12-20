@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian whois
 
+## Wiki pages
+
+- [Component guide](SigmaOS-whois)
+- [Component sub-wiki](SigmaOS-whois/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

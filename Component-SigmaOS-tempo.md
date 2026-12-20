@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 
 - Tempo
 
+## Wiki pages
+
+- [Component sub-wiki](SigmaOS-tempo/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

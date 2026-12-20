@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - col (util-linux)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-col)
+- [Component sub-wiki](SigmaOS-col/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

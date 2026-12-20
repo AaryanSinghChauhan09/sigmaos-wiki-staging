@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - debconf
 
+## Wiki pages
+
+- [Component guide](SigmaOS-installer-config)
+- [Component sub-wiki](SigmaOS-installer-config/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

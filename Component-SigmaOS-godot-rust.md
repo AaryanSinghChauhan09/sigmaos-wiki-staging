@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - godot-rust
 
+## Wiki pages
+
+- [Component guide](SigmaOS-godot-rust)
+- [Component sub-wiki](SigmaOS-godot-rust/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

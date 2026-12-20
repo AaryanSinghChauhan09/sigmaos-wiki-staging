@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian netselect
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mirror)
+- [Component sub-wiki](SigmaOS-mirror/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

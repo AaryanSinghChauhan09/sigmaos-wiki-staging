@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - PyTorch
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pytorch)
+- [Component sub-wiki](SigmaOS-pytorch/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - coreutils
 
+## Wiki pages
+
+- [Component guide](SigmaOS-md5sum)
+- [Component sub-wiki](SigmaOS-md5sum/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

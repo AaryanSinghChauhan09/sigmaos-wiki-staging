@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - DuckDB analytics
 
+## Wiki pages
+
+- [Component guide](SigmaOS-duckdb)
+- [Component sub-wiki](SigmaOS-duckdb/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -27,6 +27,11 @@ The linked component repository owns implementation details; this page records i
 
 - dpkg-name (dpkg-dev)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dpkg-name)
+- [Component sub-wiki](SigmaOS-dpkg-name/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian freefilesync
 
+## Wiki pages
+
+- [Component guide](SigmaOS-free-file-sync)
+- [Component sub-wiki](SigmaOS-free-file-sync/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

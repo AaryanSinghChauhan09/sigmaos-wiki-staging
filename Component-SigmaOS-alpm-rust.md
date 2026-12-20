@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - libalpm
 
+## Wiki pages
+
+- [Component guide](SigmaOS-alpm-rust)
+- [Component sub-wiki](SigmaOS-alpm-rust/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Synfig
 
+## Wiki pages
+
+- [Component guide](SigmaOS-animation-tool)
+- [Component sub-wiki](SigmaOS-animation-tool/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

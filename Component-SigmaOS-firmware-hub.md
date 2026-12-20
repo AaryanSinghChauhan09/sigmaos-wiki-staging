@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - fwupd
 
+## Wiki pages
+
+- [Component guide](SigmaOS-firmware-hub)
+- [Component sub-wiki](SigmaOS-firmware-hub/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

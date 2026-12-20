@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - auto-cpufreq governor
 
+## Wiki pages
+
+- [Component guide](SigmaOS-auto-cpufreq)
+- [Component sub-wiki](SigmaOS-auto-cpufreq/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

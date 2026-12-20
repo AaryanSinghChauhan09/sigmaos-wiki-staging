@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian filezilla
 
+## Wiki pages
+
+- [Component guide](SigmaOS-local-send)
+- [Component sub-wiki](SigmaOS-local-send/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

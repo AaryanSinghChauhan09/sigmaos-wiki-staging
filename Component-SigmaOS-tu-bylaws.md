@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/tu-bylaws
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tu-bylaws)
+- [Component sub-wiki](SigmaOS-tu-bylaws/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

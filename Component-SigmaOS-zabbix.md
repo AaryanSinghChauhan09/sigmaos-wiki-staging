@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Zabbix
 
+## Wiki pages
+
+- [Component guide](SigmaOS-zabbix)
+- [Component sub-wiki](SigmaOS-zabbix/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

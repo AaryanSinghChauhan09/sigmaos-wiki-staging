@@ -27,6 +27,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian CopyQ
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tray-icon)
+- [Component sub-wiki](SigmaOS-tray-icon/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

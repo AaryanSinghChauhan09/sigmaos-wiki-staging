@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - R
 
+## Wiki pages
+
+- [Component guide](SigmaOS-r)
+- [Component sub-wiki](SigmaOS-r/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

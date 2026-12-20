@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian libpam
 
+## Wiki pages
+
+- [Component guide](SigmaOS-agent-policy)
+- [Component sub-wiki](SigmaOS-agent-policy/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

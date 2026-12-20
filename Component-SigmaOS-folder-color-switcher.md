@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian folder-color-switcher
 
+## Wiki pages
+
+- [Component guide](SigmaOS-folder-color-switcher)
+- [Component sub-wiki](SigmaOS-folder-color-switcher/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian systemd-boot
 
+## Wiki pages
+
+- [Component guide](SigmaOS-boot-environment-management)
+- [Component sub-wiki](SigmaOS-boot-environment-management/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

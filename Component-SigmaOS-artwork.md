@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux Mint artwork
 
+## Wiki pages
+
+- [Component guide](SigmaOS-artwork)
+- [Component sub-wiki](SigmaOS-artwork/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

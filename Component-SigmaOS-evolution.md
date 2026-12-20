@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian evolution
 
+## Wiki pages
+
+- [Component guide](SigmaOS-evolution)
+- [Component sub-wiki](SigmaOS-evolution/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

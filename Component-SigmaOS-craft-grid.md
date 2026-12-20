@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Scribus
 
+## Wiki pages
+
+- [Component guide](SigmaOS-craft-grid)
+- [Component sub-wiki](SigmaOS-craft-grid/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

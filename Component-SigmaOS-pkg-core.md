@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gnome-software
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pkg-core)
+- [Component sub-wiki](SigmaOS-pkg-core/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

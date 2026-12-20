@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - debuginfod
 
+## Wiki pages
+
+- [Component guide](SigmaOS-debug-symbol-management)
+- [Component sub-wiki](SigmaOS-debug-symbol-management/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian service-wrapper
 
+## Wiki pages
+
+- [Component guide](SigmaOS-service-wrapper)
+- [Component sub-wiki](SigmaOS-service-wrapper/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

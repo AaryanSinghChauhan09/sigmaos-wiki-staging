@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - SAS
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tools-sas)
+- [Component sub-wiki](SigmaOS-tools-sas/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Remmina
 
+## Wiki pages
+
+- [Component guide](SigmaOS-remmina-plugins)
+- [Component sub-wiki](SigmaOS-remmina-plugins/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

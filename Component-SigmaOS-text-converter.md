@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian pandoc
 
+## Wiki pages
+
+- [Component guide](SigmaOS-text-converter)
+- [Component sub-wiki](SigmaOS-text-converter/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

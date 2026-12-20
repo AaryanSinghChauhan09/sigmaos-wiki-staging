@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian unbound
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dnssec-validation)
+- [Component sub-wiki](SigmaOS-dnssec-validation/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

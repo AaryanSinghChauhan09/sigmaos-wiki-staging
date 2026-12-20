@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian acme
 
+## Wiki pages
+
+- [Component guide](SigmaOS-acme)
+- [Component sub-wiki](SigmaOS-acme/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

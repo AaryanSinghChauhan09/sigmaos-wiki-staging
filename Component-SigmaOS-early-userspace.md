@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - dracut
 
+## Wiki pages
+
+- [Component guide](SigmaOS-early-userspace)
+- [Component sub-wiki](SigmaOS-early-userspace/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

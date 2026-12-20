@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - deb-systemd-invoke (dpkg)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-deb-systemd-invoke)
+- [Component sub-wiki](SigmaOS-deb-systemd-invoke/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

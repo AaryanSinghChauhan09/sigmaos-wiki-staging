@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian nemo
 
+## Wiki pages
+
+- [Component guide](SigmaOS-nemo)
+- [Component sub-wiki](SigmaOS-nemo/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

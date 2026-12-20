@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - PipeWire
 
+## Wiki pages
+
+- [Component guide](SigmaOS-a2dp)
+- [Component sub-wiki](SigmaOS-a2dp/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

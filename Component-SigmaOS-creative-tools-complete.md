@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GIMP
 
+## Wiki pages
+
+- [Component guide](SigmaOS-creative-tools-complete)
+- [Component sub-wiki](SigmaOS-creative-tools-complete/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

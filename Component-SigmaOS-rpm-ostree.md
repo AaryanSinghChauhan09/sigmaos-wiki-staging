@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian rpm-ostree
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rpm-ostree)
+- [Component sub-wiki](SigmaOS-rpm-ostree/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

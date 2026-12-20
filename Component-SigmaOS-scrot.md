@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian scrot
 
+## Wiki pages
+
+- [Component guide](SigmaOS-scrot)
+- [Component sub-wiki](SigmaOS-scrot/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

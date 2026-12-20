@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GCC
 
+## Wiki pages
+
+- [Component guide](SigmaOS-toolchain)
+- [Component sub-wiki](SigmaOS-toolchain/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

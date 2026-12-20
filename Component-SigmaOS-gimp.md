@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gimp
 
+## Wiki pages
+
+- [Component guide](SigmaOS-gimp)
+- [Component sub-wiki](SigmaOS-gimp/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

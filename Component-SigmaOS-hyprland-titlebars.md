@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Omarchy Hyprland titlebars
 
+## Wiki pages
+
+- [Component guide](SigmaOS-hyprland-titlebars)
+- [Component sub-wiki](SigmaOS-hyprland-titlebars/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

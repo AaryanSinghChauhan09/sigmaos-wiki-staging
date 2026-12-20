@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian cheese
 
+## Wiki pages
+
+- [Component guide](SigmaOS-camera-application)
+- [Component sub-wiki](SigmaOS-camera-application/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

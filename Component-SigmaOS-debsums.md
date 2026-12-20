@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - debsums (Debian)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-debsums)
+- [Component sub-wiki](SigmaOS-debsums/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

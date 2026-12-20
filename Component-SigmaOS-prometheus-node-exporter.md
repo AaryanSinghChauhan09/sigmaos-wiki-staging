@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian prometheus-node-exporter
 
+## Wiki pages
+
+- [Component guide](SigmaOS-prometheus-node-exporter)
+- [Component sub-wiki](SigmaOS-prometheus-node-exporter/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

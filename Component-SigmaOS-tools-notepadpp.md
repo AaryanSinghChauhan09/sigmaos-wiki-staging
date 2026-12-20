@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Notepad++
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tools-notepadpp)
+- [Component sub-wiki](SigmaOS-tools-notepadpp/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

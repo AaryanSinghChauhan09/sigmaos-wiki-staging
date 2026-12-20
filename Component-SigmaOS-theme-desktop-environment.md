@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian GNOME
 
+## Wiki pages
+
+- [Component guide](SigmaOS-theme-desktop-environment)
+- [Component sub-wiki](SigmaOS-theme-desktop-environment/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

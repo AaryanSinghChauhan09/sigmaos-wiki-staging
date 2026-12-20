@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gnupg
 
+## Wiki pages
+
+- [Component guide](SigmaOS-gnupg)
+- [Component sub-wiki](SigmaOS-gnupg/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

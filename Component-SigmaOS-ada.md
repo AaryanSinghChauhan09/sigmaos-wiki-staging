@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GNAT
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ada)
+- [Component sub-wiki](SigmaOS-ada/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

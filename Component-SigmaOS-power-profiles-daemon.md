@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian power-profiles-daemon
 
+## Wiki pages
+
+- [Component guide](SigmaOS-power-profiles-daemon)
+- [Component sub-wiki](SigmaOS-power-profiles-daemon/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

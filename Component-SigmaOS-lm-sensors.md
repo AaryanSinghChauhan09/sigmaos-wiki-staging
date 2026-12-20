@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian lm-sensors
 
+## Wiki pages
+
+- [Component guide](SigmaOS-lm-sensors)
+- [Component sub-wiki](SigmaOS-lm-sensors/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

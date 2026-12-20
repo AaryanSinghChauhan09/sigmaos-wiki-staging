@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian init
 
+## Wiki pages
+
+- [Component guide](SigmaOS-sigma-system)
+- [Component sub-wiki](SigmaOS-sigma-system/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

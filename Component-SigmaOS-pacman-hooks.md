@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Arch Linux pacman
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pacman-hooks)
+- [Component sub-wiki](SigmaOS-pacman-hooks/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

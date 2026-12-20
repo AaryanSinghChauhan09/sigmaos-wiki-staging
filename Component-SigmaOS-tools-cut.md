@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - omacom/omacut
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tools-cut)
+- [Component sub-wiki](SigmaOS-tools-cut/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

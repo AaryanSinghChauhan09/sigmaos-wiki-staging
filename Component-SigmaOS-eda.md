@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - KiCad
 
+## Wiki pages
+
+- [Component guide](SigmaOS-eda)
+- [Component sub-wiki](SigmaOS-eda/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

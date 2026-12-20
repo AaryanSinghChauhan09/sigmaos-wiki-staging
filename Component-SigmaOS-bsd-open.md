@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - FreeBSD
 
+## Wiki pages
+
+- [Component guide](SigmaOS-bsd-open)
+- [Component sub-wiki](SigmaOS-bsd-open/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

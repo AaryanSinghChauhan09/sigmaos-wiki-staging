@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - native linux tooling
 
+## Wiki pages
+
+- [Component guide](SigmaOS-meta)
+- [Component sub-wiki](SigmaOS-meta/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

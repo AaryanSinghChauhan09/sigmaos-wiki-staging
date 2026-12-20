@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Graffi
 
+## Wiki pages
+
+- [Component guide](SigmaOS-graffi)
+- [Component sub-wiki](SigmaOS-graffi/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

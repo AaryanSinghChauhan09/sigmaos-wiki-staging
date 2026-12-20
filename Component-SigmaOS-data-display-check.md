@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - None declared.
 
+## Wiki pages
+
+- [Component guide](SigmaOS-data-display-check)
+- [Component sub-wiki](SigmaOS-data-display-check/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

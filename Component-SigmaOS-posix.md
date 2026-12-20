@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - POSIX
 
+## Wiki pages
+
+- [Component guide](SigmaOS-posix)
+- [Component sub-wiki](SigmaOS-posix/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

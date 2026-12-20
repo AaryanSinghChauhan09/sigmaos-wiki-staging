@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GNOME
 
+## Wiki pages
+
+- [Component guide](SigmaOS-bounce-keys)
+- [Component sub-wiki](SigmaOS-bounce-keys/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

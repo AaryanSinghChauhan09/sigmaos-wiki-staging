@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian nitrogen
 
+## Wiki pages
+
+- [Component guide](SigmaOS-start-stop-daemon)
+- [Component sub-wiki](SigmaOS-start-stop-daemon/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

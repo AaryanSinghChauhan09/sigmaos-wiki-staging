@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Electron
 
+## Wiki pages
+
+- [Component guide](SigmaOS-electron)
+- [Component sub-wiki](SigmaOS-electron/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

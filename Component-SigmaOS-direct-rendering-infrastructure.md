@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Mesa
 
+## Wiki pages
+
+- [Component guide](SigmaOS-direct-rendering-infrastructure)
+- [Component sub-wiki](SigmaOS-direct-rendering-infrastructure/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

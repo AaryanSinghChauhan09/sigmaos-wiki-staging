@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Wine
 
+## Wiki pages
+
+- [Component guide](SigmaOS-crossover)
+- [Component sub-wiki](SigmaOS-crossover/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

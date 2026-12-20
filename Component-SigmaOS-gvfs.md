@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gvfs
 
+## Wiki pages
+
+- [Component guide](SigmaOS-gvfs)
+- [Component sub-wiki](SigmaOS-gvfs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

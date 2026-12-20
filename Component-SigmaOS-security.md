@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux security modules
 
+## Wiki pages
+
+- [Component guide](SigmaOS-security)
+- [Component sub-wiki](SigmaOS-security/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

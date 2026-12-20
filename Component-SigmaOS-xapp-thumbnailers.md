@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian tumbler
 
+## Wiki pages
+
+- [Component guide](SigmaOS-xapp-thumbnailers)
+- [Component sub-wiki](SigmaOS-xapp-thumbnailers/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

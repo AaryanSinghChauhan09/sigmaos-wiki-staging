@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Bywater BASIC
 
+## Wiki pages
+
+- [Component guide](SigmaOS-basic)
+- [Component sub-wiki](SigmaOS-basic/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

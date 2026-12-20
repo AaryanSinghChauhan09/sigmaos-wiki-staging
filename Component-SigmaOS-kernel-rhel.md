@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux kernel
 
+## Wiki pages
+
+- [Component guide](SigmaOS-kernel-rhel)
+- [Component sub-wiki](SigmaOS-kernel-rhel/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

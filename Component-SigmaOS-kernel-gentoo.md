@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gentoo
 
+## Wiki pages
+
+- [Component guide](SigmaOS-kernel-gentoo)
+- [Component sub-wiki](SigmaOS-kernel-gentoo/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

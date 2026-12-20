@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/repod
 
+## Wiki pages
+
+- [Component guide](SigmaOS-repod)
+- [Component sub-wiki](SigmaOS-repod/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

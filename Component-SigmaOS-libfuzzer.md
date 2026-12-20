@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - libFuzzer
 
+## Wiki pages
+
+- [Component guide](SigmaOS-libfuzzer)
+- [Component sub-wiki](SigmaOS-libfuzzer/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

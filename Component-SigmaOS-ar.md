@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GNU ar (binutils)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ar)
+- [Component sub-wiki](SigmaOS-ar/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

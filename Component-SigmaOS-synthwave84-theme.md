@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian synthwave-84
 
+## Wiki pages
+
+- [Component guide](SigmaOS-synthwave84-theme)
+- [Component sub-wiki](SigmaOS-synthwave84-theme/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

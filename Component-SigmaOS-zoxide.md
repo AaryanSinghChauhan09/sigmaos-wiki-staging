@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian zoxide
 
+## Wiki pages
+
+- [Component guide](SigmaOS-zoxide)
+- [Component sub-wiki](SigmaOS-zoxide/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

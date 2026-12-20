@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - shadow
 
+## Wiki pages
+
+- [Component guide](SigmaOS-concurrent-login)
+- [Component sub-wiki](SigmaOS-concurrent-login/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

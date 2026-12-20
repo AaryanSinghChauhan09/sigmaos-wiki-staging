@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - OpenBSD pledge
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pledge-caps)
+- [Component sub-wiki](SigmaOS-pledge-caps/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

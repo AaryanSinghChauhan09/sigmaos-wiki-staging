@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian libadwaita
 
+## Wiki pages
+
+- [Component guide](SigmaOS-theme-support)
+- [Component sub-wiki](SigmaOS-theme-support/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

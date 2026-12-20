@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Apache Flink streaming
 
+## Wiki pages
+
+- [Component guide](SigmaOS-flink)
+- [Component sub-wiki](SigmaOS-flink/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

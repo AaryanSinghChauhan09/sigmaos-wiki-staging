@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - what-patch (devscripts)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-what-patch)
+- [Component sub-wiki](SigmaOS-what-patch/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

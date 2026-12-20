@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian NetworkManager-openvpn
 
+## Wiki pages
+
+- [Component guide](SigmaOS-vpn-manager)
+- [Component sub-wiki](SigmaOS-vpn-manager/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

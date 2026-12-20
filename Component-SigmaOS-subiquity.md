@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Subiquity
 
+## Wiki pages
+
+- [Component guide](SigmaOS-subiquity)
+- [Component sub-wiki](SigmaOS-subiquity/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

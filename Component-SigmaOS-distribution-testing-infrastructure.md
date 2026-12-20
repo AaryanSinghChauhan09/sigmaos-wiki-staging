@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - autopkgtest
 
+## Wiki pages
+
+- [Component guide](SigmaOS-distribution-testing-infrastructure)
+- [Component sub-wiki](SigmaOS-distribution-testing-infrastructure/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

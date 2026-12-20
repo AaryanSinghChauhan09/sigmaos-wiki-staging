@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - OpenSSH
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ssh-port-forward-plugin)
+- [Component sub-wiki](SigmaOS-ssh-port-forward-plugin/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

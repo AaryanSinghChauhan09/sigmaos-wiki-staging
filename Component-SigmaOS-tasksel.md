@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - tasksel (Debian)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tasksel)
+- [Component sub-wiki](SigmaOS-tasksel/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

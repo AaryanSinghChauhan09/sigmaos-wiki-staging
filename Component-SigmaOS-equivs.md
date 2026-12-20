@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian equivs
 
+## Wiki pages
+
+- [Component guide](SigmaOS-equivs)
+- [Component sub-wiki](SigmaOS-equivs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

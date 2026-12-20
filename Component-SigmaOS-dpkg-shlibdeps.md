@@ -28,6 +28,11 @@ The linked component repository owns implementation details; this page records i
 
 - dpkg-shlibdeps (dpkg-dev)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dpkg-shlibdeps)
+- [Component sub-wiki](SigmaOS-dpkg-shlibdeps/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

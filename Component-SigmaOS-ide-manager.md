@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian mousepad
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ide-manager)
+- [Component sub-wiki](SigmaOS-ide-manager/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

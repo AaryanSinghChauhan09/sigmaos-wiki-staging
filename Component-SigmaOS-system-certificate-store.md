@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian ca-certificates
 
+## Wiki pages
+
+- [Component guide](SigmaOS-system-certificate-store)
+- [Component sub-wiki](SigmaOS-system-certificate-store/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

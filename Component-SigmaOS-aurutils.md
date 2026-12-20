@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian catfish
 
+## Wiki pages
+
+- [Component guide](SigmaOS-aurutils)
+- [Component sub-wiki](SigmaOS-aurutils/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

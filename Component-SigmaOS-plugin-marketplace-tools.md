@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - local component
 
+## Wiki pages
+
+- [Component guide](SigmaOS-plugin-marketplace-tools)
+- [Component sub-wiki](SigmaOS-plugin-marketplace-tools/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian altair
 
+## Wiki pages
+
+- [Component guide](SigmaOS-altair)
+- [Component sub-wiki](SigmaOS-altair/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

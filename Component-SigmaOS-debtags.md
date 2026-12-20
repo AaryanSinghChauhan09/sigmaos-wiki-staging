@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - debtags (Debian)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-debtags)
+- [Component sub-wiki](SigmaOS-debtags/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

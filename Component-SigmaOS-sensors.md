@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - lm-sensors
 
+## Wiki pages
+
+- [Component guide](SigmaOS-sensors)
+- [Component sub-wiki](SigmaOS-sensors/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GNU Chess
 
+## Wiki pages
+
+- [Component guide](SigmaOS-arena-chess)
+- [Component sub-wiki](SigmaOS-arena-chess/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

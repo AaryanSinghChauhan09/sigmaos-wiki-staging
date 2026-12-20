@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian virtualbox
 
+## Wiki pages
+
+- [Component guide](SigmaOS-virtualbox)
+- [Component sub-wiki](SigmaOS-virtualbox/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

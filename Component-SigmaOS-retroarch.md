@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian retroarch
 
+## Wiki pages
+
+- [Component guide](SigmaOS-retroarch)
+- [Component sub-wiki](SigmaOS-retroarch/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

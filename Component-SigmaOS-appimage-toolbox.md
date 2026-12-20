@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian AppImageKit
 
+## Wiki pages
+
+- [Component guide](SigmaOS-appimage-toolbox)
+- [Component sub-wiki](SigmaOS-appimage-toolbox/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - dpkg-genbuildinfo (dpkg-dev)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dpkg-genbuildinfo)
+- [Component sub-wiki](SigmaOS-dpkg-genbuildinfo/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian mpc
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mpc)
+- [Component sub-wiki](SigmaOS-mpc/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

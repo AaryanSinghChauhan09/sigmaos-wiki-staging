@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - fonts-noto-color-emoji
 
+## Wiki pages
+
+- [Component guide](SigmaOS-emoji-font-support)
+- [Component sub-wiki](SigmaOS-emoji-font-support/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

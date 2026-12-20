@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian iw
 
+## Wiki pages
+
+- [Component guide](SigmaOS-iw)
+- [Component sub-wiki](SigmaOS-iw/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

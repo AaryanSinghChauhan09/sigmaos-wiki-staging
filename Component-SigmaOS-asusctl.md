@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - ASUS ROG control
 
+## Wiki pages
+
+- [Component guide](SigmaOS-asusctl)
+- [Component sub-wiki](SigmaOS-asusctl/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux From Scratch
 
+## Wiki pages
+
+- [Component guide](SigmaOS-linux-lfs)
+- [Component sub-wiki](SigmaOS-linux-lfs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

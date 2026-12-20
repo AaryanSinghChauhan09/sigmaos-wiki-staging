@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Google Colab local
 
+## Wiki pages
+
+- [Component guide](SigmaOS-google-colab)
+- [Component sub-wiki](SigmaOS-google-colab/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

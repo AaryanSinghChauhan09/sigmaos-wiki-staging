@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - dpkg-divert (dpkg)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dpkg-divert)
+- [Component sub-wiki](SigmaOS-dpkg-divert/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

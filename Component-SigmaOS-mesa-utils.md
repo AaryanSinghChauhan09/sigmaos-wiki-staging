@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian mesa-utils
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mesa-utils)
+- [Component sub-wiki](SigmaOS-mesa-utils/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

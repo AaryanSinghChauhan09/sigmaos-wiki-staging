@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - CrewAI
 
+## Wiki pages
+
+- [Component guide](SigmaOS-crewai)
+- [Component sub-wiki](SigmaOS-crewai/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

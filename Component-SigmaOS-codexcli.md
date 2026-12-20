@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - OpenAI Codex CLI
 
+## Wiki pages
+
+- [Component guide](SigmaOS-codexcli)
+- [Component sub-wiki](SigmaOS-codexcli/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

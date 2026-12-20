@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian anacron
 
+## Wiki pages
+
+- [Component guide](SigmaOS-anacron)
+- [Component sub-wiki](SigmaOS-anacron/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

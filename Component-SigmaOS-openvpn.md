@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian openvpn
 
+## Wiki pages
+
+- [Component guide](SigmaOS-openvpn)
+- [Component sub-wiki](SigmaOS-openvpn/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian initramfs-tools
 
+## Wiki pages
+
+- [Component guide](SigmaOS-initramfs)
+- [Component sub-wiki](SigmaOS-initramfs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

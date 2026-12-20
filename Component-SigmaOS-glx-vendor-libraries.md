@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Mesa
 
+## Wiki pages
+
+- [Component guide](SigmaOS-glx-vendor-libraries)
+- [Component sub-wiki](SigmaOS-glx-vendor-libraries/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

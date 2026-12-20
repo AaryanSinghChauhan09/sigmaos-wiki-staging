@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Python
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pyside)
+- [Component sub-wiki](SigmaOS-pyside/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

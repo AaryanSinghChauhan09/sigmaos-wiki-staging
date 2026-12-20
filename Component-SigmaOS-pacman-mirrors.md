@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian pacman-mirrorlist
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pacman-mirrors)
+- [Component sub-wiki](SigmaOS-pacman-mirrors/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

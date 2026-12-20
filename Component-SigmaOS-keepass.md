@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian keepassxc
 
+## Wiki pages
+
+- [Component guide](SigmaOS-keepass)
+- [Component sub-wiki](SigmaOS-keepass/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian AppImageLauncher
 
+## Wiki pages
+
+- [Component guide](SigmaOS-appimaged)
+- [Component sub-wiki](SigmaOS-appimaged/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

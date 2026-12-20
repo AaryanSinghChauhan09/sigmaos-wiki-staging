@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - linux-source
 
+## Wiki pages
+
+- [Component guide](SigmaOS-distribution-kernel-configuration)
+- [Component sub-wiki](SigmaOS-distribution-kernel-configuration/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

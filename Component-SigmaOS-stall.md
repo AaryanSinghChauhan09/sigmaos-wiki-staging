@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux PSI
 
+## Wiki pages
+
+- [Component guide](SigmaOS-stall)
+- [Component sub-wiki](SigmaOS-stall/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

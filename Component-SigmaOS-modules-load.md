@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - systemd-modules-load
 
+## Wiki pages
+
+- [Component guide](SigmaOS-modules-load)
+- [Component sub-wiki](SigmaOS-modules-load/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

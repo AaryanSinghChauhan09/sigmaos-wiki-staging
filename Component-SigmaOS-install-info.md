@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - install-info (GNU texinfo)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-install-info)
+- [Component sub-wiki](SigmaOS-install-info/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

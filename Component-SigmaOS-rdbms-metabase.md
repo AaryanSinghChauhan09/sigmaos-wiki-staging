@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Metabase
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rdbms-metabase)
+- [Component sub-wiki](SigmaOS-rdbms-metabase/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian timeshift
 
+## Wiki pages
+
+- [Component guide](SigmaOS-backup)
+- [Component sub-wiki](SigmaOS-backup/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

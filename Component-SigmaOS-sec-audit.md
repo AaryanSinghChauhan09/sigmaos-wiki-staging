@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Lynis
 
+## Wiki pages
+
+- [Component guide](SigmaOS-sec-audit)
+- [Component sub-wiki](SigmaOS-sec-audit/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

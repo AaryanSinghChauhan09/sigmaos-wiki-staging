@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian bluetooth
 
+## Wiki pages
+
+- [Component guide](SigmaOS-bluetooth)
+- [Component sub-wiki](SigmaOS-bluetooth/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

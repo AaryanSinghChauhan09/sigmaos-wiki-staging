@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - SigmaOS notifications
 
+## Wiki pages
+
+- [Component guide](SigmaOS-action-center)
+- [Component sub-wiki](SigmaOS-action-center/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

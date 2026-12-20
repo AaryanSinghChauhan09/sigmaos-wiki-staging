@@ -27,6 +27,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian do-release-upgrade
 
+## Wiki pages
+
+- [Component guide](SigmaOS-upgrade-legacy)
+- [Component sub-wiki](SigmaOS-upgrade-legacy/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

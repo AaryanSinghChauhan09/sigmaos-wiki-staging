@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - util-linux
 
+## Wiki pages
+
+- [Component guide](SigmaOS-write)
+- [Component sub-wiki](SigmaOS-write/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

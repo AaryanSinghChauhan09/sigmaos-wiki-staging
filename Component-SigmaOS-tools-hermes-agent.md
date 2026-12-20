@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian build-essential
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tools-hermes-agent)
+- [Component sub-wiki](SigmaOS-tools-hermes-agent/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

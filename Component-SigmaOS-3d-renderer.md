@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Blender
 
+## Wiki pages
+
+- [Component guide](SigmaOS-3d-renderer)
+- [Component sub-wiki](SigmaOS-3d-renderer/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian picom
 
+## Wiki pages
+
+- [Component guide](SigmaOS-compositor-effects)
+- [Component sub-wiki](SigmaOS-compositor-effects/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

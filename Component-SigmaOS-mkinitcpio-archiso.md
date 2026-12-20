@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/mkinitcpio-archiso
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mkinitcpio-archiso)
+- [Component sub-wiki](SigmaOS-mkinitcpio-archiso/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

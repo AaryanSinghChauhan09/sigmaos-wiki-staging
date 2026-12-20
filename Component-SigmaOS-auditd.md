@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian auditd
 
+## Wiki pages
+
+- [Component guide](SigmaOS-auditd)
+- [Component sub-wiki](SigmaOS-auditd/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian lintian
 
+## Wiki pages
+
+- [Component guide](SigmaOS-lintian)
+- [Component sub-wiki](SigmaOS-lintian/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gtune
 
+## Wiki pages
+
+- [Component guide](SigmaOS-audio-tuner)
+- [Component sub-wiki](SigmaOS-audio-tuner/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

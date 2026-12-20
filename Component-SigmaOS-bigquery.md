@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - BigQuery CLI
 
+## Wiki pages
+
+- [Component guide](SigmaOS-bigquery)
+- [Component sub-wiki](SigmaOS-bigquery/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

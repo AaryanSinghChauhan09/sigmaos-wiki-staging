@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian earlyoom
 
+## Wiki pages
+
+- [Component guide](SigmaOS-earlyoom)
+- [Component sub-wiki](SigmaOS-earlyoom/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

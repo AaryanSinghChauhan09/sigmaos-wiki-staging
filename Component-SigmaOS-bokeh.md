@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Bokeh viz
 
+## Wiki pages
+
+- [Component guide](SigmaOS-bokeh)
+- [Component sub-wiki](SigmaOS-bokeh/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

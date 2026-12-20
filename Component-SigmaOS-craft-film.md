@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Kdenlive
 
+## Wiki pages
+
+- [Component guide](SigmaOS-craft-film)
+- [Component sub-wiki](SigmaOS-craft-film/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

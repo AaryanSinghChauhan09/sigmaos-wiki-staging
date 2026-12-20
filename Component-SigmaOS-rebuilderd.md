@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian worker
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rebuilderd)
+- [Component sub-wiki](SigmaOS-rebuilderd/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

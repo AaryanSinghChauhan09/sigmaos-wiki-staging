@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian util-linux
 
+## Wiki pages
+
+- [Component guide](SigmaOS-utils)
+- [Component sub-wiki](SigmaOS-utils/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

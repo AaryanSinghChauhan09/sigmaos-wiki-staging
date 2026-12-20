@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Waterfox
 
+## Wiki pages
+
+- [Component guide](SigmaOS-waterfox)
+- [Component sub-wiki](SigmaOS-waterfox/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

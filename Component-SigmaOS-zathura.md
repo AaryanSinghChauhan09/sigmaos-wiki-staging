@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian zathura
 
+## Wiki pages
+
+- [Component guide](SigmaOS-zathura)
+- [Component sub-wiki](SigmaOS-zathura/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

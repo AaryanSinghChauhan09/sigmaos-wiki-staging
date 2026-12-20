@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/releng
 
+## Wiki pages
+
+- [Component guide](SigmaOS-releng)
+- [Component sub-wiki](SigmaOS-releng/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

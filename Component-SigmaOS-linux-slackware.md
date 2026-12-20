@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Slackware
 
+## Wiki pages
+
+- [Component guide](SigmaOS-linux-slackware)
+- [Component sub-wiki](SigmaOS-linux-slackware/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux Mint apt
 
+## Wiki pages
+
+- [Component guide](SigmaOS-apt-mint)
+- [Component sub-wiki](SigmaOS-apt-mint/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

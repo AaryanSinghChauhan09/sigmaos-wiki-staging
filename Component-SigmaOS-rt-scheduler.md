@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - PREEMPT_RT
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rt-scheduler)
+- [Component sub-wiki](SigmaOS-rt-scheduler/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

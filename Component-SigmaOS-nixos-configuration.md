@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - NixOS
 
+## Wiki pages
+
+- [Component guide](SigmaOS-nixos-configuration)
+- [Component sub-wiki](SigmaOS-nixos-configuration/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

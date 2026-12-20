@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - memtester
 
+## Wiki pages
+
+- [Component guide](SigmaOS-memtester)
+- [Component sub-wiki](SigmaOS-memtester/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - debclean (devscripts)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-debclean)
+- [Component sub-wiki](SigmaOS-debclean/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

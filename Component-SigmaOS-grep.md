@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian grep
 
+## Wiki pages
+
+- [Component guide](SigmaOS-grep)
+- [Component sub-wiki](SigmaOS-grep/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

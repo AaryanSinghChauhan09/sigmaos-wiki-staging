@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - blkid (util-linux)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-blkid)
+- [Component sub-wiki](SigmaOS-blkid/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

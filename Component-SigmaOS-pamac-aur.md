@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Pamac
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pamac-aur)
+- [Component sub-wiki](SigmaOS-pamac-aur/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

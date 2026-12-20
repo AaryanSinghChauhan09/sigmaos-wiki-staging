@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Arch Linux AUR
 
+## Wiki pages
+
+- [Component guide](SigmaOS-aur-helper)
+- [Component sub-wiki](SigmaOS-aur-helper/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

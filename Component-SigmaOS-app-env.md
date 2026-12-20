@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - environment-modules
 
+## Wiki pages
+
+- [Component guide](SigmaOS-app-env)
+- [Component sub-wiki](SigmaOS-app-env/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

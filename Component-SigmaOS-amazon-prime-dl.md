@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian amazon-prime-downloader
 
+## Wiki pages
+
+- [Component guide](SigmaOS-amazon-prime-dl)
+- [Component sub-wiki](SigmaOS-amazon-prime-dl/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

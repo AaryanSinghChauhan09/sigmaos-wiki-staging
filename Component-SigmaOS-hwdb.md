@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - systemd-hwdb
 
+## Wiki pages
+
+- [Component guide](SigmaOS-hwdb)
+- [Component sub-wiki](SigmaOS-hwdb/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

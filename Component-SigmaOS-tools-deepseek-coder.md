@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - DeepSeek-Coder
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tools-deepseek-coder)
+- [Component sub-wiki](SigmaOS-tools-deepseek-coder/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

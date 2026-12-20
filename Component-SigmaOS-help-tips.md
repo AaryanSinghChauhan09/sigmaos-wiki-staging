@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - yelp
 
+## Wiki pages
+
+- [Component guide](SigmaOS-help-tips)
+- [Component sub-wiki](SigmaOS-help-tips/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

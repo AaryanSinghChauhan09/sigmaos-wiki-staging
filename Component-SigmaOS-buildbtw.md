@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/buildbtw
 
+## Wiki pages
+
+- [Component guide](SigmaOS-buildbtw)
+- [Component sub-wiki](SigmaOS-buildbtw/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

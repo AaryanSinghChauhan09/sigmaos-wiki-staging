@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Deja Dup
 
+## Wiki pages
+
+- [Component guide](SigmaOS-state-archive)
+- [Component sub-wiki](SigmaOS-state-archive/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Tableau
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tableau)
+- [Component sub-wiki](SigmaOS-tableau/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

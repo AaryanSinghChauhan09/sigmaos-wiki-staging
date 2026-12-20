@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Apache Superset
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rdbms-superset)
+- [Component sub-wiki](SigmaOS-rdbms-superset/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

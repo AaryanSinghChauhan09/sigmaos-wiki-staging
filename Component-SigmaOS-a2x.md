@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - a2x (asciidoc)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-a2x)
+- [Component sub-wiki](SigmaOS-a2x/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

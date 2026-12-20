@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - aria2c
 
+## Wiki pages
+
+- [Component guide](SigmaOS-aria2c)
+- [Component sub-wiki](SigmaOS-aria2c/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

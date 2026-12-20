@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - llama.cpp
 
+## Wiki pages
+
+- [Component guide](SigmaOS-local-ai)
+- [Component sub-wiki](SigmaOS-local-ai/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

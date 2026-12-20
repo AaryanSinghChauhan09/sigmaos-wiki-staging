@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - update-alternatives (dpkg)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-update-alternatives)
+- [Component sub-wiki](SigmaOS-update-alternatives/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

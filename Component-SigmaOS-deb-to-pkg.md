@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - debtap
 
+## Wiki pages
+
+- [Component guide](SigmaOS-deb-to-pkg)
+- [Component sub-wiki](SigmaOS-deb-to-pkg/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

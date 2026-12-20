@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - udisks2
 
+## Wiki pages
+
+- [Component guide](SigmaOS-removable-media-management)
+- [Component sub-wiki](SigmaOS-removable-media-management/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

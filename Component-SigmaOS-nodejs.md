@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian nodejs
 
+## Wiki pages
+
+- [Component guide](SigmaOS-nodejs)
+- [Component sub-wiki](SigmaOS-nodejs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

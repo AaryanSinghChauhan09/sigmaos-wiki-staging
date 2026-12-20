@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian efivar
 
+## Wiki pages
+
+- [Component guide](SigmaOS-efivar)
+- [Component sub-wiki](SigmaOS-efivar/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

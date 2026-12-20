@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - pandas
 
+## Wiki pages
+
+- [Component guide](SigmaOS-data-wrangling)
+- [Component sub-wiki](SigmaOS-data-wrangling/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

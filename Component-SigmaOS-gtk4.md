@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GTK4
 
+## Wiki pages
+
+- [Component guide](SigmaOS-gtk4)
+- [Component sub-wiki](SigmaOS-gtk4/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

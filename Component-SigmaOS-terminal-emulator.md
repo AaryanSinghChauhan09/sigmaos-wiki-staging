@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian foot
 
+## Wiki pages
+
+- [Component guide](SigmaOS-terminal-emulator)
+- [Component sub-wiki](SigmaOS-terminal-emulator/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

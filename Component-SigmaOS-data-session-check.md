@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian systemd-logind
 
+## Wiki pages
+
+- [Component guide](SigmaOS-data-session-check)
+- [Component sub-wiki](SigmaOS-data-session-check/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

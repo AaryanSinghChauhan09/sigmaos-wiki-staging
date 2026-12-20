@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Zorin themes
 
+## Wiki pages
+
+- [Component guide](SigmaOS-theme-zorin)
+- [Component sub-wiki](SigmaOS-theme-zorin/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

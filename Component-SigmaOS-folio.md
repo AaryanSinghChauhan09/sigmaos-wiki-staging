@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - local component
 
+## Wiki pages
+
+- [Component guide](SigmaOS-folio)
+- [Component sub-wiki](SigmaOS-folio/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

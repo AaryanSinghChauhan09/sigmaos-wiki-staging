@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - omacom/omasnap
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tools-snap)
+- [Component sub-wiki](SigmaOS-tools-snap/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

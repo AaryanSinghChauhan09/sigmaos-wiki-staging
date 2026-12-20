@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian screen
 
+## Wiki pages
+
+- [Component guide](SigmaOS-screen)
+- [Component sub-wiki](SigmaOS-screen/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

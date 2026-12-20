@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - 7 Days to Die
 
+## Wiki pages
+
+- [Component guide](SigmaOS-7-days-to-die)
+- [Component sub-wiki](SigmaOS-7-days-to-die/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

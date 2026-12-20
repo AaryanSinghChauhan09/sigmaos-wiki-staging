@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian activemq
 
+## Wiki pages
+
+- [Component guide](SigmaOS-activemq)
+- [Component sub-wiki](SigmaOS-activemq/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

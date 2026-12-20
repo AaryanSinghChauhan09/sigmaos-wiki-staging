@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - ironbar polybar clone (Omarchy-adjacent)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ironbar)
+- [Component sub-wiki](SigmaOS-ironbar/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

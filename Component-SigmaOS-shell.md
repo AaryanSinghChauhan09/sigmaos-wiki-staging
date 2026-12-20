@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - bash
 
+## Wiki pages
+
+- [Component guide](SigmaOS-shell)
+- [Component sub-wiki](SigmaOS-shell/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

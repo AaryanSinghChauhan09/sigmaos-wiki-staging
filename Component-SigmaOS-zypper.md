@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian zypper
 
+## Wiki pages
+
+- [Component guide](SigmaOS-zypper)
+- [Component sub-wiki](SigmaOS-zypper/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

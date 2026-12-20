@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Emacs
 
+## Wiki pages
+
+- [Component guide](SigmaOS-emacs-3d-neural-network-simulation-theme-directory)
+- [Component sub-wiki](SigmaOS-emacs-3d-neural-network-simulation-theme-directory/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

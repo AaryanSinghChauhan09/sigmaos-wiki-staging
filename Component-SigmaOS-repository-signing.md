@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - apt-secure
 
+## Wiki pages
+
+- [Component guide](SigmaOS-repository-signing)
+- [Component sub-wiki](SigmaOS-repository-signing/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

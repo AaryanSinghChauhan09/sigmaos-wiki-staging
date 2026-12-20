@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - LangChain
 
+## Wiki pages
+
+- [Component guide](SigmaOS-langchain)
+- [Component sub-wiki](SigmaOS-langchain/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

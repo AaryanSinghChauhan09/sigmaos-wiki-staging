@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - xdg-mime
 
+## Wiki pages
+
+- [Component guide](SigmaOS-default-application-manager)
+- [Component sub-wiki](SigmaOS-default-application-manager/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

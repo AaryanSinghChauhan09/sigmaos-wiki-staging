@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian debian-installer
 
+## Wiki pages
+
+- [Component guide](SigmaOS-automated-installation)
+- [Component sub-wiki](SigmaOS-automated-installation/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

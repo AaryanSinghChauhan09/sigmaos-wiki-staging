@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian systemd-coredump
 
+## Wiki pages
+
+- [Component guide](SigmaOS-systemd-coredump)
+- [Component sub-wiki](SigmaOS-systemd-coredump/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

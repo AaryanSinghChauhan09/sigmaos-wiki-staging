@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - zlib
 
+## Wiki pages
+
+- [Component guide](SigmaOS-adler32)
+- [Component sub-wiki](SigmaOS-adler32/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

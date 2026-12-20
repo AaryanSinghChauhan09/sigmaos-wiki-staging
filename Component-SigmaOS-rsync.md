@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian rsync
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rsync)
+- [Component sub-wiki](SigmaOS-rsync/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

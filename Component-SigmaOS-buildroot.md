@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Buildroot
 
+## Wiki pages
+
+- [Component guide](SigmaOS-buildroot)
+- [Component sub-wiki](SigmaOS-buildroot/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

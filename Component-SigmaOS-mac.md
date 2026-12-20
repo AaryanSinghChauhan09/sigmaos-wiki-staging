@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - macOS
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mac)
+- [Component sub-wiki](SigmaOS-mac/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

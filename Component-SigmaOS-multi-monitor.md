@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian xrandr
 
+## Wiki pages
+
+- [Component guide](SigmaOS-multi-monitor)
+- [Component sub-wiki](SigmaOS-multi-monitor/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

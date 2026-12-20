@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - sane-backends
 
+## Wiki pages
+
+- [Component guide](SigmaOS-scanner-backend)
+- [Component sub-wiki](SigmaOS-scanner-backend/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

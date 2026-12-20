@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian GitHub Actions
 
+## Wiki pages
+
+- [Component guide](SigmaOS-actions)
+- [Component sub-wiki](SigmaOS-actions/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

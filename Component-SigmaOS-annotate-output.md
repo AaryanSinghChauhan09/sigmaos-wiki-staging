@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - annotate-output (devscripts)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-annotate-output)
+- [Component sub-wiki](SigmaOS-annotate-output/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

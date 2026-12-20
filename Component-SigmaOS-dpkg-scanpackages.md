@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - dpkg-scanpackages (dpkg-dev)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dpkg-scanpackages)
+- [Component sub-wiki](SigmaOS-dpkg-scanpackages/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

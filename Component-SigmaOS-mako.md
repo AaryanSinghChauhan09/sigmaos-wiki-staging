@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - mako notifications
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mako)
+- [Component sub-wiki](SigmaOS-mako/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

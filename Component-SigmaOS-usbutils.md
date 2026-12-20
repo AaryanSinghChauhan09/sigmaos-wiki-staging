@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - usbutils
 
+## Wiki pages
+
+- [Component guide](SigmaOS-usbutils)
+- [Component sub-wiki](SigmaOS-usbutils/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

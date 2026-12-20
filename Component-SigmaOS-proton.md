@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Proton
 
+## Wiki pages
+
+- [Component guide](SigmaOS-proton)
+- [Component sub-wiki](SigmaOS-proton/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

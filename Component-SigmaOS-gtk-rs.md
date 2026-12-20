@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - gtk-rs
 
+## Wiki pages
+
+- [Component guide](SigmaOS-gtk-rs)
+- [Component sub-wiki](SigmaOS-gtk-rs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

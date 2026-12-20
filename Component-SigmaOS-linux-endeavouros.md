@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - EndeavourOS
 
+## Wiki pages
+
+- [Component guide](SigmaOS-linux-endeavouros)
+- [Component sub-wiki](SigmaOS-linux-endeavouros/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

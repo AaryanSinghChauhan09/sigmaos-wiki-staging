@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - None declared.
 
+## Wiki pages
+
+- [Component guide](SigmaOS-agent-runtime)
+- [Component sub-wiki](SigmaOS-agent-runtime/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

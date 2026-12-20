@@ -28,6 +28,11 @@ The linked component repository owns implementation details; this page records i
 
 - xorriso
 
+## Wiki pages
+
+- [Component guide](SigmaOS-iso-builder)
+- [Component sub-wiki](SigmaOS-iso-builder/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

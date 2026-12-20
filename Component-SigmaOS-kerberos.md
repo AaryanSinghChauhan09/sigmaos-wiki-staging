@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian krb5
 
+## Wiki pages
+
+- [Component guide](SigmaOS-kerberos)
+- [Component sub-wiki](SigmaOS-kerberos/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

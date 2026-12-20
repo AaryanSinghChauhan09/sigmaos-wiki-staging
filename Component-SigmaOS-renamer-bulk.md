@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian GPRename
 
+## Wiki pages
+
+- [Component guide](SigmaOS-renamer-bulk)
+- [Component sub-wiki](SigmaOS-renamer-bulk/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

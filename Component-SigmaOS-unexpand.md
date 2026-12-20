@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - unexpand (GNU coreutils)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-unexpand)
+- [Component sub-wiki](SigmaOS-unexpand/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

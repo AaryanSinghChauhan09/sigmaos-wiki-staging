@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GNU Stow
 
+## Wiki pages
+
+- [Component guide](SigmaOS-shell-config)
+- [Component sub-wiki](SigmaOS-shell-config/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

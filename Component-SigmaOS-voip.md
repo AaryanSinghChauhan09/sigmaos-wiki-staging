@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linphone
 
+## Wiki pages
+
+- [Component guide](SigmaOS-voip)
+- [Component sub-wiki](SigmaOS-voip/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - omacom/folio
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tools-folio)
+- [Component sub-wiki](SigmaOS-tools-folio/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

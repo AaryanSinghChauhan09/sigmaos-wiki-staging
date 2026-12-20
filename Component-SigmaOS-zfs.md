@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian zfsutils-linux
 
+## Wiki pages
+
+- [Component guide](SigmaOS-zfs)
+- [Component sub-wiki](SigmaOS-zfs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

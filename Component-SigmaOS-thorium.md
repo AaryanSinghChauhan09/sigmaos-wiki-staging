@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Thorium browser
 
+## Wiki pages
+
+- [Component guide](SigmaOS-thorium)
+- [Component sub-wiki](SigmaOS-thorium/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

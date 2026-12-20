@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - apt
 
+## Wiki pages
+
+- [Component guide](SigmaOS-repo-remove)
+- [Component sub-wiki](SigmaOS-repo-remove/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

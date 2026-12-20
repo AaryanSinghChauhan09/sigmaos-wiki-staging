@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - mergechanges (devscripts)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mergechanges)
+- [Component sub-wiki](SigmaOS-mergechanges/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

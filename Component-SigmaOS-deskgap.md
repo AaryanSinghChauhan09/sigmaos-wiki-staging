@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - DeskGap
 
+## Wiki pages
+
+- [Component guide](SigmaOS-deskgap)
+- [Component sub-wiki](SigmaOS-deskgap/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

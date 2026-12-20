@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GNOME GDM greeter
 
+## Wiki pages
+
+- [Component guide](SigmaOS-greeter)
+- [Component sub-wiki](SigmaOS-greeter/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

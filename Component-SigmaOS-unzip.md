@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - unzip (Info-ZIP)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-unzip)
+- [Component sub-wiki](SigmaOS-unzip/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

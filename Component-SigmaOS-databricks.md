@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Databricks CLI
 
+## Wiki pages
+
+- [Component guide](SigmaOS-databricks)
+- [Component sub-wiki](SigmaOS-databricks/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - mk-build-deps (debhelper)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mk-build-deps)
+- [Component sub-wiki](SigmaOS-mk-build-deps/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

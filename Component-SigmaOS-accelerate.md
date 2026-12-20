@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian volatility3
 
+## Wiki pages
+
+- [Component guide](SigmaOS-accelerate)
+- [Component sub-wiki](SigmaOS-accelerate/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

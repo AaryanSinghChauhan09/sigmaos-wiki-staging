@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Zotero
 
+## Wiki pages
+
+- [Component guide](SigmaOS-zotero)
+- [Component sub-wiki](SigmaOS-zotero/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

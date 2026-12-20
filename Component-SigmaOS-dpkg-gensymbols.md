@@ -28,6 +28,11 @@ The linked component repository owns implementation details; this page records i
 
 - dpkg-gensymbols (dpkg-dev)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dpkg-gensymbols)
+- [Component sub-wiki](SigmaOS-dpkg-gensymbols/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

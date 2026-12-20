@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian libvirt
 
+## Wiki pages
+
+- [Component guide](SigmaOS-vhost)
+- [Component sub-wiki](SigmaOS-vhost/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

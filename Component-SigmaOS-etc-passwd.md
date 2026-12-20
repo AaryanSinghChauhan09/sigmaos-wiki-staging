@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian passwd
 
+## Wiki pages
+
+- [Component guide](SigmaOS-etc-passwd)
+- [Component sub-wiki](SigmaOS-etc-passwd/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

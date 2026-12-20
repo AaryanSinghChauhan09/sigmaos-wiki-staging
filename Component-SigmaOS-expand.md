@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - expand (GNU coreutils)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-expand)
+- [Component sub-wiki](SigmaOS-expand/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gthumb
 
+## Wiki pages
+
+- [Component guide](SigmaOS-photo-viewer)
+- [Component sub-wiki](SigmaOS-photo-viewer/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

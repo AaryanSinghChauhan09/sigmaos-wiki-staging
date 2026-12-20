@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Quickshell desktop shell (Omarchy-adjacent)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-quickshell)
+- [Component sub-wiki](SigmaOS-quickshell/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

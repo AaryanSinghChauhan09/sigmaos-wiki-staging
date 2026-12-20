@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian flatpak-builder
 
+## Wiki pages
+
+- [Component guide](SigmaOS-flatpak-builder)
+- [Component sub-wiki](SigmaOS-flatpak-builder/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

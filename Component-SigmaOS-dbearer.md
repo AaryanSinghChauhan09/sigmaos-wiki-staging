@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - libdbi
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dbearer)
+- [Component sub-wiki](SigmaOS-dbearer/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

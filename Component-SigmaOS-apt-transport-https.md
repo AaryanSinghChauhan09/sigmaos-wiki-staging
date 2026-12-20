@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian apt-transport-https
 
+## Wiki pages
+
+- [Component guide](SigmaOS-apt-transport-https)
+- [Component sub-wiki](SigmaOS-apt-transport-https/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

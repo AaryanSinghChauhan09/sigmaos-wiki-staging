@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian nmap + Avahi
 
+## Wiki pages
+
+- [Component guide](SigmaOS-network-discovery)
+- [Component sub-wiki](SigmaOS-network-discovery/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

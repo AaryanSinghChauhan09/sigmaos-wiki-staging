@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - findmnt (util-linux)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-findmnt)
+- [Component sub-wiki](SigmaOS-findmnt/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

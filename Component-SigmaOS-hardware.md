@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian TLP
 
+## Wiki pages
+
+- [Component guide](SigmaOS-hardware)
+- [Component sub-wiki](SigmaOS-hardware/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian speedtest-cli
 
+## Wiki pages
+
+- [Component guide](SigmaOS-speedtest-cli)
+- [Component sub-wiki](SigmaOS-speedtest-cli/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

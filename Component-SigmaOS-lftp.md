@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian lftp
 
+## Wiki pages
+
+- [Component guide](SigmaOS-lftp)
+- [Component sub-wiki](SigmaOS-lftp/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

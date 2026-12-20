@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - lsblk (util-linux)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-lsblk)
+- [Component sub-wiki](SigmaOS-lsblk/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

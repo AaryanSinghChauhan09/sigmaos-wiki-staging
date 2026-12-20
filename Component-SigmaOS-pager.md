@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian less
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pager)
+- [Component sub-wiki](SigmaOS-pager/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

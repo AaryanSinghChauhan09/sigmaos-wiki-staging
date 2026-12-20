@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux VFS
 
+## Wiki pages
+
+- [Component guide](SigmaOS-filesystem)
+- [Component sub-wiki](SigmaOS-filesystem/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

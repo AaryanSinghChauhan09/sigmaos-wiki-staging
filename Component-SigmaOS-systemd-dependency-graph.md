@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian systemd
 
+## Wiki pages
+
+- [Component guide](SigmaOS-systemd-dependency-graph)
+- [Component sub-wiki](SigmaOS-systemd-dependency-graph/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

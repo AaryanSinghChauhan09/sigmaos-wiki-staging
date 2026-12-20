@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - tracker-miner-fs
 
+## Wiki pages
+
+- [Component guide](SigmaOS-file-indexing)
+- [Component sub-wiki](SigmaOS-file-indexing/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

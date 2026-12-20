@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Kong
 
+## Wiki pages
+
+- [Component guide](SigmaOS-api-gateway)
+- [Component sub-wiki](SigmaOS-api-gateway/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

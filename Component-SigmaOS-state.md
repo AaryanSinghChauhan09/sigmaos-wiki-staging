@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/state
 
+## Wiki pages
+
+- [Component guide](SigmaOS-state)
+- [Component sub-wiki](SigmaOS-state/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

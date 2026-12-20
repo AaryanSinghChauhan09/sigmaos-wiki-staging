@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian ALSA
 
+## Wiki pages
+
+- [Component guide](SigmaOS-audio-mixer)
+- [Component sub-wiki](SigmaOS-audio-mixer/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

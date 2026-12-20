@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - libva
 
+## Wiki pages
+
+- [Component guide](SigmaOS-libva)
+- [Component sub-wiki](SigmaOS-libva/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

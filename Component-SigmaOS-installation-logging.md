@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - debian-installer
 
+## Wiki pages
+
+- [Component guide](SigmaOS-installation-logging)
+- [Component sub-wiki](SigmaOS-installation-logging/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

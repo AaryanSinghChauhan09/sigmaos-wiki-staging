@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian swapon
 
+## Wiki pages
+
+- [Component guide](SigmaOS-swap-manager)
+- [Component sub-wiki](SigmaOS-swap-manager/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

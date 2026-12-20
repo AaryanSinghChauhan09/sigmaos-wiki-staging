@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian arch-install-scripts
 
+## Wiki pages
+
+- [Component guide](SigmaOS-arch-install-scripts)
+- [Component sub-wiki](SigmaOS-arch-install-scripts/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

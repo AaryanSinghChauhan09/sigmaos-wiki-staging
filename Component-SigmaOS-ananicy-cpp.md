@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - ananicy auto-nice
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ananicy-cpp)
+- [Component sub-wiki](SigmaOS-ananicy-cpp/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Playnite frontend
 
+## Wiki pages
+
+- [Component guide](SigmaOS-playnite)
+- [Component sub-wiki](SigmaOS-playnite/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian HexChat
 
+## Wiki pages
+
+- [Component guide](SigmaOS-chatroom)
+- [Component sub-wiki](SigmaOS-chatroom/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GDM
 
+## Wiki pages
+
+- [Component guide](SigmaOS-fast-user-switching)
+- [Component sub-wiki](SigmaOS-fast-user-switching/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

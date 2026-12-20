@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian zsh
 
+## Wiki pages
+
+- [Component guide](SigmaOS-zsh)
+- [Component sub-wiki](SigmaOS-zsh/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

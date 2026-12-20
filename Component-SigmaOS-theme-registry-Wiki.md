@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - SigmaOS GitHub Wiki
 
+## Wiki pages
+
+- [Component guide](SigmaOS-theme-registry-Wiki)
+- [Component sub-wiki](SigmaOS-theme-registry-Wiki/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

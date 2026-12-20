@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - apt-rdepends (apt)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-apt-rdepends)
+- [Component sub-wiki](SigmaOS-apt-rdepends/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

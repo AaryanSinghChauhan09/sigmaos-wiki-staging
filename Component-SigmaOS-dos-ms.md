@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian userland
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dos-ms)
+- [Component sub-wiki](SigmaOS-dos-ms/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

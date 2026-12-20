@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - ydata-profiling
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ydata-profiling)
+- [Component sub-wiki](SigmaOS-ydata-profiling/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

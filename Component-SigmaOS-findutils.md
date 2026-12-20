@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian findutils
 
+## Wiki pages
+
+- [Component guide](SigmaOS-findutils)
+- [Component sub-wiki](SigmaOS-findutils/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

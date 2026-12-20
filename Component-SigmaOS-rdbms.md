@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - PostgreSQL
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rdbms)
+- [Component sub-wiki](SigmaOS-rdbms/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - lamp-server
 
+## Wiki pages
+
+- [Component guide](SigmaOS-lamp)
+- [Component sub-wiki](SigmaOS-lamp/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

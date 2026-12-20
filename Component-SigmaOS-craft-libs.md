@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian exiftool
 
+## Wiki pages
+
+- [Component guide](SigmaOS-craft-libs)
+- [Component sub-wiki](SigmaOS-craft-libs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

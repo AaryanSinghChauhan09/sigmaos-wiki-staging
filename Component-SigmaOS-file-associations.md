@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - xdg-utils
 
+## Wiki pages
+
+- [Component guide](SigmaOS-file-associations)
+- [Component sub-wiki](SigmaOS-file-associations/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

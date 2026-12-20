@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian MongoDB
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mongodb-compass)
+- [Component sub-wiki](SigmaOS-mongodb-compass/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

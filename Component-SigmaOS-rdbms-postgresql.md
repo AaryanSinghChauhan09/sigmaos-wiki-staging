@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian PostgreSQL
 
+## Wiki pages
+
+- [Component guide](SigmaOS-rdbms-postgresql)
+- [Component sub-wiki](SigmaOS-rdbms-postgresql/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

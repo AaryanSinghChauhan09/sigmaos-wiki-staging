@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian arp-scan
 
+## Wiki pages
+
+- [Component guide](SigmaOS-arp-scan)
+- [Component sub-wiki](SigmaOS-arp-scan/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

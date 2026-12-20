@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - OpenTelemetry
 
+## Wiki pages
+
+- [Component guide](SigmaOS-telemetry)
+- [Component sub-wiki](SigmaOS-telemetry/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

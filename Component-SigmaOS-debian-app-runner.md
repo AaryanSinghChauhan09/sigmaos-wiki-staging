@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - debootstrap
 
+## Wiki pages
+
+- [Component guide](SigmaOS-debian-app-runner)
+- [Component sub-wiki](SigmaOS-debian-app-runner/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

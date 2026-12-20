@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Fivetran CLI
 
+## Wiki pages
+
+- [Component guide](SigmaOS-fivetran)
+- [Component sub-wiki](SigmaOS-fivetran/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

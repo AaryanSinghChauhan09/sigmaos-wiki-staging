@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian exiftool
 
+## Wiki pages
+
+- [Component guide](SigmaOS-query)
+- [Component sub-wiki](SigmaOS-query/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

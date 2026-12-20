@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GNU make
 
+## Wiki pages
+
+- [Component guide](SigmaOS-build)
+- [Component sub-wiki](SigmaOS-build/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

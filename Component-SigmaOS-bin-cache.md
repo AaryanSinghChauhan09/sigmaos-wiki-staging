@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - pacman
 
+## Wiki pages
+
+- [Component guide](SigmaOS-bin-cache)
+- [Component sub-wiki](SigmaOS-bin-cache/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

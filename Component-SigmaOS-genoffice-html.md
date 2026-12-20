@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian LibreOffice
 
+## Wiki pages
+
+- [Component guide](SigmaOS-genoffice-html)
+- [Component sub-wiki](SigmaOS-genoffice-html/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

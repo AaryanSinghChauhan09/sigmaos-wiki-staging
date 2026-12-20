@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - OpenJPEG
 
+## Wiki pages
+
+- [Component guide](SigmaOS-openjpeg)
+- [Component sub-wiki](SigmaOS-openjpeg/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

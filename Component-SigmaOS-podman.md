@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian podman
 
+## Wiki pages
+
+- [Component guide](SigmaOS-podman)
+- [Component sub-wiki](SigmaOS-podman/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - tasksel
 
+## Wiki pages
+
+- [Component guide](SigmaOS-apps)
+- [Component sub-wiki](SigmaOS-apps/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

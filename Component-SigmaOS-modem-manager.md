@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian modemmanager
 
+## Wiki pages
+
+- [Component guide](SigmaOS-modem-manager)
+- [Component sub-wiki](SigmaOS-modem-manager/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian thermald
 
+## Wiki pages
+
+- [Component guide](SigmaOS-thermal-manager)
+- [Component sub-wiki](SigmaOS-thermal-manager/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

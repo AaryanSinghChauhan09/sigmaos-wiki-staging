@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian PowerShell
 
+## Wiki pages
+
+- [Component guide](SigmaOS-power-shell)
+- [Component sub-wiki](SigmaOS-power-shell/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

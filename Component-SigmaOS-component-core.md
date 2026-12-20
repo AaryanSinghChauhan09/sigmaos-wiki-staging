@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Dependency inversion / shared contract (GoF, POSA)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-component-core)
+- [Component sub-wiki](SigmaOS-component-core/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

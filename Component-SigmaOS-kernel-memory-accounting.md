@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian volatility3
 
+## Wiki pages
+
+- [Component guide](SigmaOS-kernel-memory-accounting)
+- [Component sub-wiki](SigmaOS-kernel-memory-accounting/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian dpkg-parsechangelog
 
+## Wiki pages
+
+- [Component guide](SigmaOS-changelog)
+- [Component sub-wiki](SigmaOS-changelog/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

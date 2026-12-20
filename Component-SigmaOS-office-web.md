@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - ONLYOFFICE
 
+## Wiki pages
+
+- [Component guide](SigmaOS-office-web)
+- [Component sub-wiki](SigmaOS-office-web/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

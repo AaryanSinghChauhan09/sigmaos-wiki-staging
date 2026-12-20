@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux kernel
 
+## Wiki pages
+
+- [Component guide](SigmaOS-gpusched)
+- [Component sub-wiki](SigmaOS-gpusched/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

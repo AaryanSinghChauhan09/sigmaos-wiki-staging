@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - ZFS
 
+## Wiki pages
+
+- [Component guide](SigmaOS-zfs-snapshots)
+- [Component sub-wiki](SigmaOS-zfs-snapshots/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

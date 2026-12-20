@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian ethtool
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ethtool)
+- [Component sub-wiki](SigmaOS-ethtool/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

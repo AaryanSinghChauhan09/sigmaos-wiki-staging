@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - uscan (devscripts)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-uscan)
+- [Component sub-wiki](SigmaOS-uscan/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

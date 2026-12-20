@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian prlimit
 
+## Wiki pages
+
+- [Component guide](SigmaOS-user-resource-limits)
+- [Component sub-wiki](SigmaOS-user-resource-limits/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

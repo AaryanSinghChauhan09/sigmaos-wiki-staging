@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - None declared.
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tool-apis)
+- [Component sub-wiki](SigmaOS-tool-apis/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

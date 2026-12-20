@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian runit
 
+## Wiki pages
+
+- [Component guide](SigmaOS-runit)
+- [Component sub-wiki](SigmaOS-runit/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian strace
 
+## Wiki pages
+
+- [Component guide](SigmaOS-system-call)
+- [Component sub-wiki](SigmaOS-system-call/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

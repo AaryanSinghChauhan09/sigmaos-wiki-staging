@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - GRUB
 
+## Wiki pages
+
+- [Component guide](SigmaOS-installation-recovery)
+- [Component sub-wiki](SigmaOS-installation-recovery/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

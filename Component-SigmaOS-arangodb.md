@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian ArangoDB
 
+## Wiki pages
+
+- [Component guide](SigmaOS-arangodb)
+- [Component sub-wiki](SigmaOS-arangodb/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

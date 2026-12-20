@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian mint-themes
 
+## Wiki pages
+
+- [Component guide](SigmaOS-theme)
+- [Component sub-wiki](SigmaOS-theme/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

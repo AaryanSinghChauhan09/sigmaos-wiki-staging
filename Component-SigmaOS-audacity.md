@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian audacity
 
+## Wiki pages
+
+- [Component guide](SigmaOS-audacity)
+- [Component sub-wiki](SigmaOS-audacity/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

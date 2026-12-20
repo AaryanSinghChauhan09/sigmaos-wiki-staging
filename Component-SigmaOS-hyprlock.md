@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Omarchy hyprlock lock screen
 
+## Wiki pages
+
+- [Component guide](SigmaOS-hyprlock)
+- [Component sub-wiki](SigmaOS-hyprlock/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

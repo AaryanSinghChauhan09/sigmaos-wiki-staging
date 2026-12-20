@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian axel
 
+## Wiki pages
+
+- [Component guide](SigmaOS-axel)
+- [Component sub-wiki](SigmaOS-axel/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

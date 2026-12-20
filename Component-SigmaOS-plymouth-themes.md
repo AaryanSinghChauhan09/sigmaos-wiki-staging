@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian plymouth-themes
 
+## Wiki pages
+
+- [Component guide](SigmaOS-plymouth-themes)
+- [Component sub-wiki](SigmaOS-plymouth-themes/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian scikit-learn
 
+## Wiki pages
+
+- [Component guide](SigmaOS-scikit-learn)
+- [Component sub-wiki](SigmaOS-scikit-learn/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

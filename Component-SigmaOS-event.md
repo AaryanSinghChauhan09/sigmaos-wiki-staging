@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian D-Bus
 
+## Wiki pages
+
+- [Component guide](SigmaOS-event)
+- [Component sub-wiki](SigmaOS-event/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

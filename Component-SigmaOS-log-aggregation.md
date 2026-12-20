@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - rsyslog
 
+## Wiki pages
+
+- [Component guide](SigmaOS-log-aggregation)
+- [Component sub-wiki](SigmaOS-log-aggregation/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

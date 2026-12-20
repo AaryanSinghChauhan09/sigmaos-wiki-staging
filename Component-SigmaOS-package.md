@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian dpkg
 
+## Wiki pages
+
+- [Component guide](SigmaOS-package)
+- [Component sub-wiki](SigmaOS-package/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

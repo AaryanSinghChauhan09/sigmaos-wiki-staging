@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Alertmanager
 
+## Wiki pages
+
+- [Component guide](SigmaOS-alert-system)
+- [Component sub-wiki](SigmaOS-alert-system/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

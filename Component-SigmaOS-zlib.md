@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian zlib
 
+## Wiki pages
+
+- [Component guide](SigmaOS-zlib)
+- [Component sub-wiki](SigmaOS-zlib/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

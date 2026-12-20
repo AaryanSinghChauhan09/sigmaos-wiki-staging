@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Emacs
 
+## Wiki pages
+
+- [Component guide](SigmaOS-emacs-ui-theme-directory)
+- [Component sub-wiki](SigmaOS-emacs-ui-theme-directory/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

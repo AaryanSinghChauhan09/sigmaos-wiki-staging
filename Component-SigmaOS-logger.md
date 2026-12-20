@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - logger (util-linux bsdutils)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-logger)
+- [Component sub-wiki](SigmaOS-logger/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

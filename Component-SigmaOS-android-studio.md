@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian Android Studio
 
+## Wiki pages
+
+- [Component guide](SigmaOS-android-studio)
+- [Component sub-wiki](SigmaOS-android-studio/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

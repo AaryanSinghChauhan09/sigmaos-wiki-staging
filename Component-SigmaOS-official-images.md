@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/official-images
 
+## Wiki pages
+
+- [Component guide](SigmaOS-official-images)
+- [Component sub-wiki](SigmaOS-official-images/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

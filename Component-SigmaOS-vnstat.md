@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian vnstat
 
+## Wiki pages
+
+- [Component guide](SigmaOS-vnstat)
+- [Component sub-wiki](SigmaOS-vnstat/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - libudev
 
+## Wiki pages
+
+- [Component guide](SigmaOS-libudev0-shim)
+- [Component sub-wiki](SigmaOS-libudev0-shim/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

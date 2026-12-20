@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - D-Bus (freedesktop)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dbus)
+- [Component sub-wiki](SigmaOS-dbus/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

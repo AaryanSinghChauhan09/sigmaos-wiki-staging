@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian btrfs-progs
 
+## Wiki pages
+
+- [Component guide](SigmaOS-btrfs)
+- [Component sub-wiki](SigmaOS-btrfs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

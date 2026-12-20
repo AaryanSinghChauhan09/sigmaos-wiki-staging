@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - live-build
 
+## Wiki pages
+
+- [Component guide](SigmaOS-live-usb-builder)
+- [Component sub-wiki](SigmaOS-live-usb-builder/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

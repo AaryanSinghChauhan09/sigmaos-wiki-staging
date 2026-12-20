@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian bash
 
+## Wiki pages
+
+- [Component guide](SigmaOS-bash)
+- [Component sub-wiki](SigmaOS-bash/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

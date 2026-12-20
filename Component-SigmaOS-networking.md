@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux networking
 
+## Wiki pages
+
+- [Component guide](SigmaOS-networking)
+- [Component sub-wiki](SigmaOS-networking/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

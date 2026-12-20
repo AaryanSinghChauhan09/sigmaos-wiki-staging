@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - coreutils
 
+## Wiki pages
+
+- [Component guide](SigmaOS-hostid)
+- [Component sub-wiki](SigmaOS-hostid/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - iLovePDF
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ilovepdf)
+- [Component sub-wiki](SigmaOS-ilovepdf/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

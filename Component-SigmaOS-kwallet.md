@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian kwallet
 
+## Wiki pages
+
+- [Component guide](SigmaOS-kwallet)
+- [Component sub-wiki](SigmaOS-kwallet/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

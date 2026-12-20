@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian inxi
 
+## Wiki pages
+
+- [Component guide](SigmaOS-inxi)
+- [Component sub-wiki](SigmaOS-inxi/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

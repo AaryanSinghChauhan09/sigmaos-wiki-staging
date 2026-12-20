@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian galculator
 
+## Wiki pages
+
+- [Component guide](SigmaOS-calculator)
+- [Component sub-wiki](SigmaOS-calculator/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

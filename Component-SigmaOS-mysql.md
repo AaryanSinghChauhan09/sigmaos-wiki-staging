@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian MySQL
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mysql)
+- [Component sub-wiki](SigmaOS-mysql/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

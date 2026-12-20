@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - NeoVim
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pixel.nvim)
+- [Component sub-wiki](SigmaOS-pixel.nvim/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

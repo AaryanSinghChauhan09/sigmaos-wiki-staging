@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian iproute2
 
+## Wiki pages
+
+- [Component guide](SigmaOS-network-interface)
+- [Component sub-wiki](SigmaOS-network-interface/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

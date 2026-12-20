@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - xdg-desktop-portal
 
+## Wiki pages
+
+- [Component guide](SigmaOS-flatpak-portals)
+- [Component sub-wiki](SigmaOS-flatpak-portals/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

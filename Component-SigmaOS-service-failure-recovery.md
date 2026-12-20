@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - systemd
 
+## Wiki pages
+
+- [Component guide](SigmaOS-service-failure-recovery)
+- [Component sub-wiki](SigmaOS-service-failure-recovery/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

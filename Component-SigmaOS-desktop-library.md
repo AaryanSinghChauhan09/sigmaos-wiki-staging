@@ -27,6 +27,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gnome-control-center
 
+## Wiki pages
+
+- [Component guide](SigmaOS-desktop-library)
+- [Component sub-wiki](SigmaOS-desktop-library/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

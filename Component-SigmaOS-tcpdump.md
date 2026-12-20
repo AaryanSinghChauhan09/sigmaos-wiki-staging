@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian tcpdump
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tcpdump)
+- [Component sub-wiki](SigmaOS-tcpdump/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

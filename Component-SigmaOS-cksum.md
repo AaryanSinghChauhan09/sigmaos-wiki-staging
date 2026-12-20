@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - coreutils
 
+## Wiki pages
+
+- [Component guide](SigmaOS-cksum)
+- [Component sub-wiki](SigmaOS-cksum/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - amd64-microcode
 
+## Wiki pages
+
+- [Component guide](SigmaOS-amd-ucode)
+- [Component sub-wiki](SigmaOS-amd-ucode/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

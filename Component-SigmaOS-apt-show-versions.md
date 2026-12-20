@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian apt-show-versions
 
+## Wiki pages
+
+- [Component guide](SigmaOS-apt-show-versions)
+- [Component sub-wiki](SigmaOS-apt-show-versions/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

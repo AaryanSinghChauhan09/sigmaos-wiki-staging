@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gdm3
 
+## Wiki pages
+
+- [Component guide](SigmaOS-login-manager-backend)
+- [Component sub-wiki](SigmaOS-login-manager-backend/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

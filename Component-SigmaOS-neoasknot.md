@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/neoasknot
 
+## Wiki pages
+
+- [Component guide](SigmaOS-neoasknot)
+- [Component sub-wiki](SigmaOS-neoasknot/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

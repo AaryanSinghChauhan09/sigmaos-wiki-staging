@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian net-tools
 
+## Wiki pages
+
+- [Component guide](SigmaOS-arp)
+- [Component sub-wiki](SigmaOS-arp/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

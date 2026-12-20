@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Emacs
 
+## Wiki pages
+
+- [Component guide](SigmaOS-emacs-config-file)
+- [Component sub-wiki](SigmaOS-emacs-config-file/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

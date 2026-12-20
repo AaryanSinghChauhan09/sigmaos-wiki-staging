@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Zipkin
 
+## Wiki pages
+
+- [Component guide](SigmaOS-zipkin)
+- [Component sub-wiki](SigmaOS-zipkin/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/pytest-pacman
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pytest-pacman)
+- [Component sub-wiki](SigmaOS-pytest-pacman/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

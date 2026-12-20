@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian libpam
 
+## Wiki pages
+
+- [Component guide](SigmaOS-auth-agents)
+- [Component sub-wiki](SigmaOS-auth-agents/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

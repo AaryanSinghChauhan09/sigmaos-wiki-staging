@@ -29,6 +29,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian desktop
 
+## Wiki pages
+
+- [Component guide](SigmaOS-desktop)
+- [Component sub-wiki](SigmaOS-desktop/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

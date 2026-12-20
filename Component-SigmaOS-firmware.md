@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian linux-firmware
 
+## Wiki pages
+
+- [Component guide](SigmaOS-firmware)
+- [Component sub-wiki](SigmaOS-firmware/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

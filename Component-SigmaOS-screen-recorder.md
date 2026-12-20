@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian obs-studio
 
+## Wiki pages
+
+- [Component guide](SigmaOS-screen-recorder)
+- [Component sub-wiki](SigmaOS-screen-recorder/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

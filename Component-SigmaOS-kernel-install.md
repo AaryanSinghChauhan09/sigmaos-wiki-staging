@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian GRUB
 
+## Wiki pages
+
+- [Component guide](SigmaOS-kernel-install)
+- [Component sub-wiki](SigmaOS-kernel-install/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian systemd
 
+## Wiki pages
+
+- [Component guide](SigmaOS-systemd-timers)
+- [Component sub-wiki](SigmaOS-systemd-timers/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

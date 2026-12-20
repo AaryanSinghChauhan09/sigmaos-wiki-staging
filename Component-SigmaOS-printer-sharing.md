@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - CUPS
 
+## Wiki pages
+
+- [Component guide](SigmaOS-printer-sharing)
+- [Component sub-wiki](SigmaOS-printer-sharing/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

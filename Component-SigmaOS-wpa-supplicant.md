@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian wpasupplicant
 
+## Wiki pages
+
+- [Component guide](SigmaOS-wpa-supplicant)
+- [Component sub-wiki](SigmaOS-wpa-supplicant/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian ufw
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pf-firewall)
+- [Component sub-wiki](SigmaOS-pf-firewall/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

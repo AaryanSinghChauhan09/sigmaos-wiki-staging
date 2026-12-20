@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - ANV (Mesa)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-anv)
+- [Component sub-wiki](SigmaOS-anv/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

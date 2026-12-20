@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - JavaFX
 
+## Wiki pages
+
+- [Component guide](SigmaOS-javafx)
+- [Component sub-wiki](SigmaOS-javafx/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

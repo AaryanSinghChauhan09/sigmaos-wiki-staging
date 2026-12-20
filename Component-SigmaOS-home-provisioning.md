@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - adduser
 
+## Wiki pages
+
+- [Component guide](SigmaOS-home-provisioning)
+- [Component sub-wiki](SigmaOS-home-provisioning/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

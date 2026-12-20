@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian cryptsetup
 
+## Wiki pages
+
+- [Component guide](SigmaOS-luks)
+- [Component sub-wiki](SigmaOS-luks/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

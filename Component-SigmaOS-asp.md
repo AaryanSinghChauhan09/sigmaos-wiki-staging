@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - devtools
 
+## Wiki pages
+
+- [Component guide](SigmaOS-asp)
+- [Component sub-wiki](SigmaOS-asp/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

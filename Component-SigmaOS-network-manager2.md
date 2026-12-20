@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian NetworkManager
 
+## Wiki pages
+
+- [Component guide](SigmaOS-network-manager2)
+- [Component sub-wiki](SigmaOS-network-manager2/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

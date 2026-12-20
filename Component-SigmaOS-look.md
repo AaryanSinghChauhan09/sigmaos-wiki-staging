@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - look (bsdmainutils)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-look)
+- [Component sub-wiki](SigmaOS-look/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

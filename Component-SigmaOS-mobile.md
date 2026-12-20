@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian android-tools
 
+## Wiki pages
+
+- [Component guide](SigmaOS-mobile)
+- [Component sub-wiki](SigmaOS-mobile/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

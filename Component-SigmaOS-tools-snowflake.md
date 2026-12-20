@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Snowflake
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tools-snowflake)
+- [Component sub-wiki](SigmaOS-tools-snowflake/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

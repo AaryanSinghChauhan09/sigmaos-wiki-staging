@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Vulkan-Loader
 
+## Wiki pages
+
+- [Component guide](SigmaOS-vulkan-loader)
+- [Component sub-wiki](SigmaOS-vulkan-loader/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

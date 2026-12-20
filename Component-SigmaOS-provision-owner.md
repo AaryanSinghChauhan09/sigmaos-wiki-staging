@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian adduser
 
+## Wiki pages
+
+- [Component guide](SigmaOS-provision-owner)
+- [Component sub-wiki](SigmaOS-provision-owner/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian tmux
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tmux)
+- [Component sub-wiki](SigmaOS-tmux/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

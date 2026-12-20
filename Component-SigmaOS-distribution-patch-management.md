@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - quilt
 
+## Wiki pages
+
+- [Component guide](SigmaOS-distribution-patch-management)
+- [Component sub-wiki](SigmaOS-distribution-patch-management/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

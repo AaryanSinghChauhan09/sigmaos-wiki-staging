@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - LibreOffice Base
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ms-access)
+- [Component sub-wiki](SigmaOS-ms-access/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

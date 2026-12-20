@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian strongSwan
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ike)
+- [Component sub-wiki](SigmaOS-ike/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

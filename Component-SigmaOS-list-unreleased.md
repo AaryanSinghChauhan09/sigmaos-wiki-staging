@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - list-unreleased (devscripts)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-list-unreleased)
+- [Component sub-wiki](SigmaOS-list-unreleased/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

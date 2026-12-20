@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - flatpak
 
+## Wiki pages
+
+- [Component guide](SigmaOS-flatpak-sandbox-management)
+- [Component sub-wiki](SigmaOS-flatpak-sandbox-management/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

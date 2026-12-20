@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux kernel
 
+## Wiki pages
+
+- [Component guide](SigmaOS-kernel-cluster)
+- [Component sub-wiki](SigmaOS-kernel-cluster/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

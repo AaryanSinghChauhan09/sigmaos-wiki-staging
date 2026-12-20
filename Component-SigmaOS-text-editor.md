@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 
 - Debian mousepad
 
+## Wiki pages
+
+- [Component sub-wiki](SigmaOS-text-editor/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

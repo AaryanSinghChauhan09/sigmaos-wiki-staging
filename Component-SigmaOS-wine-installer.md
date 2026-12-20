@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian wine-installer
 
+## Wiki pages
+
+- [Component guide](SigmaOS-wine-installer)
+- [Component sub-wiki](SigmaOS-wine-installer/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

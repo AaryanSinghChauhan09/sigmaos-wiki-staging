@@ -26,6 +26,10 @@ The linked component repository owns implementation details; this page records i
 
 - Debian xcursor-themes
 
+## Wiki pages
+
+- [Component sub-wiki](SigmaOS-theme-cursor/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

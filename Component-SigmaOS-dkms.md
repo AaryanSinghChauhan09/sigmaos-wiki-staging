@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian dkms
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dkms)
+- [Component sub-wiki](SigmaOS-dkms/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

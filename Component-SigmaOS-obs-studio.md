@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian obs-studio
 
+## Wiki pages
+
+- [Component guide](SigmaOS-obs-studio)
+- [Component sub-wiki](SigmaOS-obs-studio/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

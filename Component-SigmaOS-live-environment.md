@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian xorriso
 
+## Wiki pages
+
+- [Component guide](SigmaOS-live-environment)
+- [Component sub-wiki](SigmaOS-live-environment/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

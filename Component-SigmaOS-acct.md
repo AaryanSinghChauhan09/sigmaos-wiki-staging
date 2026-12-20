@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian acct
 
+## Wiki pages
+
+- [Component guide](SigmaOS-acct)
+- [Component sub-wiki](SigmaOS-acct/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

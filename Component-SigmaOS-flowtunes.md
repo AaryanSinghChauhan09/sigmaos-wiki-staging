@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - local component
 
+## Wiki pages
+
+- [Component guide](SigmaOS-flowtunes)
+- [Component sub-wiki](SigmaOS-flowtunes/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

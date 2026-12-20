@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian MediaWiki
 
+## Wiki pages
+
+- [Component guide](SigmaOS-wiki-extra)
+- [Component sub-wiki](SigmaOS-wiki-extra/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

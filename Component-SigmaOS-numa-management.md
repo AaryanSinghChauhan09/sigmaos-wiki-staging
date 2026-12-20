@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian numactl
 
+## Wiki pages
+
+- [Component guide](SigmaOS-numa-management)
+- [Component sub-wiki](SigmaOS-numa-management/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

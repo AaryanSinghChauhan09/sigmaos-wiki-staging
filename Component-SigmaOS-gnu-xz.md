@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - xz-utils
 
+## Wiki pages
+
+- [Component guide](SigmaOS-gnu-xz)
+- [Component sub-wiki](SigmaOS-gnu-xz/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

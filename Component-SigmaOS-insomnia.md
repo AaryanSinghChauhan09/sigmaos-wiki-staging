@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Insomnia
 
+## Wiki pages
+
+- [Component guide](SigmaOS-insomnia)
+- [Component sub-wiki](SigmaOS-insomnia/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

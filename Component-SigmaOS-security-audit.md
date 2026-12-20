@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - debsums
 
+## Wiki pages
+
+- [Component guide](SigmaOS-security-audit)
+- [Component sub-wiki](SigmaOS-security-audit/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

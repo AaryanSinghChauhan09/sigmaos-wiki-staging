@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - procps
 
+## Wiki pages
+
+- [Component guide](SigmaOS-top)
+- [Component sub-wiki](SigmaOS-top/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

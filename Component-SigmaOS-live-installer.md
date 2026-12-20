@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian live-installer
 
+## Wiki pages
+
+- [Component guide](SigmaOS-live-installer)
+- [Component sub-wiki](SigmaOS-live-installer/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

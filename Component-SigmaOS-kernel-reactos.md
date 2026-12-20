@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - ReactOS
 
+## Wiki pages
+
+- [Component guide](SigmaOS-kernel-reactos)
+- [Component sub-wiki](SigmaOS-kernel-reactos/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian ncat
 
+## Wiki pages
+
+- [Component guide](SigmaOS-ncat)
+- [Component sub-wiki](SigmaOS-ncat/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

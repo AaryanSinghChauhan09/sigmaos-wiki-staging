@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian AppImage
 
+## Wiki pages
+
+- [Component guide](SigmaOS-appimage)
+- [Component sub-wiki](SigmaOS-appimage/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian libreoffice-impress
 
+## Wiki pages
+
+- [Component guide](SigmaOS-libreoffice-impress)
+- [Component sub-wiki](SigmaOS-libreoffice-impress/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

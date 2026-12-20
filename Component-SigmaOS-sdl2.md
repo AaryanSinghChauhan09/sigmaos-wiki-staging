@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - SDL2
 
+## Wiki pages
+
+- [Component guide](SigmaOS-sdl2)
+- [Component sub-wiki](SigmaOS-sdl2/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

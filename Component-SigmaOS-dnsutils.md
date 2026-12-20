@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian dnsutils
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dnsutils)
+- [Component sub-wiki](SigmaOS-dnsutils/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

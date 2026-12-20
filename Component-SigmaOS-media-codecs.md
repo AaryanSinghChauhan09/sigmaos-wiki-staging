@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - FFmpeg
 
+## Wiki pages
+
+- [Component guide](SigmaOS-media-codecs)
+- [Component sub-wiki](SigmaOS-media-codecs/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

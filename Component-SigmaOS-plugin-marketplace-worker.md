@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian worker
 
+## Wiki pages
+
+- [Component guide](SigmaOS-plugin-marketplace-worker)
+- [Component sub-wiki](SigmaOS-plugin-marketplace-worker/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

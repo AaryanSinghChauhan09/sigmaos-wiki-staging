@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian keyboard-configuration
 
+## Wiki pages
+
+- [Component guide](SigmaOS-keyboard-layout-management)
+- [Component sub-wiki](SigmaOS-keyboard-layout-management/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

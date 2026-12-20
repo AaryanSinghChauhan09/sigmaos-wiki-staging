@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - KNIME
 
+## Wiki pages
+
+- [Component guide](SigmaOS-knime)
+- [Component sub-wiki](SigmaOS-knime/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

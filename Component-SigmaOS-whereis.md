@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - whereis (debianutils)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-whereis)
+- [Component sub-wiki](SigmaOS-whereis/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

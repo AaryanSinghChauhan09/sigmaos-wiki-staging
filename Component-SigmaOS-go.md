@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Go
 
+## Wiki pages
+
+- [Component guide](SigmaOS-go)
+- [Component sub-wiki](SigmaOS-go/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

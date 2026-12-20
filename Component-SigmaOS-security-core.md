@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - AppArmor
 
+## Wiki pages
+
+- [Component guide](SigmaOS-security-core)
+- [Component sub-wiki](SigmaOS-security-core/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - systemd
 
+## Wiki pages
+
+- [Component guide](SigmaOS-user-daemon-2)
+- [Component sub-wiki](SigmaOS-user-daemon-2/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

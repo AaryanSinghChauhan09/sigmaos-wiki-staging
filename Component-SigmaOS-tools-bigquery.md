@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - BigQuery
 
+## Wiki pages
+
+- [Component guide](SigmaOS-tools-bigquery)
+- [Component sub-wiki](SigmaOS-tools-bigquery/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian cups-filters
 
+## Wiki pages
+
+- [Component guide](SigmaOS-cups-filters)
+- [Component sub-wiki](SigmaOS-cups-filters/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

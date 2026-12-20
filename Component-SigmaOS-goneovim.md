@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Goneovim
 
+## Wiki pages
+
+- [Component guide](SigmaOS-goneovim)
+- [Component sub-wiki](SigmaOS-goneovim/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

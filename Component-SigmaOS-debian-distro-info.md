@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - debian-distro-info (distro-info-data)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-debian-distro-info)
+- [Component sub-wiki](SigmaOS-debian-distro-info/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

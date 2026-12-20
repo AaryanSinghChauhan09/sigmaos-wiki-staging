@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian pppoe
 
+## Wiki pages
+
+- [Component guide](SigmaOS-pppoe)
+- [Component sub-wiki](SigmaOS-pppoe/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

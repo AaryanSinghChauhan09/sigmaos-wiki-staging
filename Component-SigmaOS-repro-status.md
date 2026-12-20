@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - archlinux/arch-repro-status
 
+## Wiki pages
+
+- [Component guide](SigmaOS-repro-status)
+- [Component sub-wiki](SigmaOS-repro-status/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Linux kernel
 
+## Wiki pages
+
+- [Component guide](SigmaOS-deadline-scheduler)
+- [Component sub-wiki](SigmaOS-deadline-scheduler/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian gdm3
 
+## Wiki pages
+
+- [Component guide](SigmaOS-display)
+- [Component sub-wiki](SigmaOS-display/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

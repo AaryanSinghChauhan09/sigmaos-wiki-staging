@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - shared-mime-info (freedesktop)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-shared-mime-info)
+- [Component sub-wiki](SigmaOS-shared-mime-info/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

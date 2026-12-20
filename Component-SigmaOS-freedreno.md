@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Freedreno (Mesa)
 
+## Wiki pages
+
+- [Component guide](SigmaOS-freedreno)
+- [Component sub-wiki](SigmaOS-freedreno/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

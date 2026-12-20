@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Shiny
 
+## Wiki pages
+
+- [Component guide](SigmaOS-shiny)
+- [Component sub-wiki](SigmaOS-shiny/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

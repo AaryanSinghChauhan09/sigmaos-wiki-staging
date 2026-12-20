@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian openscap-scanner
 
+## Wiki pages
+
+- [Component guide](SigmaOS-debian-compat)
+- [Component sub-wiki](SigmaOS-debian-compat/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

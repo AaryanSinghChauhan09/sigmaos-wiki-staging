@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Ansible
 
+## Wiki pages
+
+- [Component guide](SigmaOS-configuration-management-engine)
+- [Component sub-wiki](SigmaOS-configuration-management-engine/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

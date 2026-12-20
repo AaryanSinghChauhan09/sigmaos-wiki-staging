@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian update-manager
 
+## Wiki pages
+
+- [Component guide](SigmaOS-sysupdate)
+- [Component sub-wiki](SigmaOS-sysupdate/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

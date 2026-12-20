@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - Debian systemd
 
+## Wiki pages
+
+- [Component guide](SigmaOS-systemd-automount)
+- [Component sub-wiki](SigmaOS-systemd-automount/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.

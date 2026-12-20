@@ -26,6 +26,11 @@ The linked component repository owns implementation details; this page records i
 
 - systemd-resolved
 
+## Wiki pages
+
+- [Component guide](SigmaOS-dns-over-tls)
+- [Component sub-wiki](SigmaOS-dns-over-tls/Home)
+
 ## Change and integration guidance
 
 - Keep the component API narrow and document externally observable behavior in the component repository.
