@@ -1,5 +1,7 @@
 # SigmaOS-zathura
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS zathura component - Zathura document viewer.
 
 ## Features

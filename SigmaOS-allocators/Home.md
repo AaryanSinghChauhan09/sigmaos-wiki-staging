@@ -1,22 +1,6 @@
 # SigmaOS Allocators
 
-Low-level memory allocation primitives for SigmaOS: buddy frame allocator and slab cache.
-
-## Overview
-
-SigmaOS-allocators provides the physical-memory and kernel-object allocation layers that sit below the rest of the system. The buddy allocator manages page frames for large contiguous allocations; the slab allocator provides fast fixed-size object caches.
-
-## Features
-
-- **Buddy frame allocator**: power-of-two block splitting/coalescing for contiguous physical memory
-- **Slab allocator**: fixed-size object caches with per-cache free lists
-- **No-std compatible**: designed for kernel use alongside the allocator trait surface
-
-## Build & Test
-
-```sh
-cargo build && cargo test
-```
+> **Status:** registry-declared component — repository not yet published. This page is a placeholder; no implementation, commands, or packages exist yet. See the registry entry linked below for declared metadata.
 
 ## See Also
 - [SigmaOS Wiki Home](../Home.md)
@@ -26,4 +10,3 @@ cargo build && cargo test
 - [Registry entry](../Component-SigmaOS-allocators)
 - [Full component guide](../SigmaOS-allocators)
 - [SigmaOS Home](../Home)
-

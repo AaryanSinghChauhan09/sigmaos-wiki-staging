@@ -1,5 +1,7 @@
 # SigmaOS Interrupt
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS interrupt handling discipline component.
 
 ## Features

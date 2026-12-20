@@ -1,5 +1,7 @@
 # SigmaOS-renweb
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 **Category:** GUI Platform
 
 RenWeb — lightweight native WebView desktop wrapper.

@@ -1,5 +1,7 @@
 # SigmaOS-yazi
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS yazi component - Yazi terminal file manager.
 
 ## Features

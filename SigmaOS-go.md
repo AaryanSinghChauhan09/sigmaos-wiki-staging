@@ -1,5 +1,7 @@
 # SigmaOS Go
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS Go programming language support component.
 
 ## Features

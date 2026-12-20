@@ -1,5 +1,7 @@
 # SigmaOS-proton-native
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 **Category:** GUI Platform
 
 Proton Native — write native desktop apps using React.

@@ -1,22 +1,6 @@
 # SigmaOS Interrupt
 
-Interrupt handling and IRQ management for SigmaOS.
-
-## Overview
-
-SigmaOS-interrupt provides the IRQ abstraction layer: interrupt controller interaction, IRQ registration/dispatch, and handler management for device drivers and kernel subsystems.
-
-## Features
-
-- **IRQ management**: register, enable, disable, and route interrupts
-- **Dispatch layer**: routes controller interrupts to registered handlers
-- **Driver interface**: the contract kernel drivers use to receive device interrupts
-
-## Build & Test
-
-```sh
-cargo build && cargo test
-```
+> **Status:** registry-declared component — repository not yet published. This page is a placeholder; no implementation, commands, or packages exist yet. See the registry entry linked below for declared metadata.
 
 ## See Also
 - [SigmaOS Wiki Home](../Home.md)
@@ -25,4 +9,3 @@ cargo build && cargo test
 - [Registry entry](../Component-SigmaOS-interrupt)
 - [Full component guide](../SigmaOS-interrupt)
 - [SigmaOS Home](../Home)
-

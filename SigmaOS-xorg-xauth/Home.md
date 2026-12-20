@@ -1,21 +1,6 @@
 # SigmaOS-xorg-xauth
 
-X11 authority management for SigmaOS.
-
-## Overview
-
-`sigmaos-xorg-xauth` — X11 authority management.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
-
-## Commands
-
-list | info | add | remove | extract | merge | raw
-
-## Links
-
-- Repository: [AaryanSinghChauhan09/SigmaOS-xorg-xauth](https://github.com/AaryanSinghChauhan09/SigmaOS-xorg-xauth)
+> **Status:** registry-declared component — repository not yet published. This page is a placeholder; no implementation, commands, or packages exist yet. See the registry entry linked below for declared metadata.
 
 ## See Also
 

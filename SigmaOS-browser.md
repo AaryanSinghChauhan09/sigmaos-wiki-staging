@@ -1,5 +1,7 @@
 # SigmaOS-browser
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS browser component - web browser integration and management.
 
 ## Features

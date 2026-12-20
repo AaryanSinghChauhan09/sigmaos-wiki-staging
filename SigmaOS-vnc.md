@@ -1,5 +1,7 @@
 # SigmaOS-vnc
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS vnc component - VNC remote desktop.
 
 ## Features

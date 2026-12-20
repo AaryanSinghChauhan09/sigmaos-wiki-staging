@@ -1,21 +1,6 @@
 # SigmaOS-flatpak
 
-- Full component guide: [SigmaOS-flatpak](../SigmaOS-flatpak)
-
-Flatpak wrapper with solver tracking for SigmaOS.
-
-## Features
-- `install <app-id>` — Install Flatpak application
-- `remove <app-id>` — Remove Flatpak application
-- `list` — List installed Flatpaks
-- `update` — Update all Flatpaks
-- `search <query>` — Search Flathub
-
-## Installation
-```bash
-flatpak
-sigmaos-flatpak install <app-id>
-```
+> **Status:** registry-declared component — repository not yet published. This page is a placeholder; no implementation, commands, or packages exist yet. See the registry entry linked below for declared metadata.
 
 ## See Also
 - [[SigmaOS-pkg-solver]]

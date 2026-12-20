@@ -1,5 +1,7 @@
 # SigmaOS-docker
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS docker component - container platform integration and management.
 
 ## Features

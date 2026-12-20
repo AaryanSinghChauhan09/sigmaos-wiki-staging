@@ -1,5 +1,7 @@
 # Posix
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS Posix component.
 
 ## Features

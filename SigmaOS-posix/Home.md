@@ -1,22 +1,6 @@
 # SigmaOS POSIX
 
-POSIX compatibility types and definitions for SigmaOS.
-
-## Overview
-
-SigmaOS-posix provides the POSIX-facing type surface — errno values, path handling, and stat structures — that lets POSIX-oriented code and tools target SigmaOS interfaces without each component redefining them.
-
-## Features
-
-- **Errno definitions**: POSIX error number constants and mapping
-- **Path types**: POSIX path representation and manipulation helpers
-- **Stat structures**: file metadata layouts matching POSIX expectations
-
-## Build & Test
-
-```sh
-cargo build && cargo test
-```
+> **Status:** registry-declared component — repository not yet published. This page is a placeholder; no implementation, commands, or packages exist yet. See the registry entry linked below for declared metadata.
 
 ## See Also
 - [SigmaOS Wiki Home](../Home.md)
@@ -25,4 +9,3 @@ cargo build && cargo test
 - [Registry entry](../Component-SigmaOS-posix)
 - [Full component guide](../SigmaOS-posix)
 - [SigmaOS Home](../Home)
-

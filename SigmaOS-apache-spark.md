@@ -1,5 +1,7 @@
 # SigmaOS Apache Spark
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS Apache Spark component for big data processing.
 
 ## Features

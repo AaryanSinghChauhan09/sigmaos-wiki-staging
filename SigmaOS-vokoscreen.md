@@ -1,5 +1,7 @@
 # SigmaOS-vokoscreen
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS vokoscreen component - Vokoscreen screen recorder.
 
 ## Features

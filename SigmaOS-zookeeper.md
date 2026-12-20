@@ -1,5 +1,7 @@
 # SigmaOS-zookeeper
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS zookeeper component - ZooKeeper coordination service.
 
 ## Features

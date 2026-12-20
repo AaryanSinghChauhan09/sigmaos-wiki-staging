@@ -1,5 +1,7 @@
 # SigmaOS-wget
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS wget component - Wget download utility.
 
 ## Features

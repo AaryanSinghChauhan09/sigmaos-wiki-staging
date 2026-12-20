@@ -1,5 +1,7 @@
 # SigmaOS Allocators
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS memory allocator component for kernel and userspace memory management.
 
 ## Features

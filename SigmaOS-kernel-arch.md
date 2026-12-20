@@ -1,5 +1,7 @@
 # SigmaOS-kernel-arch
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS component: **SigmaOS-kernel-arch**.
 
 ## Description

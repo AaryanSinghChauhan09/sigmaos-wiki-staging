@@ -1,5 +1,7 @@
 # SigmaOS-zettlr
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS zettlr component - Zettlr markdown editor.
 
 ## Features

@@ -1,5 +1,7 @@
 # SigmaOS-spark
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 **Category:** Big Data
 
 Apache Spark — unified distributed analytics engine.

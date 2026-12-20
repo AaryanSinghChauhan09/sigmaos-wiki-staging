@@ -1,5 +1,7 @@
 # SigmaOS-zlib
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS zlib component - Zlib compression library.
 
 ## Features

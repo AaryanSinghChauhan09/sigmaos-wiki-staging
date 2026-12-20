@@ -1,5 +1,7 @@
 # SigmaOS-vnc-viewer
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS vnc-viewer component - VNC viewer client.
 
 ## Features

@@ -1,5 +1,7 @@
 # SigmaOS-virtualbox
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS virtualbox component - VirtualBox virtualization.
 
 ## Features

@@ -1,5 +1,7 @@
 # SigmaOS-libreoffice
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS libreoffice component - LibreOffice suite integration (Base, Calc, Draw, Impress, Math, Writer).
 
 ## Features

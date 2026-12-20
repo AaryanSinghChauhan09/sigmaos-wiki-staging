@@ -1,5 +1,7 @@
 # SigmaOS Kate
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS Kate text editor component.
 
 ## Features

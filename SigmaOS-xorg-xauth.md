@@ -1,5 +1,7 @@
 # SigmaOS-xorg-xauth
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS xorg-xauth component - X authority management.
 
 ## Features

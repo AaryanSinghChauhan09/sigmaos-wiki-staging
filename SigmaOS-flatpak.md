@@ -1,5 +1,7 @@
 # SigmaOS-flatpak
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 Flatpak package manager for SigmaOS — a Rust CLI that wraps the
 `flatpak` command with SigmaOS-native subcommands and tracks installed
 applications in the SigmaOS solver database.

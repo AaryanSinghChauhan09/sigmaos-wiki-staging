@@ -1,5 +1,7 @@
 # SigmaOS GIMP
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS GIMP image editor component.
 
 ## Features

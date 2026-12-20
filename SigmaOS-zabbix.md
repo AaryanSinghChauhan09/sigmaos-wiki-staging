@@ -1,5 +1,7 @@
 # SigmaOS-zabbix
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS zabbix component - Zabbix monitoring.
 
 ## Features

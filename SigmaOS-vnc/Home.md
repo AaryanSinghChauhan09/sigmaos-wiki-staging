@@ -1,21 +1,6 @@
 # SigmaOS-vnc
 
-VNC client launcher for SigmaOS.
-
-## Overview
-
-`sigmaos-vnc` — VNC client launcher.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
-
-## Commands
-
-list / launch / status — candidates: remmina, krdc, tigervnc-viewer, vncviewer
-
-## Links
-
-- Repository: [AaryanSinghChauhan09/SigmaOS-vnc](https://github.com/AaryanSinghChauhan09/SigmaOS-vnc)
+> **Status:** registry-declared component — repository not yet published. This page is a placeholder; no implementation, commands, or packages exist yet. See the registry entry linked below for declared metadata.
 
 ## See Also
 

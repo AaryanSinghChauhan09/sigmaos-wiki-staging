@@ -1,5 +1,7 @@
 # Redis
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS Redis component.
 
 ## Features

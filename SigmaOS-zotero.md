@@ -1,5 +1,7 @@
 # SigmaOS-zotero
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS zotero component - Zotero reference manager.
 
 ## Features

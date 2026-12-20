@@ -1,5 +1,7 @@
 # SigmaOS-vncserver
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS vncserver component - VNC server management.
 
 ## Features

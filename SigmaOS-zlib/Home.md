@@ -1,10 +1,6 @@
 # SigmaOS-zlib
 
-SigmaOS component repository.
-
-## Overview
-
-This repository contains the SigmaOS-zlib component for SigmaOS.
+> **Status:** registry-declared component — repository not yet published. This page is a placeholder; no implementation, commands, or packages exist yet. See the registry entry linked below for declared metadata.
 
 ## See Also
 - [SigmaOS Wiki Home](../Home.md)

@@ -1,5 +1,7 @@
 # SigmaOS-zipkin
 
+> **Status:** registry-declared component — repository not yet published; this page documents planned scope.
+
 SigmaOS zipkin component - Zipkin distributed tracing.
 
 ## Features

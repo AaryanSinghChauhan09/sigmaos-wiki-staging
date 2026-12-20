@@ -1,21 +1,6 @@
 # SigmaOS-zabbix
 
-Zabbix agent/server control for SigmaOS.
-
-## Overview
-
-`sigmaos-zabbix` — Zabbix agent/server control.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
-
-## Commands
-
-agent-status|start|stop|restart, server-status, status (systemctl + binary checks)
-
-## Links
-
-- Repository: [AaryanSinghChauhan09/SigmaOS-zabbix](https://github.com/AaryanSinghChauhan09/SigmaOS-zabbix)
+> **Status:** registry-declared component — repository not yet published. This page is a placeholder; no implementation, commands, or packages exist yet. See the registry entry linked below for declared metadata.
 
 ## See Also
 
