@@ -56,4 +56,3 @@ Report security issues privately through the repository's security advisory chan
 - **[SigmaOS-mount-namespace](SigmaOS-mount-namespace)** — Mount namespace isolation tracker; models per-namespace mount tables and prevents mount conflicts
 - **[SigmaOS-process-isolator](SigmaOS-process-isolator)** — Per-process capability and namespace isolation policy manager (PID, net, mount, read-only root)
 - **[SigmaOS-oom-guardian](SigmaOS-oom-guardian)** — Out-of-memory policy guard; protects critical system daemons while enforcing deterministic OOM reclamation
-- **[SigmaOS-network-filter](SigmaOS-network-filter)** — Stateless packet filter rule engine for ordered TCP/UDP/ICMP Allow/Deny/Log policies
