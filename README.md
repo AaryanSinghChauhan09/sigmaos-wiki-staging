@@ -2,18 +2,24 @@
 
 ## Start Here
 
-SigmaOS is an Arch-based, rolling-release desktop distribution: stock Arch
-packages and pacman inside the image, a Hyprland/Wayland desktop, and a
-modular fleet of `SigmaOS-*` component repositories around it.
+SigmaOS is a rolling-release desktop distribution shipped on two base
+tracks: an **Arch flagship** image (stock Arch packages and pacman, a
+Hyprland/Wayland desktop) and a **Debian trixie** image (XFCE, apt/dpkg,
+d-i preseed installer, signed `trixie-sigmaos` overlay). A modular fleet
+of `SigmaOS-*` component repositories sits around both.
 
-- **Download**: the shipping image is the rolling release on
-  [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/tag/sigmaos-rolling)
-  (BIOS + UEFI, split `.part` assets — reassemble with
-  `scripts/reassemble-iso.sh`; a Secure-Boot-signed variant and CA cert
-  are included when signing succeeds).
-- **Install**: boot the ISO and run `sigmaos-install` (see the ISO
-  repository README / wiki for the verified vs experimental boundary).
-- **Update**: `sigmaos-update` on the installed system (pacman-based).
+- **Download**: the shipping images are the rolling releases on
+  [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases)
+  — `sigmaos-rolling` (Arch, BIOS + UEFI, split `.part` assets —
+  reassemble with `scripts/reassemble-iso.sh`; a Secure-Boot-signed
+  variant and CA cert are included when signing succeeds) and
+  `sigmaos-debian-rolling` (Debian trixie).
+- **Install**: Arch track — boot the ISO and run `sigmaos-install`
+  (dry-run by default). Debian track — the d-i preseed installs
+  unattended; see the ISO repository README / wiki for the verified vs
+  experimental boundary.
+- **Update**: `sigmaos-update` on Arch installs (pacman-based);
+  `unattended-upgrades` + the `trixie-sigmaos` apt overlay on Debian.
 - **Component docs**: every `SigmaOS-*` directory below is that
   component's wiki — generated from the repository's actual contents.
 
