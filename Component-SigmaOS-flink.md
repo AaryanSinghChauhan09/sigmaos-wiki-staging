@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-data-wrangling (stub removal 2026-12-08). |
+| `description` | SigmaOS Apache Flink — stateful stream & batch processing engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flink |
 | `engine` | app_integration |
 | `category` | Applications |

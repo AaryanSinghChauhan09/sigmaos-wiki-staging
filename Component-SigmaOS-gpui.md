@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-gpui-kit (archived duplicate). |
+| `description` | GPUI GPU-accelerated Rust UI framework integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gpui |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

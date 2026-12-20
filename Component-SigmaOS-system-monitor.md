@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-perf-monitor (stub removal 2026-12-08). |
+| `description` | System monitor for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-monitor |
 | `engine` | monitor |
 | `category` | Utilities |

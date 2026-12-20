@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-desktop-app-platform (stub removal 2026-12-08). |
+| `description` | SigmaOS Gluon — framework for building JS desktop apps |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gluon |
 | `engine` | gui_toolkit |
 | `category` | Platform |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-desktop-app-platform (stub removal 2026-12-08). |
+| `description` | SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-electrobun |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

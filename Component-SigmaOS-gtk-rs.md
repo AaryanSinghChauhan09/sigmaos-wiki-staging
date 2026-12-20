@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-gtk4 (archived duplicate). |
+| `description` | Rust GTK4 bindings and widget integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-rs |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |
