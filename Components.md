@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4339 declarations**, **4339 distinct component names**, **0 names with repeated declarations**, and **4339 distinct repository URLs**.
+Registry snapshot: **4340 declarations**, **4340 distinct component names**, **0 names with repeated declarations**, and **4340 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3686,6 +3686,7 @@ Registry snapshot: **4339 declarations**, **4339 distinct component names**, **0
 - [SigmaOS-debsums](Component-SigmaOS-debsums.md)
 - [SigmaOS-debtags](Component-SigmaOS-debtags.md)
 - [SigmaOS-dget](Component-SigmaOS-dget.md)
+- [SigmaOS-diff2patches](Component-SigmaOS-diff2patches.md)
 - [SigmaOS-disk-manager](Component-SigmaOS-disk-manager.md)
 - [SigmaOS-doctor](Component-SigmaOS-doctor.md)
 - [SigmaOS-dosfstools](Component-SigmaOS-dosfstools.md)
