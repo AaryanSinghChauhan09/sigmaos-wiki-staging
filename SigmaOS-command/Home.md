@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component command — Command runner/dispatcher — run with env/cwd/timeout, which, env, missing-command handler.
+SigmaOS component command — Command runner/dispatcher — run with env/cwd/timeout, which, missing-handler.
 
 ## Usage
 ```bash

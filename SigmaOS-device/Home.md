@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component device — Device manager — USB/PCI list/info, driver unbind/bind via sysfs.
+SigmaOS component device — Device manager — USB/PCI list/info, driver unbind/bind.
 
 ## Usage
 ```bash

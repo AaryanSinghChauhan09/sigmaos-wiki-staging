@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component glx-vendor-libraries — GLX Vendor Libraries
+SigmaOS component glx-vendor-libraries — GLVND vendor/ICD inventory — egl_vendor.d/glx_vendor.d JSON manifests
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component haveged — haveged entropy-daemon wrapper — status/pool/logs/service control.
+SigmaOS component haveged — haveged entropy-daemon wrapper — status/pool/logs/control.
 
 ## Usage
 ```bash

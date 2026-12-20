@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component battery — SigmaOS battery and power management tool
+SigmaOS component battery — SigmaOS integration for SigmaOS battery monitor: package management, config deployment, and CLI helpers.
 
 ## Usage
 ```bash

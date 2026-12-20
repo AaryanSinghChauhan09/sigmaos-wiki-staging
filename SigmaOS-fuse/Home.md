@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component fuse — SigmaOS integration for FUSE userspace filesystem: package management, config deployment, and CLI helpers.
+SigmaOS component fuse — Userspace virtual filesystem namespace and mount table
 
 ## Usage
 ```bash

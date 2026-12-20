@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component debian-distro-info — debian-distro-info-compatible Debian release database query tool
+SigmaOS component debian-distro-info — debian-distro-info-compatible Debian release database query tool + .deb overlay packaging
 
 ## Usage
 ```bash

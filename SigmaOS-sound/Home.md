@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sound — PipeWire/PulseAudio volume and device control — sinks, sources, mute, per-device levels (pavucontrol/KDE-volume-style CLI; wpctl preferred, pactl fallback).
+SigmaOS component sound — PipeWire/PulseAudio volume control — devices, sinks, sources, mute.
 
 ## Usage
 ```bash

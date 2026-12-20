@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component patch — Unified diff parsing and application: hunks, fuzz offsets, file create/delete/rename.
+SigmaOS component patch — Unified diff parsing and application: hunks, fuzz offsets, file create/delete
 
 ## Usage
 ```bash

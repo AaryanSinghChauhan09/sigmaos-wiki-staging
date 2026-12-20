@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dget — dget-compatible Debian source fetcher model: package-spec parsing (.dsc/.changes/URL/pkg=version), Files: field extraction, pool first-letter candidates, ordered download URLs
+SigmaOS component dget — dget-compatible Debian source fetcher: spec parsing, .dsc/.changes Files: extraction, Sources-index resolution, download mode, Checksums-*/Files: + .asc/gpgv verification, dpkg-deb overlay packaging
 
 ## Usage
 ```bash

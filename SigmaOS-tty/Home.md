@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tty — tty(1)-compatible system information tool
+SigmaOS component tty — tty(1)-compatible terminal name printer
 
 ## Build & Test
 ```sh

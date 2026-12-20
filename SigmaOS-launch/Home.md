@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component launch — Application launcher — XDG desktop-file search and launch.
+SigmaOS component launch — XDG .desktop application launcher — find, launch, and manage installed apps.
 
 ## Usage
 ```bash

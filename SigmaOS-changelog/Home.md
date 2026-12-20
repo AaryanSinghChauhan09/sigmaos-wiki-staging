@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component changelog — SigmaOS changelog management for rolling releases
+SigmaOS component changelog — SigmaOS changelog management for rolling releases + dpkg-parsechangelog-valid debian/changelog emission in Debian version order
 
 ## Usage
 ```bash

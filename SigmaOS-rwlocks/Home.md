@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rwlocks — rwlocks component
+SigmaOS component rwlocks — Writer-preferring reader/writer lock over std::sync::RwLock; stress/try CLI
 
 ## Build & Test
 ```sh

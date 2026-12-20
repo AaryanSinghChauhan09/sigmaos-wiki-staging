@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component localsend — Local file-transfer protocol: discovery beacons, file announcements, chunked transfer planning, and integrity verification for SigmaOS
+SigmaOS component localsend — SigmaOS integration for LocalSend file transfer: default configs and CLI helpers.
 
 ## Build & Test
 ```sh

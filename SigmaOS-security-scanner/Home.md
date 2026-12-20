@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component security-scanner — Security vulnerability scanning
+SigmaOS component security-scanner — Security Scanner security scanner compatibility layer for SigmaOS
 
 ## Usage
 ```bash

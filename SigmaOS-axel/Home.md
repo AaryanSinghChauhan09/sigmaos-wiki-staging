@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component axel — Accelerated multi-connection download helper (axel/aria2c backends)
+SigmaOS component axel — Accelerated download — axel/aria2c multi-connection.
 
 ## Usage
 ```bash

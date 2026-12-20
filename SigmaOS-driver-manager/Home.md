@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component driver-manager — GPU driver detection and management — lists hardware, kernel driver in use, and recommended Arch packages; installs via pacman. Inspired by ubuntu-drivers / Pop!_OS driver manager.
+SigmaOS component driver-manager — GPU driver detection and installation helper.
 
 ## Usage
 ```bash

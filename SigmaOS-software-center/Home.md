@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component software-center — Application catalog with validated listings, exact ID lookup, title search, and Flatpak filtering; does not install applications
+SigmaOS component software-center — Package catalog model — .desktop/AppStream parsing, search
 
 ## Build & Test
 ```sh

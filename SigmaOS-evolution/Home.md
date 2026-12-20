@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component evolution — Evolution email client integration for SigmaOS
+SigmaOS component evolution — Evolution email client compatibility layer for SigmaOS
 
 ## Usage
 ```bash

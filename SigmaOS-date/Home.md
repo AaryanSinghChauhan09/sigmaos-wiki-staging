@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component date — date — print or set the system date and time
+SigmaOS component date — date(1)-compatible date/time printer
 
 ## Build & Test
 ```sh

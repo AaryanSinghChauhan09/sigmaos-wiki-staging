@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component units — Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy.
+SigmaOS component units — Physical-unit converter: GNU-units-style length/mass/temp/data/time/speed/pressure/energy conversion, unit search, alias table
 
 ## Usage
 ```bash

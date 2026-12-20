@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cp — cp — copy files and directories
+SigmaOS component cp — cp(1)-compatible file copy
 
 ## Build & Test
 ```sh

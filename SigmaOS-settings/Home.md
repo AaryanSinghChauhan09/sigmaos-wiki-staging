@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component settings — State: $XDG_DATA_HOME/sigmaos/settings.json (or --file PATH)
+SigmaOS component settings — System settings UI for SigmaOS
 
 ## Build & Test
 ```sh

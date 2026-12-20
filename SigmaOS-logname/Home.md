@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component logname — logname(1)-compatible system information tool
+SigmaOS component logname — logname(1)-compatible login name reporter
 
 ## Build & Test
 ```sh

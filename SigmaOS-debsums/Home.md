@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component debsums — debsums-compatible check of installed package files against dpkg md5sums metadata
+SigmaOS component debsums — debsums-compatible package integrity checker: md5sums verification via dpkg-query/dpkg-divert/dpkg-deb delegation + .deb overlay packaging
 
 ## Build & Test
 ```sh

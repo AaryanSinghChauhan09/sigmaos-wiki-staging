@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component snap — Snap package management — snapd/snap CLI wrapper: find, list, install, remove, refresh, info, changes.
+SigmaOS component snap — Snap package manager wrapper — search, install, remove, refresh.
 
 ## Usage
 ```bash

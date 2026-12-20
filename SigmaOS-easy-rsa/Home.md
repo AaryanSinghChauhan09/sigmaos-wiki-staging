@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component easy-rsa — easy-rsa-style PKI helper: CA init, cert issue/revoke, CRL
+SigmaOS component easy-rsa — easy-rsa-style PKI — init CA, issue/revoke certs.
 
 ## Usage
 ```bash

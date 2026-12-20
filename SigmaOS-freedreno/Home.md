@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component freedreno — Freedreno
+SigmaOS component freedreno — Freedreno/Turnip Adreno Vulkan driver model — SoC/chip device tables
 
 ## Build & Test
 ```sh

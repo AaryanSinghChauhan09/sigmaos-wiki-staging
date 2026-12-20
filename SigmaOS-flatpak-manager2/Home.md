@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component flatpak-manager2 — Flatpak Manager flatpak manager compatibility layer for SigmaOS
+SigmaOS component flatpak-manager2 — Flatpak package-management model — apps, runtimes, repos plus backend dispatch
 
 ## Build & Test
 ```sh

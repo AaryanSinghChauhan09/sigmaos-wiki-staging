@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-scan — dpkg-scanpackages/dpkg-scanbinaries: Packages/Sources index generation
+SigmaOS component dpkg-scan — dpkg-scanpackages/dpkg-scanbinaries: Packages/Sources index generation from .deb/.dsc with checksum verification + .deb overlay packaging
 
 ## Usage
 ```bash

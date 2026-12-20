@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pr — pr — convert text files for printing (paginate with headers)
+SigmaOS component pr — pr(1)-compatible page formatter for printing
 
 ## Build & Test
 ```sh

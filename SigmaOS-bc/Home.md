@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bc — Arbitrary-precision calculator (bc/dc): decimal math, scale, variables, functions
+SigmaOS component bc — Arbitrary-precision calculator: bc language interpreter (vars, arrays, functions, control flow, ibase/obase) and dc stack language with GNU-compatible scale/radix semantics and -l math library
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cleaner — Safe disk cleaner — reclaimable-space report; journal/pacman/trash/thumbnail cleanup gated behind --apply.
+SigmaOS component cleaner — Safe disk cleaner — report; --apply gated cleanup.
 
 ## Usage
 ```bash

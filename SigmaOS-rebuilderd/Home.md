@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rebuilderd — rebuilderd port — distributed build orchestration
+SigmaOS component rebuilderd — rebuilderd port — distributed reproducible-build orchestration (worker model, build queue, pkg status)
 
 ## Build & Test
 ```sh

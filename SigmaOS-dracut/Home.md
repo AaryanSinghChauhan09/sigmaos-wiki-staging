@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dracut — dracut component
+SigmaOS component dracut — dracut-style initramfs assembly from module directories plus backend dispatch
 
 ## Build & Test
 ```sh

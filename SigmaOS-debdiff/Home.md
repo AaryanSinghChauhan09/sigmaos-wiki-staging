@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component debdiff — debdiff-compatible comparison of .deb/.udeb/.changes/.dsc package sets (file lists, moved files, control files via wdiff)
+SigmaOS component debdiff — debdiff-compatible comparison of .deb/.udeb/.changes/.dsc package sets: file-list diffs, moved/copied detection, wdiff control-file delegation, devscripts config + .deb overlay packaging
 
 ## Usage
 ```bash

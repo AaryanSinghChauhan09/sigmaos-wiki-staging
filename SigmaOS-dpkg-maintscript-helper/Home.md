@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-maintscript-helper — dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts
+SigmaOS component dpkg-maintscript-helper — dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts + .deb overlay packaging
 
 ## Usage
 ```bash

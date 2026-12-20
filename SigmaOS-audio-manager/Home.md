@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component audio-manager — Audio manager for SigmaOS SigmaOS-native component
+SigmaOS component audio-manager — Audio manager for SigmaOS
 
 ## Build & Test
 ```sh

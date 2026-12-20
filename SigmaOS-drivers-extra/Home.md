@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component drivers-extra — Extra drivers for SigmaOS
+SigmaOS component drivers-extra — Kernel module management — modules.dep/alias/softdep parsing, dep ordering
 
 ## Build & Test
 ```sh

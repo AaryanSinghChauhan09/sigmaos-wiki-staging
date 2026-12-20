@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ncat — ncat listener/client helper for TCP/UDP, file transfer, SSL
+SigmaOS component ncat — ncat/nc listener+client helper — send/recv/exec/ssl.
 
 ## Usage
 ```bash

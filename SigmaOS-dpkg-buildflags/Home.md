@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-buildflags — dpkg-buildflags-compatible build flags query/export tool
+SigmaOS component dpkg-buildflags — dpkg-buildflags-compatible build flags query/export tool + .deb overlay packaging
 
 ## Usage
 ```bash

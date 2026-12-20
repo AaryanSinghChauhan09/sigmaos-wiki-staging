@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component od — od(1)-compatible file dump in octal and other formats
+SigmaOS component od — od(1)-compatible octal/hex file dumper
 
 ## Build & Test
 ```sh

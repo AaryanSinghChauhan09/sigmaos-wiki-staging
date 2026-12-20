@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component nohup — SigmaOS system component.
+SigmaOS component nohup — nohup(1)-compatible immune-to-hangup command runner
 
 ## Build & Test
 ```sh

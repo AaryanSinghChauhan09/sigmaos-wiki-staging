@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component agent-cli — GitHub description is a placeholder; component scope remains unclassified.
+SigmaOS component agent-cli — Universal AI & Agentic Suite for SigmaOS. 1. Coding Agent Switcher (bin/sigmaos-agent):
 
 ## Usage
 ```bash

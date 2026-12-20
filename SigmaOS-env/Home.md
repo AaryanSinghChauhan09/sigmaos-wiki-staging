@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component env — env — print or modify the process environment, optionally run a command
+SigmaOS component env — env(1)-compatible environment runner
 
 ## Build & Test
 ```sh

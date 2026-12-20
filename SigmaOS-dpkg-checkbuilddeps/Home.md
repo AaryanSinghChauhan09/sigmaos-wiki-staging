@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-checkbuilddeps — dpkg-checkbuilddeps-compatible Build-Depends satisfiability checker.
+SigmaOS component dpkg-checkbuilddeps — dpkg-checkbuilddeps-compatible Build-Depends satisfiability checker + .deb overlay packaging
 Faithful port of the reference perl tool + `Dpkg::Deps` engine; differential-verified 185/185 scenarios vs dpkg 1.22.6ubuntu6.6.
 
 ## Usage

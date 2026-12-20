@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component apps — Parses `.desktop` entries (freedesktop spec subset), indexes them into
+SigmaOS component apps — Curated default applications, integrations, and application profiles
 
 ## Build & Test
 ```sh

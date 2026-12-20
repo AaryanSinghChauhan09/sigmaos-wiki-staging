@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mint-editor — Text Editor for SigmaOS SigmaOS-native component
+SigmaOS component mint-editor — Text editor model — settings store, syntax schemes, language detection
 
 ## Build & Test
 ```sh

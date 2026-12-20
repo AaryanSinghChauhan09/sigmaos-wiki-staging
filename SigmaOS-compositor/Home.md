@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component compositor — Display compositor (Wayland-based) for the SigmaOS project.
+SigmaOS component compositor — Display compositor (Wayland-based) for the SigmaOS project
 
 ## Build & Test
 ```sh

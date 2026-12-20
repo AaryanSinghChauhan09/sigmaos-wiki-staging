@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component nice — SigmaOS system component.
+SigmaOS component nice — nice(1)-compatible command priority adjuster
 
 ## Build & Test
 ```sh

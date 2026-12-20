@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component system — Base system orchestration, process supervision, and resource management
+SigmaOS component system — System services layer: init, service management, and OS-level primitives
 
 ## Build & Test
 ```sh

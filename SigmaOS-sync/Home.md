@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sync — sync(1)-compatible filesystem operation
+SigmaOS component sync — sync(1)-compatible filesystem buffer flusher
 
 ## Build & Test
 ```sh

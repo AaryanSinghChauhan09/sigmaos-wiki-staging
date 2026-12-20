@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component shuf — shuf — generate random permutations
+SigmaOS component shuf — shuf(1)-compatible random line/file shuffler
 
 ## Build & Test
 ```sh

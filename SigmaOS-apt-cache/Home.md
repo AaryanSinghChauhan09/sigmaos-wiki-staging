@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component apt-cache — apt-cache package index: PackageRecord store with search/show queries.
+SigmaOS component apt-cache — apt-cache package index: PackageRecord store with search/show queries. + .deb overlay packaging
 
 ## Build & Test
 ```sh

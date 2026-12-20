@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component react-native — Cross-platform UI bridge: component tree model, style resolution, and native message protocol for SigmaOS applications
+SigmaOS component react-native — React Native tooling — package.json fields, Metro config, autolinking
 
 ## Build & Test
 ```sh

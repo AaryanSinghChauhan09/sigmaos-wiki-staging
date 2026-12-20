@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component fs-admin — Filesystem administration: tune/dump/label/fsck for ext, xfs, f2fs
+SigmaOS component fs-admin — Filesystem admin — tune2fs/dumpe2fs/fsck per detected fs.
 
 ## Usage
 ```bash

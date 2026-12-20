@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component deb-systemd-invoke — deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d
+SigmaOS component deb-systemd-invoke — deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d + .deb overlay packaging
 
 ## Usage
 ```bash

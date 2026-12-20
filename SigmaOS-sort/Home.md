@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sort — sort — sort lines of text files
+SigmaOS component sort — sort(1)-compatible line sorter
 
 ## Build & Test
 ```sh

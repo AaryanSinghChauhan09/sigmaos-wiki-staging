@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component defrag — Filesystem defragmentation/balancing — btrfs balance, f2fs defrag, ext4 e4defrag; filesystem-aware with interactive confirm.
+SigmaOS component defrag — Filesystem-aware defrag/optimize.
 
 ## Usage
 ```bash

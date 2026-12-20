@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-gensymbols — dpkg-gensymbols-compatible shared library symbols file generator: scans build tree for ELF libraries, merges dynamic symbols against reference template, computes diffs at configurable check levels
+SigmaOS component dpkg-gensymbols — dpkg-gensymbols-compatible shared library symbols file generator: scans build tree, merges dynamic symbols, diffs against reference template at configurable check levels + .deb overlay packaging
 
 ## Usage
 ```bash

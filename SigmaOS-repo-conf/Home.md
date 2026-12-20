@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component repo-conf — Repository management for SigmaOS package sources
+SigmaOS component repo-conf — repo conf component for SigmaOS
 
 ## Usage
 ```bash

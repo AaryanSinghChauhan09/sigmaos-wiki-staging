@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component deb-systemd-helper — deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts
+SigmaOS component deb-systemd-helper — deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts + .deb overlay packaging
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component crun — crun component
+SigmaOS component crun — crun
 
 ## Build & Test
 ```sh

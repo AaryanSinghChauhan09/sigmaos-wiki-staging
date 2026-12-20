@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component arch-update — Update notifier and management. Check for and install system updates with desktop notifications. Inspired by Arch Linux arch-update.
+SigmaOS component arch-update — Update notifier and management: check for and install system updates with desktop notifications
 
 ## Usage
 ```bash

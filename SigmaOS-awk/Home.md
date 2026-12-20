@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component awk — AWK pattern-action language: records, fields, patterns, actions, arithmetic, regex matching, BEGIN/END.
+SigmaOS component awk — AWK interpreter: pattern-action rules, BEGIN/END, fields, arrays, regex match, C-style and for-in loops, print/printf with redirects.
 
 ## Usage
 ```bash

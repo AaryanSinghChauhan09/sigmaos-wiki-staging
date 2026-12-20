@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component duplicates — Component extracted from SigmaOS-system monolith
+SigmaOS component duplicates — Duplicate file finder with hash comparison extracted from SigmaOS-system
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component numfmt — numfmt — convert numbers to/from human-readable strings
+SigmaOS component numfmt — numfmt(1)-compatible number format converter
 
 ## Build & Test
 ```sh

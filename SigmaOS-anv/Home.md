@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component anv — ANV
+SigmaOS component anv — Intel ANV Vulkan driver model — PCI device-ID to GPU generation tables
 
 ## Build & Test
 ```sh

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component linux-mint — SigmaOS Linux Mint — reference integration and compatibility layer
+SigmaOS component linux-mint — SigmaOS component SigmaOS-linux-mint
 
 ## Usage
 ```bash

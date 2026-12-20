@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component backup-tool — Backup helper — restic/borg wrapper: init, backup, snapshots, forget.
+SigmaOS component backup-tool — Backup helper — restic/borg wrapper.
 
 ## Usage
 ```bash

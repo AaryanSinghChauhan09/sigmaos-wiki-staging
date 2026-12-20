@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component accessibility-manager — Desktop accessibility features
+SigmaOS component accessibility-manager — Accessibility Manager accessibility manager compatibility layer for SigmaOS
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component runit-supervision — runit supervision
+SigmaOS component runit-supervision — runit supervision — service dirs (run/log/run), runsvdir scan
 
 ## Build & Test
 ```sh

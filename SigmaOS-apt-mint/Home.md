@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component apt-mint — APT integration for Linux Mint repos in SigmaOS
+SigmaOS component apt-mint — APT integration for Linux Mint repos in SigmaOS + .deb overlay packaging
 
 ## Build & Test
 ```sh

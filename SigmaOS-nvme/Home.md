@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component nvme — and completion
+SigmaOS component nvme — NVMe MMIO controller, queue pairs, DMA-safe submission, and completion
 
 ## Build & Test
 ```sh

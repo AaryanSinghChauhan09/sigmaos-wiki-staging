@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component activitypub — This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-activitypub.
+SigmaOS component activitypub — Provides ActivityPub protocol implementation for federated social networking, including actors, activities, objects, and federation with other servers.
 
 ## Build & Test
 ```sh

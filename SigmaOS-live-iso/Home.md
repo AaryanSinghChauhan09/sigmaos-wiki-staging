@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component live-iso — Ordered execution plan: validated steps executed fail-fast, first error aborts
+SigmaOS component live-iso — SigmaOS Live ISO Generation & Media Creation
 
 ## Build & Test
 ```sh

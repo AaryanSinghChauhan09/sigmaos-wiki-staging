@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component component-core — Shared ComponentLifecycle contract + ComponentError for SigmaOS service components
+SigmaOS component component-core — Shared ComponentLifecycle contract + ComponentError for SigmaOS service components (dependency-inversion core)
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component expr — expr — evaluate expressions (POSIX expr + common extensions)
+SigmaOS component expr — expr(1)-compatible expression evaluator
 
 ## Build & Test
 ```sh

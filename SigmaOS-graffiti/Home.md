@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component graffiti — graffiti platform GUI toolkit component
+SigmaOS component graffiti — Graffiti Nim GUI toolkit model — nimble manifests, widget tree, event registry
 
 ## Build & Test
 ```sh

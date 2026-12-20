@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component clipboard-manager — clipboard manager
+SigmaOS component clipboard-manager —  clipboard manager
 
 ## Build & Test
 ```sh

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component last — `last(1)`-compatible utmp/wtmp session listing (byte-identical vs reference)
+SigmaOS component last — last(1)-compatible utmp session listing with durations and reboots
 
 ## Build & Test
 ```sh

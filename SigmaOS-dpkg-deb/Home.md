@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-deb — `dpkg-deb(1)`-compatible .deb archive build/inspect/extract tool (byte-identical vs reference)
+SigmaOS component dpkg-deb — dpkg-deb(1)-compatible .deb archive tool: -b/-c/-I/-f/-W/-e/-x/-X/-R, tarfile ops, compression + .deb overlay packaging
 
 ## Build & Test
 ```sh

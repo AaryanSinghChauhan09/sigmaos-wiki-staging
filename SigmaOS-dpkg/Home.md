@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg — Principles: single responsibility, fail-fast, defensive programming,
+SigmaOS component dpkg —  dpkg component for SigmaOS
 
 ## Build & Test
 ```sh

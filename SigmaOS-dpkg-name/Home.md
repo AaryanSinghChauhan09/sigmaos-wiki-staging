@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-name — dpkg-name-compatible .deb/.udeb renamer to the underscores convention
+SigmaOS component dpkg-name — dpkg-name-compatible .deb/.udeb renamer to the underscores convention + .deb overlay packaging
 
 ## Usage
 ```bash

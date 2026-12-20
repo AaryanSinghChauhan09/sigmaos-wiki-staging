@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component apt-key — GPG keyring fingerprint manager: add/remove/list keys, trust levels (apt-key-inspired).
+SigmaOS component apt-key — GPG keyring fingerprint manager: add/remove/list keys, trust levels (apt-key-inspired). + .deb overlay packaging
 
 ## Build & Test
 ```sh

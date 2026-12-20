@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-trigger — dpkg-trigger-compatible binary control file generator
+SigmaOS component dpkg-trigger — dpkg-trigger-compatible explicit trigger activation utility + .deb overlay packaging
 
 ## Build & Test
 ```sh

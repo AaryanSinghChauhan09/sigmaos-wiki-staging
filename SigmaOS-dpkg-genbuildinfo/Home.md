@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-genbuildinfo — dpkg-genbuildinfo-compatible .buildinfo generator
+SigmaOS component dpkg-genbuildinfo — dpkg-genbuildinfo-compatible .buildinfo generator (checksums, tainted-by, installed build-deps) + .deb overlay packaging
 
 ## Usage
 ```bash

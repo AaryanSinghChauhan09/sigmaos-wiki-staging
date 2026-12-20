@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component netplan — Declarative network configuration for SigmaOS — YAML netplan-compatible network setup
+SigmaOS component netplan — Declarative network configuration: YAML netplan-compatible parser, validator, and systemd-networkd/NetworkManager renderer with try/apply rollback
 
 ## Build & Test
 ```sh

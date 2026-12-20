@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component preload — Component extracted from SigmaOS-system monolith
+SigmaOS component preload — Application preloading manager extracted from SigmaOS-system
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component list-unreleased — list-unreleased-compatible scanner for debian/changelog UNRELEASED entries (devscripts)
+SigmaOS component list-unreleased — list-unreleased-compatible scanner for debian/changelog UNRELEASED entries: recursive find, -c/-R modes, find-style errors, IFS word-split quirks (21/21 differential cases byte-identical)
 
 ## Usage
 ```bash

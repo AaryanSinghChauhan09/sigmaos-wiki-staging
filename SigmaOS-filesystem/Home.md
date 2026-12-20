@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component filesystem — Filesystem metadata journal — append-only WAL with CRC-32 records, commit/abort transactions, crash-recovery replay, and persistent store. Complements SigmaOS-vfs (mount tables/path resolution) with the durability layer.
+SigmaOS component filesystem — Filesystem metadata journal — append-only WAL, CRC-32 records, commit/abort transactions, crash-recovery replay; complements SigmaOS-vfs
 
 ## Usage
 ```bash

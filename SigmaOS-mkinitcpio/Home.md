@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mkinitcpio — Initramfs generation with hooks
+SigmaOS component mkinitcpio — SigmaOS SigmaOS-arch-mkinitcpio component
 
 ## Usage
 ```bash

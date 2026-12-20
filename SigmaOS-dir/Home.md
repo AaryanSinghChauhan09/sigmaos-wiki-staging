@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dir — dir — list directory contents (columnar `-b` variant of ls)
+SigmaOS component dir — dir(1)-compatible directory listing (ls -C -b variant)
 
 ## Build & Test
 ```sh

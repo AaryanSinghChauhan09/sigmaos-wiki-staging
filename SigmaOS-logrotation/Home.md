@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component logrotation — Log rotation — logrotate status/dry-run/force-rotate plus journal disk usage and vacuum.
+SigmaOS component logrotation — Log rotation — logrotate + journal vacuum.
 
 ## Usage
 ```bash

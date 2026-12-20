@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component avfoundation — avfoundation component
+SigmaOS component avfoundation — AVFoundation-style media model — assets, tracks, time ranges, capture devices
 
 ## Build & Test
 ```sh

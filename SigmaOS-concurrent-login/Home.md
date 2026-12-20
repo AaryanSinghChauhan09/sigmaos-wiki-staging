@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component concurrent-login — concurrent login
+SigmaOS component concurrent-login —  concurrent login
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kwallet — KWallet
+SigmaOS component kwallet — KDE Wallet model — folder/entry structure, locking
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kbuild — kbuild component
+SigmaOS component kbuild — Kbuild Makefile parser — obj-y/m fragments, subdir traversal, flags
 
 ## Build & Test
 ```sh

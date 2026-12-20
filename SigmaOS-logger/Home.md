@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component logger — syslog client: /dev/log unix datagram + UDP 514
+SigmaOS component logger — logger(1)-compatible syslog client: /dev/log unix datagram + UDP 514
 
 ## Build & Test
 ```sh

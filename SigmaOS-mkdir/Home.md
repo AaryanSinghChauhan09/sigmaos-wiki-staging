@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mkdir — mkdir(1)-compatible directory operation
+SigmaOS component mkdir — mkdir(1)-compatible directory creator
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mint-drivers — Driver manager component for SigmaOS SigmaOS-native component
+SigmaOS component mint-drivers — Driver registry — PCI/USB/modalias matching, install planning
 
 ## Build & Test
 ```sh

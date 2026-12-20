@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component fs — Filesystem manager — mount inspection, per-path fs info, fsck/scrub suggestions, systemd mount units.
+SigmaOS component fs — Filesystem manager — mounts, fsck hints, mount units.
 
 ## Usage
 ```bash
