@@ -40,3 +40,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-hyprland-titlebars)
+- [Full component guide](../SigmaOS-hyprland-titlebars)
+- [SigmaOS Home](../Home)

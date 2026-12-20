@@ -24,3 +24,6 @@ cargo test
 ## See Also
 - [SigmaOS-dpkg](../SigmaOS-dpkg/Home)
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-dpkg-split)
+- [Full component guide](../SigmaOS-dpkg-split)
+

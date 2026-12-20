@@ -6,5 +6,5 @@
 User Feature component for SigmaOS.
 
 ## See Also
-
 - [SigmaOS Home](../Home)
+

@@ -24,3 +24,8 @@ Launcher CLI that detects the best available backing application
 | `sigmaos-craft-art list` | List candidate applications and install status |
 | `sigmaos-craft-art status` | Detection status (exit 1 if none found) |
 | `sigmaos-craft-art launch [app]` | Launch first available app, or a named one; args after `--` pass through |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-craft-art)
+- [Full component guide](../SigmaOS-craft-art)
+- [SigmaOS Home](../Home)

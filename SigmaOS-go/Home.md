@@ -46,3 +46,8 @@ go get package-name
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-go)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-go)
+- [Full component guide](../SigmaOS-go)
+- [SigmaOS Home](../Home)

@@ -23,6 +23,9 @@ sigmaos-git-gui list
 ```
 
 ## See Also
-
 - [SigmaOS Wiki Home](../Home.md)
 - [Component Map](../Component-Map.md)
+- [Registry entry](../Component-SigmaOS-git-gui)
+- [Full component guide](../SigmaOS-git-gui)
+- [SigmaOS Home](../Home)
+

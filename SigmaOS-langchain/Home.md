@@ -56,3 +56,8 @@ result = chain.run(question="What is SigmaOS?")
 | `sigmaos-langchain list` | LLM backend candidates |
 | `sigmaos-langchain run <prompt>` | Run prompt via first available backend |
 | `sigmaos-langchain status` | Detection status |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-langchain)
+- [Full component guide](../SigmaOS-langchain)
+- [SigmaOS Home](../Home)

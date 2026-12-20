@@ -48,3 +48,8 @@ qmllint qml/
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-shell)
+- [Full component guide](../SigmaOS-shell)
+- [SigmaOS Home](../Home)

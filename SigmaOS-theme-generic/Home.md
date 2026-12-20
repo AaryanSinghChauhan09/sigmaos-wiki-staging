@@ -21,3 +21,7 @@ sigmaos-theme generic
 - [[SigmaOS-theme-gentoo]]
 - [[SigmaOS-theme-zorin]]
 - [[SigmaOS-theme-engine]]
+- [Registry entry](../Component-SigmaOS-theme-generic)
+- [Full component guide](../SigmaOS-theme-generic)
+- [SigmaOS Home](../Home)
+

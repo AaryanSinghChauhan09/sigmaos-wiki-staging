@@ -48,3 +48,7 @@ See [SigmaOS Development Guidelines](../Development-Guidelines)
 | `sigmaos-aether-nvim init` | Create SigmaOS nvim dirs |
 | `link <path> [name]` | Symlink plugin/theme into pack/start |
 | `unlink <name>` / `list` / `status` | Manage and inspect plugins |
+
+## See Also
+- [Full component guide](../SigmaOS-aether.nvim)
+- [SigmaOS Home](../Home)

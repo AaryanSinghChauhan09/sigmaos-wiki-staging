@@ -24,3 +24,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-dosfstools)
+- [Full component guide](../SigmaOS-dosfstools)
+

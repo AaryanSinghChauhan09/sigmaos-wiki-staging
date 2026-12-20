@@ -14,6 +14,9 @@ SigmaOS kernel variant optimized for gentoo. Provides kernel configuration and b
 - `stability`: experimental
 
 ## See Also
-
 - [SigmaOS-sigma-kernel](../SigmaOS-sigma-kernel/Home) — Core SigmaOS kernel
 - [SigmaOS-initramfs](../SigmaOS-initramfs/Home) — Initramfs builder
+- [Registry entry](../Component-SigmaOS-kernel-gentoo)
+- [Full component guide](../SigmaOS-kernel-gentoo)
+- [SigmaOS Home](../Home)
+

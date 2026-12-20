@@ -58,3 +58,8 @@ cargo fmt
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-security-hardening)
+- [Full component guide](../SigmaOS-security-hardening)
+- [SigmaOS Home](../Home)

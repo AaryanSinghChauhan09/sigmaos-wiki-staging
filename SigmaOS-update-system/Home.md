@@ -67,3 +67,8 @@ cargo fmt
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-update-system)
+- [Full component guide](../SigmaOS-update-system)
+- [SigmaOS Home](../Home)

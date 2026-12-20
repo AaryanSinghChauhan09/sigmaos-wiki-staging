@@ -25,3 +25,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-debian-distro-info)
+- [Full component guide](../SigmaOS-debian-distro-info)
+

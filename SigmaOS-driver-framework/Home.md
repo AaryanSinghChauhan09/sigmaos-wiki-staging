@@ -33,6 +33,9 @@ cargo build && cargo test
 ```
 
 ## See Also
-
 - [SigmaOS Wiki Home](../Home.md)
 - [Component Map](../Component-Map.md)
+- [Registry entry](../Component-SigmaOS-driver-framework)
+- [Full component guide](../SigmaOS-driver-framework)
+- [SigmaOS Home](../Home)
+

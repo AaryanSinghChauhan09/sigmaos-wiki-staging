@@ -6,5 +6,5 @@
 Cards Checkmate Dup component for SigmaOS.
 
 ## See Also
-
 - [SigmaOS Home](../Home)
+

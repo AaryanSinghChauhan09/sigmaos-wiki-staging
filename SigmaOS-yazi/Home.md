@@ -24,3 +24,8 @@ Install the backing application with `sigmaos-pm install yazi`.
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-yazi](https://github.com/AaryanSinghChauhan09/SigmaOS-yazi)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-yazi)
+- [Full component guide](../SigmaOS-yazi)
+- [SigmaOS Home](../Home)

@@ -58,3 +58,8 @@ commands:
   session add <id> <notebook> <kernel-id>
   sessions                       active session count
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-jupyter)
+- [Full component guide](../SigmaOS-jupyter)
+- [SigmaOS Home](../Home)

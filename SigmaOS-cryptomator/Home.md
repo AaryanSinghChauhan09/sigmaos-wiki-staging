@@ -39,3 +39,8 @@ double-unlock and locking a locked vault are rejected.
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-cryptomator](https://github.com/AaryanSinghChauhan09/SigmaOS-cryptomator)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-cryptomator)
+- [Full component guide](../SigmaOS-cryptomator)
+- [SigmaOS Home](../Home)

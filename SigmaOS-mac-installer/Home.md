@@ -40,3 +40,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-mac-installer)
+- [Full component guide](../SigmaOS-mac-installer)
+- [SigmaOS Home](../Home)

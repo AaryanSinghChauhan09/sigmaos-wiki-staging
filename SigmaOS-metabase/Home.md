@@ -59,3 +59,8 @@ commands:
   list                            active questions
   get <id>
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-metabase)
+- [Full component guide](../SigmaOS-metabase)
+- [SigmaOS Home](../Home)

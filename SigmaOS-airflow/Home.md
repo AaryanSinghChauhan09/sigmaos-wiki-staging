@@ -31,3 +31,8 @@ DAG names must match `[a-zA-Z0-9_-]+` (max 64 chars); path traversal is rejected
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-airflow](https://github.com/AaryanSinghChauhan09/SigmaOS-airflow)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-airflow)
+- [Full component guide](../SigmaOS-airflow)
+- [SigmaOS Home](../Home)

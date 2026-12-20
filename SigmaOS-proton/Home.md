@@ -55,3 +55,8 @@ commands:
   game get <app-id>
   games
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-proton)
+- [Full component guide](../SigmaOS-proton)
+- [SigmaOS Home](../Home)

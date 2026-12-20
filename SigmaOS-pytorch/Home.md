@@ -65,3 +65,8 @@ commands:
   get <name>
   trained
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-pytorch)
+- [Full component guide](../SigmaOS-pytorch)
+- [SigmaOS Home](../Home)

@@ -33,8 +33,11 @@ sigmaos-zfs status                   Pool status
 ```
 
 ## See Also
-
 - [SigmaOS-zfs-progs](./SigmaOS-zfs-progs) — low-level zfs/zpool wrapper
 - [SigmaOS-zfs-snapshots](./SigmaOS-zfs-snapshots) — snapshot scheduling
 - [SigmaOS-btrfs-subvols](./SigmaOS-btrfs-subvols) — Btrfs alternative
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [Registry entry](../Component-SigmaOS-zfs)
+- [Full component guide](../SigmaOS-zfs)
+- [SigmaOS Home](../Home)
+

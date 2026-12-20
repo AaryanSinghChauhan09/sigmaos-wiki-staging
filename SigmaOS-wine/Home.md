@@ -59,3 +59,8 @@ commands:
   get <name>
   env <name>                  print WINEPREFIX env for prefix
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-wine)
+- [Full component guide](../SigmaOS-wine)
+- [SigmaOS Home](../Home)

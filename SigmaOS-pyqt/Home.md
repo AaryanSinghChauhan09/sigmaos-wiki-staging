@@ -24,3 +24,8 @@ commands:
   run <script.py> [args...]   run a script with the runtime
   check <module>              check a Python module import
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-pyqt)
+- [Full component guide](../SigmaOS-pyqt)
+- [SigmaOS Home](../Home)

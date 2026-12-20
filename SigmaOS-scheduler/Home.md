@@ -19,7 +19,10 @@ cargo build && cargo test
 ```
 
 ## See Also
-
 - [SigmaOS Wiki Home](../Home.md)
 - [Component Map](../Component-Map.md)
 - [SigmaOS Kernel](../SigmaOS-kernel/Home.md)
+- [Registry entry](../Component-SigmaOS-scheduler)
+- [Full component guide](../SigmaOS-scheduler)
+- [SigmaOS Home](../Home)
+

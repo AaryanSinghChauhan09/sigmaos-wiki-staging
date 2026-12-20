@@ -24,3 +24,8 @@ commands:
   jdbc                                 print JDBC URL
   status                               config path + summary
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-postgresql)
+- [Full component guide](../SigmaOS-postgresql)
+- [SigmaOS Home](../Home)

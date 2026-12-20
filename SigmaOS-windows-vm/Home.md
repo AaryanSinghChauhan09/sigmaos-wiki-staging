@@ -40,3 +40,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-windows-vm)
+- [Full component guide](../SigmaOS-windows-vm)
+- [SigmaOS Home](../Home)

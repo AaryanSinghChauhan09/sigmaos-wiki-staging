@@ -24,3 +24,8 @@ Launcher CLI that detects the best available backing application
 | `sigmaos-craft-vector list` | List candidate applications and install status |
 | `sigmaos-craft-vector status` | Detection status (exit 1 if none found) |
 | `sigmaos-craft-vector launch [app]` | Launch first available app, or a named one; args after `--` pass through |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-craft-vector)
+- [Full component guide](../SigmaOS-craft-vector)
+- [SigmaOS Home](../Home)

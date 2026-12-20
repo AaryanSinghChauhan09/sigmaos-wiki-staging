@@ -40,3 +40,7 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Full component guide](../SigmaOS-pixel.nvim)
+- [SigmaOS Home](../Home)

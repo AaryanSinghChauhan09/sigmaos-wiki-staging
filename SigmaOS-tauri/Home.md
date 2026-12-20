@@ -27,3 +27,8 @@ commands:
 ```
 
 Binary: `sigmaos-tauri`
+
+## See Also
+- [Registry entry](../Component-SigmaOS-tauri)
+- [Full component guide](../SigmaOS-tauri)
+- [SigmaOS Home](../Home)

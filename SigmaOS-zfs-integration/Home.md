@@ -66,3 +66,8 @@ cargo fmt --check
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-zfs-integration)
+- [Full component guide](../SigmaOS-zfs-integration)
+- [SigmaOS Home](../Home)

@@ -24,3 +24,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-accessibility-manager)
+- [Full component guide](../SigmaOS-accessibility-manager)
+

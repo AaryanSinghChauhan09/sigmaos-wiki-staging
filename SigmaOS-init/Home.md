@@ -20,7 +20,10 @@ cargo build && cargo test
 ```
 
 ## See Also
-
 - [SigmaOS Wiki Home](../Home.md)
 - [Component Map](../Component-Map.md)
 - [SigmaOS Boot Manager](../SigmaOS-boot-manager/Home.md)
+- [Registry entry](../Component-SigmaOS-init)
+- [Full component guide](../SigmaOS-init)
+- [SigmaOS Home](../Home)
+

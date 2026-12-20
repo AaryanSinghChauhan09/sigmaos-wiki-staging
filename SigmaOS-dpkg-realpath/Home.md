@@ -23,3 +23,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-dpkg-realpath)
+- [Full component guide](../SigmaOS-dpkg-realpath)
+

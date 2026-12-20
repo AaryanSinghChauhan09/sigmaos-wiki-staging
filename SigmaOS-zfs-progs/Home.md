@@ -27,8 +27,11 @@ sigmaos-zfs-progs snapshots <dataset>     List snapshots
 ```
 
 ## See Also
-
 - [SigmaOS-zfs](./SigmaOS-zfs) — high-level dataset/snapshot manager
 - [SigmaOS-zfs-snapshots](./SigmaOS-zfs-snapshots) — snapshot scheduling
 - [SigmaOS-btrfs-subvols](./SigmaOS-btrfs-subvols) — Btrfs alternative
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [Registry entry](../Component-SigmaOS-zfs-progs)
+- [Full component guide](../SigmaOS-zfs-progs)
+- [SigmaOS Home](../Home)
+

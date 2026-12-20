@@ -39,3 +39,8 @@ sigmaos-libreoffice-draw
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-draw)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-libreoffice-draw)
+- [Full component guide](../SigmaOS-libreoffice-draw)
+- [SigmaOS Home](../Home)

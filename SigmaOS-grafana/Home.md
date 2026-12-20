@@ -58,3 +58,8 @@ commands:
   dashboard get <uid>
   dashboards
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-grafana)
+- [Full component guide](../SigmaOS-grafana)
+- [SigmaOS Home](../Home)

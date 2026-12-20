@@ -48,3 +48,8 @@ See [Engineering Rules](Engineering-Rules.md) for the component-specific contrib
 ## Next milestone
 
 Add isolated end-to-end verification using local signed package fixtures, recover safely after interrupted installs, and support cross-architecture targets with an explicit execution strategy before claiming ready-to-use status.
+
+## See Also
+- [Registry entry](../Component-SigmaOS-mmdebstrap)
+- [Full component guide](../SigmaOS-mmdebstrap)
+- [SigmaOS Home](../Home)

@@ -57,3 +57,8 @@ commands:
   list
   get <slug>
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-lutris)
+- [Full component guide](../SigmaOS-lutris)
+- [SigmaOS Home](../Home)

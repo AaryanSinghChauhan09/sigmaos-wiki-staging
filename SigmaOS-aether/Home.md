@@ -45,3 +45,8 @@ make test
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-aether)
+- [Full component guide](../SigmaOS-aether)
+- [SigmaOS Home](../Home)

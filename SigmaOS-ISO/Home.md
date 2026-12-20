@@ -92,3 +92,8 @@ proving pixels render, not just that systemd reached a target.
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-ISO)
+- [Full component guide](../SigmaOS-ISO)
+- [SigmaOS Home](../Home)

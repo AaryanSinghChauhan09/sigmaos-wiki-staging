@@ -25,6 +25,9 @@ sigmaos-ansible-bootstrap validate base
 ```
 
 ## See Also
-
 - [SigmaOS Wiki Home](../Home.md)
 - [Component Map](../Component-Map.md)
+- [Registry entry](../Component-SigmaOS-ansible-bootstrap)
+- [Full component guide](../SigmaOS-ansible-bootstrap)
+- [SigmaOS Home](../Home)
+

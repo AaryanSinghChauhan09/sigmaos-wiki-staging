@@ -39,3 +39,8 @@ sigmaos-mailspring
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-mailspring)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-mailspring)
+- [Full component guide](../SigmaOS-mailspring)
+- [SigmaOS Home](../Home)

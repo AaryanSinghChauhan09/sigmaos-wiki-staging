@@ -40,3 +40,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-tte-go)
+- [Full component guide](../SigmaOS-tte-go)
+- [SigmaOS Home](../Home)

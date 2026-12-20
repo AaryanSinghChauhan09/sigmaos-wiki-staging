@@ -23,3 +23,8 @@ commands:
   ini                               render profiles.ini
   args <profile> [--no-remote]      build launch arguments
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-firefox)
+- [Full component guide](../SigmaOS-firefox)
+- [SigmaOS Home](../Home)

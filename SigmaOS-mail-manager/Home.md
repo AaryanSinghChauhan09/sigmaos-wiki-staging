@@ -25,3 +25,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-mail-manager)
+- [Full component guide](../SigmaOS-mail-manager)
+

@@ -47,3 +47,8 @@ Spark is pre-configured with:
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-apache-spark)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-apache-spark)
+- [Full component guide](../SigmaOS-apache-spark)
+- [SigmaOS Home](../Home)

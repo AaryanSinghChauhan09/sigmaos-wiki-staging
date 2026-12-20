@@ -36,3 +36,8 @@ State persists as JSON under `$XDG_STATE_HOME/sigmaos/apache-superset.json`
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-apache-superset](https://github.com/AaryanSinghChauhan09/SigmaOS-apache-superset)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-apache-superset)
+- [Full component guide](../SigmaOS-apache-superset)
+- [SigmaOS Home](../Home)

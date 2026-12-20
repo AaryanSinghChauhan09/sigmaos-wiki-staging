@@ -39,3 +39,8 @@ sigmaos-gimp
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-gimp)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-gimp)
+- [Full component guide](../SigmaOS-gimp)
+- [SigmaOS Home](../Home)

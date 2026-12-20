@@ -66,3 +66,8 @@ cargo clippy --all-targets -- -D warnings
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-herdr)
+- [Full component guide](../SigmaOS-herdr)
+- [SigmaOS Home](../Home)

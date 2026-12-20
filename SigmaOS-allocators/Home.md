@@ -19,8 +19,11 @@ cargo build && cargo test
 ```
 
 ## See Also
-
 - [SigmaOS Wiki Home](../Home.md)
 - [Component Map](../Component-Map.md)
 - [SigmaOS Kernel](../SigmaOS-kernel/Home.md)
 - [SigmaOS Memory Manager](../SigmaOS-memory-manager/Home.md)
+- [Registry entry](../Component-SigmaOS-allocators)
+- [Full component guide](../SigmaOS-allocators)
+- [SigmaOS Home](../Home)
+

@@ -32,3 +32,8 @@ documented byte-width contract.
 See the [component repository](https://github.com/AaryanSinghChauhan09/SigmaOS-fmt)
 for source and the [component registry](https://github.com/AaryanSinghChauhan09/SigmaOS-meta/blob/main/COMPONENTS.toml)
 for its integration contract.
+
+## See Also
+- [Registry entry](../Component-SigmaOS-fmt)
+- [Full component guide](../SigmaOS-fmt)
+- [SigmaOS Home](../Home)

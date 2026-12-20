@@ -45,3 +45,8 @@ pip install package-name
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-python)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-python)
+- [Full component guide](../SigmaOS-python)
+- [SigmaOS Home](../Home)

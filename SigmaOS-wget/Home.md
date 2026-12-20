@@ -23,3 +23,8 @@ with a SigmaOS-native CLI. Only `http://` and `https://` URLs are accepted;
 ## Links
 
 - Repository: [AaryanSinghChauhan09/SigmaOS-wget](https://github.com/AaryanSinghChauhan09/SigmaOS-wget)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-wget)
+- [Full component guide](../SigmaOS-wget)
+- [SigmaOS Home](../Home)

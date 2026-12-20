@@ -49,3 +49,8 @@ cargo fmt --check
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-notebooks)
+- [Full component guide](../SigmaOS-notebooks)
+- [SigmaOS Home](../Home)

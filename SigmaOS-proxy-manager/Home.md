@@ -23,3 +23,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-proxy-manager)
+- [Full component guide](../SigmaOS-proxy-manager)
+

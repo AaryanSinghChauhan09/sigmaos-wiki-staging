@@ -19,3 +19,7 @@ tpm2_getcap properties-fixed
 ## See Also
 - [[SigmaOS-secureboot]]
 - [[SigmaOS-kernel-generic]]
+- [Registry entry](../Component-SigmaOS-tpm)
+- [Full component guide](../SigmaOS-tpm)
+- [SigmaOS Home](../Home)
+

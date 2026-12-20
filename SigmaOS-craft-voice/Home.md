@@ -24,3 +24,8 @@ Launcher CLI that detects the best available backing application
 | `sigmaos-craft-voice list` | List candidate applications and install status |
 | `sigmaos-craft-voice status` | Detection status (exit 1 if none found) |
 | `sigmaos-craft-voice launch [app]` | Launch first available app, or a named one; args after `--` pass through |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-craft-voice)
+- [Full component guide](../SigmaOS-craft-voice)
+- [SigmaOS Home](../Home)

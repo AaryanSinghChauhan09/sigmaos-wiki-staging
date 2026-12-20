@@ -59,3 +59,8 @@ cargo fmt --check
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-speedtest)
+- [Full component guide](../SigmaOS-speedtest)
+- [SigmaOS Home](../Home)

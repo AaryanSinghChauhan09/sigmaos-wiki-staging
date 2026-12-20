@@ -23,3 +23,8 @@ commands:
   by-driver <driver>             postgresql|mysql|sqlite|mongodb|redis
   dsn <name>                     JDBC-style DSN
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-dbeaver)
+- [Full component guide](../SigmaOS-dbeaver)
+- [SigmaOS Home](../Home)

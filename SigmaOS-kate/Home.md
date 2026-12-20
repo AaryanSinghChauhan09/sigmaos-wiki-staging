@@ -42,3 +42,8 @@ sigmaos-kate file.txt
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-kate)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-kate)
+- [Full component guide](../SigmaOS-kate)
+- [SigmaOS Home](../Home)

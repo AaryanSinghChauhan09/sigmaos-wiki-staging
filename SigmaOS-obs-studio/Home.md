@@ -39,3 +39,8 @@ sigmaos-obs-studio
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-obs-studio)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-obs-studio)
+- [Full component guide](../SigmaOS-obs-studio)
+- [SigmaOS Home](../Home)

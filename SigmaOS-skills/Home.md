@@ -57,3 +57,8 @@ See [SigmaOS Development Guidelines](../Development-Guidelines)
 | `sigmaos-skills list` | List installed skills |
 | `install <path>` / `remove <name>` | Manage skill links |
 | `status` | Skills dirs + count |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-skills)
+- [Full component guide](../SigmaOS-skills)
+- [SigmaOS Home](../Home)

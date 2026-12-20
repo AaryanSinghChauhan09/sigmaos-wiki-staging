@@ -25,3 +25,6 @@ bash -n tools-sigmaos.sh
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-repo)
+- [Full component guide](../SigmaOS-repo)
+

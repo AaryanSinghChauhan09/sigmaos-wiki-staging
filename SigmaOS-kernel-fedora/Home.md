@@ -14,6 +14,9 @@ SigmaOS kernel variant optimized for fedora. Provides kernel configuration and b
 - `stability`: experimental
 
 ## See Also
-
 - [SigmaOS-sigma-kernel](../SigmaOS-sigma-kernel/Home) — Core SigmaOS kernel
 - [SigmaOS-initramfs](../SigmaOS-initramfs/Home) — Initramfs builder
+- [Registry entry](../Component-SigmaOS-kernel-fedora)
+- [Full component guide](../SigmaOS-kernel-fedora)
+- [SigmaOS Home](../Home)
+

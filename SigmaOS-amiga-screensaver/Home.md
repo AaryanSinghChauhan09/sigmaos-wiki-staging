@@ -40,3 +40,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-amiga-screensaver)
+- [Full component guide](../SigmaOS-amiga-screensaver)
+- [SigmaOS Home](../Home)

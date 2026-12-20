@@ -53,3 +53,8 @@ VBoxManage list vms
 | `list` / `show <vm>` | VMs via VBoxManage |
 | `start <vm> [--gui]` / `stop <vm>` | VM power control |
 | `launch` | Open VirtualBox GUI |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-virtualbox)
+- [Full component guide](../SigmaOS-virtualbox)
+- [SigmaOS Home](../Home)

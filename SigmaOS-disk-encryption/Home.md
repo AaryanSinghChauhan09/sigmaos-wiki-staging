@@ -23,3 +23,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-disk-encryption)
+- [Full component guide](../SigmaOS-disk-encryption)
+

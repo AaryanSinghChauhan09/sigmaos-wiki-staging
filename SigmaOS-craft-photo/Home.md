@@ -24,3 +24,8 @@ Launcher CLI that detects the best available backing application
 | `sigmaos-craft-photo list` | List candidate applications and install status |
 | `sigmaos-craft-photo status` | Detection status (exit 1 if none found) |
 | `sigmaos-craft-photo launch [app]` | Launch first available app, or a named one; args after `--` pass through |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-craft-photo)
+- [Full component guide](../SigmaOS-craft-photo)
+- [SigmaOS Home](../Home)

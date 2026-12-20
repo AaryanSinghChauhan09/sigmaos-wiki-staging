@@ -45,3 +45,8 @@ KNIME is pre-configured with:
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-knime)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-knime)
+- [Full component guide](../SigmaOS-knime)
+- [SigmaOS Home](../Home)

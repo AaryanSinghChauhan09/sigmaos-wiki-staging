@@ -30,6 +30,9 @@ sigmaos-dnf update
 - `stability`: active
 
 ## See Also
-
 - [SigmaOS-pkg-core](../SigmaOS-pkg-core/Home) — Core package management logic
 - [SigmaOS-system-profile](../SigmaOS-system-profile/Home) — Declarative system configuration
+- [Registry entry](../Component-SigmaOS-dnf)
+- [Full component guide](../SigmaOS-dnf)
+- [SigmaOS Home](../Home)
+

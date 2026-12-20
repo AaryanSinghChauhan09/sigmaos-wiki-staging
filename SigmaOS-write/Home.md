@@ -40,3 +40,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-write)
+- [Full component guide](../SigmaOS-write)
+- [SigmaOS Home](../Home)

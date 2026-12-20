@@ -24,3 +24,8 @@ commands:
   headers \"<sql>\" [catalog] [schema]    build protocol headers for a query
   validate <catalog.schema.table>      validate a table reference
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-trino)
+- [Full component guide](../SigmaOS-trino)
+- [SigmaOS Home](../Home)

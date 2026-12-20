@@ -27,3 +27,8 @@ commands:
 ```
 
 Binary: `sigmaos-qt`
+
+## See Also
+- [Registry entry](../Component-SigmaOS-qt)
+- [Full component guide](../SigmaOS-qt)
+- [SigmaOS Home](../Home)

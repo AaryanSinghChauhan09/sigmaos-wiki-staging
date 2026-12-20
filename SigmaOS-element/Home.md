@@ -27,3 +27,8 @@ commands:
   validate-alias <alias>
   path
 ```
+
+## See Also
+- [Registry entry](../Component-SigmaOS-element)
+- [Full component guide](../SigmaOS-element)
+- [SigmaOS Home](../Home)

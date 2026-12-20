@@ -45,3 +45,8 @@ redis-cli
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-redis)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-redis)
+- [Full component guide](../SigmaOS-redis)
+- [SigmaOS Home](../Home)

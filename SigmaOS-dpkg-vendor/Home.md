@@ -24,3 +24,6 @@ cargo test
 ## See Also
 - [SigmaOS-dpkg-scan](../SigmaOS-dpkg-scan/Home)
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-dpkg-vendor)
+- [Full component guide](../SigmaOS-dpkg-vendor)
+

@@ -55,3 +55,8 @@ cargo clippy --all-targets -- -D warnings
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-ttfx)
+- [Full component guide](../SigmaOS-ttfx)
+- [SigmaOS Home](../Home)

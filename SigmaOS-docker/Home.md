@@ -33,6 +33,9 @@ sigmaos-docker mode [mode]
 - `privileged` — traditional docker group mode
 
 ## See Also
-
 - [SigmaOS-container-engine](./SigmaOS-container-engine) — container engine component
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
+- [Registry entry](../Component-SigmaOS-docker)
+- [Full component guide](../SigmaOS-docker)
+- [SigmaOS Home](../Home)
+

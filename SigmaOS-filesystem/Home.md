@@ -24,3 +24,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-filesystem)
+- [Full component guide](../SigmaOS-filesystem)
+

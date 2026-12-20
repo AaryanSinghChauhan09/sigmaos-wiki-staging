@@ -23,6 +23,9 @@ sigmaos-live-usb-builder list
 ```
 
 ## See Also
-
 - [SigmaOS Wiki Home](../Home.md)
 - [Component Map](../Component-Map.md)
+- [Registry entry](../Component-SigmaOS-live-usb-builder)
+- [Full component guide](../SigmaOS-live-usb-builder)
+- [SigmaOS Home](../Home)
+

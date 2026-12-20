@@ -15,6 +15,8 @@ SigmaOS is an **Arch-based Linux distribution** built on the stock Linux kernel 
 **To try SigmaOS, use SigmaOS-ISO** — it owns the live image, installer, and release process:
 
 ## See Also
-
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image
 - [sigmaos-wiki-staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging) — centralized wiki planning repository
+- [Registry entry](../Component-Sigma)
+- [SigmaOS Home](../Home)
+

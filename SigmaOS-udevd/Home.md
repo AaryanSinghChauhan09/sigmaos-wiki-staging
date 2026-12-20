@@ -25,3 +25,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-udevd)
+- [Full component guide](../SigmaOS-udevd)
+

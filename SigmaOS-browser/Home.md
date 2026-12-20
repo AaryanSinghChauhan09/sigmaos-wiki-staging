@@ -56,3 +56,8 @@ See [SigmaOS Development Guidelines](../Development-Guidelines)
 | `sigmaos-browser list` | Candidate browsers + install status |
 | `sigmaos-browser status` | Detection status |
 | `sigmaos-browser launch [url]` | Launch first available browser |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-browser)
+- [Full component guide](../SigmaOS-browser)
+- [SigmaOS Home](../Home)

@@ -24,3 +24,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-pacman-conf)
+- [Full component guide](../SigmaOS-pacman-conf)
+

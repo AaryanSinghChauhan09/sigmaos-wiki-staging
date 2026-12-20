@@ -32,7 +32,10 @@ cargo build && cargo test
 ```
 
 ## See Also
-
 - [SigmaOS Wiki Home](../Home.md)
 - [Component Map](../Component-Map.md)
 - [SigmaOS VFS](../SigmaOS-vfs/Home.md)
+- [Registry entry](../Component-SigmaOS-memory-manager)
+- [Full component guide](../SigmaOS-memory-manager)
+- [SigmaOS Home](../Home)
+

@@ -7,9 +7,11 @@ SigmaOS component repository.
 This repository contains the SigmaOS-zlib component for SigmaOS.
 
 ## See Also
-
 - [SigmaOS Wiki Home](../Home.md)
 - [Component Map](../Component-Map.md)
+- [Registry entry](../Component-SigmaOS-zlib)
+- [Full component guide](../SigmaOS-zlib)
+- [SigmaOS Home](../Home)
 
 ## Commands
 

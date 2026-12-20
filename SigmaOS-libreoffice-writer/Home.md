@@ -39,3 +39,8 @@ sigmaos-libreoffice-writer
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-writer)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-libreoffice-writer)
+- [Full component guide](../SigmaOS-libreoffice-writer)
+- [SigmaOS Home](../Home)

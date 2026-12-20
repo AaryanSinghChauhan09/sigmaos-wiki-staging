@@ -24,3 +24,8 @@ Launcher CLI that detects the best available backing application
 | `sigmaos-craft-grid list` | List candidate applications and install status |
 | `sigmaos-craft-grid status` | Detection status (exit 1 if none found) |
 | `sigmaos-craft-grid launch [app]` | Launch first available app, or a named one; args after `--` pass through |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-craft-grid)
+- [Full component guide](../SigmaOS-craft-grid)
+- [SigmaOS Home](../Home)

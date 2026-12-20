@@ -39,3 +39,8 @@ sigmaos-libreoffice-math
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-math)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-libreoffice-math)
+- [Full component guide](../SigmaOS-libreoffice-math)
+- [SigmaOS Home](../Home)

@@ -23,3 +23,6 @@ cargo test
 
 ## See Also
 - [SigmaOS Home](../Home)
+- [Registry entry](../Component-SigmaOS-fail2ban)
+- [Full component guide](../SigmaOS-fail2ban)
+

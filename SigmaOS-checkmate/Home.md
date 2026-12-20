@@ -40,3 +40,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-checkmate)
+- [Full component guide](../SigmaOS-checkmate)
+- [SigmaOS Home](../Home)

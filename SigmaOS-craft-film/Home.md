@@ -24,3 +24,8 @@ Launcher CLI that detects the best available backing application
 | `sigmaos-craft-film list` | List candidate applications and install status |
 | `sigmaos-craft-film status` | Detection status (exit 1 if none found) |
 | `sigmaos-craft-film launch [app]` | Launch first available app, or a named one; args after `--` pass through |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-craft-film)
+- [Full component guide](../SigmaOS-craft-film)
+- [SigmaOS Home](../Home)

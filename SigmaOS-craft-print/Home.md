@@ -24,3 +24,8 @@ Launcher CLI that detects the best available backing application
 | `sigmaos-craft-print list` | List candidate applications and install status |
 | `sigmaos-craft-print status` | Detection status (exit 1 if none found) |
 | `sigmaos-craft-print launch [app]` | Launch first available app, or a named one; args after `--` pass through |
+
+## See Also
+- [Registry entry](../Component-SigmaOS-craft-print)
+- [Full component guide](../SigmaOS-craft-print)
+- [SigmaOS Home](../Home)

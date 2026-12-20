@@ -42,3 +42,8 @@ sigmaos-reactos-create
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-reactos)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-reactos)
+- [Full component guide](../SigmaOS-reactos)
+- [SigmaOS Home](../Home)

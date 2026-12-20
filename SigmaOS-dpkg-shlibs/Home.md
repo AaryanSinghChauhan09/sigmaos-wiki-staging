@@ -26,3 +26,8 @@ checks ELF header decoding, command-line reporting, and symbol-file parsing.
 See the [source repository](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-shlibs),
 [component registry](https://github.com/AaryanSinghChauhan09/SigmaOS-meta/blob/main/COMPONENTS.toml),
 and the [SigmaOS architecture component](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-architecture).
+
+## See Also
+- [Registry entry](../Component-SigmaOS-dpkg-shlibs)
+- [Full component guide](../SigmaOS-dpkg-shlibs)
+- [SigmaOS Home](../Home)

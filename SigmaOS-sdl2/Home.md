@@ -26,3 +26,8 @@ commands:
 ```
 
 Binary: `sigmaos-sdl2`
+
+## See Also
+- [Registry entry](../Component-SigmaOS-sdl2)
+- [Full component guide](../SigmaOS-sdl2)
+- [SigmaOS Home](../Home)

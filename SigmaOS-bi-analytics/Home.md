@@ -60,3 +60,8 @@ cargo fmt --check
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-bi-analytics)
+- [Full component guide](../SigmaOS-bi-analytics)
+- [SigmaOS Home](../Home)

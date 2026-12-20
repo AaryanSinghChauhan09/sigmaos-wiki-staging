@@ -33,3 +33,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-keepassxc)
+- [Full component guide](../SigmaOS-keepassxc)
+- [SigmaOS Home](../Home)

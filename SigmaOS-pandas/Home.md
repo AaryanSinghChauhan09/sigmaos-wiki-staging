@@ -44,3 +44,8 @@ df.to_csv('output.csv')
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-pandas)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-pandas)
+- [Full component guide](../SigmaOS-pandas)
+- [SigmaOS Home](../Home)

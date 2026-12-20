@@ -33,3 +33,8 @@ ls -la
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-syncthing)
+- [Full component guide](../SigmaOS-syncthing)
+- [SigmaOS Home](../Home)

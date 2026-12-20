@@ -58,3 +58,8 @@ cargo fmt --check
 
 ## Contributing
 See [SigmaOS Development Guidelines](../Development-Guidelines)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-system-profile)
+- [Full component guide](../SigmaOS-system-profile)
+- [SigmaOS Home](../Home)

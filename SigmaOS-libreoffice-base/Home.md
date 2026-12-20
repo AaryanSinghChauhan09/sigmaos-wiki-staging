@@ -39,3 +39,8 @@ sigmaos-libreoffice-base
 - [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-base)
 - [SigmaOS project](https://github.com/AaryanSinghChauhan09/Sigma)
 - [SigmaOS Wiki Staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
+
+## See Also
+- [Registry entry](../Component-SigmaOS-libreoffice-base)
+- [Full component guide](../SigmaOS-libreoffice-base)
+- [SigmaOS Home](../Home)
