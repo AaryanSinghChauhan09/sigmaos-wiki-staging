@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | SigmaOS-machinectl — System Utilities component for SigmaOS, inspired by systemd. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-machinectl |
 | `engine` | system_tool |
 | `category` | System Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-networkmanager-openvpn component |
+| `description` | SigmaOS-networkmanager-openvpn — OpenVPN profile manager CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-openvpn |
 | `engine` | component |
 | `category` | Components |

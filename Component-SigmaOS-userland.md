@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS userland component |
+| `description` | SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution (Omarchy-derived) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-userland |
 | `engine` | component |
 | `category` | Components |

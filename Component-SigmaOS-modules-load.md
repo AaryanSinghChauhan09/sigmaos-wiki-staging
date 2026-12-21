@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-modules-load component |
+| `description` | SigmaOS-modules-load — udev/sysctl-style rule file tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-modules-load |
 | `engine` | component |
 | `category` | Components |

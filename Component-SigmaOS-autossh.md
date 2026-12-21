@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | SigmaOS-autossh — Networking component for SigmaOS, inspired by Debian autossh. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-autossh |
 | `engine` | network_tool |
 | `category` | Networking |

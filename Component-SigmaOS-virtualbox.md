@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | VirtualBox-style VM manager — covered by SigmaOS-virtualization (libvirt/QEMU domain manager); no separate repo required. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-virtualbox |
 | `engine` | virtualization |
 | `category` | Virtualization |

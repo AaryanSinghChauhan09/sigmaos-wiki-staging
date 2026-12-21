@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4342 declarations**, **4342 distinct component names**, **0 names with repeated declarations**, and **4342 distinct repository URLs**.
+Registry snapshot: **4349 declarations**, **4349 distinct component names**, **0 names with repeated declarations**, and **4349 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3310,6 +3310,7 @@ Registry snapshot: **4342 declarations**, **4342 distinct component names**, **0
 - [SigmaOS-daemon-apt](Component-SigmaOS-daemon-apt.md)
 - [SigmaOS-deb-to-pkg](Component-SigmaOS-deb-to-pkg.md)
 - [SigmaOS-debtap](Component-SigmaOS-debtap.md)
+- [SigmaOS-dep3changelog](Component-SigmaOS-dep3changelog.md)
 - [SigmaOS-dnf](Component-SigmaOS-dnf.md)
 - [SigmaOS-downgrade](Component-SigmaOS-downgrade.md)
 - [SigmaOS-dpkg](Component-SigmaOS-dpkg.md)
@@ -3577,6 +3578,7 @@ Registry snapshot: **4342 declarations**, **4342 distinct component names**, **0
 - [SigmaOS-luks](Component-SigmaOS-luks.md)
 - [SigmaOS-mint-encryption-tool](Component-SigmaOS-mint-encryption-tool.md)
 - [SigmaOS-openpgpkey](Component-SigmaOS-openpgpkey.md)
+- [SigmaOS-openssh](Component-SigmaOS-openssh.md)
 - [SigmaOS-openssl-provider-management](Component-SigmaOS-openssl-provider-management.md)
 - [SigmaOS-osquery](Component-SigmaOS-osquery.md)
 - [SigmaOS-pam](Component-SigmaOS-pam.md)
@@ -4029,6 +4031,7 @@ Registry snapshot: **4342 declarations**, **4342 distinct component names**, **0
 - [SigmaOS-toggle](Component-SigmaOS-toggle.md)
 - [SigmaOS-tools-hermes-agent](Component-SigmaOS-tools-hermes-agent.md)
 - [SigmaOS-update-system](Component-SigmaOS-update-system.md)
+- [SigmaOS-upower](Component-SigmaOS-upower.md)
 - [SigmaOS-user-daemon](Component-SigmaOS-user-daemon.md)
 - [SigmaOS-user-daemon-2](Component-SigmaOS-user-daemon-2.md)
 - [SigmaOS-user-daemons](Component-SigmaOS-user-daemons.md)
@@ -4099,6 +4102,7 @@ Registry snapshot: **4342 declarations**, **4342 distinct component names**, **0
 - [SigmaOS-machinectl](Component-SigmaOS-machinectl.md)
 - [SigmaOS-maim](Component-SigmaOS-maim.md)
 - [SigmaOS-md5sum](Component-SigmaOS-md5sum.md)
+- [SigmaOS-mesg](Component-SigmaOS-mesg.md)
 - [SigmaOS-mkdir](Component-SigmaOS-mkdir.md)
 - [SigmaOS-mkfifo](Component-SigmaOS-mkfifo.md)
 - [SigmaOS-mknod](Component-SigmaOS-mknod.md)
@@ -4114,6 +4118,7 @@ Registry snapshot: **4342 declarations**, **4342 distinct component names**, **0
 - [SigmaOS-od](Component-SigmaOS-od.md)
 - [SigmaOS-paste](Component-SigmaOS-paste.md)
 - [SigmaOS-pathchk](Component-SigmaOS-pathchk.md)
+- [SigmaOS-pinky](Component-SigmaOS-pinky.md)
 - [SigmaOS-pr](Component-SigmaOS-pr.md)
 - [SigmaOS-printenv](Component-SigmaOS-printenv.md)
 - [SigmaOS-printf](Component-SigmaOS-printf.md)
@@ -4166,6 +4171,7 @@ Registry snapshot: **4342 declarations**, **4342 distinct component names**, **0
 - [SigmaOS-utils](Component-SigmaOS-utils.md)
 - [SigmaOS-vdir](Component-SigmaOS-vdir.md)
 - [SigmaOS-vmstat](Component-SigmaOS-vmstat.md)
+- [SigmaOS-wall](Component-SigmaOS-wall.md)
 - [SigmaOS-wc](Component-SigmaOS-wc.md)
 - [SigmaOS-who](Component-SigmaOS-who.md)
 - [SigmaOS-whoami](Component-SigmaOS-whoami.md)
@@ -4368,6 +4374,7 @@ Registry snapshot: **4342 declarations**, **4342 distinct component names**, **0
 - [SigmaOS-session-switching](Component-SigmaOS-session-switching.md)
 - [SigmaOS-session-tracking](Component-SigmaOS-session-tracking.md)
 - [SigmaOS-shadow-passwd](Component-SigmaOS-shadow-passwd.md)
+- [SigmaOS-shadow-utils](Component-SigmaOS-shadow-utils.md)
 - [SigmaOS-uid-gid](Component-SigmaOS-uid-gid.md)
 - [SigmaOS-ulimit](Component-SigmaOS-ulimit.md)
 - [SigmaOS-user-database](Component-SigmaOS-user-database.md)

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | SigmaOS-data-redo-engine — Data Engineering component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-redo-engine |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

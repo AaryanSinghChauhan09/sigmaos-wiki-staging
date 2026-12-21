@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component SigmaOS-emacs-config-file |
+| `description` | emacs-config-file — INI config file CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-config-file |
 | `engine` | text_editor |
 | `category` | Text Editors |

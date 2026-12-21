@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS OnlyOffice component - Rust implementation with AAA tests |
+| `description` | SigmaOS OnlyOffice — Forms component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-forms |
 | `engine` | component |
 | `category` | Components |

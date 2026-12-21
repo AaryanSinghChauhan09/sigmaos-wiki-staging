@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOCaml component |
+| `description` | OCaml language support component (declared scaffold; see repository). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOCaml |
 | `engine` | language |
 | `category` | System Services |

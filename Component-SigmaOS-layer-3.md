@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-layer-3 component |
+| `description` | OSI layer 3 (network): IPv4 header codec — IHL/options, fragmentation, DSCP/ECN, internet checksum. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3.git |
 | `engine` | protocol_lib |
 | `category` | Networking |

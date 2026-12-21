@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS mkinitcpio-archiso component (Arch Linux inspired) (upstream: archlinux/mkinitcpio-archiso) |
+| `description` | mkinitcpio.conf parsing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-archiso |
 | `engine` | init_system |
 | `category` | System Services |

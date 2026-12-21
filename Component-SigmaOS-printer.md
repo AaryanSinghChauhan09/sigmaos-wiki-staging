@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component |
+| `description` | SigmaOS printer manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-printer |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |

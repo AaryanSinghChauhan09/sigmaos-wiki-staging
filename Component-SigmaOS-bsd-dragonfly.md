@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component: SigmaOS-bsd-dragonfly |
+| `description` | BSD system persona for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-dragonfly |
 | `engine` | messaging |
 | `category` | Messaging |

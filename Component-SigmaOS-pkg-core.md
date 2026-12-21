@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS package_manager component |
+| `description` | see docs/FUTURE_PLAN_DISTROS.md in the main |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-core |
 | `engine` | package_manager |
 | `category` | Package Management |

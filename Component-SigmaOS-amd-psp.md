@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | SigmaOS-amd-psp — Device Drivers component for SigmaOS, inspired by amd-psp. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amd-psp |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |

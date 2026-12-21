@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component repository |
+| `description` | DevOps tooling component (declared scaffold; see repository). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOps-devops |
 | `engine` | devops |
 | `category` | System Services |

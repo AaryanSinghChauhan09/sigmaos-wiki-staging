@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-dev component |
+| `description` | Unified development tools for SigmaOS, providing toolchain helpers, shell configurations, agent CLI, quick shell runner, and workspace management in a monorepo structure |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dev |
 | `engine` | dev_tools |
 | `category` | Developer Tools |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | Podman-style container runtime — covered by SigmaOS-container-runtime and SigmaOS-containers (OCI); no separate repo required. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-podman |
 | `engine` | virtualization |
 | `category` | Virtualization |

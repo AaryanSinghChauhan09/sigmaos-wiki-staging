@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Shared ComponentLifecycle contract + ComponentError for SigmaOS service components (dependency-inversion core) |
+| `description` | Shared lifecycle contract for SigmaOS **service** components. Implements |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-component-core |
 | `engine` | component_contract |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | VLC-style media player — covered by SigmaOS-player (mpv-backed); no separate repo required. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vlc |
 | `engine` | media_player |
 | `category` | Multimedia |

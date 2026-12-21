@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS linux component (Arch Linux inspired) (upstream: archlinux/linux) |
+| `description` | Error types for the linux component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux |
 | `engine` | distribution |
 | `category` | Linux |

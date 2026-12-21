@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS signstar component (Arch Linux inspired) (upstream: archlinux/signstar) |
+| `description` | GPG-backed signing backend |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-signstar |
 | `engine` | security |
 | `category` | Security |

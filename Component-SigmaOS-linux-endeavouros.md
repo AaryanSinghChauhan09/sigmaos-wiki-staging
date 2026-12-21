@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component SigmaOS-linux-endeavouros |
+| `description` | Linux distribution persona for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-endeavouros |
 | `engine` | messaging |
 | `category` | Messaging |

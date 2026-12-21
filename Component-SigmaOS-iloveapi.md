@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component: iloveapi |
+| `description` | SigmaOS iLoveAPI — API client and testing component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iloveapi |
 | `engine` | app_integration |
 | `category` | Applications |

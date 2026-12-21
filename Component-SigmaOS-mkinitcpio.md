@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-mkinitcpio component |
+| `description` | Initramfs generation with hooks |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio |
 | `engine` | component |
 | `category` | Components |

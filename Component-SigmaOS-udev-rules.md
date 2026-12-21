@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-udev-rules component |
+| `description` | SigmaOS-udev-rules — CLI over udev/sysctl-style rule files |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-udev-rules |
 | `engine` | component |
 | `category` | Components |

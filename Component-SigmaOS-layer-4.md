@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-layer-4 component |
+| `description` | OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4.git |
 | `engine` | protocol_lib |
 | `category` | Networking |

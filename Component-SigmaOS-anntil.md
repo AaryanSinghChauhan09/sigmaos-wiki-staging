@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-anntil component |
+| `description` | anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity and next steps |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-anntil |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-layer-2 component |
+| `description` | OSI layer 2 (data link): Ethernet II frame codec with optional 802.1Q VLAN tagging. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2.git |
 | `engine` | protocol_lib |
 | `category` | Networking |

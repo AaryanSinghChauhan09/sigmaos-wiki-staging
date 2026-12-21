@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS initramfs component following standard Linux initramfs conventions. |
+| `description` | Initramfs builder with `cpio`/`pack` image generation plus a |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs |
 | `engine` | boot |
 | `category` | Boot |

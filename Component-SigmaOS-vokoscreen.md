@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | SigmaOS-vokoscreen — Multimedia component for SigmaOS, inspired by Debian vokoscreen. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vokoscreen |
 | `engine` | screen_recorder |
 | `category` | Multimedia |

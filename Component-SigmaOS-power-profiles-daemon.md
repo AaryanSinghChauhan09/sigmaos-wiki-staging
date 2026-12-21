@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-power-profiles-daemon component |
+| `description` | SigmaOS-power-profiles-daemon — power profile CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-power-profiles-daemon |
 | `engine` | component |
 | `category` | Components |

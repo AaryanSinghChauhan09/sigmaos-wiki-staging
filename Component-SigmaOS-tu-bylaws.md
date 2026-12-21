@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS tu-bylaws component (Arch Linux inspired) (upstream: archlinux/tu-bylaws) |
+| `description` | Standard Voting Procedure (SVP) engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tu-bylaws |
 | `engine` | governance_doc |
 | `category` | Documentation |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS arch-repro-status component (Arch Linux inspired) (upstream: archlinux/arch-repro-status) |
+| `description` | Package data from mirror.sigmaos.org, mirroring `archweb.rs` upstream |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repro-status |
 | `engine` | messaging |
 | `category` | Messaging |

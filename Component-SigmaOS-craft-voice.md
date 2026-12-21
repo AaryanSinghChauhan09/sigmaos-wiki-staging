@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component SigmaOS-craft-voice |
+| `description` | Craft voice synthesis and narration studio for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-voice |
 | `engine` | accessibility |
 | `category` | Accessibility |

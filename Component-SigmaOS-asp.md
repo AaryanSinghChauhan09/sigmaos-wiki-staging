@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS asp component - Arch build server/abs tooling wrapper |
+| `description` | SigmaOS asp - Arch build server/abs tooling wrapper |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-asp |
 | `engine` | package_infra |
 | `category` | Package Infrastructure |

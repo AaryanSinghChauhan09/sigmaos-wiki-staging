@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-swaylock-effects component |
+| `description` | swaylock-effects — SigmaOS lock-screen effect preset manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-swaylock-effects |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS BSD component - Rust implementation |
+| `description` | BSD system persona for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-open |
 | `engine` | component |
 | `category` | Components |

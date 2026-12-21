@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | GitHub description is a placeholder; component scope remains unclassified. |
+| `description` | SigmaOS-amdgpu — Device Drivers component for SigmaOS, inspired by Mesa amdgpu. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amdgpu |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |

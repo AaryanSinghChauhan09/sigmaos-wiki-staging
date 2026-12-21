@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS pkgfile-speedup component - pacman package file lookup speedup service |
+| `description` | SigmaOS pkgfile-speedup - pacman package file lookup speedup service |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkgfile-speedup |
 | `engine` | package_manager |
 | `category` | Package Management |

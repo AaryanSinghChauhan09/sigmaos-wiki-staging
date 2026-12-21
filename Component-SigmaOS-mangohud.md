@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-mangohud component |
+| `description` | mangohud — real-time performance overlay data source for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mangohud |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS conf-archlinux-org component (Arch Linux inspired) (upstream: archlinux/conf.archlinux.org) |
+| `description` | Hugo archetype support (`archetypes/<name>.md`) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-conf-archlinux-org |
 | `engine` | messaging |
 | `category` | Messaging |

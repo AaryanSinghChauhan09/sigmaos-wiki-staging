@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-web-proxy component |
+| `description` | SigmaOS web proxy manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-web-proxy |
 | `engine` | web_server |
 | `category` | Web Services |

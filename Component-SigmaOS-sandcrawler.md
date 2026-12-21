@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sandcrawler component (Arch Linux inspired) (upstream: gitlab.archlinux.org/archlinux/sandcrawler) |
+| `description` | Error types for the sandcrawler linter |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sandcrawler |
 | `engine` | package_infra |
 | `category` | Package Infrastructure |

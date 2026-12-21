@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component: SigmaOS-bsd-desktop |
+| `description` | BSD system persona for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-desktop |
 | `engine` | desktop_env |
 | `category` | Desktop Environment |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Kernel component - Rust implementation |
+| `description` | Gnu** — Kernel subsystem component for SigmaOS microkernel |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-gnu |
 | `engine` | component |
 | `category` | Components |

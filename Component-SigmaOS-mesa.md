@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component |
+| `description` | Mesa 3D graphics library integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mesa |
 | `engine` | graphics |
 | `category` | Display Server |

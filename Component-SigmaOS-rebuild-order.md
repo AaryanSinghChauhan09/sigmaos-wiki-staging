@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS arch-rebuild-order component (Arch Linux inspired) (upstream: archlinux/arch-rebuild-order) |
+| `description` | Error types for the rebuild-order component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-order |
 | `engine` | build_ci |
 | `category` | DevOps |

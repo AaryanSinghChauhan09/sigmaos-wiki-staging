@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | SigmaOS-imagemagick — Graphics component for SigmaOS, inspired by Debian imagemagick. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-imagemagick |
 | `engine` | image_graphics |
 | `category` | Graphics |

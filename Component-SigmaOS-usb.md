@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-usb |
+| `description` | USB device-driver component and live-USB writer tool for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-usb |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |

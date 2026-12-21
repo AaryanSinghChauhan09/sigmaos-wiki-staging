@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-llvm |
+| `description` | LLVM compiler toolchain component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-llvm |
 | `engine` | compiler_toolchain |
 | `category` | Compilers |

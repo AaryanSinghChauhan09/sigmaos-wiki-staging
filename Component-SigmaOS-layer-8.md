@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-layer-8 component |
+| `description` | SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8.git |
 | `engine` | messaging |
 | `category` | Messaging |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component repository |
+| `description` | Infrastructure component (declared scaffold; see repository). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOps-infrastructure |
 | `engine` | system |
 | `category` | System Services |

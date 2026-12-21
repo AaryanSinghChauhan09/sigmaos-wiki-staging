@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-inxi component |
+| `description` | sigmaos-inxi — system information reporter (inxi-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-inxi |
 | `engine` | component |
 | `category` | Components |

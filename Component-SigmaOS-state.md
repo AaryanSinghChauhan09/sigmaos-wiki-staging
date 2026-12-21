@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS state component (Arch Linux inspired) (upstream: archlinux/state) |
+| `description` | Error types for the state component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-state |
 | `engine` | meta_concept |
 | `category` | Documentation |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | No GitHub description is set; component scope remains unclassified. |
+| `description` | SigmaOS-linux-linux-from-scratch — Linux component for SigmaOS, inspired by Linux From Scratch. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-linux-from-scratch |
 | `engine` | distro_reference |
 | `category` | Linux |

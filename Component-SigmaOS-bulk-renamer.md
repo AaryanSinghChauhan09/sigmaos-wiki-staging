@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component: SigmaOS-bulk-renamer (Inspiration: https://github.com/linuxmint/bulky) |
+| `description` | SigmaOS-bulk-renamer — batch file rename planner |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bulk-renamer |
 | `engine` | bulk_renamer |
 | `category` | Utilities |

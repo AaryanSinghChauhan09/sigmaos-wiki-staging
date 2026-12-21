@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS svntogit-packages component (Arch Linux inspired) (upstream: archlinux/svntogit-packages) |
+| `description` | Error types for the svntogit-packages component |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-packages |
 | `engine` | package_manager |
 | `category` | Package Management |

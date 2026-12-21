@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS mkinitcpio-conf component - mkinitcpio configuration management |
+| `description` | SigmaOS mkinitcpio-conf - mkinitcpio configuration management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mkinitcpio-conf |
 | `engine` | init_system |
 | `category` | Init System |

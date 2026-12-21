@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigmaos-layer-6 component |
+| `description` | OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicalization codecs. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6.git |
 | `engine` | protocol_lib |
 | `category` | Networking |
