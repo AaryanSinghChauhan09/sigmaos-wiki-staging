@@ -45,13 +45,41 @@ plan new components inspired by other Linux/BSD distros.
 - **jails / bhyve** — lightweight isolation; candidate for
   `sigmaos-app-env` sandbox profiles.
 
-## Near-term candidates (need repos when quota resets)
+## Wave 1 candidates — all landed
 
 ~~1. `sigmaos-pkg-solver`~~ — DONE (backtracking solver, pushed)
-2. `sigmaos-system-profile` — DONE (declarative `system.toml`, pushed)
-3. `sigmaos-initramfs` — DONE (mkinitcpio hooks + cpio builder, pushed)
+~~2. `sigmaos-system-profile`~~ — DONE (declarative `system.toml`, pushed)
+~~3. `sigmaos-initramfs`~~ — DONE (mkinitcpio hooks + cpio builder, pushed)
 ~~4. `sigmaos-pockets`~~ — DONE (release pockets + pins, pushed)
-5. `sigmaos-jails` — DONE (sandbox profiles for app-env, pushed)
+~~5. `sigmaos-jails`~~ — DONE (sandbox profiles for app-env, pushed)
+
+All five wave-1 candidates exist as live repos (`SigmaOS-pkg-solver`,
+`SigmaOS-system-profile`, `SigmaOS-initramfs`, `SigmaOS-pockets`,
+`SigmaOS-jails`) — verified against the fleet checkouts 2026-12-21.
+
+## Wave 2 candidates (verified gaps, 2026-12-21)
+
+These mechanisms are named in the inspiration sections above but have
+no dedicated SigmaOS implementation yet:
+
+1. **Phased updates** (Debian) — percentage-based rollout of updates so
+   a bad package reaches only a fraction of machines first. No `phased`
+   handling exists in `SigmaOS-pkg-solver` or `SigmaOS-pockets` today;
+   natural fit is a `phased` stanza in pocket metadata consumed by
+   `SigmaOS-update-system`'s candidate selection.
+2. **Snapshot/historical repositories** (snapshot.debian.org model) —
+   browse/install packages as of a past date. `SigmaOS-mirror`'s
+   stage/promote scripts cover release flow but there is no dated
+   snapshot repo format; would pair with `SigmaOS-pockets` history.
+3. **Kernel-vs-regular update separation** (Linux Mint Update Manager) —
+   `SigmaOS-update-system` is channel/pocket-based but has no
+   kernel-specific lane; `linux-sigmaos*` packages could get their own
+   pocket/channel so kernel updates ship on a different cadence.
+4. **Debian Security Tracker (`debsecan`)** — CVE→package impact
+   mapping with per-release status (fixed in version X, vulnerable,
+   no-dsa). `SigmaOS-security-audit` already models CVE/XSA/SSA
+   records, but nothing maps CVEs onto shipped `SigmaOS-pkgs-deb`
+   package versions per pocket — the debsecan gap remains.
 
 ## Progress
 
