@@ -13,6 +13,8 @@
 - [Hardware Support](./Hardware-Support) — Evidence-based hardware test matrix
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
 - [Remaining Work & Next Steps](./REMAINING_WORK) — Prioritized backlog: Debian-track release gates, dpkg/apt parity queue, fleet breadth (start here)
+- [Upgrade Path](./UPGRADE_PATH) — per-track upgrade contract: Arch rolling + snapshots, Debian pockets + snapshot pinning, known gaps
+- [Wave-2 Distribution Gaps](./WAVE2_DISTRIBUTION_GAPS) — implementation plans for phased updates, snapshot repos, update lanes, CVE tracking
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 - [Plans & design notes index](./Plans-and-Design-Index.md) — standalone planning pages for future components and design notes
 
