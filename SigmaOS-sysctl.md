@@ -27,6 +27,6 @@ sigmaos-sysctl path
 ## See Also
 - [Registry entry](Component-SigmaOS-sysctl)
 
-- [SigmaOS-kernel-config](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-config)
-- [SigmaOS-procfs](https://github.com/AaryanSinghChauhan09/SigmaOS-procfs)
-- [SigmaOS-sysfs](https://github.com/AaryanSinghChauhan09/SigmaOS-sysfs)
+- SigmaOS-kernel-config
+- SigmaOS-procfs
+- SigmaOS-sysfs

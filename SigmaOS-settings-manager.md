@@ -32,5 +32,5 @@ sigmaos-settings-manager path
 - [Registry entry](Component-SigmaOS-settings-manager)
 
 - [SigmaOS-config-system](https://github.com/AaryanSinghChauhan09/SigmaOS-config-system)
-- [SigmaOS-desktop-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-manager)
+- SigmaOS-desktop-manager
 - [SigmaOS-system-logger](https://github.com/AaryanSinghChauhan09/SigmaOS-system-logger)

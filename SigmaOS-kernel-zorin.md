@@ -18,7 +18,7 @@ SigmaOS kernel component for zorin-based systems. Provides kernel configuration 
 
 - [SigmaOS-sigma-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-kernel) — Core kernel implementation
 - [SigmaOS-kernel-generic](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-generic) — Generic kernel fallback
-- [SigmaOS-kernel-arch](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-arch) — Arch kernel variant
+- [SigmaOS-kernel-arch](Component-SigmaOS-kernel-arch.md) — Arch kernel variant
 - [SigmaOS-kernel-debian](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-debian) — Debian kernel variant
 - [SigmaOS-kernel-fedora](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-fedora) — Fedora kernel variant
 - [SigmaOS-kernel-gentoo](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-gentoo) — Gentoo kernel variant

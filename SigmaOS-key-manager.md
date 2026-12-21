@@ -32,6 +32,6 @@ sigmaos-key-manager path
 ## See Also
 - [Registry entry](Component-SigmaOS-key-manager)
 
-- [SigmaOS-openssl](https://github.com/AaryanSinghChauhan09/SigmaOS-openssl)
+- SigmaOS-openssl
 - [SigmaOS-gnupg](https://github.com/AaryanSinghChauhan09/SigmaOS-gnupg)
-- [SigmaOS-pkcs11](https://github.com/AaryanSinghChauhan09/SigmaOS-pkcs11)
+- SigmaOS-pkcs11

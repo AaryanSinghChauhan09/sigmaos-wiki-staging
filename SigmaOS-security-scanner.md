@@ -31,4 +31,4 @@ sigmaos-security-scanner path
 
 - [SigmaOS-audit-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-audit-manager)
 - [SigmaOS-firewall-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-firewall-manager)
-- [SigmaOS-selinux](https://github.com/AaryanSinghChauhan09/SigmaOS-selinux)
+- SigmaOS-selinux

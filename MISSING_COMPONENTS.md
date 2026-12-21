@@ -1,6 +1,6 @@
 # Missing Components Status
 
-> **Dated snapshot (Wave 2/3 era).** Several "missing" entries below have since shipped: `SigmaOS-theme` now has a live repository, and the installer entry point is `SigmaOS-live-installer` (there is no `SigmaOS-installer` repo). For current component status see the generated [Components](Components.md) index and each component's `Component-*` page.
+> **Dated snapshot (Wave 2/3 era).** Several "missing" entries below have since shipped: `SigmaOS-theme` now has a live repository, the installer entry point is `SigmaOS-live-installer` (there is no `SigmaOS-installer` repo), and `SigmaOS-arch-system-optimizer`/`SigmaOS-devscripts` remain unpublished. For current component status see the generated [Components](Components.md) index and each component's `Component-*` page.
 
 ## Wave 2 Core System Components — ✅ ALL IMPLEMENTED
 
@@ -14,9 +14,9 @@ The following 11 components received focused improvement in Wave 2 and are now f
 | SigmaOS-mirror | https://github.com/AaryanSinghChauhan09/SigmaOS-mirror | ✅ Implemented |
 | SigmaOS-config-system | https://github.com/AaryanSinghChauhan09/SigmaOS-config-system | ✅ Implemented |
 | SigmaOS-update-system | https://github.com/AaryanSinghChauhan09/SigmaOS-update-system | ✅ Implemented |
-| SigmaOS-arch-system-optimizer | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-system-optimizer | ✅ Implemented |
+| SigmaOS-arch-system-optimizer | — | 🚧 Planned — repo not yet published |
 | SigmaOS-build-system | https://github.com/AaryanSinghChauhan09/SigmaOS-build-system | ✅ Implemented |
-| SigmaOS-devscripts | https://github.com/AaryanSinghChauhan09/SigmaOS-devscripts | ✅ Implemented |
+| SigmaOS-devscripts | — | 🚧 Planned — repo not yet published |
 | SigmaOS-kernel | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel | ✅ Implemented |
 | SigmaOS-desktop | https://github.com/AaryanSinghChauhan09/SigmaOS-desktop | ✅ Implemented |
 

@@ -29,6 +29,6 @@ sigmaos-timesync path
 ## See Also
 - [Registry entry](Component-SigmaOS-timesync)
 
-- [SigmaOS-system-clock](https://github.com/AaryanSinghChauhan09/SigmaOS-system-clock)
-- [SigmaOS-hardware-clock](https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-clock)
-- [SigmaOS-systemd-timesyncd](https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-timesyncd)
+- SigmaOS-system-clock
+- SigmaOS-hardware-clock
+- SigmaOS-systemd-timesyncd

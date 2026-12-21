@@ -33,4 +33,4 @@ sigmaos-cgroup-manager path
 
 - [SigmaOS-systemd](https://github.com/AaryanSinghChauhan09/SigmaOS-systemd)
 - [SigmaOS-process-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-process-manager)
-- [SigmaOS-kernel-cgroups](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-cgroups)
+- SigmaOS-kernel-cgroups

@@ -37,9 +37,9 @@ This repository contains the centralized Wiki staging for SigmaOS, documenting a
 - ✅ **[SigmaOS-mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror)** — Mirror management and mirrorlist generation for SigmaOS package servers
 - ✅ **[SigmaOS-config-system](https://github.com/AaryanSinghChauhan09/SigmaOS-config-system)** — Declarative configuration system with TOML/JSON/YAML support and schema validation
 - ✅ **[SigmaOS-update-system](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system)** — Rolling release update manager with channels, notifications, and safe rollback
-- ✅ **[SigmaOS-arch-system-optimizer](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-system-optimizer)** — Post-install Arch tuning: kernel parameters, I/O scheduler, and service hardening
+- ✅ **SigmaOS-arch-system-optimizer** — Post-install Arch tuning: kernel parameters, I/O scheduler, and service hardening
 - ✅ **[SigmaOS-build-system](https://github.com/AaryanSinghChauhan09/SigmaOS-build-system)** — Reproducible build system with multi-format package generation and verification
-- ✅ **[SigmaOS-devscripts](https://github.com/AaryanSinghChauhan09/SigmaOS-devscripts)** — Developer tooling scripts for building, linting, and releasing SigmaOS components
+- ✅ **SigmaOS-devscripts** — Developer tooling scripts for building, linting, and releasing SigmaOS components
 - ✅ **[SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel)** — Custom kernel configuration and packaging with SigmaOS-specific patches
 - ✅ **[SigmaOS-desktop](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop)** — Hyprland/Wayland desktop meta-package: session, bar, notifications, and defaults
 
@@ -54,25 +54,25 @@ This repository contains the centralized Wiki staging for SigmaOS, documenting a
 
 - **[VSCode](https://github.com/AaryanSinghChauhan09/SigmaOS-vscode)** - Visual Studio Code integration
 - **[Neovim](https://github.com/AaryanSinghChauhan09/SigmaOS-neovim)** - Neovim editor integration
-- **[Kate](https://github.com/AaryanSinghChauhan09/SigmaOS-kate)** - Kate text editor
-- **[Gedit](https://github.com/AaryanSinghChauhan09/SigmaOS-gedit)** - GNOME text editor
-- **[IntelliJ IDEA](https://github.com/AaryanSinghChauhan09/SigmaOS-intellij)** - IntelliJ IDEA IDE
+- **[Kate](Component-SigmaOS-kate.md)** - Kate text editor
+- **[Gedit](Component-SigmaOS-gedit.md)** - GNOME text editor
+- **IntelliJ IDEA** - IntelliJ IDEA IDE
 
 ### Language Runtimes
 
 - **[Python](https://github.com/AaryanSinghChauhan09/SigmaOS-python)** - Python runtime and tools
 - **[Node.js](https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs)** - Node.js runtime and npm
 - **[Rust](https://github.com/AaryanSinghChauhan09/SigmaOS-rust)** - Rust toolchain
-- **[Go](https://github.com/AaryanSinghChauhan09/SigmaOS-go)** - Go toolchain
+- **[Go](Component-SigmaOS-go.md)** - Go toolchain
 - **[Java](https://github.com/AaryanSinghChauhan09/SigmaOS-java)** - Java runtime and tools
 
 ### Virtualization & Containerization
 
-- **[VirtualBox](https://github.com/AaryanSinghChauhan09/SigmaOS-virtualbox)** - VirtualBox VM manager
+- **[VirtualBox](Component-SigmaOS-virtualbox.md)** - VirtualBox VM manager
 - **[VMware](https://github.com/AaryanSinghChauhan09/SigmaOS-vmware)** - VMware Workstation
 - **[QEMU](https://github.com/AaryanSinghChauhan09/SigmaOS-qemu)** - QEMU emulator
 - **[KVM](https://github.com/AaryanSinghChauhan09/SigmaOS-kvm)** - Kernel-based VM
-- **[Podman](https://github.com/AaryanSinghChauhan09/SigmaOS-podman)** - Podman containers
+- **[Podman](Component-SigmaOS-podman.md)** - Podman containers
 
 ### Networking & Remote Access
 
@@ -97,7 +97,7 @@ This repository contains the centralized Wiki staging for SigmaOS, documenting a
 - **[PostgreSQL](https://github.com/AaryanSinghChauhan09/SigmaOS-postgresql)** - PostgreSQL database
 - **[MySQL](https://github.com/AaryanSinghChauhan09/SigmaOS-mysql)** - MySQL database
 - **[MongoDB](https://github.com/AaryanSinghChauhan09/SigmaOS-mongodb)** - MongoDB database
-- **[Redis](https://github.com/AaryanSinghChauhan09/SigmaOS-redis)** - Redis cache
+- **[Redis](Component-SigmaOS-redis.md)** - Redis cache
 - **[Elasticsearch](https://github.com/AaryanSinghChauhan09/SigmaOS-elasticsearch)** - Elasticsearch search
 - **[Grafana Loki](https://github.com/AaryanSinghChauhan09/SigmaOS-grafana-loki)** - Log aggregation
 - **[Prometheus](https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus)** - Metrics monitoring
@@ -125,7 +125,7 @@ This repository contains the centralized Wiki staging for SigmaOS, documenting a
 - **[Hadoop](https://github.com/AaryanSinghChauhan09/SigmaOS-hadoop)** - Big data processing
 - **[Snowflake](https://github.com/AaryanSinghChauhan09/SigmaOS-snowflake)** - Data warehouse
 - **[BigQuery](https://github.com/AaryanSinghChauhan09/SigmaOS-bigquery)** - Cloud data warehouse
-- **[Looker Studio](https://github.com/AaryanSinghChauhan09/SigmaOS-looker-studio)** - Data visualization
+- **Looker Studio** - Data visualization
 - **[Databricks](https://github.com/AaryanSinghChauhan09/SigmaOS-databricks)** - Data analytics
 - **[Fivetran](https://github.com/AaryanSinghChauhan09/SigmaOS-fivetran)** - Data integration
 - **[Skyvia](https://github.com/AaryanSinghChauhan09/SigmaOS-skyvia)** - Data integration
@@ -158,15 +158,15 @@ This repository contains the centralized Wiki staging for SigmaOS, documenting a
 - **[KeePass](https://github.com/AaryanSinghChauhan09/SigmaOS-keepass)** - Password manager
 - **[LangChain](https://github.com/AaryanSinghChauhan09/SigmaOS-langchain)** - LLM framework
 - **[Local Send](https://github.com/AaryanSinghChauhan09/SigmaOS-localsend)** - Local file sharing
-- **[Notepad++](https://github.com/AaryanSinghChauhan09/SigmaOS-notepad-plus-plus)** - Text editor
+- **[Notepad++](Component-SigmaOS-notepad-plus-plus.md)** - Text editor
 - **[OpenBoard](https://github.com/AaryanSinghChauhan09/SigmaOS-openboard)** - Interactive whiteboard
 - **[OpenClaw](https://github.com/AaryanSinghChauhan09/SigmaOS-openclaw)** - AI agent
 - **[Warp](https://github.com/AaryanSinghChauhan09/SigmaOS-warp)** - Terminal emulator
 
 ### Creative Tools
 
-- **[VLC](https://github.com/AaryanSinghChauhan09/SigmaOS-vlc)** - Media player
-- **[GIMP](https://github.com/AaryanSinghChauhan09/SigmaOS-gimp)** - Image editor
+- **[VLC](Component-SigmaOS-vlc.md)** - Media player
+- **[GIMP](Component-SigmaOS-gimp.md)** - Image editor
 - **[Inkscape](https://github.com/AaryanSinghChauhan09/SigmaOS-inkscape)** - Vector graphics
 - **[Darktable](https://github.com/AaryanSinghChauhan09/SigmaOS-darktable)** - Photo workflow
 - **[OBS Studio](https://github.com/AaryanSinghChauhan09/SigmaOS-obs-studio)** - Screen recording

@@ -31,6 +31,6 @@ sigmaos-hostnamectl path
 ## See Also
 - [Registry entry](Component-SigmaOS-hostnamectl)
 
-- [SigmaOS-hostname](https://github.com/AaryanSinghChauhan09/SigmaOS-hostname)
-- [SigmaOS-systemd-hostnamed](https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-hostnamed)
-- [SigmaOS-identity](https://github.com/AaryanSinghChauhan09/SigmaOS-identity)
+- SigmaOS-hostname
+- SigmaOS-systemd-hostnamed
+- SigmaOS-identity

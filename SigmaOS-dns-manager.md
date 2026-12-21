@@ -30,5 +30,5 @@ sigmaos-dns-manager path
 - [Registry entry](Component-SigmaOS-dns-manager)
 
 - [SigmaOS-network-config](https://github.com/AaryanSinghChauhan09/SigmaOS-network-config)
-- [SigmaOS-resolver](https://github.com/AaryanSinghChauhan09/SigmaOS-resolver)
+- SigmaOS-resolver
 - [SigmaOS-dhcp-client](https://github.com/AaryanSinghChauhan09/SigmaOS-dhcp-client)

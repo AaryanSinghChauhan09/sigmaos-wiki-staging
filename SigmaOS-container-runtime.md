@@ -42,6 +42,6 @@ sigmaos-container-runtime path
 ## See Also
 - [Registry entry](Component-SigmaOS-container-runtime)
 
-- [SigmaOS-podman](https://github.com/AaryanSinghChauhan09/SigmaOS-podman)
-- [SigmaOS-docker](https://github.com/AaryanSinghChauhan09/SigmaOS-docker)
-- [SigmaOS-containerd](https://github.com/AaryanSinghChauhan09/SigmaOS-containerd)
+- [SigmaOS-podman](Component-SigmaOS-podman.md)
+- [SigmaOS-docker](Component-SigmaOS-docker.md)
+- SigmaOS-containerd

@@ -32,4 +32,4 @@ sigmaos-battery-manager path
 
 - [SigmaOS-power-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-power-manager)
 - [SigmaOS-upower](https://github.com/AaryanSinghChauhan09/SigmaOS-upower)
-- [SigmaOS-acpid](https://github.com/AaryanSinghChauhan09/SigmaOS-acpid)
+- SigmaOS-acpid

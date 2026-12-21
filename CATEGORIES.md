@@ -14,22 +14,22 @@
 
 - **[VSCode](https://github.com/AaryanSinghChauhan09/SigmaOS-vscode)** - Visual Studio Code
 - **[Neovim](https://github.com/AaryanSinghChauhan09/SigmaOS-neovim)** - Neovim editor
-- **[Kate](https://github.com/AaryanSinghChauhan09/SigmaOS-kate)** - Kate text editor
-- **[Gedit](https://github.com/AaryanSinghChauhan09/SigmaOS-gedit)** - GNOME text editor
-- **[IntelliJ IDEA](https://github.com/AaryanSinghChauhan09/SigmaOS-intellij)** - IntelliJ IDE
+- **[Kate](Component-SigmaOS-kate.md)** - Kate text editor
+- **[Gedit](Component-SigmaOS-gedit.md)** - GNOME text editor
+- **IntelliJ IDEA** - IntelliJ IDE
 - **[Python](https://github.com/AaryanSinghChauhan09/SigmaOS-python)** - Python runtime
 - **[Node.js](https://github.com/AaryanSinghChauhan09/SigmaOS-nodejs)** - Node.js runtime
 - **[Rust](https://github.com/AaryanSinghChauhan09/SigmaOS-rust)** - Rust toolchain
-- **[Go](https://github.com/AaryanSinghChauhan09/SigmaOS-go)** - Go toolchain
+- **[Go](Component-SigmaOS-go.md)** - Go toolchain
 - **[Java](https://github.com/AaryanSinghChauhan09/SigmaOS-java)** - Java runtime
 
 ## Virtualization & Containerization (5 components)
 
-- **[VirtualBox](https://github.com/AaryanSinghChauhan09/SigmaOS-virtualbox)** - VirtualBox
+- **[VirtualBox](Component-SigmaOS-virtualbox.md)** - VirtualBox
 - **[VMware](https://github.com/AaryanSinghChauhan09/SigmaOS-vmware)** - VMware Workstation
 - **[QEMU](https://github.com/AaryanSinghChauhan09/SigmaOS-qemu)** - QEMU emulator
 - **[KVM](https://github.com/AaryanSinghChauhan09/SigmaOS-kvm)** - Kernel VM
-- **[Podman](https://github.com/AaryanSinghChauhan09/SigmaOS-podman)** - Podman containers
+- **[Podman](Component-SigmaOS-podman.md)** - Podman containers
 
 ## Networking & Remote Access (2 components)
 
@@ -54,7 +54,7 @@
 - **[PostgreSQL](https://github.com/AaryanSinghChauhan09/SigmaOS-postgresql)** - PostgreSQL
 - **[MySQL](https://github.com/AaryanSinghChauhan09/SigmaOS-mysql)** - MySQL
 - **[MongoDB](https://github.com/AaryanSinghChauhan09/SigmaOS-mongodb)** - MongoDB
-- **[Redis](https://github.com/AaryanSinghChauhan09/SigmaOS-redis)** - Redis
+- **[Redis](Component-SigmaOS-redis.md)** - Redis
 - **[Elasticsearch](https://github.com/AaryanSinghChauhan09/SigmaOS-elasticsearch)** - Elasticsearch
 - **[Grafana Loki](https://github.com/AaryanSinghChauhan09/SigmaOS-grafana-loki)** - Log aggregation
 - **[Prometheus](https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus)** - Metrics monitoring
@@ -142,8 +142,8 @@
 
 ## Creative Tools (7 components)
 
-- **[VLC](https://github.com/AaryanSinghChauhan09/SigmaOS-vlc)** - Media player
-- **[GIMP](https://github.com/AaryanSinghChauhan09/SigmaOS-gimp)** - Image editor
+- **[VLC](Component-SigmaOS-vlc.md)** - Media player
+- **[GIMP](Component-SigmaOS-gimp.md)** - Image editor
 - **[Inkscape](https://github.com/AaryanSinghChauhan09/SigmaOS-inkscape)** - Vector graphics
 - **[Darktable](https://github.com/AaryanSinghChauhan09/SigmaOS-darktable)** - Photo workflow
 - **[OBS Studio](https://github.com/AaryanSinghChauhan09/SigmaOS-obs-studio)** - Recording

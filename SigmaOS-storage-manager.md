@@ -34,4 +34,4 @@ sigmaos-storage-manager path
 
 - [SigmaOS-btrfs](https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs)
 - [SigmaOS-zfs](https://github.com/AaryanSinghChauhan09/SigmaOS-zfs)
-- [SigmaOS-lvm](https://github.com/AaryanSinghChauhan09/SigmaOS-lvm)
+- SigmaOS-lvm

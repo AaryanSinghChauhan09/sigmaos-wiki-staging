@@ -27,6 +27,6 @@ sigmaos-udevd path
 ## See Also
 - [Registry entry](Component-SigmaOS-udevd)
 
-- [SigmaOS-device-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-device-manager)
-- [SigmaOS-hardware-detection](https://github.com/AaryanSinghChauhan09/SigmaOS-hardware-detection)
-- [SigmaOS-hotplug](https://github.com/AaryanSinghChauhan09/SigmaOS-hotplug)
+- [SigmaOS-device-manager](Component-SigmaOS-device-manager.md)
+- SigmaOS-hardware-detection
+- SigmaOS-hotplug
