@@ -22,12 +22,14 @@ Curated index of standalone planning and design pages that are not part of the g
 - [Theming](Theming.md)
 - [PHASE3_PROGRESS](PHASE3_PROGRESS.md)
 - [REMAINING_WORK](REMAINING_WORK.md)
+- [UPGRADE_PATH](UPGRADE_PATH.md)
 - [Namcap](Namcap.md)
 - [Aurutils](Aurutils.md)
 
 ## Development plans
 
 - [DISTRO_INSPIRATION_PLAN](DISTRO_INSPIRATION_PLAN.md)
+- [WAVE2_DISTRIBUTION_GAPS](WAVE2_DISTRIBUTION_GAPS.md)
 - [FUTURE-PLAN](FUTURE-PLAN.md)
 - [REPO_CREATION_PLAN](REPO_CREATION_PLAN.md)
 - [FUTURE_COMPONENT_PLAN](FUTURE_COMPONENT_PLAN.md)
