@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Security monitor component for SigmaOS |
+| `description` | authentication-event analyzer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-monitor |
 | `engine` | security_core |
 | `category` | Security |

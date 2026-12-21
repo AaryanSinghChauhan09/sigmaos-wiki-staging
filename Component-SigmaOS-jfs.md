@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-jfs — Filesystem component for SigmaOS. |
+| `description` | JFS filesystem inspection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jfs |
 | `engine` | filesystem |
 | `category` | Filesystem |

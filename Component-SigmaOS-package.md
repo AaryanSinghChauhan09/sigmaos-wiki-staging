@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package component for SigmaOS |
+| `description` | Package metadata and repository model for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-package |
 | `engine` | sources_manager |
 | `category` | Package Management |

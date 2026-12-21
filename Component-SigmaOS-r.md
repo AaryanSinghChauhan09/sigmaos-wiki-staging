@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | R package management — DESCRIPTION parser, dependency resolution, library layout |
+| `description` | R package management: DESCRIPTION parsing, library layout, |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-r |
 | `engine` | language_runtime |
 | `category` | Languages |

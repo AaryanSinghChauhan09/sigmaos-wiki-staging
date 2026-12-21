@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Service files component for SigmaOS |
+| `description` | systemd unit file management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-service-files |
 | `engine` | common_lib |
 | `category` | Developer Tools |

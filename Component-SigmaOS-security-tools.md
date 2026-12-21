@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Security tools component for SigmaOS |
+| `description` | host security posture audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-tools |
 | `engine` | security_core |
 | `category` | Security |

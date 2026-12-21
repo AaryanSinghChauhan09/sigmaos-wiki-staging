@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal theme parser/editor — sectioned & flat formats, get/set/list/info CLI |
+| `description` | terminal color theme parser/editor |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-terminal-themes |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |

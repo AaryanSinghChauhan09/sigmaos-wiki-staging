@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Network interface component for SigmaOS |
+| `description` | real `ip(8)`-backed interface management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network-interface |
 | `engine` | net_core |
 | `category` | Network |

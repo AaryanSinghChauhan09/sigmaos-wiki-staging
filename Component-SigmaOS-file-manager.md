@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File manager component for SigmaOS |
+| `description` | File manager core - navigation, operations, previews; file registry CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager |
 | `engine` | file_manager |
 | `category` | Utilities |

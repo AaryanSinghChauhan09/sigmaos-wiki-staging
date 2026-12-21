@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | LVM model — PV/VG/LV metadata, allocation, thin pools |
+| `description` | volume-manager backend-dispatch wrapper - disk/volume CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-volume-manager |
 | `engine` | sysadmin |
 | `category` | System Services |

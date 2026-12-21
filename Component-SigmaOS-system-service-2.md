@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-system-service (archived duplicate). |
+| `description` | service lifecycle operations |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-2 |
 | `engine` | service_daemon |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-procps-ng — System Utilities component for SigmaOS. |
+| `description` | procps-ng — procps output parsers (ps, free, uptime, w, pidof/pgrep) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-procps-ng |
 | `engine` | system_utilities |
 | `category` | System Utilities |

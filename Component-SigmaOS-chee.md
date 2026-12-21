@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | chee component for SigmaOS |
+| `description` | Scaffold stub - chee component (implementation pending) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chee |
 | `engine` | web_server |
 | `category` | Web Services |

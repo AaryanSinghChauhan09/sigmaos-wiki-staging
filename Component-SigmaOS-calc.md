@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-calc — Office component for SigmaOS. |
+| `description` | A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-calc |
 | `engine` | office |
 | `category` | Office |

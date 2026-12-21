@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Mobile device detection — sysfs USB inventory merged by vid:pid |
+| `description` | mobile/phone device detection plus backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mobile |
 | `engine` | common_lib |
 | `category` | Developer Tools |

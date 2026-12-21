@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-pixel.nvim — Text Editors component for SigmaOS. |
+| `description` | A dynamic Neovim colorscheme that adapts to your terminal's color palette, inspired by the bat command-line tool's approach to color them |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pixel.nvim |
 | `engine` | text_editor |
 | `category` | Text Editors |

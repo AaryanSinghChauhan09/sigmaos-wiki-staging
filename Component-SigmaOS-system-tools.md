@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System tools component for SigmaOS |
+| `description` | system-tools — system maintenance toolkit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-tools |
 | `engine` | system_core |
 | `category` | System Services |

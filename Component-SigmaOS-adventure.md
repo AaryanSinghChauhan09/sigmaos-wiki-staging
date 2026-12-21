@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Adventure component for SigmaOS |
+| `description` | text-adventure world model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adventure |
 | `engine` | common_lib |
 | `category` | Developer Tools |

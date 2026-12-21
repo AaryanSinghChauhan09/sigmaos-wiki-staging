@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-theme-pack — Desktop/UI component for SigmaOS. |
+| `description` | Wallust-style dynamic theme engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-pack |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |

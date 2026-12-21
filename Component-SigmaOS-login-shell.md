@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-login-shell — User Management component for SigmaOS. |
+| `description` | real login-shell management (chsh-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-login-shell |
 | `engine` | user_management |
 | `category` | User Management |

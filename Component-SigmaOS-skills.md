@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Universal Agent Skill Registry and Execution Engine for SigmaOS |
+| `description` | Universal Agent Skill Registry and Execution Engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-skills |
 | `engine` | skills_registry |
 | `category` | Developer Tools |

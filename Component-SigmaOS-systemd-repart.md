@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-systemd-repart — Init System component for SigmaOS. |
+| `description` | systemd-repart — `.repart` definition parsing, GPT image writing, |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-repart |
 | `engine` | init_system |
 | `category` | Init System |

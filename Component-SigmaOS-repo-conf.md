@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | repo conf component for SigmaOS |
+| `description` | Add SigmaOS repositories to pacman.conf |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repo-conf |
 | `engine` | vcs |
 | `category` | Version Control |

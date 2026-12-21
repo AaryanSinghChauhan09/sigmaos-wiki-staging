@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-cups-filters — Printing component for SigmaOS. |
+| `description` | real CUPS filter-chain engine data + runner |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cups-filters |
 | `engine` | printing |
 | `category` | Printing |

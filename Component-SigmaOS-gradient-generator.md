@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Real SVG/CSS gradient generator — color stops, linear/radial, svg/css/stops CLI |
+| `description` | SVG/CSS gradient generation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gradient-generator |
 | `engine` | common_lib |
 | `category` | Developer Tools |

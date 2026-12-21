@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | User daemon component for SigmaOS |
+| `description` | per-user systemd unit management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemon |
 | `engine` | daemon |
 | `category` | System Services |

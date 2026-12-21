@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-systemd-mount — Init System component for SigmaOS. |
+| `description` | mount unit management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-mount |
 | `engine` | init_system |
 | `category` | Init System |

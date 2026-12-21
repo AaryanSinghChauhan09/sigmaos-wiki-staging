@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-systemd-fsck — Init System component for SigmaOS. |
+| `description` | systemd-fsck backend — filesystem check |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-fsck |
 | `engine` | init_system |
 | `category` | Init System |

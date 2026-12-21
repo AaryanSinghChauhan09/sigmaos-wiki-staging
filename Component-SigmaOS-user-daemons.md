@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | User daemons component for SigmaOS |
+| `description` | fleet-wide per-user daemon inventory |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemons |
 | `engine` | daemon |
 | `category` | System Services |

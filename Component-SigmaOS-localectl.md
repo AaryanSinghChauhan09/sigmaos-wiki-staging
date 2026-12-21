@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | localectl component for SigmaOS |
+| `description` | Locale and keyboard configuration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-localectl |
 | `engine` | internationalization |
 | `category` | i18n |

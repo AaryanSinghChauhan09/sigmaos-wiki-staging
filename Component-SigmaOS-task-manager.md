@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Task manager component for SigmaOS |
+| `description` | Desktop task/process manager model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-task-manager |
 | `engine` | sysadmin |
 | `category` | System Services |

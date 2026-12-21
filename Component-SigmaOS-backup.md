@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backup component for SigmaOS |
+| `description` | Backup/snapshot manager for SigmaOS user data |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-backup |
 | `engine` | backup |
 | `category` | Utilities |

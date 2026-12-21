@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Nemo file manager component for SigmaOS |
+| `description` | Nemo file manager component port |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nemo |
 | `engine` | sysadmin |
 | `category` | System Services |

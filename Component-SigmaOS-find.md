@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | semantic file search component for SigmaOS |
+| `description` | Local, on-device semantic file search for SigmaOS. Press `SUPER + CTRL + G`, describe what |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-find |
 | `engine` | common_lib |
 | `category` | Developer Tools |

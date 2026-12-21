@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Oh My Zsh model — .zshrc settings, plugins/themes, prompt escape tokenizer |
+| `description` | oh-my-zsh framework manager - backend dispatch over system zsh installs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-oh-my-zsh |
 | `engine` | shell_framework |
 | `category` | Utilities |

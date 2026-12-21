@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-night-light — Desktop component for SigmaOS. |
+| `description` | real night-light control via `gsettings` |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-night-light |
 | `engine` | desktop |
 | `category` | Desktop |

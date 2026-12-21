@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ceph — Cloud component for SigmaOS. |
+| `description` | ceph.conf parser and cluster config manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ceph |
 | `engine` | cloud |
 | `category` | Cloud |

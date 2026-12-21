@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Gliff component for SigmaOS |
+| `description` | gliff is a remote desktop for Hyprland. It shows the Hyprland session of |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gliff |
 | `engine` | common_lib |
 | `category` | Developer Tools |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Storage component for SigmaOS |
+| `description` | Models block devices, volume management, partition tables, |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-storage |
 | `engine` | common_lib |
 | `category` | Developer Tools |

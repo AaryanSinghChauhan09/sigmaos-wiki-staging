@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-flamegraph — Observability component for SigmaOS. |
+| `description` | folded-stack parser & SVG renderer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flamegraph |
 | `engine` | observability |
 | `category` | Observability |

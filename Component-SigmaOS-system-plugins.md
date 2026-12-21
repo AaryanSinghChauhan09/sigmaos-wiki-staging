@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System plugins component for SigmaOS |
+| `description` | system-plugins — plugin manifest discovery and registry resolution |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-plugins |
 | `engine` | system_core |
 | `category` | System Services |

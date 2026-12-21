@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Security core component for SigmaOS |
+| `description` | security posture assessment |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-core |
 | `engine` | security_core |
 | `category` | Security |

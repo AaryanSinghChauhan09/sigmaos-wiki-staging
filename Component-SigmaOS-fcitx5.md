@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-fcitx5 — Localization component for SigmaOS. |
+| `description` | fcitx5 input-method framework inspector |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fcitx5 |
 | `engine` | localization |
 | `category` | Localization |

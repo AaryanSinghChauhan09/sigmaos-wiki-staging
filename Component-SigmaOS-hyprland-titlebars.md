@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-hyprland-titlebars — Desktop component for SigmaOS. |
+| `description` | Scaffold stub - Hyprland titlebar/border component (implementation pending) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hyprland-titlebars |
 | `engine` | window_manager |
 | `category` | Desktop |

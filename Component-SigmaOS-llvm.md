@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | LLVM compiler toolchain component for SigmaOS. |
+| `description` | systemd-style rule file parser - match+action tokens, fail-fast validation, deterministic render |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-llvm |
 | `engine` | compiler_toolchain |
 | `category` | Compilers |

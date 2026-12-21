@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-user-quota — User Management component for SigmaOS. |
+| `description` | userspace per-user disk-usage accounting with |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-quota |
 | `engine` | user_management |
 | `category` | User Management |

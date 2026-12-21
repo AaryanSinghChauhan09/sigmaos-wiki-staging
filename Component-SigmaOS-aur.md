@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | AUR (Arch User Repository) integration component for SigmaOS |
+| `description` | AUR (Arch User Repository) helper - PKGBUILD retrieval and build orchestration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aur |
 | `engine` | aur_helper |
 | `category` | Utilities |

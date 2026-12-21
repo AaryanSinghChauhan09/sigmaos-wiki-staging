@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Application call component for SigmaOS |
+| `description` | launch desktop applications |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-application-call |
 | `engine` | common_lib |
 | `category` | Developer Tools |

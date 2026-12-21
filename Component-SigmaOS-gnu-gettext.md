@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-gnu-gettext — Localization component for SigmaOS. |
+| `description` | GNU MO (machine object) catalog parser |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-gettext |
 | `engine` | localization |
 | `category` | Localization |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-etc-group — User Management component for SigmaOS. |
+| `description` | /etc/group management (groupadd/groupmod/gpasswd) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-etc-group |
 | `engine` | user_management |
 | `category` | User Management |

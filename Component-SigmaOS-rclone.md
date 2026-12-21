@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-rclone — Backup component for SigmaOS. |
+| `description` | rclone backend-dispatch wrapper - cloud storage sync CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rclone |
 | `engine` | backup |
 | `category` | Backup |

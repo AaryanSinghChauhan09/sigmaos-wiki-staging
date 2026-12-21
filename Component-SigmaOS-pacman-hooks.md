@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pacman hooks component for SigmaOS |
+| `description` | pacman hook scripts - install/upgrade transaction triggers |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-hooks |
 | `engine` | package_hooks |
 | `category` | Package Management |

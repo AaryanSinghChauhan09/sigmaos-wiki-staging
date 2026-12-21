@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | pacstrap component for SigmaOS |
+| `description` | Install packages to new system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacstrap |
 | `engine` | package_manager |
 | `category` | Userland |

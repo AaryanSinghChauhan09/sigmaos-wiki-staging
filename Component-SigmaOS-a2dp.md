@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-a2dp — Multimedia component for SigmaOS. |
+| `description` | Bluetooth A2DP codec and profile management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-a2dp |
 | `engine` | multimedia |
 | `category` | Multimedia |

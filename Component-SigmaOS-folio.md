@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-folio — File Manager component for SigmaOS. |
+| `description` | Files (`folio`) is SigmaOS's file manager. It's one quiet window that follows your SigmaOS theme and language, works from the keyboard, a |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-folio |
 | `engine` | file_manager |
 | `category` | File Manager |

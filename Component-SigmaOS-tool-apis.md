@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Tool APIs component for SigmaOS |
+| `description` | freedesktop D-Bus activation service registry |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tool-apis |
 | `engine` | common_lib |
 | `category` | Developer Tools |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Art component for SigmaOS |
+| `description` | image asset identification and basic analysis |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-art |
 | `engine` | common_lib |
 | `category` | Developer Tools |

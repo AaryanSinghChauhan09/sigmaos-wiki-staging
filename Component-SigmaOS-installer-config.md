@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | installer config component for SigmaOS |
+| `description` | SigmaOS installer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-installer-config |
 | `engine` | cloud_provider |
 | `category` | Cloud |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-system-service (archived duplicate). |
+| `description` | system-service-4 — systemd unit file inspection and verification |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-4 |
 | `engine` | service_daemon |
 | `category` | System Services |

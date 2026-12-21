@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Security utility component for SigmaOS |
+| `description` | credential-hash inspection utilities |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-utility |
 | `engine` | security_core |
 | `category` | Security |

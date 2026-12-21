@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-mdns — Networking component for SigmaOS. |
+| `description` | real mDNS/Avahi service discovery |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mdns |
 | `engine` | networking |
 | `category` | Networking |

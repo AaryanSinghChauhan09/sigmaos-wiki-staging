@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-aether — Desktop/UI component for SigmaOS. |
+| `description` | Aether - visual theming app: wallpaper color extraction (median-cut palette) applied as desktop-wide themes (Wails) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aether |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |

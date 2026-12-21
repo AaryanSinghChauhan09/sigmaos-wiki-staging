@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Part of SigmaOS multi-repository architecture |
+| `description` | Cinnamon screensaver/lock component port |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-screensaver |
 | `engine` | screensaver |
 | `category` | Desktop/UI |

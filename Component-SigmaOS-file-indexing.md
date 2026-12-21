@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-file-indexing — Desktop component for SigmaOS. |
+| `description` | locate/mlocate database inspector |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-file-indexing |
 | `engine` | desktop |
 | `category` | Desktop |

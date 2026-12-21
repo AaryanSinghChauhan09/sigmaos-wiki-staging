@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | 3D renderer component for SigmaOS |
+| `description` | minimal software rasterizer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-3d-renderer |
 | `engine` | common_lib |
 | `category` | Developer Tools |

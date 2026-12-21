@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-windows-vm — Virtualization component for SigmaOS. |
+| `description` | Try SigmaOS for Windows - Windows VM guest image tooling and qualification |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-windows-vm |
 | `engine` | virtualization |
 | `category` | Virtualization |

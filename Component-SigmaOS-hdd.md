@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | HDD component for SigmaOS |
+| `description` | real disk inventory and health (smartctl/lsblk) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hdd |
 | `engine` | common_lib |
 | `category` | Developer Tools |

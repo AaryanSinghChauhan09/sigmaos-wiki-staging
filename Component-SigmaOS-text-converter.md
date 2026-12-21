@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Text converter — charset registry, UTF-16/32 codecs, markup convert |
+| `description` | text-converter backend-dispatch wrapper - document conversion CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-text-converter |
 | `engine` | common_lib |
 | `category` | Developer Tools |

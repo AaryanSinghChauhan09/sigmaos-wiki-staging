@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firmware component for SigmaOS |
+| `description` | firmware interfaces and detection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firmware |
 | `engine` | common_lib |
 | `category` | Developer Tools |

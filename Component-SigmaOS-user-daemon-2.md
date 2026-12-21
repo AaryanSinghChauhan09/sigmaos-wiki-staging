@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-user-daemon (stub removal 2026-12-08). |
+| `description` | user manager runtime inspection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-daemon-2 |
 | `engine` | service_daemon |
 | `category` | System Services |

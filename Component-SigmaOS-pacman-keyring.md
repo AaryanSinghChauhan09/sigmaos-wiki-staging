@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | pacman keyring component for SigmaOS |
+| `description` | pacman keyring management - key import, trust, and listing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-keyring |
 | `engine` | keyring_manager |
 | `category` | Package Management |

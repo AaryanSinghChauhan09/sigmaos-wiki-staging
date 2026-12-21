@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Startup manager — boot/startup application inventory plus dispatch |
+| `description` | XDG autostart inventory and audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-startup-manager |
 | `engine` | sysadmin |
 | `category` | System Services |

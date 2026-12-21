@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ttfx — Terminal component for SigmaOS. |
+| `description` | Terminal text effects - pipe text through a single static binary and pick an effect |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ttfx |
 | `engine` | terminal_tool |
 | `category` | Terminal |

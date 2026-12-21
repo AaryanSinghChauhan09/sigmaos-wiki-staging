@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pluggable tool registry — Tool trait, dispatch, builtins (echo/env/time/uuid), call accounting |
+| `description` | pluggable tool registry and dispatcher |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tool-call |
 | `engine` | common_lib |
 | `category` | Developer Tools |

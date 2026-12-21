@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-s6-supervision — Init System component for SigmaOS. |
+| `description` | s6-supervision — s6/s6-rc service-directory model plus backend |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-s6-supervision |
 | `engine` | init_system |
 | `category` | Init System |

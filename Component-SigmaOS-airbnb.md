@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Airbnb component for SigmaOS |
+| `description` | iCalendar (RFC 5545) parser for booking/lodging |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-airbnb |
 | `engine` | common_lib |
 | `category` | Developer Tools |

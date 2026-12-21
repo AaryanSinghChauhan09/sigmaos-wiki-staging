@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-systemd-timers — Init System component for SigmaOS. |
+| `description` | systemd .timer unit parsing + scheduling |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-timers |
 | `engine` | init_system |
 | `category` | Init System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Application APIs 2 component for SigmaOS |
+| `description` | live D-Bus name-ownership audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-application-apis-2 |
 | `engine` | common_lib |
 | `category` | Developer Tools |

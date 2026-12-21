@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Application APIs component for SigmaOS |
+| `description` | freedesktop D-Bus API inventory |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-application-apis |
 | `engine` | common_lib |
 | `category` | Developer Tools |

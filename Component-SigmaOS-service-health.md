@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-service-health — Init System component for SigmaOS. |
+| `description` | systemd service health monitoring |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-service-health |
 | `engine` | init_system |
 | `category` | Init System |

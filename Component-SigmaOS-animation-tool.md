@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Animation tool component for SigmaOS |
+| `description` | real desktop animation settings |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-animation-tool |
 | `engine` | common_lib |
 | `category` | Developer Tools |

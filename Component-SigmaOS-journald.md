@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-journald — Observability component for SigmaOS. |
+| `description` | journald — journalctl output parsers (short/iso/json/verbose) and |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-journald |
 | `engine` | observability |
 | `category` | Observability |

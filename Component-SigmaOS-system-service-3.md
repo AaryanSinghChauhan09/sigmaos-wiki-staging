@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-system-service (stub removal 2026-12-08). |
+| `description` | service journal/log access |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-service-3 |
 | `engine` | service_daemon |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-dhcp-relay — Networking component for SigmaOS. |
+| `description` | DHCP relay management via dnsmasq |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dhcp-relay |
 | `engine` | networking |
 | `category` | Networking |

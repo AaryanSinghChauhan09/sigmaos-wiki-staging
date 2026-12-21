@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Arch chroot environment component for SigmaOS |
+| `description` | Faithful port of the GNU coreutils chroot(1) support core: |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chroot |
 | `engine` | environment_manager |
 | `category` | Utilities |

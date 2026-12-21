@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-esp — Boot component for SigmaOS. |
+| `description` | EFI System Partition manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-esp |
 | `engine` | boot |
 | `category` | Boot |
