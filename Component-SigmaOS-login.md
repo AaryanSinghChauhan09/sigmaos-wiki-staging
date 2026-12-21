@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-login — User Management component for SigmaOS, inspired by Debian login. |
+| `description` | Login/session component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-login |
 | `engine` | user_management |
 | `category` | User Management |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-package-manager — Package Management component for SigmaOS, inspired by Debian gnome-software. |
+| `description` | Package backend API with pacman and Debian-compatible APT adapters and a transaction engine. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager |
 | `engine` | sources_manager |
 | `category` | Package Management |

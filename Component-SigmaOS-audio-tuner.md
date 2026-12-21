@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-audio-tuner — System Services component for SigmaOS, inspired by Debian gtune. |
+| `description` | Audio tuning utilities for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner |
 | `engine` | audio_tuner |
 | `category` | System Services |

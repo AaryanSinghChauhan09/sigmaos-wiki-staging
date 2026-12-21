@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-theme-registry — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks. |
+| `description` | Theme registry & index |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry |
 | `engine` | theme_marketplace |
 | `category` | Desktop/UI |
