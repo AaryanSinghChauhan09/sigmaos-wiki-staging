@@ -74,6 +74,7 @@ harnesses):**
 | dpkg-gencontrol | dpkg-gencontrol | verified |
 | dpkg-maintscript-helper | dpkg-maintscript-helper 1.22.6 | 103/103 |
 | dpkg-mergechangelogs | dpkg-mergechangelogs 1.22.6 | 60/60 |
+| dpkg-gensymbols | dpkg-gensymbols 1.22.6 | 82/82 |
 | dpkg-name | dpkg-name | verified |
 | dpkg-realpath | dpkg-realpath | 51/51 |
 | dpkg-repack | dpkg-repack 1.52 | 113/114 (only `--version` branding) |
@@ -93,7 +94,6 @@ first; reuse sibling port patterns):
       `dpkg-genchanges`-era fixtures.
 - [ ] `SigmaOS-dpkg-shlibs` — no installed reference.
 - [ ] `SigmaOS-dpkg-genchanges` — 1197 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-gensymbols` — 746 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-buildpackage` — 623 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-source` — 872 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-scan` — 884 LOC exists; needs pass.
