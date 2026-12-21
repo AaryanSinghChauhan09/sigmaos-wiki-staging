@@ -11,7 +11,7 @@ of `SigmaOS-*` component repositories sits around both.
 - **Download**: the shipping images are the rolling releases on
   [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases)
   — `sigmaos-rolling` (Arch, BIOS + UEFI, split `.part` assets —
-  reassemble with `scripts/reassemble-iso.sh`; a Secure-Boot-signed
+  reassemble with `scripts/reassemble-iso.sh` in SigmaOS-ISO; a Secure-Boot-signed
   variant and CA cert are included when signing succeeds) and
   `sigmaos-debian-rolling` (Debian trixie).
 - **Install**: Arch track — boot the ISO and run `sigmaos-install`
