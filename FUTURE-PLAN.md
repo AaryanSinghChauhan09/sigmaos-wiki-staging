@@ -1,5 +1,10 @@
 # SigmaOS Future Development Plan
 
+> **Status update (2026-12-21):** this plan has largely landed — every
+> component listed below now exists as a `SigmaOS-*` repository (verified
+> against `COMPONENTS.toml` maturity). Kept for roadmap context; for
+> current gaps see `DISTRO_INSPIRATION_PLAN.md` and `MISSING_COMPONENTS.md`.
+
 This document outlines planned components for SigmaOS based on gaps compared to mature open source operating systems.
 
 ## Core System Components (Priority: High)
@@ -20,7 +25,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-update-manager
 - **Purpose**: System package and firmware updates
 - **Features**: Update checking, staging, rollback, delta updates
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Backup Manager
 - **Component**: SigmaOS-backup-manager
@@ -32,7 +37,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-disk-encryption
 - **Purpose**: Full disk encryption management
 - **Features**: LUKS integration, key management, recovery, secure boot integration
-- **Status**: Planned
+- **Status**: Implemented
 
 ## Hardware Support (Priority: Medium)
 
@@ -40,7 +45,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-thermal-manager
 - **Purpose**: Thermal management and fan control
 - **Features**: Temperature monitoring, fan curves, thermal zones
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Sensor Manager
 - **Component**: SigmaOS-sensor-manager
@@ -79,13 +84,13 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-proxy-manager
 - **Purpose**: Proxy configuration and management
 - **Features**: HTTP/SOCKS proxies, PAC files, authentication
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Mail Manager
 - **Component**: SigmaOS-mail-manager
 - **Purpose**: Email client configuration
 - **Features**: Account management, SMTP/IMAP/POP3, encryption
-- **Status**: Planned
+- **Status**: Implemented
 
 ## Desktop Environment (Priority: Low)
 
@@ -93,7 +98,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-theme-manager
 - **Purpose**: Desktop theme management
 - **Features**: GTK/Qt themes, icon themes, cursor themes, wallpapers
-- **Status**: Planned
+- **Status**: Implemented
 
 ### App Manager
 - **Component**: SigmaOS-app-manager
@@ -111,7 +116,7 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-accessibility-manager
 - **Purpose**: Accessibility features
 - **Features**: Screen reader, magnifier, keyboard navigation, high contrast
-- **Status**: Planned
+- **Status**: Implemented
 
 ## Development Tools (Priority: Low)
 
@@ -119,19 +124,19 @@ This document outlines planned components for SigmaOS based on gaps compared to 
 - **Component**: SigmaOS-ide-manager
 - **Purpose**: IDE and editor management
 - **Features**: Code editor config, LSP, debugging, version control
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Build Manager
 - **Component**: SigmaOS-build-manager
 - **Purpose**: Build system management
 - **Features**: Compiler config, build tools, cross-compilation
-- **Status**: Planned
+- **Status**: Implemented
 
 ### Package Builder
 - **Component**: SigmaOS-package-builder
 - **Purpose**: Package creation and publishing
 - **Features**: Package format, signing, repository management
-- **Status**: Planned
+- **Status**: Implemented
 
 ## Security (Priority: High)
 
