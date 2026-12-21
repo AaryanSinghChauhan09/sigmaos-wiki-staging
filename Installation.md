@@ -54,6 +54,26 @@ With `SIGMAOS_ENCRYPT=luks`, `p2` becomes a LUKS2 container; the installer
 writes `/etc/crypttab` and adds the `encrypt` mkinitcpio hook. The boot
 chain asks for the passphrase on every boot.
 
+## Debian track (preview)
+
+SigmaOS also ships a Debian-derived edition built on Debian **trixie**
+via live-build, with a preseeded Debian installer and a signed
+`trixie-sigmaos` apt overlay. This track is **preview** — the release
+gates in [Remaining Work](./REMAINING_WORK) (installer e2e, overlay
+publish, GPG custody) are still open, so treat images as evaluation
+builds, not releases.
+
+- Image + build: `SigmaOS-ISO` (`iso/debian-live/`,
+  `scripts/build_debian_live.sh`, `debian-live-build.yml`).
+- Package overlay: `SigmaOS-pkgs-deb` (reprepro `trixie-sigmaos` +
+  `-security` suites).
+- Install path: boot the live image → Debian installer (d-i) with the
+  shipped preseed → installed system uses `apt`/`dpkg` with the
+  `trixie-sigmaos` suite enabled.
+- Migration notes for Debian users live in the umbrella wiki:
+  `SigmaOS.wiki` → *Coming from Debian* and *Debian edition parity
+  checklist*.
+
 ## After install
 
 - User is created with sudo; tty1 autologin is enabled for console
