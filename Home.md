@@ -12,6 +12,7 @@
 - [Development Log](./Development-Log) — Running log of milestones, fixes, and verification evidence
 - [Hardware Support](./Hardware-Support) — Evidence-based hardware test matrix
 - [Distro Comparison](./Distro-Comparison) — How SigmaOS compares to Arch, Omarchy, Debian, and Linux Mint
+- [Remaining Work & Next Steps](./REMAINING_WORK) — Prioritized backlog: Debian-track release gates, dpkg/apt parity queue, fleet breadth (start here)
 - [Linux & BSD Future Architecture Plan](./FUTURE_LINUX_BSD_PLAN) — Next-generation OS capabilities & roadmap
 - [Plans & design notes index](./Plans-and-Design-Index.md) — standalone planning pages for future components and design notes
 

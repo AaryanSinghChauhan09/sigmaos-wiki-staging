@@ -1,85 +1,137 @@
-# SigmaOS Remaining Work Plan
+# SigmaOS — Remaining Work & Next Steps
 
-## Completed (2026-12-02)
+> Single authoritative backlog for contributors and AI agents. Ordered by
+> release impact (Debian/Mint-style release criteria first, then parity
+> sweeps, then breadth). Each item names the owning repo and the
+> verification command — pick the top unchecked item and work it.
+>
+> Last refreshed: 2026-12-21. Regenerate rather than append; mark items
+> done by deleting them and noting the evidence in `Development-Log`.
 
-### Wiki Coverage
-- 100% wiki coverage achieved (607 components documented)
-- All component categories covered: system, data science, graphics, media, office, ETL/BI, VPN, packaging, security
+## How to use this page
 
-### Security
-- Removed test secrets from SigmaOS-kernel password_manager
-- Security audit completed for hardcoded credentials
+1. Take the first unchecked item in the highest priority section.
+2. Work in the named `SigmaOS-*` repo on `main` (feature branch only if
+   tests are needed; merge after green).
+3. Run that repo's gates before committing: `cargo build`, `cargo test`,
+   `cargo clippy --all-targets -- -D warnings`, `cargo fmt --check`
+   (or the repo's documented equivalents).
+4. For parity items, differential-test against the real upstream binary —
+   stdout/stderr/rc and generated artifacts must be byte-identical.
+5. Log the result in `Development-Log.md` and update this page.
 
-### Rolling Release
-- Removed 14 legacy tags from SigmaOS-ISO
-- Only sigmaos-rolling tag remains as required
+---
 
-### New Components (16 repos)
-**Pushed to GitHub:**
-- SigmaOS-r, SigmaOS-krita, SigmaOS-ffmpeg, SigmaOS-audacity, SigmaOS-evolution, SigmaOS-talend
+## P0 — Debian-track release gates
 
-**Pushed (rate limit cleared):**
-- SigmaOS-appimage, SigmaOS-osquery, SigmaOS-openvpn, SigmaOS-wireguard, SigmaOS-tailscale, SigmaOS-writer, SigmaOS-impress, SigmaOS-base, SigmaOS-math
+The Debian edition is the next shippable artifact. Gate order follows
+`SigmaOS-meta/STATUS.md` ("Debian-edition readiness"):
 
-### Interconnectivity
-- tools-sigmaos.sh added to all local repos
-- Cross-component integration enabled
+- [ ] **ISO installer e2e green** — `SigmaOS-ISO` `debian-installer-e2e`
+      QEMU job must pass unattended install → filesystem verify →
+      installed-system boot on `main`.
+- [ ] **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos`
+      + `-security` via reprepro with GPG-signed `InRelease`, served over
+      HTTPS and referenced by `SIGMAOS_DEB_REPO_URL`.
+- [ ] **GPG custody + reproducibility** — release/signing keys held by
+      maintainers (not CI secrets alone); reproducible double-build
+      SHA-256 match verified.
+- [ ] **`.deb` lintian sweep stays green** — every `scripts/build-deb.sh`
+      repo passes lintian (changelog, conffiles, stripped binaries,
+      copyright `License-Reference`). Fleet sweep done 2026-12; keep it
+      green as components change.
+- [ ] **Upgrade path documented** — point-release/snapshot pinning story;
+      `sigmaos-changelog` feeds `debian/changelog` for dpkg tooling.
+- [ ] **Arch-track ISO rebuild** — `SigmaOS-ISO` boot fixes (syslinux
+      COM32 paths, initramfs storage modules, pacman hooks) are committed
+      but the ISO has not been rebuilt since; run
+      `scripts/build_archiso.sh --docker` then QEMU-verify BIOS+UEFI.
+- [ ] **Secure Boot signing** — sign the live ISO's `efiboot.img` with the
+      release key (blocked on key custody, see above).
 
-### Repository Hygiene
-- LICENSE, .gitignore, AGENTS.md, COMPONENT.toml, README.md, docs/ added to repos missing them
+## P1 — Debian userland parity sweep (active)
 
-## Blocked Items (Require User Action)
+Faithful ports of Debian tools, differential-verified against the real
+binaries. Reusable ports already exist for `Dpkg::Control`/`Deps`/
+`Checksums`/`File::Find`/perl-`$!` semantics across the verified set —
+copy the patterns, don't reinvent.
 
-### 1. GitHub Account Transfer — RESOLVED
-All repos are now under `AaryanSinghChauhan09`. Zero private repos remain (verified via API).
+**Verified vs upstream (18 components, byte-identical differential
+harnesses):**
 
-### 2. Repo Deletion — RESOLVED
-`delete_repo` scope granted. Deleted 13 "oma-" prefixed empty duplicate repos on GitHub AND locally, plus 6 other empty archived shells (cards-checkmate-dup, m1n1-done, site-crt2, omarchy-pkgs-sigmaos, omarchy-plugin-marketplace-tools, omachee-plugin-marketplace-tools). Unarchived SigmaOS-linux-mint (real component, tests pass).
+| Component | Reference | Scenarios |
+|---|---|---|
+| dpkg-architecture | dpkg-architecture 1.22.6 | 375/375 |
+| dpkg-buildapi | dpkg-buildapi 1.22.6 | 265/265 |
+| dpkg-buildflags | dpkg-buildflags 1.22.6 | 100/100 + 375 env/table cases |
+| dpkg-buildtree | dpkg-buildtree | verified |
+| dpkg-checkbuilddeps | dpkg-checkbuilddeps | 185/185 |
+| dpkg-deb | dpkg-deb 1.22.6 | verified |
+| dpkg-distaddfile | dpkg-distaddfile | 22/22 |
+| dpkg-divert | dpkg-divert | verified |
+| dpkg-gencontrol | dpkg-gencontrol | verified |
+| dpkg-name | dpkg-name | verified |
+| dpkg-realpath | dpkg-realpath | 51/51 |
+| dpkg-repack | dpkg-repack 1.52 | 113/114 (only `--version` branding) |
+| dpkg-scanpackages | dpkg-scanpackages 1.22.6 | ~200 scenarios |
+| dpkg-scansources | dpkg-scansources 1.22.6 | 118/118 |
+| dpkg-split | dpkg-split 1.22.6 | ~180 scenarios |
+| dpkg-statoverride | dpkg-statoverride | verified |
+| dpkg-trigger | dpkg-trigger | verified |
+| dpkg-vendor | dpkg-vendor | 37/37 |
 
-### 3. GitHub Rate Limit — RESOLVED
-All repos pushed. Kernel fallback variants complete: kernel-ubuntu, kernel-rocky, kernel-rhel, kernel-suse, kernel-nixos, kernel-mint (12 kernel-* repos total).
+**Remaining queue** (pick in this order — smallest/most self-contained
+first; reuse sibling port patterns):
 
-## Remaining Principles to Address
+- [ ] `SigmaOS-dpkg-genbuilddeps` — no upstream binary on this host;
+      verify against Debian source semantics.
+- [ ] `SigmaOS-dpkg-md5sums` — same, no installed reference; may need
+      `dpkg-genchanges`-era fixtures.
+- [ ] `SigmaOS-dpkg-shlibs` — no installed reference.
+- [ ] `SigmaOS-dpkg-maintscript-helper` — real binary exists; 1183 LOC
+      already, needs differential pass.
+- [ ] `SigmaOS-dpkg-mergechangelogs` — 1653 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-genchanges` — 969 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-gensymbols` — 629 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-buildpackage` — 557 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-source` — 798 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-scan` — 819 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-parsechangelog` — 3088 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-query` — 4487 LOC exists; needs pass (largest).
+- [ ] `SigmaOS-dpkg-shlibdeps` — 2258 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-genbuildinfo` — 2277 LOC exists; needs pass.
 
-### High Priority
-1. **Fallback systems** - Add support for Debian, Mint, openSUSE Slowroll, RHEL, Rocky Linux, Ubuntu
-2. **Swappable components** - Setup system for swapping kernel, init, display server, DE, packages, WMs, package managers, bootloaders, configs
-3. **Logging system** - Centralized logging for all components
-4. **Update system** - Software updating program like Linux distros
-5. **Support program** - Software support program like Linux distros
+**apt family audit** — 30 `SigmaOS-apt-*`/`SigmaOS-aptdaemon` repos exist;
+verification status not yet swept. Audit each against the installed
+`apt`/`apt-cache`/`apt-get` tool it mirrors and record results here.
 
-### Medium Priority
-6. **Tests** - Add tests to 288 repos missing them
-7. **Cross-compilation** - Support for multiple architectures
-8. **Cross-platform** - Windows, macOS compatibility
-9. **Driver model** - Plug-and-play driver architecture
-10. **Virtual memory** - Memory abstraction and management
+## P2 — Fleet breadth
 
-### Low Priority
-11. **Game engines** - Unity, Unreal, Godot integration
-12. **Specialized tools** - CAD, 3D, video editing, audio production
-13. **Enterprise tools** - Business intelligence, data warehousing
-14. **Development tools** - IDEs, debuggers, profilers
+- [ ] **Tests** — repos without `tests/` or with thin coverage; prioritize
+      components on the Debian-track release path (ISO, pkgs-deb,
+      changelog, live-installer).
+- [ ] **`.deb` overlay completeness** — every shipped component needs a
+      working `scripts/build-deb.sh` producing a lintian-clean package.
+- [ ] **Component `.wiki.git` bootstrap** — per-repo wiki git repos are
+      uninitialized fleet-wide; requires one-time GitHub web-UI wiki
+      creation per repo (maintainer action).
+- [ ] **Cross-compilation** — `SigmaOS-build-system` targets exist;
+      verify multi-arch package builds on the Debian track.
+- [ ] **Driver model** — plug-and-play driver architecture (long-term;
+      see `FUTURE_LINUX_BSD_PLAN`).
 
-## Next Steps
+## P3 — Long-term / research
 
-1. **Immediate:** None — all repos pushed to GitHub.
+- Game engines (Unity/Unreal/Godot integration), specialized creative
+  tools, enterprise/BI tooling, IDE/debugger/profiler suite — see
+  `FUTURE_COMPONENT_PLAN` and `FUTURE_LINUX_BSD_PLAN`.
+- `sigpkg` and the custom microkernel remain research tracks — never the
+  host package authority or shipped kernel.
 
-2. **Completed this session:**
-   - Deleted 19 empty/duplicate repos (13 oma-*, 6 archived shells)
-   - Unarchived SigmaOS-linux-mint
-   - Untracked target/ artifacts in 20 repos
-   - Implemented [fallbacks] resolution in SigmaOS-system-profile
-   - Added cross-compilation targets to SigmaOS-build-system
-   - Added support lifecycle to SigmaOS-update-system
-   - Added mirror ranking/best-selection to SigmaOS-mirror
-   - Merged/cleaned all local branches (single main per repo)
-   - Implement fallback systems for other distros
-   - Add centralized logging system
-   - Implement swappable component system
+## Superseded notes (2026-12-02 archive)
 
-3. **Long Term:**
-   - Add tests to all repos
-   - Implement cross-compilation support
-   - Add driver model
-   - Implement virtual memory abstraction
+Earlier items already resolved: GitHub account transfer, `oma-*` repo
+cleanup (13 deleted), empty-shell archival (6), rate-limit push backlog,
+`tools-sigmaos.sh` fleet interconnect, LICENSE/AGENTS/COMPONENT.toml
+boilerplate rollout, system-profile fallback resolution, mirror ranking,
+single-`main` branch hygiene. See `Development-Log-Archive` for detail.
