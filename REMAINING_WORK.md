@@ -119,7 +119,15 @@ harnesses against the installed tools, reusing the dpkg port patterns.
       working `scripts/build-deb.sh` producing a lintian-clean package.
 - [ ] **Component `.wiki.git` bootstrap** — per-repo wiki git repos are
       uninitialized fleet-wide; requires one-time GitHub web-UI wiki
-      creation per repo (maintainer action).
+      creation per repo (maintainer action). Verified 2026-12-21: even the
+      connector repo's own wiki (`SigmaOS.wiki.git`, 6,500+ pages pushed)
+      only partially serves — `Component-*`, `Components`, `CATEGORIES`,
+      `Competitor-*`, `Agent-*`, `Architecture` pages resolve, but
+      `SigmaOS-*` hand pages, `Fleet-Status`, `development-guidelines`,
+      `contributing`, `boot-loader`, `build-system` all redirect to the
+      wiki home. Opening the Wiki tab once in the web UI while logged in
+      is the known fix (GitHub lazy-materialises wikis); until then,
+      treat `sigmaos-wiki-staging` + repo `docs/` as canonical.
 - [ ] **Cross-compilation** — `SigmaOS-build-system` targets exist;
       verify multi-arch package builds on the Debian track.
 - [ ] **Driver model** — plug-and-play driver architecture (long-term;
