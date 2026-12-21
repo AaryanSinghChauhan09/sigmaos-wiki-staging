@@ -1,5 +1,8 @@
 # Repository Creation Plan
 
+> **Snapshot (2026-11-25):** kept for history — the quota blocker was
+> resolved and all planned repos have since been created/published.
+
 ## Status
 
 - **Total SigmaOS wiki component dirs**: 271 (2026-11-25 snapshot)

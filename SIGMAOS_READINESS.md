@@ -1,5 +1,11 @@
 # SigmaOS Readiness Status
 
+> **Note (2026-12-21):** this is a dated snapshot (2026-12-01). The fleet
+> has since grown to ~1,950 `SigmaOS-*` repos and gained a second,
+> Debian-trixie-based track (`iso/debian-live/`, `SigmaOS-pkgs-deb`).
+> For current state see `REMAINING_WORK.md`, `Component-Inventory.md`,
+> and `DISTRO_INSPIRATION_PLAN.md`.
+
 **Date**: 2026-12-01
 **Workspace**: /home/aaryansinghchauhan/sigmaos-work
 **Total Repositories**: 516 SigmaOS component repositories
