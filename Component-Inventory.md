@@ -16,7 +16,7 @@ Full inventory of all implemented SigmaOS components. Last updated to reflect Wa
 | SigmaOS-update-system | Rust | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-update-system) |
 | SigmaOS-arch-system-optimizer | Bash | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-system-optimizer) |
 | SigmaOS-build-system | Rust | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-build-system) |
-| SigmaOS-devscripts | Bash/Python | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-devscripts) |
+| SigmaOS-devscripts | Bash/Python | 🚧 Planned — repo not yet published | — |
 | SigmaOS-kernel | Makefile/Bash | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel) |
 | SigmaOS-desktop | Bash/TOML | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop) |
 | SigmaOS-theme | Rust/CSS | ✅ Implemented | [link](https://github.com/AaryanSinghChauhan09/SigmaOS-theme) |
@@ -41,7 +41,7 @@ Full inventory of all implemented SigmaOS components. Last updated to reflect Wa
 - **Status**: ✅ Implemented
 - **Cross-references**:
   - `consumes`: SigmaOS-config-system (writes initial config), SigmaOS-desktop (applies theme)
-  - `consumed_by`: SigmaOS-ISO (bundled in live environment), SigmaOS-installer
+  - `consumed_by`: SigmaOS-ISO (bundled in live environment), SigmaOS-installer (planned)
 
 ### SigmaOS-repo
 
@@ -115,10 +115,10 @@ Full inventory of all implemented SigmaOS components. Last updated to reflect Wa
 
 ### SigmaOS-devscripts
 
-- **GitHub**: https://github.com/AaryanSinghChauhan09/SigmaOS-devscripts
+- **GitHub**: not yet published (planned)
 - **Description**: Collection of developer scripts for building, linting, formatting, and releasing SigmaOS components. Analogous to Debian's `devscripts` package — wraps common tasks behind consistent entry points.
 - **Language**: Bash / Python
-- **Status**: ✅ Implemented
+- **Status**: 🚧 Planned — no repository published yet; equivalent CI helpers currently live in `SigmaOS-meta/scripts/`
 - **Cross-references**:
   - `consumes`: SigmaOS-build-system (triggers builds), SigmaOS-repo (triggers repo-update)
   - `consumed_by`: CI workflows across all SigmaOS component repositories
