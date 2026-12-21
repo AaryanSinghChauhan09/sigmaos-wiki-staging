@@ -42,10 +42,10 @@ The Debian edition is the next shippable artifact. Gate order follows
       green as components change.
 - [ ] **Upgrade path documented** — point-release/snapshot pinning story;
       `sigmaos-changelog` feeds `debian/changelog` for dpkg tooling.
-- [ ] **Arch-track ISO rebuild** — `SigmaOS-ISO` boot fixes (syslinux
-      COM32 paths, initramfs storage modules, pacman hooks) are committed
-      but the ISO has not been rebuilt since; run
-      `scripts/build_archiso.sh --docker` then QEMU-verify BIOS+UEFI.
+- [x] **Arch-track ISO rebuild** — DONE: `build-iso.yml` run
+      50652451618 (2026-12-20, `build_archiso.sh --docker` on `main`
+      post-boot-fixes) succeeded; `boot-smoke.yml` run 50655975017
+      QEMU-verified BIOS+UEFI green.
 - [ ] **Secure Boot signing** — sign the live ISO's `efiboot.img` with the
       release key (blocked on key custody, see above).
 
