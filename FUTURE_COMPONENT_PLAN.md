@@ -1,19 +1,19 @@
 # SigmaOS Future Component Plan
 
-When GitHub repository creation quota is exhausted, future components should be planned based on other Linux/BSD distributions.
+Future components are planned based on other Linux/BSD distributions. (GitHub repo-creation quota has since recovered — the blocker now is implementation, not quota.)
 
 ## Identified Missing Components
 
 Based on comparison with Arch, Debian, Mint, openSUSE Slowroll, RHEL, Rocky Linux, and Ubuntu:
 
 ### Locale and Timezone Management
-- **Current Status**: SigmaOS-locale repository creation blocked by quota
+- **Current Status**: Planned — repository not yet created (not yet in `COMPONENTS.toml`)
 - **Inspiration**: Debian `locale-gen`, Arch `localectl`, Ubuntu `timedatectl`
 - **Plan**: Add locale management to existing SigmaOS-scheduler or SigmaOS-shell components
 - **Alternative**: Use systemd-localed integration
 
 ### Disk Management
-- **Current Status**: SigmaOS-disk repository creation blocked by quota
+- **Current Status**: Planned — declared in `COMPONENTS.toml`, repository pending publication
 - **Inspiration**: Arch `fdisk`, `parted`, `lsblk`, Debian `parted`, RHEL `blivet`
 - **Plan**: Enhance existing SigmaOS-VFS or SigmaOS-storage components
 - **Alternative**: Use existing storage management in SigmaOS-ISO installer
@@ -59,14 +59,14 @@ Based on comparison with Arch, Debian, Mint, openSUSE Slowroll, RHEL, Rocky Linu
 2. **Add features to SigmaOS-ISO** that can be extracted later
 3. **Use SigmaOS-main connector registry** for component coordination
 4. **Document temporary implementations** in Wiki staging
-5. **Plan for quota refill** to create dedicated repositories
+5. **Plan dedicated repositories** once implementations are ready to publish
 
-## Quota Recovery
+## Repository Creation
 
-When GitHub repository quota refills:
-1. Create dedicated repositories for blocked components
-2. Migrate temporary implementations from staging
-3. Update interconnections and Wiki pages
+GitHub repo-creation quota has recovered; remaining steps when an implementation is ready:
+1. Create the dedicated repository (`SigmaOS-*` naming, public, GPL-3.0-or-later)
+2. Migrate the implementation out of staging/consolidated suites
+3. Update interconnections (`COMPONENTS.toml`, `depends_on`) and Wiki pages
 4. Push to GitHub with proper commit messages
 
 ## Priority Order

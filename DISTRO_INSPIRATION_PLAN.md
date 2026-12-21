@@ -1,7 +1,8 @@
 # Distro Inspiration Plan
 
-Per project policy: when GitHub repo-creation quota is exhausted,
-plan new components inspired by other Linux/BSD distros.
+New components are planned inspired by other Linux/BSD distros.
+(GitHub repo-creation quota has recovered; planned components are now
+blocked on implementation, not publication.)
 
 ## Adoptable mechanisms
 
