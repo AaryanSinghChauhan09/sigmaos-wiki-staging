@@ -2,6 +2,17 @@
 
 When GitHub repository creation quota resets, the following queued and next-phase SigmaOS component repositories will be published and integrated.
 
+> **Status update (2026-12-21):** quota recovered and the bulk of this
+> queue is published (~1,942 `SigmaOS-*` repos live). Of the 85 component
+> names referenced below, most now exist locally and on GitHub. Still
+> unpublished: `SigmaOS-astrodon`, `SigmaOS-renweb`, `SigmaOS-spark`,
+> `SigmaOS-wxwidgets` (registry-declared, pending publication) and
+> `SigmaOS-chromely`, `SigmaOS-eel`, `SigmaOS-lazarus`, `SigmaOS-native`,
+> `SigmaOS-reactnative-desktop`, `SigmaOS-revery`, `SigmaOS-saucer`,
+> `SigmaOS-swing`, `SigmaOS-tauri-v2`, `SigmaOS-ultralight`,
+> `SigmaOS-una-platform`, `SigmaOS-vaadin`, `SigmaOS-webview`,
+> `SigmaOS-wxpython` (never implemented — remain roadmap items).
+
 ## Phase 1: Immediate Queue (Locally Built, Tested & Committed)
 
 78 locally verified `SigmaOS-*` repositories (`cargo test --offline` passing, `#![forbid(unsafe_code)]`, 4+ AAA tests, `tools-sigmaos.sh` v2.1, `COMPONENT.toml`, `AGENTS.md`, `README.md` with `## See Also`) are queued in `push_all_no_remote.sh`:
