@@ -40,8 +40,10 @@ The Debian edition is the next shippable artifact. Gate order follows
       repo passes lintian (changelog, conffiles, stripped binaries,
       copyright `License-Reference`). Fleet sweep done 2026-12; keep it
       green as components change.
-- [ ] **Upgrade path documented** — point-release/snapshot pinning story;
-      `sigmaos-changelog` feeds `debian/changelog` for dpkg tooling.
+- [x] **Upgrade path documented** — `UPGRADE_PATH.md` (2026-12-21):
+      per-track upgrade models, Debian pocket/snapshot pinning,
+      unattended-upgrades security origin, changelog pipeline; remaining
+      mechanism gaps linked to `WAVE2_DISTRIBUTION_GAPS.md`.
 - [x] **Arch-track ISO rebuild** — DONE: `build-iso.yml` run
       50652451618 (2026-12-20, `build_archiso.sh --docker` on `main`
       post-boot-fixes) succeeded; `boot-smoke.yml` run 50655975017
