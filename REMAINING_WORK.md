@@ -88,18 +88,18 @@ first; reuse sibling port patterns):
 - [ ] `SigmaOS-dpkg-md5sums` — same, no installed reference; may need
       `dpkg-genchanges`-era fixtures.
 - [ ] `SigmaOS-dpkg-shlibs` — no installed reference.
-- [ ] `SigmaOS-dpkg-maintscript-helper` — real binary exists; 1183 LOC
+- [ ] `SigmaOS-dpkg-maintscript-helper` — real binary exists; 1195 LOC
       already, needs differential pass.
-- [ ] `SigmaOS-dpkg-mergechangelogs` — 1653 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-genchanges` — 969 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-gensymbols` — 629 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-buildpackage` — 557 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-source` — 798 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-scan` — 819 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-parsechangelog` — 3088 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-query` — 4487 LOC exists; needs pass (largest).
-- [ ] `SigmaOS-dpkg-shlibdeps` — 2258 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-genbuildinfo` — 2277 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-mergechangelogs` — 1665 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-genchanges` — 1197 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-gensymbols` — 746 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-buildpackage` — 623 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-source` — 872 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-scan` — 884 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-parsechangelog` — 3776 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-query` — 5227 LOC exists; needs pass (largest).
+- [ ] `SigmaOS-dpkg-shlibdeps` — 2443 LOC exists; needs pass.
+- [ ] `SigmaOS-dpkg-genbuildinfo` — 2774 LOC exists; needs pass.
 
 **apt family audit** — 30 `SigmaOS-apt-*`/`SigmaOS-aptdaemon` repos exist;
 verification status not yet swept. Audit each against the installed
