@@ -58,7 +58,7 @@ binaries. Reusable ports already exist for `Dpkg::Control`/`Deps`/
 `Checksums`/`File::Find`/perl-`$!` semantics across the verified set —
 copy the patterns, don't reinvent.
 
-**Verified vs upstream (19 components, byte-identical differential
+**Verified vs upstream (20 components, byte-identical differential
 harnesses):**
 
 | Component | Reference | Scenarios |
@@ -74,6 +74,7 @@ harnesses):**
 | dpkg-gencontrol | dpkg-gencontrol | verified |
 | dpkg-maintscript-helper | dpkg-maintscript-helper 1.22.6 | 103/103 |
 | dpkg-mergechangelogs | dpkg-mergechangelogs 1.22.6 | 60/60 |
+| dpkg-genchanges | dpkg-genchanges 1.22.6 | 75/75 |
 | dpkg-gensymbols | dpkg-gensymbols 1.22.6 | 82/82 |
 | dpkg-name | dpkg-name | verified |
 | dpkg-realpath | dpkg-realpath | 51/51 |
@@ -93,7 +94,6 @@ first; reuse sibling port patterns):
 - [ ] `SigmaOS-dpkg-md5sums` — same, no installed reference; may need
       `dpkg-genchanges`-era fixtures.
 - [ ] `SigmaOS-dpkg-shlibs` — no installed reference.
-- [ ] `SigmaOS-dpkg-genchanges` — 1197 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-buildpackage` — 623 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-source` — 872 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-scan` — 884 LOC exists; needs pass.
