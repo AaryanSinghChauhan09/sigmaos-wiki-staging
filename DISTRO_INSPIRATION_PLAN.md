@@ -61,7 +61,9 @@ All five wave-1 candidates exist as live repos (`SigmaOS-pkg-solver`,
 ## Wave 2 candidates (verified gaps, 2026-12-21)
 
 These mechanisms are named in the inspiration sections above but have
-no dedicated SigmaOS implementation yet:
+no dedicated SigmaOS implementation yet. Full implementation plans —
+data model, repo touchpoints, tests, explicit scope cuts — live in
+[`WAVE2_DISTRIBUTION_GAPS.md`](WAVE2_DISTRIBUTION_GAPS.md).
 
 1. **Phased updates** (Debian) — percentage-based rollout of updates so
    a bad package reaches only a fraction of machines first. No `phased`
