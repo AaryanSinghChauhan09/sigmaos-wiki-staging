@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux cgit component for SigmaOS |
+| `description` | SigmaOS-archlinux-cgit — Messaging component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cgit |
 | `engine` | messaging |
 | `category` | Messaging |

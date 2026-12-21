@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux patch component for SigmaOS |
+| `description` | SigmaOS-archlinux-patch — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-patch |
 | `engine` | component |
 | `category` | Components |

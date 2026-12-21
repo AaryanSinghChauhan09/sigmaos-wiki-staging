@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  boot_config component for SigmaOS |
+| `description` | SigmaOS-boot_config — System Services component for SigmaOS, inspired by kernel cmdline. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boot_config |
 | `engine` | kernel_core |
 | `category` | System Services |

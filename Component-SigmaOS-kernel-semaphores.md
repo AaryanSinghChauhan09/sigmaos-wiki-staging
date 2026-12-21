@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  kernel semaphores component for SigmaOS |
+| `description` | SigmaOS-kernel-semaphores — Kernel component for SigmaOS, inspired by Linux kernel. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-semaphores |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

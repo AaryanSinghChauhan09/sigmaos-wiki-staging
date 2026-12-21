@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux veracrypt component for SigmaOS |
+| `description` | SigmaOS-archlinux-veracrypt — Components component for SigmaOS, inspired by Debian veracrypt. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-veracrypt |
 | `engine` | component |
 | `category` | Components |

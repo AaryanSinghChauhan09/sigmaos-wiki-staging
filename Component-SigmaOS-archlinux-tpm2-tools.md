@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux tpm2 tools component for SigmaOS |
+| `description` | SigmaOS-archlinux-tpm2-tools — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-tools |
 | `engine` | component |
 | `category` | Components |

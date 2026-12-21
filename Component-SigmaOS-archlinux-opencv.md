@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux opencv component for SigmaOS |
+| `description` | SigmaOS-archlinux-opencv — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-opencv |
 | `engine` | component |
 | `category` | Components |

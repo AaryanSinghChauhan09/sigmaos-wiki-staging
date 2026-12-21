@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  bar_widgets component for SigmaOS |
+| `description` | SigmaOS-bar_widgets — Utilities component for SigmaOS, inspired by polybar. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bar_widgets |
 | `engine` | plugin_registry |
 | `category` | Utilities |

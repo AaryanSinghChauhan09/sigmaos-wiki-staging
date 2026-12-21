@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux cryptsetup component for SigmaOS |
+| `description` | SigmaOS-archlinux-cryptsetup — Messaging component for SigmaOS, inspired by Debian cryptsetup. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-cryptsetup |
 | `engine` | messaging |
 | `category` | Messaging |

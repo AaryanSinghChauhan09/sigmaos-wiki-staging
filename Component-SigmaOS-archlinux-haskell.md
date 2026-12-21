@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux haskell component for SigmaOS |
+| `description` | SigmaOS-archlinux-haskell — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-haskell |
 | `engine` | component |
 | `category` | Components |

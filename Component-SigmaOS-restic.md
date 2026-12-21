@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  restic component for SigmaOS |
+| `description` | SigmaOS-restic — Backup component for SigmaOS, inspired by Debian restic. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-restic |
 | `engine` | backup |
 | `category` | Backup |

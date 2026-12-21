@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | continue check |
+| `description` | SigmaOS-continue-check — Developer Tools component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-continue-check |
 | `engine` | common_lib |
 | `category` | Developer Tools |

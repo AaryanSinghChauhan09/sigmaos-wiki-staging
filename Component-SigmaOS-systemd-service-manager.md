@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd service manager component for SigmaOS |
+| `description` | SigmaOS-systemd-service-manager — Utilities component for SigmaOS, inspired by Debian systemd. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-service-manager |
 | `engine` | service_manager |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux enpass component for SigmaOS |
+| `description` | SigmaOS-archlinux-enpass — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-enpass |
 | `engine` | component |
 | `category` | Components |

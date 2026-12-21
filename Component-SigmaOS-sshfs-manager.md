@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  sshfs manager component for SigmaOS |
+| `description` | SigmaOS-sshfs-manager — Applications component for SigmaOS, inspired by SigmaOS-sshfs-manager. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sshfs-manager |
 | `engine` | app_integration |
 | `category` | Applications |

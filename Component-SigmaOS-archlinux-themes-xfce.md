@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux themes xfce component for SigmaOS |
+| `description` | SigmaOS-archlinux-themes-xfce — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-xfce |
 | `engine` | component |
 | `category` | Components |

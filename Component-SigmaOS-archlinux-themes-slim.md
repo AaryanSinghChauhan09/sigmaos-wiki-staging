@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux themes slim component for SigmaOS |
+| `description` | SigmaOS-archlinux-themes-slim — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-themes-slim |
 | `engine` | component |
 | `category` | Components |

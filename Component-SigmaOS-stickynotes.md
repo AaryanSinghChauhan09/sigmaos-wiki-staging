@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  stickynotes component for SigmaOS |
+| `description` | SigmaOS-stickynotes — Applications component for SigmaOS, inspired by Sticky Notes. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-stickynotes |
 | `engine` | app_integration |
 | `category` | Applications |

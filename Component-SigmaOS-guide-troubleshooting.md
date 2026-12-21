@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  guide troubleshooting component for SigmaOS |
+| `description` | SigmaOS-guide-troubleshooting — Documentation component for SigmaOS, inspired by Debian yelp. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-guide-troubleshooting |
 | `engine` | docs_site |
 | `category` | Documentation |

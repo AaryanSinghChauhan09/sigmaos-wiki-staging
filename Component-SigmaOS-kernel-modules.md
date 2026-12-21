@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  kernel modules component for SigmaOS |
+| `description` | SigmaOS-kernel-modules — Kernel component for SigmaOS, inspired by kmod. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-modules |
 | `engine` | common_lib |
 | `category` | Kernel |

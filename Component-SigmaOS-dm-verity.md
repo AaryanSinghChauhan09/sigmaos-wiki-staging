@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dm-verity |
+| `description` | SigmaOS-dm-verity — Filesystem component for SigmaOS, inspired by Linux kernel dm-verity. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dm-verity |
 | `engine` | filesystem |
 | `category` | Filesystem |

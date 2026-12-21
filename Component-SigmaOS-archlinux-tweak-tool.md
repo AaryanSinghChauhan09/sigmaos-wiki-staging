@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux tweak tool component for SigmaOS |
+| `description` | SigmaOS-archlinux-tweak-tool — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tweak-tool |
 | `engine` | component |
 | `category` | Components |

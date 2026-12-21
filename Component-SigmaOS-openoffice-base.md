@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  openoffice base component for SigmaOS |
+| `description` | SigmaOS-openoffice-base — Office component for SigmaOS, inspired by OpenOffice. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-base |
 | `engine` | office |
 | `category` | Office |

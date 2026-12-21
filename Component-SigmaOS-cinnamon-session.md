@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  cinnamon session component for SigmaOS |
+| `description` | SigmaOS-cinnamon-session — System Services component for SigmaOS, inspired by Debian cinnamon-session. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-session |
 | `engine` | session_manager |
 | `category` | System Services |

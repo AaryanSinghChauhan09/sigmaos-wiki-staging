@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  screenshot component for SigmaOS |
+| `description` | SigmaOS-screenshot — Applications component for SigmaOS, inspired by Debian flameshot. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-screenshot |
 | `engine` | app_integration |
 | `category` | Applications |

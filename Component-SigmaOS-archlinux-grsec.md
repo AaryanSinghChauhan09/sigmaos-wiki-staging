@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux grsec component for SigmaOS |
+| `description` | SigmaOS-archlinux-grsec — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-grsec |
 | `engine` | component |
 | `category` | Components |

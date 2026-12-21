@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux selinux component for SigmaOS |
+| `description` | SigmaOS-archlinux-selinux — Components component for SigmaOS, inspired by Debian selinux-basics. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-selinux |
 | `engine` | component |
 | `category` | Components |

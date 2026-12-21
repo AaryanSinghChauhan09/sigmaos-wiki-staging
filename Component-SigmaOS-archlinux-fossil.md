@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux fossil component for SigmaOS |
+| `description` | SigmaOS-archlinux-fossil — Components component for SigmaOS, inspired by Debian Fossil. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-fossil |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  zenmap component for SigmaOS |
+| `description` | SigmaOS-zenmap — Applications component for SigmaOS, inspired by Zenmap GUI scanner. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zenmap |
 | `engine` | app_integration |
 | `category` | Applications |

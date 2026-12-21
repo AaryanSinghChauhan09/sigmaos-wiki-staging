@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  duplicity component for SigmaOS |
+| `description` | SigmaOS-duplicity — Storage component for SigmaOS, inspired by Debian duplicity. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-duplicity |
 | `engine` | storage |
 | `category` | Storage |

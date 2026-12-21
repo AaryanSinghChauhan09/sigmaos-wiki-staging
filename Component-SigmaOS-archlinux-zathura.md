@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux zathura component for SigmaOS |
+| `description` | SigmaOS-archlinux-zathura — Components component for SigmaOS, inspired by Debian Zathura. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-zathura |
 | `engine` | component |
 | `category` | Components |

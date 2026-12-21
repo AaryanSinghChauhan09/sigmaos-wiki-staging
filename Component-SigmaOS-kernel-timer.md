@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  kernel timer component for SigmaOS |
+| `description` | SigmaOS-kernel-timer — Kernel component for SigmaOS, inspired by Linux kernel. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-timer |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

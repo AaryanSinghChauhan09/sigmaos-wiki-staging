@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  ai assistant component for SigmaOS |
+| `description` | SigmaOS-ai-assistant — Science component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ai-assistant |
 | `engine` | scientific |
 | `category` | Science |

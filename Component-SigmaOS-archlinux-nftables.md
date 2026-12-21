@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux nftables component for SigmaOS |
+| `description` | SigmaOS-archlinux-nftables — Components component for SigmaOS, inspired by Debian nftables. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-nftables |
 | `engine` | component |
 | `category` | Components |

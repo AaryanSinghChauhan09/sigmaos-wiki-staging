@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  gvfs nfs component for SigmaOS |
+| `description` | SigmaOS-gvfs-nfs — Applications component for SigmaOS, inspired by gvfs NFS backend. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-nfs |
 | `engine` | app_integration |
 | `category` | Applications |

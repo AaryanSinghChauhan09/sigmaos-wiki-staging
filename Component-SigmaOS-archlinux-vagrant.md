@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux vagrant component for SigmaOS |
+| `description` | SigmaOS-archlinux-vagrant — Components component for SigmaOS, inspired by Debian Vagrant. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-vagrant |
 | `engine` | component |
 | `category` | Components |

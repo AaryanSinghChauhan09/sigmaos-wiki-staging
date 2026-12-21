@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux okular component for SigmaOS |
+| `description` | SigmaOS-archlinux-okular — Components component for SigmaOS, inspired by Debian Okular. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-okular |
 | `engine` | component |
 | `category` | Components |

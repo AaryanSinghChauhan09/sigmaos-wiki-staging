@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  gvfs smb component for SigmaOS |
+| `description` | SigmaOS-gvfs-smb — Applications component for SigmaOS, inspired by gvfs SMB backend. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-smb |
 | `engine` | app_integration |
 | `category` | Applications |

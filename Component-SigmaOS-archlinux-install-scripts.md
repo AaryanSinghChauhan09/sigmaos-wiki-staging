@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux install scripts component for SigmaOS |
+| `description` | SigmaOS-archlinux-install-scripts — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-install-scripts |
 | `engine` | component |
 | `category` | Components |

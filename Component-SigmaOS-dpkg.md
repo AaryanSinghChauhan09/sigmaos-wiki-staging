@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  dpkg component for SigmaOS |
+| `description` | SigmaOS-dpkg — Package Management component for SigmaOS, inspired by Debian dpkg. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg |
 | `engine` | package_manager |
 | `category` | Package Management |

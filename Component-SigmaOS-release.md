@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | test |
+| `description` | SigmaOS-release — DevOps component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-release |
 | `engine` | build_ci |
 | `category` | DevOps |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  theme marketplace component for SigmaOS |
+| `description` | SigmaOS-theme-marketplace — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-marketplace |
 | `engine` | theme_marketplace |
 | `category` | Desktop/UI |

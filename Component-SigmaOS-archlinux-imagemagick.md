@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux imagemagick component for SigmaOS |
+| `description` | SigmaOS-archlinux-imagemagick — Components component for SigmaOS, inspired by Debian ImageMagick. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-imagemagick |
 | `engine` | component |
 | `category` | Components |

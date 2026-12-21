@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  archlinux hsm keyring component for SigmaOS |
+| `description` | SigmaOS-archlinux-hsm-keyring — Components component for SigmaOS, inspired by Debian gnome-keyring. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-hsm-keyring |
 | `engine` | component |
 | `category` | Components |

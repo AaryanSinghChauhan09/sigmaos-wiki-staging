@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | crun |
+| `description` | SigmaOS-crun — Virtualization component for SigmaOS, inspired by Debian crun. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-crun |
 | `engine` | virtualization |
 | `category` | Virtualization |

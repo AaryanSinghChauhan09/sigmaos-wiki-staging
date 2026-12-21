@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  openoffice impress component for SigmaOS |
+| `description` | SigmaOS-openoffice-impress — Office component for SigmaOS, inspired by OpenOffice Impress. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-impress |
 | `engine` | office |
 | `category` | Office |

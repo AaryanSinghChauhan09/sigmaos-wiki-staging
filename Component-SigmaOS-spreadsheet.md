@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  spreadsheet component for SigmaOS |
+| `description` | SigmaOS-spreadsheet — Creative component for SigmaOS, inspired by Debian LibreOffice Calc. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-spreadsheet |
 | `engine` | spreadsheet |
 | `category` | Creative |

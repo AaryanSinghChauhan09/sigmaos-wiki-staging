@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  kernel security hooks component for SigmaOS |
+| `description` | SigmaOS-kernel-security-hooks — Kernel component for SigmaOS, inspired by Linux kernel LSM. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-security-hooks |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

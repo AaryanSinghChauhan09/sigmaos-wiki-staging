@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  display manager component for SigmaOS |
+| `description` | SigmaOS-display-manager — Desktop/UI component for SigmaOS, inspired by Debian gdm3. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager |
 | `engine` | greeter |
 | `category` | Desktop/UI |
