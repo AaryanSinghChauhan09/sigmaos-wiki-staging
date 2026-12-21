@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-bios-boot — Boot component for SigmaOS. |
+| `description` | UEFI boot-entry management via `efibootmgr` |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bios-boot |
 | `engine` | boot |
 | `category` | Boot |

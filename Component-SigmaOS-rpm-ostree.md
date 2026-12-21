@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-rpm-ostree — Declarative Config component for SigmaOS. |
+| `description` | rpm-ostree — ostree deployment model + backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rpm-ostree |
 | `engine` | declarative_config |
 | `category` | Declarative Config |

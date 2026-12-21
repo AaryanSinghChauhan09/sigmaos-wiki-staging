@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kernel-diagnostics — Kernel component for SigmaOS. |
+| `description` | kernel ring-buffer analysis |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-diagnostics |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

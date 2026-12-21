@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-betteroffice-sheets — Office component for SigmaOS. |
+| `description` | BetterOffice Sheets: sparse cell grid with formula evaluation stubs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-sheets |
 | `engine` | office |
 | `category` | Office |

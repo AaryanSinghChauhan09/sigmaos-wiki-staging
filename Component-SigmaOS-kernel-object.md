@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kernel-object — Kernel component for SigmaOS. |
+| `description` | kernel-object multicall CLI - backend dispatch over system tools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-object |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

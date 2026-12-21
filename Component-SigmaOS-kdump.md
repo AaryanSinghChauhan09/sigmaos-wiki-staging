@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kdump — Kernel component for SigmaOS. |
+| `description` | kdump/kexec crash kernel inspection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kdump |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

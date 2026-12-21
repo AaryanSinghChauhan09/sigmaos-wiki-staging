@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-virsh — Virtualization component for SigmaOS, inspired by Debian libvirt. |
+| `description` | virsh multicall CLI - backend dispatch over system tools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-virsh |
 | `engine` | virtualization |
 | `category` | Virtualization |

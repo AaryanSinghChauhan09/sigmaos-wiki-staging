@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ipc-shm — Kernel component for SigmaOS. |
+| `description` | SysV/POSIX shared memory inspection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ipc-shm |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS iLoveIMG — Image processing component |
+| `description` | iLoveIMG image processing library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iloveimg |
 | `engine` | image_graphics |
 | `category` | Graphics |

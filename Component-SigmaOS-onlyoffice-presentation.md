@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | onlyoffice presentation component |
+| `description` | OnlyOffice presentation library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-presentation |
 | `engine` | component |
 | `category` | Components |

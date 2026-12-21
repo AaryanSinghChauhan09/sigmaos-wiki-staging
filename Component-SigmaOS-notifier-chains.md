@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-notifier-chains — Kernel component for SigmaOS. |
+| `description` | notifier-chains — notification routing engine plus backend dispatch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-notifier-chains |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-agetty — User Management component for SigmaOS, inspired by Debian util-linux. |
+| `description` | terminal getty — spawns a login session on a tty |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-agetty |
 | `engine` | user_management |
 | `category` | User Management |

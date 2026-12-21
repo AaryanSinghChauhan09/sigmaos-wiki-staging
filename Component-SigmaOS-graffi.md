@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-graffi — Platform component for SigmaOS. |
+| `description` | graffi multicall CLI - backend dispatch over system tools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-graffi |
 | `engine` | gui_toolkit |
 | `category` | Platform |

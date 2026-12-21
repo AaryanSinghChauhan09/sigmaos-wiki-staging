@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | onlyoffice spreadsheet component |
+| `description` | OnlyOffice spreadsheet library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-spreadsheet |
 | `engine` | component |
 | `category` | Components |

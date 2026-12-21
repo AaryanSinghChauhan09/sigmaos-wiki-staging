@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kernel-memory-accounting — Kernel component for SigmaOS. |
+| `description` | real kernel memory accounting |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-memory-accounting |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

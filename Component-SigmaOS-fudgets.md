@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-fudgets — Platform component for SigmaOS. |
+| `description` | fudgets multicall CLI - backend dispatch over system tools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fudgets |
 | `engine` | gui_toolkit |
 | `category` | Platform |

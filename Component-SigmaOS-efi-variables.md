@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-efi-variables — Boot component for SigmaOS. |
+| `description` | EFI variable store inspector |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-efi-variables |
 | `engine` | boot |
 | `category` | Boot |

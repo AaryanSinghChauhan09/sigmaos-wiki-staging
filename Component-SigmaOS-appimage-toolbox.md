@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-appimage (stub removal 2026-12-08). |
+| `description` | Ordered execution plan: validated steps executed fail-fast, first error aborts |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-appimage-toolbox |
 | `engine` | image_graphics |
 | `category` | Graphics |

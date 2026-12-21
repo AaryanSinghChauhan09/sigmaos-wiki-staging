@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Error types for the state component |
+| `description` | Rust implementation of `archlinux/state`: the git packaging repository |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-state |
 | `engine` | meta_concept |
 | `category` | Documentation |

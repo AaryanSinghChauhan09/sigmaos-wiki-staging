@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS libadwaita — GNOME modern UI library integration |
+| `description` | libadwaita GNOME modern UI library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libadwaita |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

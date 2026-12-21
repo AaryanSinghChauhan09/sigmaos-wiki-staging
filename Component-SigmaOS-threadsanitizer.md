@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ThreadSanitizer model — report parsing, suppression files |
+| `description` | threadsanitizer multicall CLI - backend dispatch over system tools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-threadsanitizer |
 | `engine` | development |
 | `category` | Development |

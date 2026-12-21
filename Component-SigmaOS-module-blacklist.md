@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-module-blacklist — Kernel component for SigmaOS. |
+| `description` | real kernel module blacklist management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-module-blacklist |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

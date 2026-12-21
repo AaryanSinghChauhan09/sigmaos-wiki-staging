@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-hrtimer — Kernel component for SigmaOS. |
+| `description` | high-resolution timer diagnostics |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hrtimer |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

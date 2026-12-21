@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-dm-integrity — Filesystem component for SigmaOS, inspired by Debian IMA. |
+| `description` | device-mapper integrity target inspector |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dm-integrity |
 | `engine` | filesystem |
 | `category` | Filesystem |

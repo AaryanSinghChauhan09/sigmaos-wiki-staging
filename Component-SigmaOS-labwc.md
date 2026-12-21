@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-labwc — Desktop component for SigmaOS. |
+| `description` | labwc multicall CLI - backend dispatch over system tools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-labwc |
 | `engine` | desktop |
 | `category` | Desktop |

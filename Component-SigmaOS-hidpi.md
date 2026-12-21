@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-hidpi — Desktop component for SigmaOS, inspired by libinput. |
+| `description` | HiDPI scaling audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hidpi |
 | `engine` | desktop |
 | `category` | Desktop |

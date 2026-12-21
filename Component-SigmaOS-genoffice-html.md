@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS GenOffice — HTML authoring component |
+| `description` | GenOffice HTML authoring library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-html |
 | `engine` | office |
 | `category` | Office |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS GenOffice — Spreadsheet component |
+| `description` | GenOffice spreadsheet library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-sheet |
 | `engine` | office |
 | `category` | Office |

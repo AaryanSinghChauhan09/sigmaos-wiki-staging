@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Error types for the official-images component |
+| `description` | Rust implementation of `archlinux/official-images`: Arch's fork of |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-official-images |
 | `engine` | image_graphics |
 | `category` | Graphics |

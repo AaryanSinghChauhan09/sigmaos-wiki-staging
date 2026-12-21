@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-gpui-kit — Platform component for SigmaOS. |
+| `description` | Parses component manifests (`.ui`/`.component` files with |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gpui-kit |
 | `engine` | gui_toolkit |
 | `category` | Platform |

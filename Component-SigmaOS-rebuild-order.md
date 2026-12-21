@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Error types for the rebuild-order component |
+| `description` | Rebuild-order graph computation, ported from `archlinux/arch-rebuild-order` |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-order |
 | `engine` | build_ci |
 | `category` | DevOps |

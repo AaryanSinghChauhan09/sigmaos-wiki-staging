@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Error types for the linux component |
+| `description` | Rust implementation of `archlinux/linux`: the SigmaOS kernel |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux |
 | `engine` | distribution |
 | `category` | Linux |

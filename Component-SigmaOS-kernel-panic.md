@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kernel-panic — Kernel component for SigmaOS. |
+| `description` | panic/oops record detection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-panic |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

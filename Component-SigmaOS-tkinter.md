@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Tkinter Python GUI toolkit integration |
+| `description` | Primary interpreter/launcher present |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tkinter |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

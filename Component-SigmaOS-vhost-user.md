@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-vhost-user — Virtualization component for SigmaOS. |
+| `description` | vhost-user multicall CLI - backend dispatch over system tools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vhost-user |
 | `engine` | virtualization |
 | `category` | Virtualization |

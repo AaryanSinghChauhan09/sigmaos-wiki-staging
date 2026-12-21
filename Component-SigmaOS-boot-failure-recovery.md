@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-boot-failure-recovery — Boot component for SigmaOS. |
+| `description` | boot health diagnostics |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boot-failure-recovery |
 | `engine` | boot |
 | `category` | Boot |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Apache ecosystem RDBMS connectors & analytics bridges for SigmaOS |
+| `description` | RDBMS Apache integrations library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-apache |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-rcu-sync — Kernel component for SigmaOS. |
+| `description` | RCU subsystem status |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rcu-sync |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

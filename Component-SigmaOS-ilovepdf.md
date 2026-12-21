@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS iLovePDF — PDF manipulation component |
+| `description` | iLovePDF manipulation library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ilovepdf |
 | `engine` | app_integration |
 | `category` | Applications |

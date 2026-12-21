@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-rt-scheduler — Kernel component for SigmaOS. |
+| `description` | real-time scheduling policy inspector |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rt-scheduler |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

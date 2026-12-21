@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-genoffice-sheets — SigmaOS component. |
+| `description` | GenOffice Sheets: named range registry and column statistics engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-genoffice-sheets |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-boot-entry — Boot component for SigmaOS. |
+| `description` | boot-loader entry management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boot-entry |
 | `engine` | boot |
 | `category` | Boot |

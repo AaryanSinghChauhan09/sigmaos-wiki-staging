@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Sound indicator alternate component |
+| `description` | audio output indicator backend |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-indicator-sound2 |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |

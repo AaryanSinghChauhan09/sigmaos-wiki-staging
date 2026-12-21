@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-boot-performance — Boot component for SigmaOS. |
+| `description` | boot timing analysis |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boot-performance |
 | `engine` | boot |
 | `category` | Boot |

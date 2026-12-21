@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-efi-boot-services — Boot component for SigmaOS. |
+| `description` | EFI boot entry management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-efi-boot-services |
 | `engine` | boot |
 | `category` | Boot |

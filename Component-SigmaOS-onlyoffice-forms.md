@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS OnlyOffice — Forms component |
+| `description` | OnlyOffice forms library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-onlyoffice-forms |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-multi-user — User Management component for SigmaOS. |
+| `description` | multi-user.target state and session capacity |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-multi-user |
 | `engine` | user_management |
 | `category` | User Management |

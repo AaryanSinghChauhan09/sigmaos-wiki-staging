@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Error types for the gluebuddy component |
+| `description` | Rust implementation of `archlinux/gluebuddy`: a daemon that watches |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gluebuddy |
 | `engine` | database |
 | `category` | Databases |

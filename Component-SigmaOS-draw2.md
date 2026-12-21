@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Vector drawing app |
+| `description` | vector drawing document model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-draw2 |
 | `engine` | image_graphics |
 | `category` | Graphics |

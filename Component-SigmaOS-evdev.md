@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-evdev — Hardware component for SigmaOS, inspired by libevdev. |
+| `description` | input device inventory |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-evdev |
 | `engine` | hardware |
 | `category` | Hardware |

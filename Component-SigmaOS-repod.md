@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Error types for the repod component |
+| `description` | Rust implementation of `archlinux/repod`: the repository database file |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-repod |
 | `engine` | vcs |
 | `category` | Version Control |

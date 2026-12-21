@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Autoconf model — configure.ac directives, .m4 macro registry, config.h.in templates |
+| `description` | autoconf multicall CLI - backend dispatch over system tools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-autoconf |
 | `engine` | development |
 | `category` | Development |

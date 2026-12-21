@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kernel-cmdline — Kernel component for SigmaOS. |
+| `description` | kernel command line parsing and editing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-cmdline |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS GTK4 — modern GTK4 UI toolkit integration |
+| `description` | GTK4 integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gtk4 |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

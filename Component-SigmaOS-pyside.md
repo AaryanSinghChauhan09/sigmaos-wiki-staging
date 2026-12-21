@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PySide6 Qt for Python integration |
+| `description` | Primary interpreter/launcher present |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pyside |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

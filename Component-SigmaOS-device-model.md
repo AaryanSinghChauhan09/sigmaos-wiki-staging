@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-device-model — Kernel component for SigmaOS. |
+| `description` | hardware device model inspector |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-device-model |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

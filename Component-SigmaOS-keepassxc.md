@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for KeePassXC password manager: package management, config deployment, and CLI helpers. |
+| `description` | **Scaffold component** — placeholder slot for a KeePassXC-compatible |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keepassxc |
 | `engine` | app_integration |
 | `category` | Applications |

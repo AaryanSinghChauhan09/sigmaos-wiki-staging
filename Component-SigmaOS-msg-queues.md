@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-msg-queues — Kernel component for SigmaOS. |
+| `description` | SysV message queue inspection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-msg-queues |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

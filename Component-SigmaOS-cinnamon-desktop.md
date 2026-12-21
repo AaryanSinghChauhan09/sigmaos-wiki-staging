@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Cinnamon desktop session component |
+| `description` | Provides desktop environment functionality following SOLID principles |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-desktop |
 | `engine` | desktop_core |
 | `category` | Desktop/UI |

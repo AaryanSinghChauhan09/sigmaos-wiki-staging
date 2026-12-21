@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-betteroffice-docs — Office component for SigmaOS. |
+| `description` | BetterOffice Docs: document model with paragraphs, inline styles, export |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-docs |
 | `engine` | office |
 | `category` | Office |

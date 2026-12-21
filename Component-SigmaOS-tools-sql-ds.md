@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-tools-sql-ds — SigmaOS component. |
+| `description` | SQL data science query builder with aggregation and window function support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-sql-ds |
 | `engine` | component |
 | `category` | Components |
