@@ -101,9 +101,14 @@ first; reuse sibling port patterns):
 - [ ] `SigmaOS-dpkg-shlibdeps` — 2443 LOC exists; needs pass.
 - [ ] `SigmaOS-dpkg-genbuildinfo` — 2774 LOC exists; needs pass.
 
-**apt family audit** — 30 `SigmaOS-apt-*`/`SigmaOS-aptdaemon` repos exist;
-verification status not yet swept. Audit each against the installed
-`apt`/`apt-cache`/`apt-get` tool it mirrors and record results here.
+**apt family audit (2026-12-21 sweep)** — 26 `SigmaOS-apt-*`/`SigmaOS-aptdaemon`
+repos exist (365–3,652 src LOC each, all with unit tests). None has an
+upstream differential harness yet — `apt-cacher` and `apt-rdepends` ship
+the only harness-like test dirs. `apt-sortpkgs` (3,652 LOC) and `apt`
+(1,310 LOC) are the largest/most complete ports. Next step: pick the
+apt tools that shadow real Debian binaries (`apt-get`, `apt-cache`,
+`apt-mark`, `apt-sortpkgs`) and build byte-identical differential
+harnesses against the installed tools, reusing the dpkg port patterns.
 
 ## P2 — Fleet breadth
 
