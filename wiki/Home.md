@@ -15,5 +15,5 @@ See `COMPONENT.toml` for the machine-readable contract (`provides`,
 
 ## See Also
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
-- [SigmaOS Home](../Home)
+- [SigmaOS Home](Home)
 
