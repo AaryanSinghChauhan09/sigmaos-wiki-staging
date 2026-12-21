@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | deadline scheduler component |
+| `description` | SigmaOS-deadline-scheduler — Kernel component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deadline-scheduler |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

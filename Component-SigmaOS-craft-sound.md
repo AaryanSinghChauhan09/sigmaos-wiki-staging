@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS craft sound component |
+| `description` | Craft digital audio workstation for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-sound |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Writer-preferring reader/writer lock over std::sync::RwLock; stress/try CLI |
+| `description` | SigmaOS-rwlocks — Kernel component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rwlocks |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

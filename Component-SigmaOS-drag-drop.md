@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  drag drop |
+| `description` | SigmaOS-drag-drop — Desktop component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-drag-drop |
 | `engine` | desktop |
 | `category` | Desktop |

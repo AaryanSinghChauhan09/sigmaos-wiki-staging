@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Landlock LSM |
+| `description` | SigmaOS-landlock-lsm — Security component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-landlock-lsm |
 | `engine` | security |
 | `category` | Security |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd path |
+| `description` | SigmaOS-systemd-path — Init System component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-path |
 | `engine` | init_system |
 | `category` | Init System |

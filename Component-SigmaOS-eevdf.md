@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | eevdf component |
+| `description` | SigmaOS-eevdf — Kernel component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-eevdf |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

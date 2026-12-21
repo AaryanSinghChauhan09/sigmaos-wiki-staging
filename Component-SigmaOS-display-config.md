@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  display config |
+| `description` | SigmaOS-display-config — Desktop component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-display-config |
 | `engine` | desktop |
 | `category` | Desktop |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | community site component for SigmaOS |
+| `description` | SigmaOS-community-site — GUI Frameworks component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-community-site |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

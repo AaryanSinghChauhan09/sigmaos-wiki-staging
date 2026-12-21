@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Builds a Debian-compatible root filesystem by acquiring and installing a selected base package set. |
+| `description` | Builds a Debian-compatible root filesystem by acquiring and installing a selected base package set |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mmdebstrap |
 | `engine` | package_manager |
 | `category` | Package Management |

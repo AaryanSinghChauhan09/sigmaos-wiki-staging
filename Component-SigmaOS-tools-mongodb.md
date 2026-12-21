@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools mongodb component |
+| `description` | SigmaOS-tools-mongodb — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-mongodb |
 | `engine` | component |
 | `category` | Components |

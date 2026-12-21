@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | pixel.nvim component for SigmaOS |
+| `description` | SigmaOS-pixel.nvim — Text Editors component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pixel.nvim |
 | `engine` | text_editor |
 | `category` | Text Editors |

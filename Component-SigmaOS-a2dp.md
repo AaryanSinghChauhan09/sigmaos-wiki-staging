@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | A2DP |
+| `description` | SigmaOS-a2dp — Multimedia component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-a2dp |
 | `engine` | multimedia |
 | `category` | Multimedia |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | early userspace component |
+| `description` | SigmaOS-early-userspace — Boot component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-early-userspace |
 | `engine` | boot |
 | `category` | Boot |

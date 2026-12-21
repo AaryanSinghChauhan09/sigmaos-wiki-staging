@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Mutex primitives — SigmaMutex with try_lock/lock_timeout + named MutexRegistry; stress/timeout/try CLI |
+| `description` | SigmaOS-mutexes — Kernel component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mutexes |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

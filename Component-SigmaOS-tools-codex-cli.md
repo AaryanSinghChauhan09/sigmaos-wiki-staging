@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools codex cli component |
+| `description` | SigmaOS-tools-codex-cli — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-codex-cli |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | betteroffice sheets component |
+| `description` | SigmaOS-betteroffice-sheets — Office component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice-sheets |
 | `engine` | office |
 | `category` | Office |

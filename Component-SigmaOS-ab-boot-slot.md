@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ab boot slot component |
+| `description` | SigmaOS-ab-boot-slot — Boot component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ab-boot-slot |
 | `engine` | boot |
 | `category` | Boot |

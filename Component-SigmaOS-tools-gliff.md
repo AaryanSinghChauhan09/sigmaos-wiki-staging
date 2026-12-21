@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools gliff component |
+| `description` | SigmaOS-tools-gliff — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-gliff |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Keepalived |
+| `description` | SigmaOS-keepalived — Cloud component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keepalived |
 | `engine` | cloud |
 | `category` | Cloud |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | survey component for SigmaOS |
+| `description` | SigmaOS-survey — Applications component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-survey |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Thermal Zones |
+| `description` | SigmaOS-thermal-zones — Hardware component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-zones |
 | `engine` | hardware |
 | `category` | Hardware |

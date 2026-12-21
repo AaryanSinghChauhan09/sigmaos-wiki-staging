@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kbuild Makefile parser — obj-y/m fragments, subdir traversal, flags |
+| `description` | SigmaOS-kbuild — Kernel component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kbuild |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Chrony |
+| `description` | SigmaOS-chrony — Localization component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chrony |
 | `engine` | localization |
 | `category` | Localization |

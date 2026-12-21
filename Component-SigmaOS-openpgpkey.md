@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | openpgpkey component for SigmaOS |
+| `description` | SigmaOS-openpgpkey — Security component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openpgpkey |
 | `engine` | security |
 | `category` | Security |

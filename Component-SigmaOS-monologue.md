@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | monologue component for SigmaOS |
+| `description` | SigmaOS-monologue — Multimedia component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-monologue |
 | `engine` | multimedia |
 | `category` | Multimedia |

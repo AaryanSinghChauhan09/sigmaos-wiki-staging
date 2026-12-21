@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools looker component |
+| `description` | SigmaOS-tools-looker — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-looker |
 | `engine` | component |
 | `category` | Components |

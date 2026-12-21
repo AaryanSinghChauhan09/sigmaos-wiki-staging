@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools hermes component |
+| `description` | SigmaOS-tools-hermes — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes |
 | `engine` | component |
 | `category` | Components |

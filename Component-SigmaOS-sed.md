@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches, in-place edit |
+| `description` | sed stream editor: BRE/ERE scripts, s/// flags, line addressing, hold space, branches |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sed |
 | `engine` | text_processing |
 | `category` | Text Processing |

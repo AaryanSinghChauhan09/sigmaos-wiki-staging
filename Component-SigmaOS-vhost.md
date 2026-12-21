@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | vhost-user protocol model — message framing, feature negotiation |
+| `description` | SigmaOS-vhost — Virtualization component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vhost |
 | `engine` | virtualization |
 | `category` | Virtualization |

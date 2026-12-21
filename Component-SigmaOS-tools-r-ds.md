@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools r ds component |
+| `description` | SigmaOS-tools-r-ds — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-r-ds |
 | `engine` | component |
 | `category` | Components |

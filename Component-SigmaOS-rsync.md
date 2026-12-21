@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Rsync |
+| `description` | SigmaOS-rsync — Backup component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rsync |
 | `engine` | backup |
 | `category` | Backup |

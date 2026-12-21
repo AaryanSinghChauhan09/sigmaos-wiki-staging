@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools sql ds component |
+| `description` | SigmaOS-tools-sql-ds — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-sql-ds |
 | `engine` | component |
 | `category` | Components |

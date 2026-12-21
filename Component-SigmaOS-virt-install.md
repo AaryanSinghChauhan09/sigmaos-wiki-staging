@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | virt-install CLI model — install options to domain XML |
+| `description` | SigmaOS-virt-install — Virtualization component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-virt-install |
 | `engine` | virtualization |
 | `category` | Virtualization |

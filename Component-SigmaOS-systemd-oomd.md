@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd oomd |
+| `description` | SigmaOS-systemd-oomd — Init System component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-oomd |
 | `engine` | init_system |
 | `category` | Init System |

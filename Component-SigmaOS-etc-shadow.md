@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  etc shadow |
+| `description` | SigmaOS-etc-shadow — User Management component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-etc-shadow |
 | `engine` | user_management |
 | `category` | User Management |

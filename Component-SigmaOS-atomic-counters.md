@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | atomic counters component |
+| `description` | SigmaOS-atomic-counters — Kernel component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-atomic-counters |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

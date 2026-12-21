@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | folio component for SigmaOS |
+| `description` | SigmaOS-folio — File Manager component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-folio |
 | `engine` | file_manager |
 | `category` | File Manager |

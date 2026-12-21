@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | DNS-over-TLS |
+| `description` | SigmaOS-dns-over-tls — Networking component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dns-over-tls |
 | `engine` | networking |
 | `category` | Networking |

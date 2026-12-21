@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools skyvia component |
+| `description` | SigmaOS-tools-skyvia — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-skyvia |
 | `engine` | component |
 | `category` | Components |

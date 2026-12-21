@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools tableau component |
+| `description` | SigmaOS-tools-tableau — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-tableau |
 | `engine` | component |
 | `category` | Components |

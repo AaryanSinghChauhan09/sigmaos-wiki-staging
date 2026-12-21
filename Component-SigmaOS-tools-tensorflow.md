@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools tensorflow component |
+| `description` | SigmaOS-tools-tensorflow — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-tensorflow |
 | `engine` | component |
 | `category` | Components |

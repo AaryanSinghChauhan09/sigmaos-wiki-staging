@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  auth agents |
+| `description` | SigmaOS-auth-agents — User Management component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-auth-agents |
 | `engine` | user_management |
 | `category` | User Management |

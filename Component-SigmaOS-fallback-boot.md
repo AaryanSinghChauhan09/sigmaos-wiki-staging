@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | fallback boot component |
+| `description` | SigmaOS-fallback-boot — Boot component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fallback-boot |
 | `engine` | boot |
 | `category` | Boot |

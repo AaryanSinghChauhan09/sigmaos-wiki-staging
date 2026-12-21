@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  desktop shell |
+| `description` | SigmaOS-desktop-shell — Desktop component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-shell |
 | `engine` | desktop |
 | `category` | Desktop |

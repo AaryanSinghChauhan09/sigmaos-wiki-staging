@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pattern search: grep/egrep/fgrep with -i -n -v -r -l -c -w -x -A -B -C -F -o |
+| `description` | Pattern search: grep/egrep/fgrep/rgrep with -i -n -v -r -l -c -w -x -A -B -C -F |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-grep.git |
 | `engine` | text_search |
 | `category` | Utilities |

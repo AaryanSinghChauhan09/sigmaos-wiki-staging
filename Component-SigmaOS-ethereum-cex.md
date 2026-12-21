@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ethereum cex component |
+| `description` | SigmaOS-ethereum-cex — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ethereum-cex |
 | `engine` | component |
 | `category` | Components |

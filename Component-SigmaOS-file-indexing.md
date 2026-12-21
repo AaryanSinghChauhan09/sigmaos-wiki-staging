@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  file indexing |
+| `description` | SigmaOS-file-indexing — Desktop component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-file-indexing |
 | `engine` | desktop |
 | `category` | Desktop |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd sysctl |
+| `description` | SigmaOS-systemd-sysctl — Init System component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-sysctl |
 | `engine` | init_system |
 | `category` | Init System |

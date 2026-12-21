@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kconfig language and .config file model (kernel-style) |
+| `description` | SigmaOS-kconfig — Kernel component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kconfig |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | module signing component |
+| `description` | SigmaOS-module-signing — Kernel component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-module-signing |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

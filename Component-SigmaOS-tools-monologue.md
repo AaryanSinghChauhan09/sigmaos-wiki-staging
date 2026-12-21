@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools monologue component |
+| `description` | SigmaOS-tools-monologue — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-monologue |
 | `engine` | component |
 | `category` | Components |

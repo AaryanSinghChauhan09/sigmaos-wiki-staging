@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Rclone |
+| `description` | SigmaOS-rclone — Backup component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rclone |
 | `engine` | backup |
 | `category` | Backup |

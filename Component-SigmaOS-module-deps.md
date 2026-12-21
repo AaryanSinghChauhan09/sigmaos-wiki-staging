@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel module dependency files — modules.dep/alias parsing, load ordering |
+| `description` | SigmaOS-module-deps — Kernel component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-module-deps |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Fan Control |
+| `description` | SigmaOS-fan-control — Hardware component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fan-control |
 | `engine` | hardware |
 | `category` | Hardware |

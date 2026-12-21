@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ELF Utilities |
+| `description` | SigmaOS-elf-utilities — Development component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-elf-utilities |
 | `engine` | development |
 | `category` | Development |

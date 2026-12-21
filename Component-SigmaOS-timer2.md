@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Systemd timer manager — list/status/create/run/enable user timers. |
+| `description` | SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-timer2 |
 | `engine` | service_daemon |
 | `category` | System Services |

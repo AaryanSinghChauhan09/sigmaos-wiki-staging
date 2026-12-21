@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | fstab(5) parsing and mount-order planning |
+| `description` | SigmaOS-rootfs-mount — Boot component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rootfs-mount |
 | `engine` | boot |
 | `category` | Boot |

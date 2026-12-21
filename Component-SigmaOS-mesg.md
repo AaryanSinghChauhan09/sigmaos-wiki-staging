@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mesg(1)-compatible terminal write-access control |
+| `description` | mesg(1)-compatible logged-in users reporter |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mesg.git |
 | `engine` | system_tool |
 | `category` | System Utilities |

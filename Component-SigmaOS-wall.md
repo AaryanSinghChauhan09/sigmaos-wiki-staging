@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | wall(1)-compatible message broadcast to all users |
+| `description` | wall(1)-compatible logged-in users reporter |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wall.git |
 | `engine` | system_tool |
 | `category` | System Utilities |

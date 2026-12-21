@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Graffiti Nim GUI toolkit model — nimble manifests, widget tree, event registry |
+| `description` | SigmaOS-graffiti — Platform component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-graffiti |
 | `engine` | gui_toolkit |
 | `category` | Platform |

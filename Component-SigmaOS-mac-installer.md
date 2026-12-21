@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mac installer component for SigmaOS |
+| `description` | SigmaOS-mac-installer — Messaging component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer |
 | `engine` | messaging |
 | `category` | Messaging |

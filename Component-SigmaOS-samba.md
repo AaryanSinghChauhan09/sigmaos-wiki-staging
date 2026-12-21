@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Samba |
+| `description` | SigmaOS-samba — Cloud component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-samba |
 | `engine` | cloud |
 | `category` | Cloud |

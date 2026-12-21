@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools ms powerbi component |
+| `description` | SigmaOS-tools-ms-powerbi — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-ms-powerbi |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rootfs discovery component |
+| `description` | SigmaOS-rootfs-discovery — Boot component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rootfs-discovery |
 | `engine` | boot |
 | `category` | Boot |

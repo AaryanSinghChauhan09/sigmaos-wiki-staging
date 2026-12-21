@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Psmisc |
+| `description` | SigmaOS-psmisc — System Utilities component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-psmisc |
 | `engine` | system_utilities |
 | `category` | System Utilities |

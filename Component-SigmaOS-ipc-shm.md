@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ipc shm component |
+| `description` | SigmaOS-ipc-shm — Kernel component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ipc-shm |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

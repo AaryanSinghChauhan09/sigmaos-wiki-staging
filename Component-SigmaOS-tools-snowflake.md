@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools snowflake component |
+| `description` | SigmaOS-tools-snowflake — SigmaOS component. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-snowflake |
 | `engine` | component |
 | `category` | Components |

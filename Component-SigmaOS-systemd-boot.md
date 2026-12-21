@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | systemd boot component |
+| `description` | SigmaOS-systemd-boot — Boot component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-boot |
 | `engine` | boot |
 | `category` | Boot |
