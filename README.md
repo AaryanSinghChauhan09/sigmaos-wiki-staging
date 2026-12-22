@@ -249,5 +249,6 @@ whose wikis are not yet initialized.
 - Wiki pages are staged here for every component directory.
 - Newly created component repos get wikis enabled automatically; run
   `sync_wikis.py` after their first-page init to populate them.
-- Pending GitHub repo-creation rate limit: `ultralight`, `wails`,
-  `waydroid`, `webview`, `wxpython`, `wxwidgets` (staged pages ready).
+- Pending GitHub repo-creation rate limit: `ultralight`, `webview`,
+  `wxpython`, `wxwidgets` (staged pages ready). `wails` and `waydroid`
+  have since been published.
