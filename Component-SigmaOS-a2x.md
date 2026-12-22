@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | a2x-compatible asciidoc toolchain driver: backend registry, attribute model, argv construction |
+| `description` | a2x-compatible asciidoc toolchain driver: backend registry (docbook45/5, xhtml11, htmlhelp, manpage, text, pdf) with aliases, -a/-D attribute model, doctype validation, asciidoc/xmlto/dblatex argv + output-name resolution |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-a2x.git |
 | `engine` | docs |
 | `category` | Documentation |

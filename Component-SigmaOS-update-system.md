@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS rolling release update system |
+| `description` | SigmaOS rolling release update system — channel/pocket-based update manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-update-system |
 | `engine` | sysadmin |
 | `category` | System Services |

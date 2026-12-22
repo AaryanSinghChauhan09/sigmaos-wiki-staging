@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rev(1)-compatible line reversal filter |
+| `description` | util-linux rev — reverse lines characterwise |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rev |
 | `engine` | system_tool |
 | `category` | System Utilities |

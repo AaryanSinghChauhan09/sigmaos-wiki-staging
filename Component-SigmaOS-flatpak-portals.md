@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | xdg-desktop-portal inventory. |
+| `description` | Xdg-desktop-portal inventory. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-portals |
 | `engine` | deployment |
 | `category` | Deployment |

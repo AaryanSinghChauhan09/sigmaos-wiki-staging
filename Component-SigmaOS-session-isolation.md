@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  session isolation |
+| `description` | session isolation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-session-isolation |
 | `engine` | user_management |
 | `category` | User Management |

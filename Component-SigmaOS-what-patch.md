@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | what-patch-compatible Debian patch-system detector: debian/rules walk-up, source/format quilt check, rules+include scanning for cdbs/dbs/dpatch/diff-splash, grep-faithful diagnostics, -v verbose via lsdiff/dpkg-parsechangelog (34/34 differential cases byte-identical) |
+| `description` | what-patch-compatible Debian patch-system detector (devscripts) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch.git |
 | `engine` | packaging |
 | `category` | System |

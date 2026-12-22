@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > Data Science Tools — Definition — Data science and analytics integration. Part of the SigmaOS ecosystem. |
+| `description` | Scaffold stub — consolidated into SigmaOS-data-catalog |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-definition |
 | `engine` | init_system |
 | `category` | System Services |

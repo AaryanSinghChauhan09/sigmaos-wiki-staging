@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Display color temperature / night light. |
+| `description` | Display color temperature / night light — hyprsunset/gammastep/redshift backend detection, temp set/off/auto. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-light |
 | `engine` | app_integration |
 | `category` | Applications |

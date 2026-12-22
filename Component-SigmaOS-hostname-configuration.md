@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real hostname management. |
+| `description` | Real hostname management. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hostname-configuration |
 | `engine` | installer |
 | `category` | Installer |

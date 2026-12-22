@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | diff2patches-compatible .diff.gz patch extractor: zcat/lsdiff/filterdiff delegation, DEB_PATCHES readlink -f resolution, IFS word-split quirks, set -e aborts (12/12 differential cases byte-identical) |
+| `description` | diff2patches-compatible .diff.gz patch extractor (devscripts) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches.git |
 | `engine` | packaging |
 | `category` | System |

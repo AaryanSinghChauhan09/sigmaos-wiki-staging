@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Real-time strategy game model. |
+| `description` | real-time strategy game model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-0ad |
 | `engine` | game_engine |
 | `category` | Games |

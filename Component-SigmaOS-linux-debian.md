@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Real Debian packaging, control-file and dpkg compatibility core. |
+| `description` | Debian packaging, deb-control(5), dpkg compatibility, and APT release-pinning bridge for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-debian |
 | `engine` | distro_reference |
 | `category` | Linux |

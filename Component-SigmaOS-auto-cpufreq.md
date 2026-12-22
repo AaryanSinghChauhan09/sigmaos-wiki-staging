@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | auto-cpufreq wrapper — daemon status, freq stats, monitor. |
+| `description` | auto-cpufreq wrapper — daemon status, freq stats, monitor, service control. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-auto-cpufreq |
 | `engine` | app_integration |
 | `category` | Applications |

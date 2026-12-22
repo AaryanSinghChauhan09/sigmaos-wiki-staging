@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Drawing document model — layered pressure strokes, annotations, undo |
+| `description` | mint-drawing — multicall CLI over system backend(s) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drawing |
 | `engine` | image_graphics |
 | `category` | Graphics |

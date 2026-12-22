@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | haveged entropy-daemon wrapper — status/pool/logs/control. |
+| `description` | haveged entropy-daemon wrapper — status/pool/logs/service control. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-haveged |
 | `engine` | app_integration |
 | `category` | Applications |

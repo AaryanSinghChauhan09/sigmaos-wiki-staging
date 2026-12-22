@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Service wrapper for SigmaOS |
+| `description` | sigmaos-service-wrapper — generate SysV/systemd service wrappers |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-service-wrapper |
 | `engine` | service_wrapper |
 | `category` | Utilities |

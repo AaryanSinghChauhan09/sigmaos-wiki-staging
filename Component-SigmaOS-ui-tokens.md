@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | UI design tokens + components |
+| `description` | ui-tokens port — UI component + design token model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ui-tokens |
 | `engine` | rust_lib |
 | `category` | Developer Tools |

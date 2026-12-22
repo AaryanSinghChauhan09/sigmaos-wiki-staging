@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Thermal Manager thermal manager compatibility layer for SigmaOS |
+| `description` | Thermal management and fan control |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-thermal-manager |
 | `engine` | app_integration |
 | `category` | System |

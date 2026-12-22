@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | An evolving Rust library for system initialization and service/session models. It exposes SigmaInit through the InitSystem alias and includes service state and restart-policy types, systemd-style unit parsing and service structures, login session models, and timesyncd configuration. |
+| `description` | Init-system detector and unified service-command adapter for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-init |
 | `engine` | system_core |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Config inspector — locate/show/edit/diff SigmaOS configs. |
+| `description` | Config inspector — locate/show/edit/diff SigmaOS config files with backups. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-config |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |

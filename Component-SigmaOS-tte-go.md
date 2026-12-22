@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal text effects (Go flavour) |
+| `description` | Time-to-event tracking for SigmaOS - Go implementation of time tracking and scheduling utilities |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tte-go |
 | `engine` | tte |
 | `category` | Developer Tools |

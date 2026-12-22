@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Display manager & login greeter launcher |
+| `description` | Wayland/X11 greeter and seat management for user login |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-display-manager |
 | `engine` | greeter |
 | `category` | Desktop/UI |

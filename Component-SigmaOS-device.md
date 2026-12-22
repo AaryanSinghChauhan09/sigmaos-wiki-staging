@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Device manager — USB/PCI list/info, driver unbind/bind. |
+| `description` | Device manager — USB/PCI list/info, driver unbind/bind via sysfs. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-device |
 | `engine` | dev_tools |
 | `category` | Developer Tools |

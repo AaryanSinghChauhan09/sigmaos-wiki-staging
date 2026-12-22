@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Debian [epoch:]upstream[-revision] version parser + policy-exact verrevcmp ordering + apt-show-versions report parser. + .deb overlay packaging |
+| `description` | Debian [epoch:]upstream[-revision] version parser + policy-exact verrevcmp ordering + apt-show-versions report parser. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-show-versions |
 | `engine` | package_manager |
 | `category` | Package Management |

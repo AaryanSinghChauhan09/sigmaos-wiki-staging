@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Display manager — wlr-randr/xrandr outputs, brightness via sysfs backlight, DPMS power, mirror. |
+| `description` | Wayland compositor for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-display |
 | `engine` | sysadmin |
 | `category` | System Services |

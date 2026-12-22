@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Nmap network scanner compatibility layer for SigmaOS |
+| `description` | SigmaOS nmap-inspired network scanning and discovery tool with port scanning and service detection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nmap |
 | `engine` | app_integration |
 | `category` | Data Tools |

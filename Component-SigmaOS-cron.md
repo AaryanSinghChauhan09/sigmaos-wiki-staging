@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Crontab manager — list/edit/add/remove. |
+| `description` | Crontab manager — list/edit/add/remove entries, system cron.d inspection, expr validation. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cron |
 | `engine` | common_lib |
 | `category` | System Services |

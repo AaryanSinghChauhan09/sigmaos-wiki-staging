@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pipe progress monitor: rate, ETA, percentage through stdin/stdout with human-readable stats |
+| `description` | Pipe progress monitor (pv-inspired): rate, ETA, percentage through stdin/stdout with human-readable stats |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pv.git |
 | `engine` | pipe_monitor |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Heroic Games Launcher: package management, config deployment, and CLI helpers. |
+| `description` | Heroic Games Launcher launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-heroic |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Ly TTY display-manager config (ly.cfg) parser. |
+| `description` | Ly TTY display-manager config (ly.cfg) parser |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ly |
 | `engine` | terminal_emulator |
 | `category` | Terminal |

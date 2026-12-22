@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | utmpdump(1)-compatible utmp binary dump/replay (util-linux) |
+| `description` | utmp binary dump/replay (util-linux utmpdump) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump.git |
 | `engine` | system |
 | `category` | System |

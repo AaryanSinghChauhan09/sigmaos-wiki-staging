@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | installer preflight engine. |
+| `description` | Installer preflight engine. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-installation-wizard |
 | `engine` | installer |
 | `category` | Installer |

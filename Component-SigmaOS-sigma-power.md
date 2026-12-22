@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Power profile manager — powerprofilesctl, battery/AC. |
+| `description` | Power management — powerprofilesctl wrapper for platform profiles, battery/AC status, thermal pressure, suspend guidance. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-power |
 | `engine` | sigmaos_component |
 | `category` | System Services |

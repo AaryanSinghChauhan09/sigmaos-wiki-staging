@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backup image model. |
+| `description` | backup image model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-acronis |
 | `engine` | security_core |
 | `category` | Security |

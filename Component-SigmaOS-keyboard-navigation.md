@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | keyboard layout & navigation audit. |
+| `description` | Keyboard layout & navigation audit. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-navigation |
 | `engine` | localization |
 | `category` | Localization |

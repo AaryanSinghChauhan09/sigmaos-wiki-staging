@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Quickshell aesthetic bar for SigmaOS persona with system monitoring, application launcher, and workspace management |
+| `description` | Quick shell command runner |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-quickshell |
 | `engine` | desktop_shell |
 | `category` | Desktop Environment |

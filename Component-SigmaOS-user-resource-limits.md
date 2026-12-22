@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  user resource limits |
+| `description` | user resource limits |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-resource-limits |
 | `engine` | user_management |
 | `category` | User Management |

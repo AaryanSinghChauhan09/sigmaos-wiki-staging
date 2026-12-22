@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | col(1)-compatible filter: reverse linefeeds/backspaces into overstrike columns |
+| `description` | filter reverse linefeeds/backspaces into overstrike columns |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-col.git |
 | `engine` | system |
 | `category` | System |

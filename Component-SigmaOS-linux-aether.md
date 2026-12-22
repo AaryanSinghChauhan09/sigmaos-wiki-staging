@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Linux Aether - Native theming engine |
+| `description` | SigmaOS Linux Aether - Native theming engine (AaryanSinghChauhan09/aether parity) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-aether |
 | `engine` | component |
 | `category` | Components |

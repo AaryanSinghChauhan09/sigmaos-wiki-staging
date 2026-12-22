@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | debclean-compatible build-artifact cleaner: classifier (debhelper stamps/logs/substvars/files/.deb/.changes/.dsc/.buildinfo/.pc/diff.gz), dry-run plan, root-confined apply + .deb overlay packaging |
+| `description` | debclean-compatible build-artifact cleaner: classifier (debhelper stamps/logs/substvars/files/.deb/.changes/.dsc/.buildinfo/.pc/diff.gz), dry-run plan, root-confined apply |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debclean.git |
 | `engine` | system |
 | `category` | System |

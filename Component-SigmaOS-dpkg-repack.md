@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-repack(1)-compatible repackager: installed package -> .deb archive + .deb overlay packaging |
+| `description` | dpkg-repack(1)-compatible repackager: installed package -> .deb archive |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-repack.git |
 | `engine` | system |
 | `category` | System |

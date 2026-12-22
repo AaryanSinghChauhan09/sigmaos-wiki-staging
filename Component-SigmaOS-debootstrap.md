@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Base-system builder: Packages index resolution, dependency closure, .deb fetch/extract, apt sources |
+| `description` | Base system builder: Packages index resolution, .deb download/extract, apt sources |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap.git |
 | `engine` | packaging |
 | `category` | System |

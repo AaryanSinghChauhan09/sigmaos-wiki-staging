@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mergechanges-compatible merger of .changes Architecture:/Binary:/Files:/Checksums-* fields: -d/-f/-i/-S modes, PGP-armor handling, awk dedup, set -e silent deaths (20+ differential cases byte-identical) |
+| `description` | mergechanges-compatible merger of .changes Architecture:/Files:/checksums fields (devscripts) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mergechanges.git |
 | `engine` | packaging |
 | `category` | System |

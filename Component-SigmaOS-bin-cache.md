@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Content-addressed binary package cache with SHA-256 verification |
+| `description` | Content-addressed binary package cache with SHA-256 verification. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bin-cache |
 | `engine` | storage |
 | `category` | Storage |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Emergency shell environment manager model. |
+| `description` | Emergency shell environment manager model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emergency-shell |
 | `engine` | shell |
 | `category` | Shell |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Debian Packages/Release index generator: sorted deb822 stanzas + Release checksums (apt-ftparchive-inspired). + .deb overlay packaging |
+| `description` | Debian Packages/Release index generator: sorted deb822 stanzas + Release checksums (apt-ftparchive-inspired). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-ftparchive |
 | `engine` | package_manager |
 | `category` | Package Management |

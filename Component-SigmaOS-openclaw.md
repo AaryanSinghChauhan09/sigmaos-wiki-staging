@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | OpenClaw AI agent compatibility layer for SigmaOS |
+| `description` | OpenClaw autonomous agent integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openclaw |
 | `engine` | Rust |
 | `category` | AI Framework |

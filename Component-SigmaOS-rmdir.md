@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rmdir(1)-compatible empty directory remover |
+| `description` | rmdir(1)-compatible directory operation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rmdir |
 | `engine` | system_tool |
 | `category` | System Utilities |

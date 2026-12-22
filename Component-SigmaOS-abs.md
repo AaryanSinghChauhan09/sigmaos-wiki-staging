@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Arch Linux-inspired component for SigmaOS. |
+| `description` | Arch-style repo build orchestrator: scan PKGBUILD tree, extract pkgname/depends, topological build order with cycle detection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-abs |
 | `engine` | common_lib |
 | `category` | Developer Tools |

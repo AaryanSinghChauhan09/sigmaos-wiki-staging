@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section+info matching, /usr/src expansion, inode dedup (verified vs debianutils whereis) |
+| `description` | whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-whereis.git |
 | `engine` | system |
 | `category` | System |

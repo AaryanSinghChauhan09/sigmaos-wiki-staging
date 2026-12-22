@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Data reliability model. |
+| `description` | data reliability model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-reliability |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

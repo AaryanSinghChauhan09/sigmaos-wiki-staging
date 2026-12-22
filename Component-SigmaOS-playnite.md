@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Playnite frontend: package management, config deployment, and CLI helpers. |
+| `description` | Playnite game library launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-playnite |
 | `engine` | app_integration |
 | `category` | Applications |

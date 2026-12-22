@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-source-compatible source package builder (.dsc + tar.xz, 3.0 native/quilt) + .deb overlay packaging |
+| `description` | dpkg-source-compatible Debian source package builder (.dsc + tarballs) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source.git |
 | `engine` | packaging |
 | `category` | System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | VS Code editor compatibility layer for SigmaOS |
+| `description` | VS Code-compatible editor launcher — picks code/codium/vscodium/code-oss. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vscode |
 | `engine` | app_integration |
 | `category` | Application |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | kernel .config audit. |
+| `description` | Kernel .config audit. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-kernel-configuration |
 | `engine` | distribution |
 | `category` | Distribution |

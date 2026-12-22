@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Keyring manager for SigmaOS |
+| `description` | Secure credential storage with hardware-backed keyring support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keyring-manager |
 | `engine` | keyring_manager |
 | `category` | Utilities |

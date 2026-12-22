@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | systemd unit manager: units, targets, dependencies |
+| `description` | Per-store service manager for unit enablement and simple process lifecycle management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd |
 | `engine` | unit_manager |
 | `category` | System Services |

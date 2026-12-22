@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | declarative system configurator |
+| `description` | This has been rolled into the [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) project |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-configurator |
 | `engine` | configurator |
 | `category` | System Services |

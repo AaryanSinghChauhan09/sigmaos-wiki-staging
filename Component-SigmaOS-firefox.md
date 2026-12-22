@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Firefox browser: default configs, MIME associations, and CLI helpers. |
+| `description` | Firefox profile and extension manager in Rust |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firefox |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real ELF stripping tool. |
+| `description` | Real ELF stripping tool. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-binary-stripping |
 | `engine` | development |
 | `category` | Development |

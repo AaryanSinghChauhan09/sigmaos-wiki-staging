@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch. + .deb overlay packaging |
+| `description` | Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner.git |
 | `engine` | compatibility |
 | `category` | Compatibility |

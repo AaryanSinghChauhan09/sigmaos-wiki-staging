@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Arbitrary-precision calculator: bc language interpreter (vars, arrays, functions, control flow, ibase/obase) and dc stack language with GNU-compatible scale/radix semantics and -l math library |
+| `description` | Arbitrary-precision calculator (bc/dc): decimal math, scale, variables, functions |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bc.git |
 | `engine` | calc |
 | `category` | Userland |

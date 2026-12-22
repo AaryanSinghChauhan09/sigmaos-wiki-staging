@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System information display — OS/kernel/CPU/RAM/disk/session/GPU/theme (fastfetch-style). |
+| `description` | System information display — OS, kernel, session, CPU, memory, disk, GPU, theme (fastfetch/neofetch-style, SigmaOS-native). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-info |
 | `engine` | system_core |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | annotate-output-compatible runner: prefixes program stdout/stderr lines with +FORMAT timestamps (O:/E:/I: markers); dash-wrapper builtin fidelity incl. special-builtin pipeline-break quirk (23/23 differential cases byte-identical) |
+| `description` | annotate-output-compatible runner that prefixes program stdout/stderr lines with timestamps (devscripts) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-annotate-output.git |
 | `engine` | packaging |
 | `category` | System |

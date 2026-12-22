@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | needrestart-style scan: deleted shared libs in /proc maps, stale processes, kernel/module freshness |
+| `description` | needrestart-style scan: deleted shared libs in use, outdated kernel/modules, service restart hints |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart.git |
 | `engine` | system |
 | `category` | System |

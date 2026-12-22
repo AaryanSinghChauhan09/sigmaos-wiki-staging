@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Accelerated download — axel/aria2c multi-connection. |
+| `description` | Accelerated multi-connection download helper (axel/aria2c backends) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-axel |
 | `engine` | downloads |
 | `category` | Networking |

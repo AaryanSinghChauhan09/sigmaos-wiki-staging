@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | debian-distro-info-compatible Debian release database query tool + .deb overlay packaging |
+| `description` | debian-distro-info-compatible Debian release database query tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info.git |
 | `engine` | system |
 | `category` | System |

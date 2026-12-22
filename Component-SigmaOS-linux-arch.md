@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap. |
+| `description` | Linux Arch compatibility and tooling suite: pacman/libalpm descriptors, mkinitcpio hooks, archinstall profiles, contrib utilities, audit, namcap |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-arch |
 | `engine` | messaging |
 | `category` | Messaging |

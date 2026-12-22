@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Trino query engine: package management, config deployment, and CLI helpers. |
+| `description` | Trino/Presto distributed SQL query federation client in Rust |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-trino |
 | `engine` | app_integration |
 | `category` | Applications |

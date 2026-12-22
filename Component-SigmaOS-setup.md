@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Post-install setup (mac-style) |
+| `description` | Post-install setup (omamac-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-setup |
 | `engine` | setup |
 | `category` | Utilities |

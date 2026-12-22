@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | debdiff-compatible comparison of .deb/.udeb/.changes/.dsc package sets: file-list diffs, moved/copied detection, wdiff control-file delegation, devscripts config + .deb overlay packaging |
+| `description` | debdiff-compatible comparison of .deb/.udeb/.changes/.dsc package sets (file lists, moved files, control files via wdiff) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff.git |
 | `engine` | packaging |
 | `category` | System |

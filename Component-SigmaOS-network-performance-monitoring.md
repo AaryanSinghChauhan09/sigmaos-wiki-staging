@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real network metrics. |
+| `description` | Real network metrics. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network-performance-monitoring |
 | `engine` | networking |
 | `category` | Networking |

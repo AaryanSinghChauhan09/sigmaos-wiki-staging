@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd watchdog |
+| `description` | systemd watchdog |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-watchdog |
 | `engine` | init_system |
 | `category` | Init System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | logname(1)-compatible login name reporter |
+| `description` | logname(1)-compatible system information tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logname |
 | `engine` | system_tool |
 | `category` | System Utilities |

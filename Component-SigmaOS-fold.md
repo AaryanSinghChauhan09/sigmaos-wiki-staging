@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | fold(1)-compatible line wrapper |
+| `description` | fold(1)-compatible utility |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fold |
 | `engine` | system_tool |
 | `category` | System Utilities |

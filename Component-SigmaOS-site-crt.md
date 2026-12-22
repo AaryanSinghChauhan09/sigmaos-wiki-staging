@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-site-crt — Web Services component for SigmaOS. |
+| `description` | Static website source for crt.sigmaos.org — the SigmaOS web presence |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-site-crt |
 | `engine` | web_server |
 | `category` | Web Services |

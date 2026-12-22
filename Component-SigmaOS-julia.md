@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Julia: package management, config deployment, and CLI helpers. |
+| `description` | Julia package registry reader and Project.toml parser in Rust |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-julia |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | debtags(1)-compatible package tag database + .deb overlay packaging |
+| `description` | debtags(1)-compatible package tag database |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debtags.git |
 | `engine` | system |
 | `category` | System |

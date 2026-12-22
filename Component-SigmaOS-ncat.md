@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ncat/nc listener+client helper — send/recv/exec/ssl. |
+| `description` | ncat listener/client helper for TCP/UDP, file transfer, TLS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ncat |
 | `engine` | netcat |
 | `category` | Networking |

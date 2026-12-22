@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  login manager backend |
+| `description` | login manager backend |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-login-manager-backend |
 | `engine` | user_management |
 | `category` | User Management |

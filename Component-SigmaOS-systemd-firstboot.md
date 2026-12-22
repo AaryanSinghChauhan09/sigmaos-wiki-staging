@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd firstboot |
+| `description` | systemd firstboot |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-firstboot |
 | `engine` | init_system |
 | `category` | Init System |

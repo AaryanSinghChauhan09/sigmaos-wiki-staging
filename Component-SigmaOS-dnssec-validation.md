@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real DNSSEC validation via `dig`/`delv`. |
+| `description` | Real DNSSEC validation via `dig`/`delv`. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dnssec-validation |
 | `engine` | networking |
 | `category` | Networking |

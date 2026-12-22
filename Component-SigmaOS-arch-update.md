@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Update notifier and management: check for and install system updates with desktop notifications |
+| `description` | Update notifier and management. Check for and install system updates with desktop notifications. Inspired by Arch Linux arch-update. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update.git |
 | `engine` | system |
 | `category` | System |

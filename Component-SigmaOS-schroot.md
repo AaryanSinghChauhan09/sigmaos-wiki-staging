@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | schroot-compatible chroot configuration model: conf groups + chroot.d files, access checks |
+| `description` | schroot-compatible chroot config model: schroot.conf [group] sections + chroot.d/*.conf parsing, typed fields (type/location/users/groups/root-users/run-scripts/scripts), user access resolution |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-schroot.git |
 | `engine` | system |
 | `category` | System |

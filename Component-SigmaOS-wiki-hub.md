@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-wiki-hub — Documentation component for SigmaOS. |
+| `description` | Fleet wiki aggregator — page index build, search, browse by category, table of contents |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-hub |
 | `engine` | documentation |
 | `category` | Documentation |

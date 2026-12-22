@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System services layer: init, service management, and OS-level primitives |
+| `description` | Base system orchestration, process supervision, and resource management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system |
 | `engine` | system_core |
 | `category` | System Services |

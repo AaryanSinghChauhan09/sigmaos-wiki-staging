@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd random seed |
+| `description` | systemd random seed |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-random-seed |
 | `engine` | init_system |
 | `category` | Init System |

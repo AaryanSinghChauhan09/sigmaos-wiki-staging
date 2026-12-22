@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-userland (identical Supervisor scaffold; stub removal 2026-12-07). |
+| `description` | Scaffold stub — consolidated into SigmaOS-userland |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apache-data |
 | `engine` | web_server |
 | `category` | Web Services |

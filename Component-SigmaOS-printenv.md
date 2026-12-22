@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | printenv(1)-compatible environment variable printer |
+| `description` | printenv(1)-compatible system information tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-printenv |
 | `engine` | system_tool |
 | `category` | System Utilities |

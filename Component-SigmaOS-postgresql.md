@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | PostgreSQL database compatibility layer for SigmaOS |
+| `description` | PostgreSQL connection configuration manager and password-free DSN builder |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-postgresql |
 | `engine` | app_integration |
 | `category` | Database |

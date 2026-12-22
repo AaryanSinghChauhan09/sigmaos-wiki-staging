@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Duplicate file finder with hash comparison extracted from SigmaOS-system |
+| `description` | Component extracted from SigmaOS-system monolith |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-duplicates |
 | `engine` | common_lib |
 | `category` | Developer Tools |

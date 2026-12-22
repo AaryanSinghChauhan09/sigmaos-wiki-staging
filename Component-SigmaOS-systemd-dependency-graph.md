@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd dependency graph |
+| `description` | systemd dependency graph |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-dependency-graph |
 | `engine` | init_system |
 | `category` | Init System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | earlyoom OOM-daemon wrapper — status/logs/config/control. |
+| `description` | earlyoom OOM-daemon wrapper — status/logs/config/service control. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-earlyoom |
 | `engine` | app_integration |
 | `category` | Applications |

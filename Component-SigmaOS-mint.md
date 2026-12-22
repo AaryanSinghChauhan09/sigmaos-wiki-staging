@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Linux Mint update-manager model — apt sources, upgrade candidates, actions |
+| `description` | Mint distribution compatibility layer for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint |
 | `engine` | Rust |
 | `category` | Distribution |

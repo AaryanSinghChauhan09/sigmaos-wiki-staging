@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Arch install scripts port — guided install planning (disk layout, pacstrap, users, mirrors) |
+| `description` | Arch install scripts port — guided install planning |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-install-scripts |
 | `engine` | installer |
 | `category` | System Installation |

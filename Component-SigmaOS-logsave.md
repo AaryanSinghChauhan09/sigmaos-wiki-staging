@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | logsave(8)-compatible command output logger (log + typescript) |
+| `description` | logsave(1)-compatible command output logger (log + typescript) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logsave.git |
 | `engine` | system |
 | `category` | System |

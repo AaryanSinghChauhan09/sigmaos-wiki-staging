@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  user expiration |
+| `description` | user expiration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-expiration |
 | `engine` | user_management |
 | `category` | User Management |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-checkbuilddeps-compatible Build-Depends satisfiability checker + .deb overlay packaging |
+| `description` | dpkg-checkbuilddeps-compatible Build-Depends satisfiability checker |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps.git |
 | `engine` | packaging |
 | `category` | System |

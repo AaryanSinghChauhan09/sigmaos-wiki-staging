@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sandbox inventory & audit. |
+| `description` | Sandbox inventory & audit. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-sandbox-management |
 | `engine` | deployment |
 | `category` | Deployment |

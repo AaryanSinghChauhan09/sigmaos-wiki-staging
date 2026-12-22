@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | HTTP server helper — serve/status/stop/LAN url. |
+| `description` | HTTP server helper — python3/darkhttpd/busybox serve, status, stop, LAN url. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-http |
 | `engine` | protocol_lib |
 | `category` | Networking |

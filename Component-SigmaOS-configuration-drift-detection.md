@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real file-integrity drift detection (aide/etckeeper-style). |
+| `description` | Real file-integrity drift detection (aide/etckeeper-style). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-drift-detection |
 | `engine` | declarative_config |
 | `category` | Declarative Config |

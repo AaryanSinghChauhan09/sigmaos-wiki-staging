@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kivy platform compatibility layer for SigmaOS |
+| `description` | Kivy multitouch Python GUI framework integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kivy |
 | `engine` | Rust |
 | `category` | Platform |

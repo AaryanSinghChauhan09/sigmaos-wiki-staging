@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | rebuilderd port — distributed reproducible-build orchestration (worker model, build queue, pkg status) |
+| `description` | rebuilderd port — distributed build orchestration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rebuilderd |
 | `engine` | build_system |
 | `category` | Developer Tools |

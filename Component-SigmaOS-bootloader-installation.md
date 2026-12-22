@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | bootloader detection and install. |
+| `description` | Bootloader detection and install. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bootloader-installation |
 | `engine` | installer |
 | `category` | Installer |

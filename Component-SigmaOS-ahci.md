@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-kernel (identical Supervisor scaffold; stub removal 2026-12-07). |
+| `description` | Scaffold stub — consolidated into SigmaOS-kernel |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ahci |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |

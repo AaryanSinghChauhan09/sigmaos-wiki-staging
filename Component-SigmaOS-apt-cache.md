@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | apt-cache package index: PackageRecord store with search/show queries. + .deb overlay packaging |
+| `description` | apt-cache package index: PackageRecord store with search/show queries. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cache |
 | `engine` | package_manager |
 | `category` | Package Management |

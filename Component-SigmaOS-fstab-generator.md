@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Fstab generator for SigmaOS |
+| `description` | SigmaOS-fstab-generator — fstab tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fstab-generator |
 | `engine` | fstab_generator |
 | `category` | Utilities |

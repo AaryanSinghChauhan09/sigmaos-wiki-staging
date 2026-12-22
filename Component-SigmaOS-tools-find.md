@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tools word-search component |
+| `description` | tools word-search component (lexical + cosine similarity) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-find |
 | `engine` | component |
 | `category` | Components |

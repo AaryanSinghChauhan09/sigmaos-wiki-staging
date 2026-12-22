@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools speedtest - Network speed test client |
+| `description` | SigmaOS Tools speedtest - Network speed test client (AaryanSinghChauhan09/sigmaos-speedtest parity) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-speedtest |
 | `engine` | component |
 | `category` | Components |

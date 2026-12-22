@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-md5sums-compatible DEBIAN/md5sums generator + .deb overlay packaging |
+| `description` | dpkg-md5sums-compatible DEBIAN/md5sums generator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums.git |
 | `engine` | packaging |
 | `category` | System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > Data Science Tools — Access Control — Data science and analytics integration. Part of the SigmaOS ecosystem. |
+| `description` | Scaffold stub — consolidated into SigmaOS-data-sharing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-access-control |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

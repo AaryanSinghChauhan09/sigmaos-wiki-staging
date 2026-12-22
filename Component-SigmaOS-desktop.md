@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Wayland compositor shell & desktop primitives |
+| `description` | Desktop environment component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-desktop |
 | `engine` | desktop_core |
 | `category` | Desktop/UI |

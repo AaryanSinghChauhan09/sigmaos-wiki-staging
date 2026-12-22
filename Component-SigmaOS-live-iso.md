@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Live ISO Generation & Media Creation |
+| `description` | Bootable ISO image builder and QEMU smoke test runner |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-live-iso |
 | `engine` | release_tool |
 | `category` | DevOps |

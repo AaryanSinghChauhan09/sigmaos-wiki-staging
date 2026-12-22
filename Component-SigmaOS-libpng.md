@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Models PNG images, chunks, color types, compression, filtering, and metadata handling. |
+| `description` | Models PNG images, chunks, color types, compression, filtering, and metadata handling |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libpng |
 | `engine` | system_library |
 | `category` | System Libraries |

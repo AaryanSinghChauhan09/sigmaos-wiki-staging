@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | flatpak manifest parser & validator. |
+| `description` | Flatpak manifest parser & validator. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-flatpak-builder |
 | `engine` | deployment |
 | `category` | Deployment |

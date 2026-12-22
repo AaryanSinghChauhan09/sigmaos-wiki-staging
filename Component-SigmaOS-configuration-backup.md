@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | timestamped XDG config backups. |
+| `description` | Timestamped XDG config backups. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-backup |
 | `engine` | system_utilities |
 | `category` | System Utilities |

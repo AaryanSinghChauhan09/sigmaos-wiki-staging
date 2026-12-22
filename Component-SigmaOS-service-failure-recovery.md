@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  service failure recovery |
+| `description` | service failure recovery |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-service-failure-recovery |
 | `engine` | init_system |
 | `category` | Init System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | nl(1)-compatible line numbering tool |
+| `description` | nl-compatible line numbering tool (GNU nl-inspired, Rust) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nl.git |
 | `engine` | system |
 | `category` | System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools write - Writing and text editor |
+| `description` | SigmaOS Tools omawrite - Writing and text editor (AaryanSinghChauhan09/omawrite parity) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-write |
 | `engine` | component |
 | `category` | Components |

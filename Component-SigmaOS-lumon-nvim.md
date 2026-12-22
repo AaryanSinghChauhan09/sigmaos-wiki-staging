@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Lumon Neovim component for SigmaOS |
+| `description` | Neovim configuration inspired by the Lumon interface from Severance |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lumon.nvim |
 | `engine` | nvim_distro |
 | `category` | Developer Tools |

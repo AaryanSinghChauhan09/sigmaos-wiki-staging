@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | layered config resolution. |
+| `description` | Layered config resolution. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-management-engine |
 | `engine` | declarative_config |
 | `category` | Declarative Config |

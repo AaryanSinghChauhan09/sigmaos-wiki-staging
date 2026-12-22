@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-distaddfile-compatible debian/files dist-list entry manager + .deb overlay packaging |
+| `description` | dpkg-distaddfile-compatible debian/files dist-list entry manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile.git |
 | `engine` | packaging |
 | `category` | System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  fractional scaling |
+| `description` | fractional scaling |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fractional-scaling |
 | `engine` | desktop |
 | `category` | Desktop |

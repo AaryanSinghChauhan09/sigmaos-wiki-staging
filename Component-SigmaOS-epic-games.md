@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Epic Games launcher: package management, config deployment, and CLI helpers. |
+| `description` | Epic Games launcher (legendary/heroic). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-epic-games |
 | `engine` | app_integration |
 | `category` | Applications |

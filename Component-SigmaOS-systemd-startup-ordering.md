@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd startup ordering |
+| `description` | systemd startup ordering |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-startup-ordering |
 | `engine` | init_system |
 | `category` | Init System |

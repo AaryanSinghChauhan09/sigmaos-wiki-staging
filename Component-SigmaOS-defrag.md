@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Filesystem-aware defrag/optimize. |
+| `description` | Filesystem defragmentation/balancing — btrfs balance, f2fs defrag, ext4 e4defrag; filesystem-aware with interactive confirm. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-defrag |
 | `engine` | common_lib |
 | `category` | System Services |

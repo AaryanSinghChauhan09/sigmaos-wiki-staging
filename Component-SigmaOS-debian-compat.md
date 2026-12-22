@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks. + .deb overlay packaging |
+| `description` | Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat.git |
 | `engine` | compatibility |
 | `category` | Compatibility |

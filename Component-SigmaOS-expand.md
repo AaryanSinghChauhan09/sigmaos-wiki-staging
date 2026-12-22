@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | expand(1)-compatible tab-to-space converter with configurable tab stops |
+| `description` | Convert tabs to spaces with configurable tab stops (GNU expand-compatible) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-expand.git |
 | `engine` | system |
 | `category` | System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | paste(1)-compatible file column merger |
+| `description` | paste(1)-compatible line comparison tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-paste |
 | `engine` | system_tool |
 | `category` | System Utilities |

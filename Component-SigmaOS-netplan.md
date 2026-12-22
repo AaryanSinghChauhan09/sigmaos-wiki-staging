@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Declarative network configuration: YAML netplan-compatible parser, validator, and systemd-networkd/NetworkManager renderer with try/apply rollback |
+| `description` | Declarative network configuration for SigmaOS — YAML netplan-compatible network setup |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-netplan.git |
 | `engine` | system |
 | `category` | Network |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ln(1)-compatible hard/symbolic link manager |
+| `description` | ln(1)-compatible filesystem operation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ln |
 | `engine` | system_tool |
 | `category` | System Utilities |

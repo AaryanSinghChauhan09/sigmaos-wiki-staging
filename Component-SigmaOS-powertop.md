@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | powerTOP wrapper — measure/calibrate/auto-tune. |
+| `description` | powerTOP wrapper — measure/calibrate/auto-tune tunables, discharge stats. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-powertop |
 | `engine` | app_integration |
 | `category` | Applications |

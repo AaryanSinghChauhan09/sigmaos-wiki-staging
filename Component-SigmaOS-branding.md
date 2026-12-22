@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Part of SigmaOS multi-repository architecture |
+| `description` | A Rust library for holding and editing branding metadata: distribution name, version, tagline, copyright, support URL, and text logo lines. Branding can return these values and assemble a human-readable about summary. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-branding |
 | `engine` | brand_logo |
 | `category` | Desktop/UI |

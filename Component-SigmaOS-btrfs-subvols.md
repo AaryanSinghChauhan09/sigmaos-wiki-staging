@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Btrfs subvolume and snapshot lifecycle manager |
+| `description` | Btrfs subvolume and snapshot lifecycle manager. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-btrfs-subvols |
 | `engine` | filesystem |
 | `category` | Storage |

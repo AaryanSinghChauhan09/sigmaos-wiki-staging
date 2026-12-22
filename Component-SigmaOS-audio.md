@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | An evolving Rust audio library exposing AudioManager and modules for audio graphs, codec and driver abstractions, ALSA/PipeWire related types, podcast data, editing effects, and audio routing. |
+| `description` | Audio stack component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-audio |
 | `engine` | audio_tuner |
 | `category` | System Services |

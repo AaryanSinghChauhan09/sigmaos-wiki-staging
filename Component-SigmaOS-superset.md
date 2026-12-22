@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Superset data visualization compatibility layer for SigmaOS |
+| `description` | Apache Superset BI service manager. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-superset |
 | `engine` | app_integration |
 | `category` | Data Tools |

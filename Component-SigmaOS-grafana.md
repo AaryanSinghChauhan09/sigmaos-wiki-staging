@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Grafana: package management, config deployment, and CLI helpers. |
+| `description` | Grafana dashboard provisioning for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-grafana |
 | `engine` | app_integration |
 | `category` | Applications |

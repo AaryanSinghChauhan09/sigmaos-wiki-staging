@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | last(1)-compatible utmp session listing with durations and reboots |
+| `description` | utmp session listing with durations and reboots |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-last.git |
 | `engine` | system |
 | `category` | System |

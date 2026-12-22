@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | kernel module & DKMS management. |
+| `description` | Kernel module & DKMS management. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-driver-installation |
 | `engine` | installer |
 | `category` | Installer |

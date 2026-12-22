@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | test suite discovery. |
+| `description` | Test suite discovery. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-testing-infrastructure |
 | `engine` | distribution |
 | `category` | Distribution |

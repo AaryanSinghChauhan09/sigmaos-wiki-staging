@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Universal APT wrapper for SigmaOS. Reads system.toml [package_manager] and delegates to the system's apt-get while recording the installation in the SigmaOS solver DB. Supports apt-get install, remove, and search actions. |
+| `description` | SigmaOS package-management API for APT operations, package metadata, local package inspection, and classic plus deb822 source configuration parsing. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt |
 | `engine` | package_manager |
 | `category` | Package Management |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | trace context & span model. |
+| `description` | Trace context & span model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distributed-tracing |
 | `engine` | observability |
 | `category` | Observability |

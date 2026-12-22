@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | unexpand(1)-compatible blank-to-tab converter with configurable tab stops |
+| `description` | Convert blanks to tabs with configurable tab stops (GNU unexpand-compatible) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand.git |
 | `engine` | system |
 | `category` | System |

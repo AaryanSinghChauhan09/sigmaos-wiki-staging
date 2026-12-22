@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Physical-unit converter: GNU-units-style length/mass/temp/data/time/speed/pressure/energy conversion, unit search, alias table |
+| `description` | Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-units.git |
 | `engine` | unit_converter |
 | `category` | Utilities |

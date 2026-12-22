@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System settings UI for SigmaOS |
+| `description` | System settings management for display, network, sound, power, and appearance |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-settings |
 | `engine` | settings |
 | `category` | Desktop/UI |

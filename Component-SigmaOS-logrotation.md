@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Log rotation — logrotate + journal vacuum. |
+| `description` | Log rotation — logrotate status/dry-run/force-rotate plus journal disk usage and vacuum. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logrotation |
 | `engine` | common_lib |
 | `category` | System Services |

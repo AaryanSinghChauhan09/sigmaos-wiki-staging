@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-genbuilddeps-compatible build-deps wrapper: debian/rules+build-essential gates, dpkg-depcheck delegation, set -e 127 quirk, bash line-N diagnostics (13/13 differential cases byte-identical) |
+| `description` | dpkg-genbuilddeps-compatible build-deps generator wrapper (devscripts) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuilddeps.git |
 | `engine` | packaging |
 | `category` | System |

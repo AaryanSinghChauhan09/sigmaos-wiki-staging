@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Tauri application framework compatibility layer for SigmaOS |
+| `description` | SigmaOS Tauri desktop webview runtime — app discovery and toolchain management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tauri |
 | `engine` | Rust |
 | `category` | Application Framework |

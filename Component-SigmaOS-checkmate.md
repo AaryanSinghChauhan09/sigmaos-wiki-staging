@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Chess rules engine — movegen, check/mate, FEN |
+| `description` | 3D chess game for SigmaOS — C++/Qt Quick 3D, local two-player and built-in opponent, four sculpted sets |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-checkmate |
 | `engine` | rust_lib |
 | `category` | Applications |

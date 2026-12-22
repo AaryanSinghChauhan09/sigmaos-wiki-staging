@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | groups(1)-compatible group membership reporter |
+| `description` | groups(1)-compatible group membership printer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-groups |
 | `engine` | system_tool |
 | `category` | System Utilities |

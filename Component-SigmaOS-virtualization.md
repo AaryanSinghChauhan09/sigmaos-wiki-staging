@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | VM management — virsh/qemu-img. |
+| `description` | Virtualization — libvirt/qemu-img wrapper: domain list/info/lifecycle, disk create/resize/info, snapshots. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-virtualization |
 | `engine` | common_lib |
 | `category` | Developer Tools |

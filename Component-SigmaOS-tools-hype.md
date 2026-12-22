@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools hype - Markdown presentation engine |
+| `description` | SigmaOS Tools hype - Markdown presentation engine (AaryanSinghChauhan09/hype parity) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hype |
 | `engine` | component |
 | `category` | Components |

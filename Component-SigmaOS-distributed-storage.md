@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | network filesystem inventory. |
+| `description` | Network filesystem inventory. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distributed-storage |
 | `engine` | cloud |
 | `category` | Cloud |

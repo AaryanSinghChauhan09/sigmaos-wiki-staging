@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Computes aligned partition layouts for a disk of a given size — the planning half of partitioning; SigmaOS-gpart performs the actual table edits. |
+| `description` | Computes aligned partition layouts for a disk of a given size — the planning half of partitioning; SigmaOS-gpart performs the actual table edits |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-partitioning |
 | `engine` | filesystem |
 | `category` | Filesystems |

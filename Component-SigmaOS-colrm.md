@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | colrm(1)-compatible filter stripping overstrike/underline sequences |
+| `description` | util-linux colrm text filter |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-colrm.git |
 | `engine` | system |
 | `category` | System |

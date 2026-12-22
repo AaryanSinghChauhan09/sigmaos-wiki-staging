@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | easy-rsa-style PKI — init CA, issue/revoke certs. |
+| `description` | easy-rsa-style PKI helper: CA init, cert issue/revoke, CRL |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-easy-rsa |
 | `engine` | pki |
 | `category` | Security |

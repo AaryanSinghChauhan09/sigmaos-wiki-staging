@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | lm-sensors wrapper — temps/fans/volts per chip. |
+| `description` | lm-sensors wrapper — temps/fans/volts per chip, hottest-first. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lm-sensors |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | build sandboxing via bubblewrap. |
+| `description` | Build sandboxing via bubblewrap. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-build-isolation |
 | `engine` | package_infra |
 | `category` | Package Infrastructure |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | who(1)-compatible logged-in users reporter: faithful GNU who.c + readutmp.c port — utmp/wtmp parsing, all options, byte-identical output |
+| `description` | who(1)-compatible logged-in users reporter |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-who.git |
 | `engine` | system_tool |
 | `category` | System Utilities |

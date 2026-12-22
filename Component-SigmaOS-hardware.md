@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hardware inventory — summary, USB/PCI, battery. |
+| `description` | Hardware inventory — system summary, USB/PCI trees, battery health (lshw/lsusb/lspci). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hardware |
 | `engine` | common_lib |
 | `category` | Developer Tools |

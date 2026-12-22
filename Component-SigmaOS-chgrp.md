@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | chgrp: change group ownership of files |
+| `description` | chgrp(1)-compatible group ownership changer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chgrp |
 | `engine` | cli |
 | `category` | System Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Display compositor (Wayland-based) for the SigmaOS project |
+| `description` | Display compositor (Wayland-based) for the SigmaOS project. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-compositor |
 | `engine` | desktop_lib |
 | `category` | Desktop/UI |

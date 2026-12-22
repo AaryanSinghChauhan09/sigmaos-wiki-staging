@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | tr(1)-compatible character transliterator |
+| `description` | tr(1)-compatible character translation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tr |
 | `engine` | system_tool |
 | `category` | System Utilities |

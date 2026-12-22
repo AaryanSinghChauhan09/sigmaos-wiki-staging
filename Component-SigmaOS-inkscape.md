@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Inkscape vector graphics: default configs, MIME associations, and CLI helpers. |
+| `description` | Inkscape vector editor launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-inkscape |
 | `engine` | app_integration |
 | `category` | Applications |

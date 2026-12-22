@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Low-latency audio graph manager with nodes, ports, and routing policy |
+| `description` | Low-latency audio graph manager with nodes, ports, and routing policy. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pipewire-studio |
 | `engine` | audio |
 | `category` | Multimedia |

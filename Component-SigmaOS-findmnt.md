@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | findmnt(8)-compatible mount table tree lister |
+| `description` | findmnt(1)-compatible mount table tree lister |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt.git |
 | `engine` | system |
 | `category` | System |

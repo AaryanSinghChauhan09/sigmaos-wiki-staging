@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Command runner/dispatcher — run with env/cwd/timeout, which, missing-handler. |
+| `description` | Command runner/dispatcher — run with env/cwd/timeout, which, env, missing-command handler. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-command |
 | `engine` | common_lib |
 | `category` | Developer Tools |

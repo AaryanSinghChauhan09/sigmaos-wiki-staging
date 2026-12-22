@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | D-Bus-compatible message bus: method-call/signal routing, name ownership, match rules |
+| `description` | D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dbus.git |
 | `engine` | system |
 | `category` | System |

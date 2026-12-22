@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > Data Science Tools — Monitoring Check — Data science and analytics integration. Part of the SigmaOS ecosystem. |
+| `description` | Scaffold stub — consolidated into SigmaOS-data-validation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-monitoring-check |
 | `engine` | service_daemon |
 | `category` | System Services |

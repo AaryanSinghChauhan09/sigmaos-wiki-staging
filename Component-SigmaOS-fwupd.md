@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firmware update daemon: device enumeration, firmware metadata parsing (.cab/.bin/.efi), GPG signature verification, atomic flash with rollback |
+| `description` | Firmware update daemon for SigmaOS — device firmware flashing and verification |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd.git |
 | `engine` | system |
 | `category` | System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Container runtime helper — podman/docker. |
+| `description` | Container runtime helper — podman/docker wrapper: ps, images, run, stop, rm, logs, exec, info. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-container |
 | `engine` | common_lib |
 | `category` | Developer Tools |

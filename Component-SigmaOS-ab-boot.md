@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | A/B bootloader slot management with try-boot and auto-rollback |
+| `description` | A/B bootloader slot management with try-boot and auto-rollback. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ab-boot |
 | `engine` | boot |
 | `category` | Boot |

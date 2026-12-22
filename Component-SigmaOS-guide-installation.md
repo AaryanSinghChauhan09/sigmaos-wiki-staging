@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Installation guide |
+| `description` | Installation guide validator and partition recipe generator for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-guide-installation |
 | `engine` | docs_site |
 | `category` | Documentation |

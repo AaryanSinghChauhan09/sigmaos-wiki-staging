@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | display capability inspection. |
+| `description` | Display capability inspection. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hdr-display-support |
 | `engine` | graphics |
 | `category` | Graphics |

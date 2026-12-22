@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for SigmaOS notifications: package management, config deployment, and CLI helpers. |
+| `description` | Unified notification daemon with urgency levels and action support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-notifications |
 | `engine` | app_integration |
 | `category` | Applications |

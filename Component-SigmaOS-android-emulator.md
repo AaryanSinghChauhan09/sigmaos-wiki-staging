@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Android emulator profile manager with device specs and CPU architecture options |
+| `description` | SigmaOS integration for Android emulator: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-android-emulator |
 | `engine` | app_integration |
 | `category` | Virtualization |

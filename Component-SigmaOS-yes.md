@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | yes(1)-compatible repeated line output |
+| `description` | yes(1)-compatible repeated-line output |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-yes |
 | `engine` | system_tool |
 | `category` | System Utilities |

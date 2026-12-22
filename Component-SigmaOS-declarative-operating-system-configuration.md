@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | desired-state engine. |
+| `description` | Desired-state engine. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-declarative-operating-system-configuration |
 | `engine` | declarative_config |
 | `category` | Declarative Config |

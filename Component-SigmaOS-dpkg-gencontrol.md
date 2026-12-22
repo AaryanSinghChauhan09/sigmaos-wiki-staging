@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-gencontrol-compatible binary DEBIAN/control generator (substvars, dep quals, installed-size) + .deb overlay packaging |
+| `description` | dpkg-gencontrol-compatible binary control file generator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gencontrol.git |
 | `engine` | packaging |
 | `category` | System |

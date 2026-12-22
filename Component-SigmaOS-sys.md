@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-sys — shared syscall/ABI abstraction layer. |
+| `description` | Safe syscall handler table, capability checks, and errno boundary; runtime integration pending. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sys |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

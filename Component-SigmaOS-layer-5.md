@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting. |
+| `description` | OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5.git |
 | `engine` | protocol_lib |
 | `category` | Networking |

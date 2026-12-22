@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Polkit action and defaults authorization model. |
+| `description` | Polkit action and defaults authorization model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-polkit |
 | `engine` | user_management |
 | `category` | User Management |

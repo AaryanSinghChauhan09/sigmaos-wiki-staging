@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Optimized Chromium browser profile with hardware acceleration and privacy sandboxing |
+| `description` | Chromium browser profile and policy management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chromium |
 | `engine` | browser_runtime |
 | `category` | Utilities |

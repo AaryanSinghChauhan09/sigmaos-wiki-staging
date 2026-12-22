@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for RetroArch emulator frontend: package management, config deployment, and CLI helpers. |
+| `description` | RetroArch libretro frontend launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-retroarch |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | AWK interpreter: pattern-action rules, BEGIN/END, fields, arrays, regex match, C-style and for-in loops, print/printf with redirects. |
+| `description` | AWK pattern-action language: records, fields, patterns, actions, arithmetic, regex matching, BEGIN/END |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-awk |
 | `engine` | system_tool |
 | `category` | System Utilities |

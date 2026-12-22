@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Panel layout and position config model. |
+| `description` | Panel layout and position config model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-panels |
 | `engine` | panel |
 | `category` | Desktop |

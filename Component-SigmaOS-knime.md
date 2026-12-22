@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | KNIME data analytics compatibility layer for SigmaOS |
+| `description` | KNIME visual analytics workflow integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-knime |
 | `engine` | app_integration |
 | `category` | Data Tools |

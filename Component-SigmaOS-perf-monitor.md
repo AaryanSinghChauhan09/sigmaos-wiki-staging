@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Live system performance monitor — CPU, memory, GPU, temps, top processes. |
+| `description` | Live system performance monitor — CPU/mem/swap/GPU/temp/top-procs, refresh loop, --once and --json modes (Mission Center/btop-lite). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-perf-monitor |
 | `engine` | monitoring |
 | `category` | System |

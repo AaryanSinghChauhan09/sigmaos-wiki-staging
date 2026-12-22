@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | OSI layer 2 (data link): Ethernet II frame codec with optional 802.1Q VLAN tagging. |
+| `description` | OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2.git |
 | `engine` | protocol_lib |
 | `category` | Networking |

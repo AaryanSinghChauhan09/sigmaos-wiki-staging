@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | API testing model. |
+| `description` | API testing model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-api-testing |
 | `engine` | testing |
 | `category` | Testing |

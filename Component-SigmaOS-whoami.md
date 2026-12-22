@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | whoami(1)-compatible effective user name printer |
+| `description` | whoami(1)-compatible user/group identity tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-whoami |
 | `engine` | system_tool |
 | `category` | System Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Part of SigmaOS multi-repository architecture |
+| `description` | This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-activemq. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-activemq |
 | `engine` | common_lib |
 | `category` | Developer Tools |

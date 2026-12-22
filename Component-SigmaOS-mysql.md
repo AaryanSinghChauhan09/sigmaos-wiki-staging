@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | MySQL database compatibility layer for SigmaOS |
+| `description` | MySQL/MariaDB service manager — systemd status/start/stop/logs with port checks. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mysql |
 | `engine` | app_integration |
 | `category` | Database |

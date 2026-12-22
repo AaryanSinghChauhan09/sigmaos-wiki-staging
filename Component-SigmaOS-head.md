@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | head(1)-compatible file head printer |
+| `description` | head(1)-compatible text counting/output tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-head |
 | `engine` | system_tool |
 | `category` | System Utilities |

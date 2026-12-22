@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-gensymbols-compatible shared library symbols file generator: scans build tree, merges dynamic symbols, diffs against reference template at configurable check levels + .deb overlay packaging |
+| `description` | dpkg-gensymbols-compatible shared library symbols file generator: scans build tree for ELF libraries, merges dynamic symbols against reference template, computes diffs at configurable check levels |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-gensymbols |
 | `engine` | packaging |
 | `category` | System |

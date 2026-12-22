@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | csplit(1)-compatible file splitter by context |
+| `description` | csplit — split a file into pieces by context |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-csplit |
 | `engine` | system_tool |
 | `category` | System Utilities |

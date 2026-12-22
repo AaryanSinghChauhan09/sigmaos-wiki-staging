@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Universal AI & Agentic Suite for SigmaOS. 1. Coding Agent Switcher (bin/sigmaos-agent): |
+| `description` | Universal AI & Agentic Suite for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-agent-cli |
 | `engine` | service_daemon |
 | `category` | System Services |

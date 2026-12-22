@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Converts .deb binary packages into Arch-compatible PKGBUILD + pacman packages, enabling Debian applications to run on SigmaOS. + .deb overlay packaging |
+| `description` | Converts .deb binary packages into Arch-compatible PKGBUILD + pacman packages, enabling Debian applications to run on SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg.git |
 | `engine` | package_manager |
 | `category` | Package Management |

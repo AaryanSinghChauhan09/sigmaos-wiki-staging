@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pacman mirror management |
+| `description` | mirror-sync port — pacman mirror selection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mirror-sync |
 | `engine` | rust_lib |
 | `category` | System |

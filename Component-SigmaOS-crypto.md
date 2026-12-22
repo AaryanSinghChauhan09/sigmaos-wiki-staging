@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Disk encryption — LUKS status/info/open/close. |
+| `description` | Disk encryption management — LUKS status/info/open/close via cryptsetup+lsblk; luksFormat intentionally not exposed. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-crypto |
 | `engine` | common_lib |
 | `category` | Developer Tools |

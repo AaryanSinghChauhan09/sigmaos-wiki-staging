@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Apache Hadoop: package management, config deployment, and CLI helpers. |
+| `description` | Apache Hadoop cluster and HDFS management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hadoop |
 | `engine` | app_integration |
 | `category` | Applications |

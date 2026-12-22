@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | look(1)-compatible binary search over sorted file |
+| `description` | binary search sorted file |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-look.git |
 | `engine` | system |
 | `category` | System |

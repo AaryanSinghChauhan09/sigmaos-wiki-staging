@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | suspicious-source-compatible non-free-file scanner: libmagic MIME whitelists, os.walk-order traversal, VCS pruning, faithful argparse surface (34/34 differential cases byte-identical) |
+| `description` | suspicious-source-compatible non-free-file finder (devscripts) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source.git |
 | `engine` | packaging |
 | `category` | System |

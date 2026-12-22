@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub Consolidated into SigmaOS-metrics-collection (stub removal 2026-12-08). |
+| `description` | Scaffold stub — consolidated into SigmaOS-metrics-collection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cadvisor |
 | `engine` | observability |
 | `category` | Debugging |

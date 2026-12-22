@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | kernel image component |
+| `description` | Installed kernel image inventory and boot-pairing audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-image |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

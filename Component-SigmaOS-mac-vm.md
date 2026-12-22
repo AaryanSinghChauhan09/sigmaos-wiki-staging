@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-mac-vm — Virtualization component for SigmaOS. |
+| `description` | macOS virtual-machine support for SigmaOS — guest tooling and images |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm |
 | `engine` | virtualization |
 | `category` | Virtualization |

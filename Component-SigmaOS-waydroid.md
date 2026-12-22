@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Waydroid Android container compatibility layer for SigmaOS |
+| `description` | Android container session manager: configuration, bind-mount planning, and property management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-waydroid |
 | `engine` | app_integration |
 | `category` | Virtualization |

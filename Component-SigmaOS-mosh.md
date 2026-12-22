@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mosh mobile shell helper — connect/server/info. |
+| `description` | Mosh mobile shell helper with roaming UDP sessions |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mosh |
 | `engine` | remote_shell |
 | `category` | Networking |

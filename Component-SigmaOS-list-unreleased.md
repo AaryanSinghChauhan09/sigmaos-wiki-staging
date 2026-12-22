@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | list-unreleased-compatible scanner for debian/changelog UNRELEASED entries: recursive find, -c/-R modes, find-style errors, IFS word-split quirks (21/21 differential cases byte-identical) |
+| `description` | list-unreleased-compatible scanner for debian/changelog UNRELEASED entries (devscripts) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-list-unreleased.git |
 | `engine` | packaging |
 | `category` | System |

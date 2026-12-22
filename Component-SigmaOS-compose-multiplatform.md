@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | compose-multiplatform platform GUI toolkit component |
+| `description` | Compose Multiplatform declarative UI runtime for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-compose-multiplatform |
 | `engine` | gui_toolkit |
 | `category` | Platform |

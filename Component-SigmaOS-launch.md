@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | XDG .desktop application launcher — find, launch, and manage installed apps. |
+| `description` | Application launcher — XDG desktop-file search and launch. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-launch |
 | `engine` | app_launcher |
 | `category` | Desktop |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Artwork sharing for SigmaOS |
+| `description` | SigmaOS-artwork-share — shared desktop artwork inventory |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-artwork-share |
 | `engine` | artwork_sharer |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Formula and equation editor with expression parser and evaluator |
+| `description` | LibreOffice Math formula editor integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-math |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS package set model |
+| `description` | Package build recipes (`pkgbuilds/`) and Debian `trixie-sigmaos` `.deb` overlay metadata (`debian/`) for SigmaOS (`GPL-3.0-or-later`) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs |
 | `engine` | rust_lib |
 | `category` | System |

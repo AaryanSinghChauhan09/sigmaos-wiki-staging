@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  session lifecycle |
+| `description` | session lifecycle |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-session-lifecycle |
 | `engine` | user_management |
 | `category` | User Management |

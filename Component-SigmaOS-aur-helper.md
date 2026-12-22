@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | AUR helper for Arch Linux package management with yay/parcli equivalent functionality |
+| `description` | AUR helper for SigmaOS package management with yay/parcli equivalent functionality |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aur-helper |
 | `engine` | aur_client |
 | `category` | Package Management |

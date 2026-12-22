@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | In-memory relational database with schema, rows, queries, and CSV export |
+| `description` | LibreOffice Base database frontend integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice-base |
 | `engine` | component |
 | `category` | Components |

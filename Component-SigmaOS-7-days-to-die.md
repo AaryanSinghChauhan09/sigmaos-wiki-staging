@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Survival game model. |
+| `description` | Survival game model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-7-days-to-die |
 | `engine` | game_engine |
 | `category` | Games |

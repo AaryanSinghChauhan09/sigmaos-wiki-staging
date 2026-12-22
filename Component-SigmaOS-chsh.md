@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | chsh(1)-compatible login shell changer: faithful shadow chsh port — -R chroot, getopt_long, /etc/shells rules, PAM auth, pwio passwd update |
+| `description` | chsh(1)-compatible login shell changer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chsh.git |
 | `engine` | system_tool |
 | `category` | System Utilities |

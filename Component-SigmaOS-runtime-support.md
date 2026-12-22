@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Shared runtime primitives extracted from SigmaOS-system: config, error, crypto entropy, klib shims, service lifecycle, orchestrator |
+| `description` | Shared runtime primitives extracted from SigmaOS-system: config, error, crypto entropy, klib shims, service, orchestrator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-runtime-support |
 | `engine` | common_lib |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | KDE Connect device manager — devices/ping/rpc via kdeconnect-cli. |
+| `description` | KDE Connect device manager — devices/ping/rpc. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hyprland IPC socket client (hyprctl command model). |
+| `description` | Hyprland IPC socket client (hyprctl command model) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hyprctl |
 | `engine` | compositor_tool |
 | `category` | Display Server |

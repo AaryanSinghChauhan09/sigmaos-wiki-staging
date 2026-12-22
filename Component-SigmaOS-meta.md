@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Connector/control-plane repo — component registry, hub scripts, fleet audits. |
+| `description` | Central sovereign operating system umbrella repository linking all ecosystem components |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-meta |
 | `engine` | connector |
 | `category` | System |

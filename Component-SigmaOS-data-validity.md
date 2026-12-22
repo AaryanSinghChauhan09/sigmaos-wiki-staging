@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Data validity model. |
+| `description` | data validity model. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-validity |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

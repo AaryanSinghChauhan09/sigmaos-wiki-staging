@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | removable media inventory. |
+| `description` | Removable media inventory. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-removable-media-management |
 | `engine` | filesystem |
 | `category` | Filesystem |

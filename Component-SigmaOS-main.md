@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Top-level Rust workspace for SigmaOS runtime crates, boot, drivers, display, and feature-status tracking |
+| `description` | SigmaOS-main is a component of the SigmaOS operating system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-main |
 | `engine` | os_root |
 | `category` | System Services |

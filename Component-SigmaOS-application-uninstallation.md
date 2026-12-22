@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real application removal. |
+| `description` | Real application removal. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-application-uninstallation |
 | `engine` | deployment |
 | `category` | Deployment |

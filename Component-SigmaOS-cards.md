@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Flashcard decks with SM-2 spaced repetition |
+| `description` | Klondike solitaire card game for SigmaOS — C++/Qt Quick, draw-three rules, four card series |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cards |
 | `engine` | rust_lib |
 | `category` | Applications |

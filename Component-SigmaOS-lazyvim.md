@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Neovim/LazyVim config manager |
+| `description` | Neovim configuration optimized for SigmaOS with LazyVim distribution |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lazyvim |
 | `engine` | nvim_distro |
 | `category` | Developer Tools |

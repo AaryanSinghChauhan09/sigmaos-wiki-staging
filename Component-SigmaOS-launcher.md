@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS application launcher and quick access |
+| `description` | Application launcher with fuzzy search and app catalog integration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-launcher |
 | `engine` | common_lib |
 | `category` | Developer Tools |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real keyboard layout backend. |
+| `description` | Real keyboard layout backend. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keyboard-layout-management |
 | `engine` | localization |
 | `category` | Localization |

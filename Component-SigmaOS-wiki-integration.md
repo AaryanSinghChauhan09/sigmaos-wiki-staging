@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Wiki integration for SigmaOS |
+| `description` | Wiki integration for SigmaOS inspired by Arch Linux |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-integration |
 | `engine` | wiki_integration |
 | `category` | Utilities |

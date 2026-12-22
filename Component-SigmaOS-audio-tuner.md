@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Audio tuning utilities for SigmaOS |
+| `description` | SigmaOS audio tuner - audio equalizer and preset management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-audio-tuner |
 | `engine` | audio_tuner |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | debsums-compatible package integrity checker: md5sums verification via dpkg-query/dpkg-divert/dpkg-deb delegation + .deb overlay packaging |
+| `description` | debsums-compatible check of installed package files against dpkg md5sums metadata |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debsums.git |
 | `engine` | packaging |
 | `category` | System |

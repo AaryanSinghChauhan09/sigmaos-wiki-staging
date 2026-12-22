@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sync(1)-compatible filesystem buffer flusher |
+| `description` | sync(1)-compatible filesystem operation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sync |
 | `engine` | system_tool |
 | `category` | System Utilities |

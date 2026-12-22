@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | logger(1)-compatible syslog client: /dev/log unix datagram + UDP 514 |
+| `description` | syslog(1) client: /dev/log unix socket, remote UDP/TCP RFC 5424/3164/6587, journald entries |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logger.git |
 | `engine` | system |
 | `category` | System |

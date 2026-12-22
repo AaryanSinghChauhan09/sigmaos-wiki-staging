@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | nmudiff-compatible Debian metadata differ for .dsc/.changes files + .deb overlay packaging |
+| `description` | nmudiff-compatible Debian metadata differ: deb822/.dsc/.changes parser with multiline Files/Checksums fields, field-level diff (added/removed/changed), file-list row comparison |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff.git |
 | `engine` | system |
 | `category` | System |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Start/stop/status/restart daemons via pidfiles with background exec and TERM/KILL escalation |
+| `description` | Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon.git |
 | `engine` | init_helper |
 | `category` | System |

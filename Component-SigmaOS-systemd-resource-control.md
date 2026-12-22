@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  systemd resource control |
+| `description` | systemd resource control |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-resource-control |
 | `engine` | init_system |
 | `category` | Init System |

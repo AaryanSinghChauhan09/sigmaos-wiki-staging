@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Unified diff parsing and application: hunks, fuzz offsets, file create/delete |
+| `description` | Unified diff parsing and application: hunks, fuzz offsets, file create/delete/rename |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-patch.git |
 | `engine` | diff_patch |
 | `category` | Utilities |

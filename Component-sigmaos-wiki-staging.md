@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Staging repository for SigmaOS GitHub Wiki pages |
+| `description` | Centralized wiki staging repository for SigmaOS component documentation — 260+ component wiki pages. |
 | `repo` | https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging.git |
 | `engine` | docs |
 | `category` | Documentation |

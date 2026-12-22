@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Voice chat server model. |
+| `description` | Voice chat server model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-teamspeak |
 | `engine` | voice_chat |
 | `category` | Applications |

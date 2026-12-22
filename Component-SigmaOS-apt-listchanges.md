@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Debian changelog/news entry parser: header, metadata, urgency levels, bulleted changes (apt-listchanges-inspired). + .deb overlay packaging |
+| `description` | Debian changelog/news entry parser: header, metadata, urgency levels, bulleted changes (apt-listchanges-inspired). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-listchanges |
 | `engine` | package_manager |
 | `category` | Package Management |

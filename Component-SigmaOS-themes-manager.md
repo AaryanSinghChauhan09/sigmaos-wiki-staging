@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Themes manager for SigmaOS |
+| `description` | SigmaOS-themes-manager — GTK/icon/cursor theme inventory |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-themes-manager |
 | `engine` | themes_manager |
 | `category` | Desktop/UI |

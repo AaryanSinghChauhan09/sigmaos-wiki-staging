@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | FTP server manager — proftpd/vsftpd/pure-ftpd status/config. |
+| `description` | FTP server manager for proftpd/vsftpd/pure-ftpd |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ftp |
 | `engine` | ftp_server |
 | `category` | Networking |

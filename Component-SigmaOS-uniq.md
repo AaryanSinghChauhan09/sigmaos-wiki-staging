@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | uniq(1)-compatible adjacent-line deduplicator |
+| `description` | uniq(1)-compatible line comparison tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-uniq |
 | `engine` | system_tool |
 | `category` | System Utilities |

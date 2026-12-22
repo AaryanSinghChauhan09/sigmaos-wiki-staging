@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | seq(1)-compatible sequence generator |
+| `description` | seq(1)-compatible checksum/sequence tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-seq |
 | `engine` | system_tool |
 | `category` | System Utilities |

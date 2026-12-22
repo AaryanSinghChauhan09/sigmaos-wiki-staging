@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | TLP power-management wrapper — service control, config, stats. |
+| `description` | TLP power-management wrapper — service control, config, tlp-stat discharge/charge. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tlp |
 | `engine` | app_integration |
 | `category` | Applications |

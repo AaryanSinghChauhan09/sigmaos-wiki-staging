@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-buildpackage-compatible Debian package build orchestrator (-b/-S/-A/-B) + .deb overlay packaging |
+| `description` | dpkg-buildpackage-compatible Debian package build orchestrator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage.git |
 | `engine` | packaging |
 | `category` | System |

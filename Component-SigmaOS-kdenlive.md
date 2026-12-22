@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Kdenlive video editor: default configs, MIME associations, and CLI helpers. |
+| `description` | Kdenlive video editor launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kdenlive |
 | `engine` | app_integration |
 | `category` | Applications |

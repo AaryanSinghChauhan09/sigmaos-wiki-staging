@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | React Native tooling — package.json fields, Metro config, autolinking |
+| `description` | Cross-platform UI bridge: component tree model, style resolution, and native message protocol for SigmaOS applications |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-react-native |
 | `engine` | component |
 | `category` | Components |

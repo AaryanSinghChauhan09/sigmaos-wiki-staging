@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Update notifier for SigmaOS |
+| `description` | SigmaOS-update-notifier — pending-updates CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-update-notifier |
 | `engine` | update_notifier |
 | `category` | Utilities |

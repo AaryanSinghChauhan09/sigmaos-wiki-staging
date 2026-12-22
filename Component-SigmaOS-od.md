@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | od(1)-compatible octal/hex file dumper |
+| `description` | od(1)-compatible file dump in octal and other formats |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-od |
 | `engine` | system_tool |
 | `category` | System Utilities |

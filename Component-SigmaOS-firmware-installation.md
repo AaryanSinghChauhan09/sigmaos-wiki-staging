@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | fwupd/LVFS firmware management. |
+| `description` | Fwupd/LVFS firmware management. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firmware-installation |
 | `engine` | installer |
 | `category` | Installer |

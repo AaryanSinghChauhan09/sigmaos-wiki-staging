@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS microkernel core (scheduler, VFS, syscall gate, memory) |
+| `description` | Kernel component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel |
 | `engine` | kernel_core |
 | `category` | System Services |

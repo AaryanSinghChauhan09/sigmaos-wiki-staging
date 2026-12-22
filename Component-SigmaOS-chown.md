@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | chown(1)-compatible file owner/group changer |
+| `description` | chown — change file owner and group |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chown |
 | `engine` | system_tool |
 | `category` | System Utilities |

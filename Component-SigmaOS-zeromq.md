@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Message queue: publish/consume/ack, queues, states |
+| `description` | SigmaOS ZeroMQ messaging integration component (Messaging) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zeromq |
 | `engine` | messaging |
 | `category` | Messaging |

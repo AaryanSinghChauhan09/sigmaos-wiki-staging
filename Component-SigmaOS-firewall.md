@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Reusable firewall rule, chain, NAT, and connection-tracking policy models; no host rules are applied by this crate |
+| `description` | ufw/nftables rule validator and safe-default policy generator for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firewall |
 | `engine` | firewall |
 | `category` | Security |

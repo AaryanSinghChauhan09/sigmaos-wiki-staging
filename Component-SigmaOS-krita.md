@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Krita digital painting: default configs, MIME associations, and CLI helpers. |
+| `description` | Krita graphics editor integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-krita |
 | `engine` | app_integration |
 | `category` | Applications |

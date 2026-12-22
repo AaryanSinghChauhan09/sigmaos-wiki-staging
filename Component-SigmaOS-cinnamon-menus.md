@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Part of SigmaOS multi-repository architecture |
+| `description` | XDG desktop menu file parser and registry - submenu walk, launchable entries |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon-menus |
 | `engine` | menus |
 | `category` | Desktop/UI |

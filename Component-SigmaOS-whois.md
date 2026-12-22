@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | WHOIS client: TCP port-43 queries with IANA TLD referral chain and field extraction |
+| `description` | WHOIS client: TCP port-43 queries with IANA referral following |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-whois.git |
 | `engine` | network |
 | `category` | Network |

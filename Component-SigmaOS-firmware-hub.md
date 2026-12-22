@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firmware blob catalog with provenance and digest verification |
+| `description` | Firmware blob catalog with provenance and digest verification. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firmware-hub |
 | `engine` | sysadmin |
 | `category` | Kernel |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  concurrent login |
+| `description` | concurrent login |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-concurrent-login |
 | `engine` | user_management |
 | `category` | User Management |

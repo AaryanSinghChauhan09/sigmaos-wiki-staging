@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  notification center |
+| `description` | SigmaOS notification center - notification management with priorities and actions |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-notification-center |
 | `engine` | desktop |
 | `category` | Desktop |

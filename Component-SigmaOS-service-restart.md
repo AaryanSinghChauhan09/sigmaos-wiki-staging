@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  service restart |
+| `description` | service restart |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-service-restart |
 | `engine` | init_system |
 | `category` | Init System |

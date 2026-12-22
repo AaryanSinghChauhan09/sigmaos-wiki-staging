@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Tiling and stacking window manager for SigmaOS |
+| `description` | Wayland-compatible tiling and floating window management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager |
 | `engine` | window_manager |
 | `category` | Desktop/UI |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firewall manager — nftables/iptables ruleset view + gated mutations. |
+| `description` | Firewall manager — nftables preferred, iptables fallback; --yes-gated mutations. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iptables |
 | `engine` | network |
 | `category` | Networking |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ul(1)-compatible nroff overstrike/underline filter with compiled-terminfo reader |
+| `description` | util-linux ul text filter — nroff overstrike/underline filter with compiled-terminfo reader |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ul.git |
 | `engine` | system |
 | `category` | System |

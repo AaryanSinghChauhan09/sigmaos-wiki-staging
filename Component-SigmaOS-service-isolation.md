@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  service isolation |
+| `description` | service isolation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-service-isolation |
 | `engine` | init_system |
 | `category` | Init System |

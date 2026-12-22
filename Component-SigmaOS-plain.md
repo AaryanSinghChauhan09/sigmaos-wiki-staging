@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Plaintext notes vault — tags, wiki-links, backlinks, search |
+| `description` | Plaintext notes vault for SigmaOS — tags, wiki-links, backlinks, and search |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-plain |
 | `engine` | rust_lib |
 | `category` | Applications |

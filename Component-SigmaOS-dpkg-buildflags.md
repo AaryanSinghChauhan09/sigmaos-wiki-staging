@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-buildflags-compatible build flags query/export tool + .deb overlay packaging |
+| `description` | dpkg-buildflags-compatible build flags query/export tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags.git |
 | `engine` | system |
 | `category` | System |

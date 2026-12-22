@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | lftp mirror/transfer helper — get/put/ls/mirror. |
+| `description` | lftp mirror/transfer helper over FTP/SFTP/HTTP |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lftp |
 | `engine` | file_transfer |
 | `category` | Networking |

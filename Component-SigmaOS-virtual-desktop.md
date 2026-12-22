@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  virtual desktop |
+| `description` | virtual desktop |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-virtual-desktop |
 | `engine` | desktop |
 | `category` | Desktop |

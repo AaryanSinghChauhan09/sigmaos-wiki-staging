@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Java runtime compatibility layer for SigmaOS |
+| `description` | Java JDK helper — version/which/home/list. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-java |
 | `engine` | Rust |
 | `category` | Runtime |

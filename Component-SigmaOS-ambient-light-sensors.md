@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | real IIO ambient light sensor reader. |
+| `description` | Real IIO ambient light sensor reader. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ambient-light-sensors |
 | `engine` | hardware |
 | `category` | Hardware |

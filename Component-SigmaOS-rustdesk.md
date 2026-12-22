@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for RustDesk remote desktop: package management, config deployment, and CLI helpers. |
+| `description` | RustDesk remote desktop management for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rustdesk |
 | `engine` | app_integration |
 | `category` | Applications |

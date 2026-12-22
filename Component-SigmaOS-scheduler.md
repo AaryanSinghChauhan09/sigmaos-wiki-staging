@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CPU scheduling implementation for SigmaOS |
+| `description` | CPU scheduling implementation for SigmaOS inspired by Linux kernel CFS and EEVDF |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-scheduler |
 | `engine` | rust |
 | `category` | Scheduler |

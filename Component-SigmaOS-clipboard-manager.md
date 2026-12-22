@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  clipboard manager |
+| `description` | clipboard manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard-manager |
 | `engine` | desktop |
 | `category` | Desktop |

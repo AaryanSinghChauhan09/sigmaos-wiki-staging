@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ananicy-cpp wrapper — auto-nice daemon status/rules/logs. |
+| `description` | ananicy-cpp wrapper — auto-nice daemon status/rules/logs/control. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ananicy-cpp |
 | `engine` | app_integration |
 | `category` | Applications |

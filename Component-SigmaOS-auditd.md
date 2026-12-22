@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Audit framework helper — auditctl/ausearch. |
+| `description` | System audit inspection — auditctl/ausearch wrapper: status, recent events, file watches. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-auditd |
 | `engine` | security |
 | `category` | Security |

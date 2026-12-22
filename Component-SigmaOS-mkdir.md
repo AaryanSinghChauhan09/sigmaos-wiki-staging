@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mkdir(1)-compatible directory creator |
+| `description` | mkdir(1)-compatible directory operation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mkdir |
 | `engine` | system_tool |
 | `category` | System Utilities |

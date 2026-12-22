@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > Data Science Tools — Display Check — Data science and analytics integration. Part of the SigmaOS ecosystem. |
+| `description` | Scaffold stub — consolidated into SigmaOS-data-validation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-display-check |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

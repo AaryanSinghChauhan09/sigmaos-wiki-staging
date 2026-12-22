@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Pacman contrib tools with ALPM version checks, cache pruning, and SHA-256 PKGBUILD checksums |
+| `description` | pacman-contrib utilities for SigmaOS. Provides additional utilities that extend pacman's functionality. Inspired by Arch Linux pacman-contrib. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pacman-contrib |
 | `engine` | package_tools |
 | `category` | Package Management |

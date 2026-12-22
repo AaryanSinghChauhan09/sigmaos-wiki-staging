@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Filesystem admin — tune2fs/dumpe2fs/fsck per detected fs. |
+| `description` | Filesystem administration: tune/dump/label/fsck for ext, xfs, f2fs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fs-admin |
 | `engine` | filesystem_admin |
 | `category` | Filesystems |

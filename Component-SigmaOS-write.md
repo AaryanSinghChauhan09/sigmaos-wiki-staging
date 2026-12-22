@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | write(1)-compatible terminal message sender: faithful util-linux write.c port — utmp USER_PROCESS recipient scan, tty writability checks, carefulputc-escaped message delivery |
+| `description` | write(1)-compatible terminal message sender |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-write.git |
 | `engine` | system_tool |
 | `category` | System Utilities |

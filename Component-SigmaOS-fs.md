@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Filesystem manager — mounts, fsck hints, mount units. |
+| `description` | Filesystem manager — mount inspection, per-path fs info, fsck/scrub suggestions, systemd mount units. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fs |
 | `engine` | vfs_core |
 | `category` | System Services |

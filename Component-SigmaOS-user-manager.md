@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | User and group management (accounts, shadow passwords, sudo policies) extracted from SigmaOS-system |
+| `description` | User and group management with capability-aware privilege model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-user-manager |
 | `engine` | common_lib |
 | `category` | System Services |

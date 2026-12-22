@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  fast user switching |
+| `description` | fast user switching |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fast-user-switching |
 | `engine` | user_management |
 | `category` | User Management |

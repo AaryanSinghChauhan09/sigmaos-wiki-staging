@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | MS Access database compatibility layer for SigmaOS |
+| `description` | MS Access database schema and query bridge for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ms-access |
 | `engine` | app_integration |
 | `category` | Data Tools |

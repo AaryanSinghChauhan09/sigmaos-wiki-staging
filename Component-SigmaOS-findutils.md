@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File search and argument batching: find predicates, xargs batching, locate database |
+| `description` | File search and argument batching: find, xargs, locate |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-findutils.git |
 | `engine` | find_utils |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | quilt-style patch series. |
+| `description` | Quilt-style patch series. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-patch-management |
 | `engine` | distribution |
 | `category` | Distribution |

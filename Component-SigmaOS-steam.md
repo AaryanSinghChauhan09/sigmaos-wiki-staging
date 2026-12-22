@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Steam client: package management, config deployment, and CLI helpers. |
+| `description` | Steam client launcher with optional gamemode. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-steam |
 | `engine` | app_integration |
 | `category` | Applications |

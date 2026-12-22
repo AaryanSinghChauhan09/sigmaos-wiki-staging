@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  home provisioning |
+| `description` | home provisioning |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-home-provisioning |
 | `engine` | user_management |
 | `category` | User Management |

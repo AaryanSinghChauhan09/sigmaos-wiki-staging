@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-realpath-compatible userspace path canonicalizer with root prefix + .deb overlay packaging |
+| `description` | dpkg-realpath-compatible userspace path canonicalizer with root prefix |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath.git |
 | `engine` | packaging |
 | `category` | System |
