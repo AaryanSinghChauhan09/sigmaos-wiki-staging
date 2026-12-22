@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ui component for SigmaOS |
+| `description` | Cross-framework UI kit for SigmaOS apps — shared design tokens resolved live from the active theme |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ui |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

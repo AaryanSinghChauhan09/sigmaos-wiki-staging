@@ -20,7 +20,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-pacman-contrib](Component-SigmaOS-pacman-contrib.md)
 
 ## Inspirations
 

@@ -20,7 +20,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Dependencies
 
-- [SigmaOS-dev-tools](Component-SigmaOS-dev-tools.md)
+- [SigmaOS-devtools](Component-SigmaOS-devtools.md)
 
 ## Inspirations
 

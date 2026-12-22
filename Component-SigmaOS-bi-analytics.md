@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | bi analytics component for SigmaOS |
+| `description` | CLI for sigmaos-bi-analytics |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bi-analytics |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

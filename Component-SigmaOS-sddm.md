@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SDDM is a modern display manager for X11 and Wayland sessions aiming to |
+| `description` | SDDM display manager port — QtQuick greeter theming, auth daemon, and X11/Wayland session launch |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sddm |
 | `engine` | app_integration |
 | `category` | Applications |

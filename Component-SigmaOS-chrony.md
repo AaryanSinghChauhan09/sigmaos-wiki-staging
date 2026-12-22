@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-chrony — Localization component for SigmaOS. |
+| `description` | NTP client library — SNTP implementation (RFC 4330): UDP/123 queries, clock-offset computation, chrony.conf-style sources |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-chrony |
 | `engine` | localization |
 | `category` | Localization |

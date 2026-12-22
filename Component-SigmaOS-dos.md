@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dos component for SigmaOS |
+| `description` | sigmaos-dos CLI — inspect a DOS executable |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dos |
 | `engine` | compatibility |
 | `category` | Compatibility |

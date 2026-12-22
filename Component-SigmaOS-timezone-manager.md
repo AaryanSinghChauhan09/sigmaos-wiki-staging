@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Real system-timezone management: validates zone names against a |
+| `description` | System timezone management — validates zone names against zoneinfo db, applies Debian /etc/localtime + /etc/timezone layout |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-timezone-manager |
 | `engine` | sysadmin |
 | `category` | System Services |

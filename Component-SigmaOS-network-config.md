@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Network config component for SigmaOS |
+| `description` | SigmaOS network configuration for hosts, DNS, and network interfaces |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network-config |
 | `engine` | net_core |
 | `category` | Network |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Zsh shell configuration and plugin integration component for SigmaOS |
+| `description` | Zsh config & plugins |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zsh |
 | `engine` | shell |
 | `category` | Utilities |

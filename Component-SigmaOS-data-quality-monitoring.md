@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > Data Science Tools — Quality Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem. |
+| `description` | Data-quality monitoring registry CLI with persistent key/value store |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-monitoring |
 | `engine` | service_daemon |
 | `category` | System Services |

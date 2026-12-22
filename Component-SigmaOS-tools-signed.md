@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools signed - Cryptographic PDF signing utility (omacom/signed parity) (upstream: omacom/signed) |
+| `description` | SigmaOS Tools signed - Cryptographic PDF signing utility |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-signed |
 | `engine` | component |
 | `category` | Components |

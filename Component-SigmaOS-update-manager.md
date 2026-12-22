@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Update manager component for SigmaOS |
+| `description` | System update orchestration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-update-manager |
 | `engine` | update_checker |
 | `category` | Package Management |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools snap - Wayland screenshot utility (omacom/omasnap parity) (upstream: omacom/omasnap) |
+| `description` | SigmaOS Tools snap - Wayland screenshot utility |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-snap |
 | `engine` | component |
 | `category` | Components |

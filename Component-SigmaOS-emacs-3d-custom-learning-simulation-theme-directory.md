@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08). |
+| `description` | Emacs 3D custom learning simulation theme directory — asset-registry scaffold; theme content implementation pending |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-custom-learning-simulation-theme-directory |
 | `engine` | text_editor |
 | `category` | Text Editors |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ports tree component for SigmaOS |
+| `description` | BSD-ports-style tree index of ported package metadata |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ports-tree |
 | `engine` | package_manager |
 | `category` | Package Management |

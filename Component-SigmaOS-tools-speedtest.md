@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools speedtest - Network speed test client (omacom/omarchy-speedtest parity) (upstream: omacom/omarchy-speedtest) |
+| `description` | SigmaOS Tools speedtest - Network speed test client |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-speedtest |
 | `engine` | component |
 | `category` | Components |

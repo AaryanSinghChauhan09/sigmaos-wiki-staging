@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | email component for SigmaOS |
+| `description` | Email/mail component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-email |
 | `engine` | messaging |
 | `category` | Messaging |

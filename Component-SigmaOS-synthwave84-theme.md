@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | synthwave84 theme component for SigmaOS |
+| `description` | Synthwave '84 neon desktop theme for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-synthwave84-theme |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |

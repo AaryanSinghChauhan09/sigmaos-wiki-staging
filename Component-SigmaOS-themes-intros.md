@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | themes intros component for SigmaOS |
+| `description` | **This repository is archived.** |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-themes-intros |
 | `engine` | dev_tools |
 | `category` | Developer Tools |

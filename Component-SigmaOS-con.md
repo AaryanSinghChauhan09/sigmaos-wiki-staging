@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | con component for SigmaOS |
+| `description` | Console application framework for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-con |
 | `engine` | app_framework |
 | `category` | Applications |

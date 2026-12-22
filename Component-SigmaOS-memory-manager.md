@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Memory manager component for SigmaOS |
+| `description` | Physical frame allocator with contiguous allocation, region reservation, and statistics for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-memory-manager |
 | `engine` | sysadmin |
 | `category` | System Services |

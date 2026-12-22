@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Signed component for SigmaOS |
+| `description` | PDF signing and form-filling component for SigmaOS — signatures, text, dates, optional certificate sealing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-signed |
 | `engine` | common_lib |
 | `category` | Developer Tools |

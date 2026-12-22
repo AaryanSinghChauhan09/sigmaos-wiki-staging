@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Menu component for SigmaOS |
+| `description` | Menu/panel system manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-menu |
 | `engine` | menus |
 | `category` | Desktop/UI |

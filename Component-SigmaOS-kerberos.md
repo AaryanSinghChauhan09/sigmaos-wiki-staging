@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kerberos — Cloud component for SigmaOS. |
+| `description` | Kerberos authentication — tickets, principals, and keytab handling for SigmaOS services |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kerberos |
 | `engine` | cloud |
 | `category` | Cloud |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Omarchy package set model (omacom/sigmaos-pkgs port) |
+| `description` | SigmaOS package set model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs |
 | `engine` | rust_lib |
 | `category` | System |

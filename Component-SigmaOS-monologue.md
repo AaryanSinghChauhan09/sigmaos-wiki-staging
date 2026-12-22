@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-monologue — Multimedia component for SigmaOS. |
+| `description` | Webcam recorder with built-in clip editor — camera/mic selection, pause/resume, trim, H.264 MP4 export |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-monologue |
 | `engine` | multimedia |
 | `category` | Multimedia |

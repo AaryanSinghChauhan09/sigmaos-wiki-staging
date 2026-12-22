@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > Command Code — CLI Builder — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem. |
+| `description` | Autonomous terminal command-code assistant — interactive REPL runner and session auditing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-command-code |
 | `engine` | text_editor |
 | `category` | Text Editors |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS svntogit-community component (Arch Linux inspired) (upstream: archlinux/svntogit-community) |
+| `description` | SigmaOS svntogit-community component (Arch Linux inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-svntogit-community |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

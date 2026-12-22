@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | A world clock for the SigmaOS shell: a globe in the bar that opens a panel of |
+| `description` | World clock for the SigmaOS shell — bar globe opening a panel of per-city clocks |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-elsewhen |
 | `engine` | common_lib |
 | `category` | Developer Tools |

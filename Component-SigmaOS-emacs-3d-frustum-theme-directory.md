@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Emacs 3D frustum theme directory |
+| `description` | Emacs 3D frustum theme directory — asset-registry scaffold; theme content implementation pending |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emacs-3d-frustum-theme-directory |
 | `engine` | text_editor |
 | `category` | Text Editors |

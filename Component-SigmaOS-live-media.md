@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | live media component for SigmaOS |
+| `description` | Live-media session manager — wallpaper/theme state load, validate, apply, TOML serialization |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-live-media |
 | `engine` | live_system |
 | `category` | Boot |

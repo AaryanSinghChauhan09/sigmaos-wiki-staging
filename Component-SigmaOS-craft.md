@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | craft component for SigmaOS |
+| `description` | CLI for sigmaos-craft |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft |
 | `engine` | craft_core |
 | `category` | Creative |

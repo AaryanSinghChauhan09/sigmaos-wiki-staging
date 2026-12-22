@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sec audit component for SigmaOS |
+| `description` | Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sec-audit |
 | `engine` | security |
 | `category` | Security |

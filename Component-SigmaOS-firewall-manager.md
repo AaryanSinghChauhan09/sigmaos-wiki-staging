@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firewall manager component for SigmaOS |
+| `description` | Firewall and network policy management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firewall-manager |
 | `engine` | sysadmin |
 | `category` | System Services |

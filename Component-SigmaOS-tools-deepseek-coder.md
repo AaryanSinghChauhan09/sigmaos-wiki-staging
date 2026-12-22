@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > DeepSeek Coder — Code LLM — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem. |
+| `description` | DeepSeek Coder integration — AI coding assistant model (prompts, completions, context, validation) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-deepseek-coder |
 | `engine` | text_editor |
 | `category` | Text Editors |

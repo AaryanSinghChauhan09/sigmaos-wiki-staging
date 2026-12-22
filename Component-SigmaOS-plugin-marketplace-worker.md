@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | plugin marketplace worker component for SigmaOS |
+| `description` | **This repository has been archived.** |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-worker |
 | `engine` | plugin_marketplace |
 | `category` | File Manager |

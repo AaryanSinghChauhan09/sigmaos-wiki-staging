@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | osaka jade theme component for SigmaOS |
+| `description` | Osaka Jade dark jade desktop theme for SigmaOS — deep green-black surfaces, sage accent, parchment text |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-osaka-jade-theme |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |

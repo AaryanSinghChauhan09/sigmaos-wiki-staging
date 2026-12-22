@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem. |
+| `description` | Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, codec abstractions |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-libs |
 | `engine` | creative_suite |
 | `category` | Office |

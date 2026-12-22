@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > CachyOS integration — Linux distribution persona for SigmaOS. Part of the SigmaOS ecosystem. |
+| `description` | CachyOS performance kernel optimizations, BORE scheduler hints, and bcachefs tuning |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-cachy |
 | `engine` | distro_reference |
 | `category` | Linux |

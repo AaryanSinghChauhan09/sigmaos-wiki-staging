@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools cut - Video and audio trimming engine (omacom/omacut parity) (upstream: omacom/omacut) |
+| `description` | SigmaOS Tools cut - Video and audio trimming engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-cut |
 | `engine` | component |
 | `category` | Components |

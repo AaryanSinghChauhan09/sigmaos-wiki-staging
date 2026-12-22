@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Herdr component for SigmaOS |
+| `description` | Agent session runtime for SigmaOS — persistent server hosting coding-agent terminals with status tracking and socket API |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-herdr |
 | `engine` | herdr |
 | `category` | Developer Tools |

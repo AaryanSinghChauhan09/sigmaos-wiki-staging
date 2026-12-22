@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Flashcard decks with SM-2 spaced repetition (omacom/cards port) |
+| `description` | Flashcard decks with SM-2 spaced repetition |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cards |
 | `engine` | rust_lib |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Network manager component for SigmaOS |
+| `description` | Declarative network interface and routing configuration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network-manager |
 | `engine` | net_core |
 | `category` | Network |

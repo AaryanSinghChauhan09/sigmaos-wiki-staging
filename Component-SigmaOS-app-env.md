@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | app env component for SigmaOS |
+| `description` | CLI for sigmaos-app-env |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-env |
 | `engine` | messaging |
 | `category` | Messaging |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS archbbs component (Arch Linux inspired) (upstream: archlinux/archbbs) |
+| `description` | SigmaOS archbbs component (Arch Linux inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archbbs |
 | `engine` | messaging |
 | `category` | Messaging |

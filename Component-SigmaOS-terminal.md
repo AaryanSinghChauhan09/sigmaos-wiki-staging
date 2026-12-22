@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Terminal component for SigmaOS |
+| `description` | Terminal component infrastructure, PTY lifecycle, and session management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-terminal |
 | `engine` | term |
 | `category` | Developer Tools |

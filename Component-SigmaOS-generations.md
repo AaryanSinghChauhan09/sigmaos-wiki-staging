@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | generations component for SigmaOS |
+| `description` | Immutable system generations with atomic activation and rollback |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-generations |
 | `engine` | backup |
 | `category` | Backup |

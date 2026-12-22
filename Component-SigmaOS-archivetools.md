@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS archivetools component (Arch Linux inspired) (upstream: archlinux/archivetools) |
+| `description` | SigmaOS archivetools component (Arch Linux inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archivetools |
 | `engine` | storage |
 | `category` | Storage |

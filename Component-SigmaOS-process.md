@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Process component for SigmaOS |
+| `description` | Persistent process-table and lifecycle model used by SigmaOS tools |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-process |
 | `engine` | common_lib |
 | `category` | Developer Tools |

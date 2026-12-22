@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | local ai component for SigmaOS |
+| `description` | SigmaOS local-AI engine for running LLMs locally |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-local-ai |
 | `engine` | scientific |
 | `category` | Science |

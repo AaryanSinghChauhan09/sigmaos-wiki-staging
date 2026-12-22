@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Parses component manifests (`.ui`/`.component` files with |
+| `description` | UI component kit registry — parses .ui/.component manifests, registers components, validates references, resolves prop defaults |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gpui-kit |
 | `engine` | gui_toolkit |
 | `category` | Platform |

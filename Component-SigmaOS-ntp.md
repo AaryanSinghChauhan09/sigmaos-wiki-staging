@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ntp — Localization component for SigmaOS. |
+| `description` | NTP client configuration and SNTP synchronization — ntpd/chrony-style server config with persistent store |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ntp |
 | `engine` | localization |
 | `category` | Localization |

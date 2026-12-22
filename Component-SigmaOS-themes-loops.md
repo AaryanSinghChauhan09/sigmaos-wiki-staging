@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | themes loops component for SigmaOS |
+| `description` | Animated background loops for the built-in SigmaOS themes, shipped as the sigmaos-themes-loops package |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-themes-loops |
 | `engine` | filesystem |
 | `category` | Filesystems |

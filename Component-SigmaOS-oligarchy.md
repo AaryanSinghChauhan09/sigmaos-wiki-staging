@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-oligarchy — Messaging component for SigmaOS. |
+| `description` | Oligarchy — SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-oligarchy |
 | `engine` | messaging |
 | `category` | Messaging |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Chess rules engine (omacom/checkmate port) — movegen, check/mate, FEN |
+| `description` | Chess rules engine — movegen, check/mate, FEN |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-checkmate |
 | `engine` | rust_lib |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Consolidated into SigmaOS-networking (working alternative; stub removal 2026-12-07). |
+| `description` | Network manager for SigmaOS — link state, connection profiles, and interface/address management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network |
 | `engine` | net_core |
 | `category` | Network |

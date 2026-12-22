@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Helpdesk component for SigmaOS |
+| `description` | SigmaOS-helpdesk — system support/crash-reporting audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-helpdesk |
 | `engine` | support_system |
 | `category` | System Services |

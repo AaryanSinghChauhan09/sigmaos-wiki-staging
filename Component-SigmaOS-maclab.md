@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-maclab — Testing component for SigmaOS. |
+| `description` | Mac lab — tests SigmaOS on real Apple Silicon Macs and publishes what it finds |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-maclab |
 | `engine` | testing |
 | `category` | Testing |

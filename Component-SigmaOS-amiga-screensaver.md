@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | amiga screensaver component for SigmaOS |
+| `description` | Amiga demo screensaver component — plays packaged FS-UAE demo disks under /usr/share when selected in Appearance > Branding > Screensaver |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amiga-screensaver |
 | `engine` | desktop |
 | `category` | Desktop |

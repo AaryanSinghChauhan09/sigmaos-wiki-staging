@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | > Hermes Agent — AI Runtime — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem. |
+| `description` | Hermes Agent — AI runtime agent with idle→running→stopped lifecycle state machine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-hermes-agent |
 | `engine` | service_daemon |
 | `category` | System Services |

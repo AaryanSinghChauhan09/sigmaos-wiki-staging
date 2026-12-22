@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | pager component for SigmaOS |
+| `description` | Notification daemon for SigmaOS — grouped notifications, inline actions, screen-share snooze |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pager |
 | `engine` | service_daemon |
 | `category` | System Services |

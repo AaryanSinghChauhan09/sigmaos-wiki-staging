@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Media library viewer (omacom/omaview port) — items, filters, navigation |
+| `description` | Media library viewer — items, filters, navigation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-view |
 | `engine` | rust_lib |
 | `category` | Applications |

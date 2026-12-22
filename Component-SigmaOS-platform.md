@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | platform component for SigmaOS |
+| `description` | CLI for sigmaos-platform |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-platform |
 | `engine` | hardware |
 | `category` | Hardware |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hype component for SigmaOS |
+| `description` | Markdown-based presentation app for SigmaOS — visual editor, PDF and PowerPoint export |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hype |
 | `engine` | common_lib |
 | `category` | Developer Tools |

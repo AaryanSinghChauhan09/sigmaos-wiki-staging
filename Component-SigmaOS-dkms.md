@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dkms component for SigmaOS |
+| `description` | Out-of-tree kernel module manager — add/remove modules, per-kernel coverage checks, status tracking |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dkms |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

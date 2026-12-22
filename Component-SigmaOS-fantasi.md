@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-fantasi — Creative component for SigmaOS. |
+| `description` | Local-model image generation app for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fantasi |
 | `engine` | app_integration |
 | `category` | Creative |
