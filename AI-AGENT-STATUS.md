@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 1 source file(s), ~23 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** ci: add least-privilege permissions (contents: read) (2026-12-22)
+- **Last commit:** docs: add SECURITY.md and AI-AGENT-STATUS.md (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
