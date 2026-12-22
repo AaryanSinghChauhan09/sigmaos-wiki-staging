@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CLI for sigmaos-speedtest |
+| `description` | Network latency and throughput measurement — TCP connect latency and download throughput against a target host |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-speedtest |
 | `engine` | network_tool |
 | `category` | Network |

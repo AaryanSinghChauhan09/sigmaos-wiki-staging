@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS installer |
+| `description` | Installation configuration and orchestration for SigmaOS — hostname, user, disk, network, bootloader, desktop environment, and package selection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-installer-config |
 | `engine` | cloud_provider |
 | `category` | Cloud |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CLI for sigmaos-site |
+| `description` | Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-site |
 | `engine` | docs_site |
 | `category` | Documentation |
