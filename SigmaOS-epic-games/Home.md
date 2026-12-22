@@ -10,7 +10,7 @@
 
 ## Overview
 
-Epic Games launcher (legendary/heroic)
+Epic Games launcher (legendary/heroic).
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

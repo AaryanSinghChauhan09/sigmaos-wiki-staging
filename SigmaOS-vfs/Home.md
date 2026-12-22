@@ -4,7 +4,7 @@ Virtual filesystem layer for SigmaOS: mount table and canonical path resolution.
 
 ## Overview
 
-SigmaOS VFS provides the mount table that maps paths to filesystem drivers, canonical path normalization (`.`/`..` collapse, duplicate separator removal), and longest-prefix mount resolution. It is the routing layer between syscalls and concrete filesystems.
+Virtual filesystem layer: mount table, canonical path resolution, and filesystem trait for SigmaOS
 
 ## Features
 

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Video Codec Libraries component for SigmaOS.
+Video codec libraries — backend-dispatch library for SigmaOS codec components
 
 ## See Also
 

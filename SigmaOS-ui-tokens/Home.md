@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component SigmaOS-ui-tokens.
+ui-tokens port — UI component + design token model
 
 ## See Also
 - [Registry entry](../Component-SigmaOS-ui-tokens.md)

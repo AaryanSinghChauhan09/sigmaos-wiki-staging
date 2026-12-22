@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component metrics-collection — Metrics collection manager model plus backend dispatch
+Metrics collection — backend-dispatch library for SigmaOS observability components
 
 ## Build & Test
 ```sh

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-System Info component for SigmaOS.
+System information display — OS, kernel, session, CPU, memory, disk, GPU, theme (fastfetch/neofetch-style, SigmaOS-native).
 
 ## See Also
 

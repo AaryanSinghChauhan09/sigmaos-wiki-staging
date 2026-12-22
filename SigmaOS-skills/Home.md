@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-skills: Universal Agent Skill Registry and Execution Engine. Provides deterministic cataloging, capability matching, trigger resolution, and event lifecycle tracking for AI and developer agent skills. Skills component for SigmaOS
+Universal Agent Skill Registry and Execution Engine
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `2`, Stability: `beta`)

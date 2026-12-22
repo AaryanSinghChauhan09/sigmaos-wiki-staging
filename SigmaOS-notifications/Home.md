@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS Notifications - unified notification daemon core. In-process notification manager inspired by mako/dunst: apps post notifications, the daemon tracks active ones, keeps a bounded history, expires stale entries on `tick`, and notifies registered observers so a shell widget can render them. Unified notification daemon for SigmaOS with libnotify compatibility.
+Unified notification daemon with urgency levels and action support
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Vhost component for SigmaOS.
+vhost multicall CLI - backend dispatch over system tools
 
 ## See Also
 

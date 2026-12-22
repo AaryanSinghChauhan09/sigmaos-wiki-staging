@@ -4,7 +4,7 @@ LibreOffice Draw integration for SigmaOS - vector graphics editor.
 
 ## Overview
 
-SigmaOS LibreOffice Draw provides a vector graphics editor for creating diagrams and illustrations. Integration with SigmaOS office and design systems.
+LibreOffice Draw vector diagram integration for SigmaOS
 
 ## Features
 

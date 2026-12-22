@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component battery-manager — Battery monitoring and power management
+Battery monitoring and power management
 
 ## Usage
 ```bash

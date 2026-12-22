@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-sudo pacman -S sigmaos-fish
+Fish config & plugins
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

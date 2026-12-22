@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bsd-midnight — SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management
+SigmaOS BSD Midnight - Desktop-oriented BSD with dark theme management
 
 ## Usage
 ```bash

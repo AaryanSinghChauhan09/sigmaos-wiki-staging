@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-The list of community themes behind [themes.sigmaos.org](https://themes.sigmaos.org). Every theme here is a public GitHub repository that `sigmaos theme install` can clone; this repo only records which ones are listed, checks them automatically, and publishes the catalog that the website reads.
+Theme registry & index
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

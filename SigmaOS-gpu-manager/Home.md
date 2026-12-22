@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gpu-manager — GPU Manager gpu manager compatibility layer for SigmaOS
+SigmaOS integration for NVIDIA settings: package management, config deployment, and CLI helpers.
 
 ## Build & Test
 ```sh

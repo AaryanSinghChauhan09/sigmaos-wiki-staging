@@ -4,10 +4,7 @@ ydata-profiling for SigmaOS.
 
 ## Overview
 
-`sigmaos-ydata-profiling` — ydata-profiling.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+ydata-profiling automated dataset profiling for SigmaOS
 
 ## Commands
 

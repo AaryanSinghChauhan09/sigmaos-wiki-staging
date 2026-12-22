@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component wiki-client — SigmaOS wiki-client component - SigmaOS wiki documentation management
+SigmaOS wiki-client - SigmaOS wiki documentation management
 
 ## Usage
 ```bash

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component SigmaOS-asp.
+SigmaOS asp - Arch build server/abs tooling wrapper
 
 ## See Also
 

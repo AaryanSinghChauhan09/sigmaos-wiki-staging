@@ -4,10 +4,7 @@ GenOffice HTML for SigmaOS.
 
 ## Overview
 
-`sigmaos-genoffice-html` — GenOffice HTML.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+GenOffice HTML authoring library
 
 ## Commands
 

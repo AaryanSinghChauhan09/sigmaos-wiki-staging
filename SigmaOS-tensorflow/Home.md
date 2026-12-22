@@ -4,10 +4,7 @@ TensorFlow for SigmaOS.
 
 ## Overview
 
-`sigmaos-tensorflow` — TensorFlow.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+TensorFlow model lifecycle management for SigmaOS
 
 ## Commands
 

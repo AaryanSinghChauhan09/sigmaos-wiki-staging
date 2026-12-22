@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component solaar — Logitech device manager — solaar wrapper: status/list/battery/pair.
+Logitech device manager — solaar wrapper: status/list/battery/pair.
 
 ## Usage
 ```bash

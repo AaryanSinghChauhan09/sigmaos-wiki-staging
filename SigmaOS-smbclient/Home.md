@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component smbclient — SMB client helper — shares/ls/get/put/shell via smbclient.
+SMB client helper — shares/ls/get/put/shell via smbclient.
 
 ## Usage
 ```bash

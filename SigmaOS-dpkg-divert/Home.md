@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dpkg-divert — dpkg-divert-compatible file diversion database manager + .deb overlay packaging
+dpkg-divert-compatible binary control file generator
 
 ## Usage
 ```bash

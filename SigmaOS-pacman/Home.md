@@ -4,7 +4,7 @@
 
 ## Overview
 
-SigmaOS-compatible wrapper for the Arch Linux pacman package manager. Delegates to the system's pacman while tracking installations in the SigmaOS solver database. Generates `/etc/pacman.d/sigmaos.conf` with core/extra mirrors when needed.
+Universal Pacman wrapper for SigmaOS. Delegates to the system's pacman while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Generates /etc/pacman.d/sigmaos.conf with core/extra mirrors if needed.
 
 ## Usage
 

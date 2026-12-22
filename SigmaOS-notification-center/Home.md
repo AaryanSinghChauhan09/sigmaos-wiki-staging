@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Notification center for SigmaOS.
+SigmaOS notification center - notification management with priorities and actions
 
 ## Commands
 

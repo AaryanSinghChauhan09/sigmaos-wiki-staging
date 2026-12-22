@@ -4,10 +4,7 @@ GTK toolkit for SigmaOS.
 
 ## Overview
 
-`sigmaos-gtk` — GTK toolkit.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+GTK native toolkit integration for SigmaOS
 
 ## Commands
 

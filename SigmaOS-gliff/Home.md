@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-gliff is a remote desktop for Hyprland. It shows the Hyprland session of another machine in a window on yours, and all it needs between the two is ssh: no open ports, no accounts, no relay.
+Remote desktop for Hyprland — streams the local Wayland session to a client
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

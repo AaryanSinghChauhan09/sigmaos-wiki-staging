@@ -4,10 +4,7 @@ Flet Python UI for SigmaOS.
 
 ## Overview
 
-`sigmaos-flet` — Flet Python UI.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Flet Python Flutter UI framework integration for SigmaOS
 
 ## Commands
 

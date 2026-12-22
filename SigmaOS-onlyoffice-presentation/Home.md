@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS OnlyOffice — Presentation component**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+OnlyOffice presentation library
 
 ## See Also
 

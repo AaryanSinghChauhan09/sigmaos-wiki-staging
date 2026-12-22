@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component calculator — Scientific calculator engine
+Calculator utility for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 
 ## Build & Test
 ```sh

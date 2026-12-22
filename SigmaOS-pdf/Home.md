@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pdf — PDF reader component for SigmaOS
+PDF inspection & text extraction
 
 ## Build & Test
 ```sh

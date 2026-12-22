@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component adler32 — Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats.
+Provides Adler-32 checksum calculation for data integrity verification, supporting incremental updates and various data formats.
 
 ## Build & Test
 ```sh

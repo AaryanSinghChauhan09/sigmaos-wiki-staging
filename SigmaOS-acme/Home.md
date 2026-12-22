@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component acme — ACME certificate manager — certbot/acme.sh issue/renew/list.
+ACME certificate manager — certbot/acme.sh issue/renew/list.
 
 ## Usage
 ```bash

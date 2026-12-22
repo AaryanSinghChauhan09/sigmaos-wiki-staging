@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Terraform component for SigmaOS.
+SigmaOS-terraform — Virtualization component for SigmaOS, inspired by Debian Terraform. Declared scope; repository pending publication.
 
 ## See Also
 

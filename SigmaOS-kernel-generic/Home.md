@@ -10,7 +10,7 @@
 
 ## Overview
 
-SigmaOS component: **SigmaOS-kernel-generic** — kernel-generic component for the SigmaOS ecosystem.
+SigmaOS generic kernel configuration
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

@@ -4,7 +4,7 @@ LibreOffice Math integration for SigmaOS - equation editor.
 
 ## Overview
 
-SigmaOS LibreOffice Math provides an equation editor for creating mathematical formulas. Integration with SigmaOS office and math systems.
+LibreOffice Math formula editor integration for SigmaOS
 
 ## Features
 

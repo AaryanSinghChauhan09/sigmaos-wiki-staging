@@ -4,7 +4,7 @@ LibreOffice Calc integration for SigmaOS - spreadsheet software.
 
 ## Overview
 
-SigmaOS LibreOffice Calc provides spreadsheet software for data analysis and calculations. Integration with SigmaOS office and data analysis systems.
+LibreOffice Calc spreadsheet integration for SigmaOS
 
 ## Features
 

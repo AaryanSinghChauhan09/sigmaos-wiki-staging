@@ -4,10 +4,7 @@ OpenAI Codex CLI for SigmaOS.
 
 ## Overview
 
-`sigmaos-codexcli` — OpenAI Codex CLI.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+OpenAI Codex CLI integration for SigmaOS
 
 ## Commands
 

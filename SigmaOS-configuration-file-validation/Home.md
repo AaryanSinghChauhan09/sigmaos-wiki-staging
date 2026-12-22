@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component configuration-file-validation — Configuration File Validation
+Config syntax validator.
 
 ## Build & Test
 ```sh

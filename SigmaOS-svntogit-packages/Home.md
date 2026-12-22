@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Svntogit Packages component for SigmaOS.
+svntogit-packages/svntogit-community port — mirrors Arch packages SVN tree into per-package git repos
 
 ## See Also
 

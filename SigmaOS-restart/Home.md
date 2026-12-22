@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component restart — Component restarter — user/system unit + process fallback for shell/bar/pipewire etc.
+Component restarter — user/system unit + process fallback for shell/bar/pipewire etc.
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Telegraf component for SigmaOS.
+SigmaOS-telegraf — Debugging component for SigmaOS, inspired by Debian Telegraf. Declared scope; repository pending publication.
 
 ## See Also
 

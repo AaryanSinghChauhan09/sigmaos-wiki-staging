@@ -10,7 +10,7 @@
 
 ## Overview
 
-Grafana Loki log aggregation service manager
+Grafana Loki log aggregation service manager.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component msg-queues — msg queues component
+SysV message queue inspection
 
 ## Build & Test
 ```sh

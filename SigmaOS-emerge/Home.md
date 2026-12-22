@@ -4,7 +4,7 @@
 
 ## Overview
 
-SigmaOS-compatible wrapper for the emerge package manager. Delegates to the system's emerge while tracking installations in the SigmaOS solver database.
+Gentoo emerge wrapper for SigmaOS. Delegates to the system's emerge (Portage) while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Honors USE flags via the system's make.conf.
 
 ## Usage
 

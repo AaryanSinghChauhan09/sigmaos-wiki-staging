@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component installer-config — installer config component for SigmaOS
+Installation configuration and orchestration for SigmaOS — hostname, user, disk, network, bootloader, desktop environment, and package selection
 
 ## Usage
 ```bash

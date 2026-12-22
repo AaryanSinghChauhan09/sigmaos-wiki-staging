@@ -10,7 +10,7 @@
 
 ## Overview
 
-Spreadsheet application launcher (libreoffice/localc/gnumeric)
+Spreadsheet application launcher (libreoffice/localc/gnumeric).
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

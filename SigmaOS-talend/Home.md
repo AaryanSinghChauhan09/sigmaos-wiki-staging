@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component talend — SigmaOS integration component
+SigmaOS-talend CLI — front-end over the `SigmaOS_talend` integration library
 
 ## Usage
 ```bash

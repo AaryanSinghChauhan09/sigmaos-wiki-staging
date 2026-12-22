@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rsnapshot — Rsnapshot
+rsnapshot-style rotating backup manager
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-The website for [themes.sigmaos.org](https://themes.sigmaos.org): browse, preview and install community themes for [SigmaOS](https://sigmaos.org).
+SigmaOS-theme-marketplace — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks.
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

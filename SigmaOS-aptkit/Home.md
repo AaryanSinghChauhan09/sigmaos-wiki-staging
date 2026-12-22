@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component aptkit — APT kit component for SigmaOS
+apt transaction engine
 
 ## Build & Test
 ```sh

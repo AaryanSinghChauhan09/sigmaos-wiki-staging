@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Audio volume control for SigmaOS.
+volume-manager backend-dispatch wrapper - disk/volume CLI
 
 ## Commands
 

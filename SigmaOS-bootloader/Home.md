@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bootloader — Bootloader configuration & chainload manager
+Bootloader configuration & chainload manager
 
 ## Build & Test
 ```sh

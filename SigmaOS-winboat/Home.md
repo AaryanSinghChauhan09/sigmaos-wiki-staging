@@ -4,10 +4,7 @@ Windows integration for SigmaOS.
 
 ## Overview
 
-`sigmaos-winboat` — Windows integration.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+WinBoat Windows application container runtime for SigmaOS
 
 ## Commands
 

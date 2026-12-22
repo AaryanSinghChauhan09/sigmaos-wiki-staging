@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component stdbuf — stdbuf(1)-compatible stdio buffering setup
+stdbuf(1)-compatible stdio buffering setup
 
 ## Usage
 ```bash

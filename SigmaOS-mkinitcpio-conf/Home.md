@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component SigmaOS-mkinitcpio-conf.
+SigmaOS mkinitcpio-conf - mkinitcpio configuration management
 
 ## See Also
 

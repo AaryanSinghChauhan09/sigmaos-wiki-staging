@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component repro-status — SigmaOS arch-repro-status component (Arch Linux inspired) (upstream: archlinux/arch-repro-status)
+Package data from mirror.sigmaos.org, mirroring `archweb.rs` upstream
 
 ## Build & Test
 ```sh

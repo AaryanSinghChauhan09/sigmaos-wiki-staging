@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component arp — Neighbor table inspector — ip neigh with filters.
+Neighbor table inspector — ip neigh with filters.
 
 ## Usage
 ```bash

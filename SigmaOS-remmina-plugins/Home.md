@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Plugin registry: name-keyed plugins behind a trait object, fail-fast duplicate/missing.
+Plugin registry: name-keyed plugins behind a trait object, fail-fast duplicate/missing
 
 ## Build & Test
 ```sh

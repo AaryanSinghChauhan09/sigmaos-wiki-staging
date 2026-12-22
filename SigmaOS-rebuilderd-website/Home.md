@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rebuilderd-website — SigmaOS rebuilderd-website component (Arch Linux inspired) (upstream: archlinux/rebuilderd-website)
+Rust implementation of `archlinux/rebuilderd-website`: the status page
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ethtool — Ethernet interface diagnostics — link, driver, stats, offload.
+Ethernet interface diagnostics — link, driver, stats, offload.
 
 ## Usage
 ```bash

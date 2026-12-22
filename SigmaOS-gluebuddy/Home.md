@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gluebuddy — SigmaOS gluebuddy component (Arch Linux inspired) (upstream: archlinux/gluebuddy)
+Rust implementation of `archlinux/gluebuddy`: a daemon that watches
 
 ## Build & Test
 ```sh

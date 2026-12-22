@@ -3,10 +3,7 @@
 Redash query and visualization management for SigmaOS
 
 ## Overview
-- **Category**: `bi-analytics`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-redash](https://github.com/AaryanSinghChauhan09/SigmaOS-redash)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+Redash query and visualization management for SigmaOS
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

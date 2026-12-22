@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component app-indicator —  app indicator
+system-tray / app-indicator lifecycle manager
 
 ## Build & Test
 ```sh

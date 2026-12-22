@@ -4,10 +4,7 @@ cargo workspace manager for SigmaOS.
 
 ## Overview
 
-`sigmaos-workspace` — cargo workspace manager.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SigmaOS-workspace — Cargo workspace consolidation for core components.
 
 ## Commands
 

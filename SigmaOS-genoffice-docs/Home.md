@@ -4,10 +4,7 @@ GenOffice documents for SigmaOS.
 
 ## Overview
 
-`sigmaos-genoffice-docs` — GenOffice documents.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+GenOffice document editor library
 
 ## Commands
 

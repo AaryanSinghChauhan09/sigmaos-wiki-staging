@@ -4,10 +4,7 @@ OpenBoard for SigmaOS.
 
 ## Overview
 
-`sigmaos-openboard` — OpenBoard.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+OpenBoard interactive whiteboard integration for SigmaOS
 
 ## Commands
 

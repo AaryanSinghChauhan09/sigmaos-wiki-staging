@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component flatpak-portals — xdg-desktop-portal inventory (.portal DBusName/Interfaces) plus backend dispatch
+Xdg-desktop-portal inventory.
 
 ## Build & Test
 ```sh

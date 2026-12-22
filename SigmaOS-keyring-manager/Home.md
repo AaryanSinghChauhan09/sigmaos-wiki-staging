@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Secret Service keyring — keyrings/collections and secret items with attributes, freedesktop-style API model.
+Secure credential storage with hardware-backed keyring support
 
 ## See Also
 

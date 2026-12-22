@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component efi-boot-services — efi boot services component
+EFI boot entry management
 
 ## Build & Test
 ```sh

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dns-manager — DNS resolver configuration and caching
+DNS resolver configuration and caching
 
 ## Usage
 ```bash

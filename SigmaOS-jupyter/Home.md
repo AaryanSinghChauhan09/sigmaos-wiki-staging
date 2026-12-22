@@ -4,7 +4,7 @@ Jupyter Notebook integration for SigmaOS with enhanced theming and desktop integ
 
 ## Overview
 
-SigmaOS Jupyter provides Jupyter Notebook and JupyterLab with SigmaOS theming, enhanced performance, and desktop integration.
+Jupyter kernel and session management for SigmaOS
 
 ## Features
 

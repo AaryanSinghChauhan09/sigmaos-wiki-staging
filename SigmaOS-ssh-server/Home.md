@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Ssh Server component for SigmaOS.
+SigmaOS integration for OpenSSH server: package management, config deployment, and CLI helpers.
 
 ## See Also
 

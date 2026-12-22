@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-System services component for SigmaOS.
+system-services — SysV init script catalog and status
 
 ## See Also
 

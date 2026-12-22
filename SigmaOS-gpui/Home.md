@@ -4,10 +4,7 @@ GPUI framework for SigmaOS.
 
 ## Overview
 
-`sigmaos-gpui` — GPUI framework.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+GPUI GPU-accelerated Rust UI framework integration for SigmaOS
 
 ## Commands
 

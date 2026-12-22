@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A visual theming application for SigmaOS. Extract colors from wallpapers and apply cohesive themes across your entire desktop.
+Aether - visual theming app: wallpaper color extraction (median-cut palette) applied as desktop-wide themes (Wails)
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

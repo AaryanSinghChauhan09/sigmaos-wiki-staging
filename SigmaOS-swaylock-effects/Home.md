@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Swaylock Effects component for SigmaOS.
+swaylock-effects — SigmaOS lock-screen effect preset manager
 
 ## See Also
 

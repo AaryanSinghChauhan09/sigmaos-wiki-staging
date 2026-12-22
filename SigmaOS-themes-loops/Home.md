@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-The live background loops for the built-in SigmaOS themes: a quiet version of a theme's still that keeps moving, which OWE plays in the still's place while animations are on. They ship as the `sigmaos-themes-loops` package, which installs `<theme>/<name>.mp4` here to `/usr/share/sigmaos/themes/<theme>/backgrounds/loops/<name>.mp4`.
+Animated background loops for the built-in SigmaOS themes, shipped as the sigmaos-themes-loops package
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

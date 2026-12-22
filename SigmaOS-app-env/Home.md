@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS app-env — application runtime environment manager. Defines sandboxed app environment profiles: env vars, filesystem mounts, network access, and resource hints. Generates launch commands/env. SigmaOS component: **app-env**.
+Application runtime environment manager — sandboxed app profiles (env vars, filesystem mounts, network access, resource hints) that generate launch commands
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

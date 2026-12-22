@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component 3d-renderer — 3D renderer component for SigmaOS
+minimal software rasterizer
 
 ## Build & Test
 ```sh

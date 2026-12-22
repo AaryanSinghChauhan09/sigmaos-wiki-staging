@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Terminal component for SigmaOS.
+Terminal component infrastructure, PTY lifecycle, and session management
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component blkid — blkid(8)-compatible block device filesystem prober
+blkid(8)-compatible block device filesystem prober
 
 ## Usage
 ```bash

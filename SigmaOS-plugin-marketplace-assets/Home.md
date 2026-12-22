@@ -4,7 +4,7 @@ SigmaOS component repository.
 
 ## Overview
 
-This repository contains the SigmaOS-plugin-marketplace-assets component for SigmaOS.
+Static assets for the SigmaOS plugin marketplace
 
 ## See Also
 - [SigmaOS Wiki Home](../Home.md)

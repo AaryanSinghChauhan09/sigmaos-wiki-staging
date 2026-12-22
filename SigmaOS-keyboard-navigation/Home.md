@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component keyboard-navigation — Keyboard Navigation
+Keyboard layout & navigation audit.
 
 ## Build & Test
 ```sh

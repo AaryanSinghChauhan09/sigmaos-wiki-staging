@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Package update checker for SigmaOS.
+Check for available package updates without installing. Inspired by Arch Linux checkupdates from pacman-contrib.
 
 ## Commands
 

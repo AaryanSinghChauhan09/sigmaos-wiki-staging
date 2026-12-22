@@ -4,7 +4,7 @@ LibreWolf hardened Firefox profile manager in Rust for SigmaOS.
 
 ## Overview
 
-`SigmaOS-librewolf` manages hardened LibreWolf profiles, generates `librewolf.overrides.cfg`, and audits privacy settings.
+LibreWolf hardened Firefox profile manager and policy auditor in Rust
 
 ## Links
 

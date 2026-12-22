@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pci — PCI/USB device inspector — tree, drivers, class filters.
+PCI/USB device inspector — tree, drivers, class filters.
 
 ## Usage
 ```bash

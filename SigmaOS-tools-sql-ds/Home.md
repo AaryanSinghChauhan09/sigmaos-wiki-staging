@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Sql Ds component for SigmaOS.
+SQL data science query builder with aggregation and window function support
 
 ## See Also
 

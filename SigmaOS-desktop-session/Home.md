@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component desktop-session — Graphical session lifecycle, compositor selection, environment, and readiness
+Graphical session lifecycle, compositor selection, environment, and readiness
 
 ## Build & Test
 ```sh

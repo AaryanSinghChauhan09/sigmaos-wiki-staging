@@ -4,10 +4,7 @@ Seaborn visualizations for SigmaOS.
 
 ## Overview
 
-`sigmaos-seaborn` — Seaborn visualizations.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Seaborn statistical visualization management for SigmaOS
 
 ## Commands
 

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Mongodb component for SigmaOS.
+MongoDB Document Store Engine for SigmaOS
 
 ## See Also
 

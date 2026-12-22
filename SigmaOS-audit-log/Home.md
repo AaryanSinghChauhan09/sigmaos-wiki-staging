@@ -10,10 +10,7 @@
 
 ## Overview
 
-**Structured security audit logging with tamper-evident event chaining.**
-
-Each `AuditEvent` is chained to the previous via its SHA-256 hash. Any
-retroactive modification breaks the chain and is detected by `verify_chain()`.
+Structured security audit logging with tamper-evident chaining
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

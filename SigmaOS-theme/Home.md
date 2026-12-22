@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Theme manager for SigmaOS.
+Theme manager: apply, list, and persist desktop themes (GTK, icons, cursors, Hyprland)
 
 ## Commands
 

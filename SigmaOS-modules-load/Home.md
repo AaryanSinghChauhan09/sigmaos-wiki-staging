@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component modules-load — SigmaOS SigmaOS-modules-load component
+SigmaOS-modules-load — udev/sysctl-style rule file tool
 
 ## Build & Test
 ```sh

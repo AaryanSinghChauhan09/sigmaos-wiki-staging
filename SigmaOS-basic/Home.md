@@ -4,10 +4,7 @@ basic tools for SigmaOS.
 
 ## Overview
 
-`sigmaos-basic` — basic tools.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Classic-BASIC interpreter (lexer/parser/evaluator) and sigmaos-basic runner for SigmaOS
 
 ## Commands
 

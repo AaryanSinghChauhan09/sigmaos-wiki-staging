@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS sigma-sys — userspace syscall shim. Safe wrappers over the kernel syscall ABI (see `sigma_kernel::syscall`). The raw `syscall` instruction is isolated in `arch` behind the `x86_64` feature; on host builds a pluggable `Syscall` impl is used so the API is fully testable. Userspace syscall shim standardizing memory, IPC, and I/O across SigmaOS components
+a `no_std` userspace shim
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

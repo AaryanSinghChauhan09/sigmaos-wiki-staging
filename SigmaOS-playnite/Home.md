@@ -10,7 +10,7 @@
 
 ## Overview
 
-Playnite game library launcher
+Playnite game library launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

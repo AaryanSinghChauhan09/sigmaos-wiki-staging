@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component godot — Godot game engine compatibility layer for SigmaOS
+SigmaOS integration for Godot game engine: package management, config deployment, and CLI helpers.
 
 ## Build & Test
 ```sh

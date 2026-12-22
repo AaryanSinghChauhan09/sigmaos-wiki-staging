@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Swap manager for SigmaOS.
+SigmaOS swap manager for swap device and swappiness management
 
 ## Commands
 

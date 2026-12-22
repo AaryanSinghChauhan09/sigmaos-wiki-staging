@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component hwdb — SigmaOS SigmaOS-hwdb component
+SigmaOS-hwdb — udev hardware database CLI
 
 ## Build & Test
 ```sh

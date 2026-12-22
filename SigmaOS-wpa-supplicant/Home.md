@@ -4,10 +4,7 @@ wpa_supplicant control via wpa_cli for SigmaOS.
 
 ## Overview
 
-`sigmaos-wpa-supplicant` — wpa_supplicant control via wpa_cli.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SigmaOS Wi-Fi supplicant integration — WPA/WPA2/WPA3 client management (Networking)
 
 ## Commands
 

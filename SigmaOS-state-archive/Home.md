@@ -12,7 +12,7 @@
 
 ## Overview
 
-System state backup/restore — timestamped compressed archives with rotation
+SigmaOS system state backup/restore — timestamped compressed archives with rotation.
 
 ## See Also
 

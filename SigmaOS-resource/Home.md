@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component resource — Resource limits inspector — ulimit display/set, cgroup v2 limits, per-user process counts.
+Resource limits inspector — ulimit display/set, cgroup v2 limits, per-user process counts.
 
 ## Usage
 ```bash

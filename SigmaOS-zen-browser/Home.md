@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-`SigmaOS-zen-browser` is a modular component of the SigmaOS operating system providing `zen-browser` functionality.
+Zen Browser workspace, theme, and profile integration in Rust
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

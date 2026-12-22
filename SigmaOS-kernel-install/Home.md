@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kernel-install — Kernel+initramfs installer: /boot layout, versioned images, retention policy, bootloader entry generation
+Kernel+initramfs installer: /boot layout, versioned images, retention policy, bootloader entry generation
 
 ## Build & Test
 ```sh

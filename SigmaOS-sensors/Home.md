@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sensors — sensors(1)-compatible hwmon sensor reader
+sensors(1)-compatible hwmon sensor reader
 
 ## Usage
 ```bash

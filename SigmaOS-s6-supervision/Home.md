@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component s6-supervision — s6/s6-rc service-directory model — deps, Kahn start ordering
+s6-supervision — s6/s6-rc service-directory model plus backend
 
 ## Build & Test
 ```sh

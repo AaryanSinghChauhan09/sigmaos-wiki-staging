@@ -4,7 +4,7 @@ KNIME analytics platform integration for SigmaOS with enhanced theming and deskt
 
 ## Overview
 
-SigmaOS Knime provides KNIME Analytics Platform with SigmaOS theming, enhanced performance, and desktop integration for data science workflows.
+KNIME visual analytics workflow integration for SigmaOS
 
 ## Features
 

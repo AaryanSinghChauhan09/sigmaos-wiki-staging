@@ -4,10 +4,7 @@ Elm UI framework for SigmaOS.
 
 ## Overview
 
-`sigmaos-elm-ui` — Elm UI framework.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Elm UI declarative layout engine integration for SigmaOS
 
 ## Commands
 

@@ -4,10 +4,7 @@ Command Code editor for SigmaOS.
 
 ## Overview
 
-`sigmaos-command-code` — Command Code editor.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SigmaOS Command Code — terminal AI coding assistant & runner
 
 ## Commands
 

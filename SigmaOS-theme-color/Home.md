@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Theme Color component for SigmaOS.
+Palette / accent colour engine
 
 ## See Also
 

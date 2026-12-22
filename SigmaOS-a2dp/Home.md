@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component a2dp — A2DP
+Bluetooth A2DP codec and profile management
 
 ## Build & Test
 ```sh

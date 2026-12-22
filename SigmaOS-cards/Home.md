@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Klondike solitaire for SigmaOS, built with C++ and Qt Quick. Draw three, no limit on passes, in four card series.
+Klondike solitaire card game for SigmaOS — C++/Qt Quick, draw-three rules, four card series
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

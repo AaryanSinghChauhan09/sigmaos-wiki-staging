@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Systemd Watchdog component for SigmaOS.
+systemd watchdog
 
 ## See Also
 

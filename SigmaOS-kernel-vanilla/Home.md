@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kernel-vanilla — SigmaOS kernel meta‑component for SigmaOS. Installs linux from the SigmaOS repository and applies the default SigmaOS boot‑parameters.
+SigmaOS kernel meta‑component for SigmaOS. Installs linux from the SigmaOS repository and applies the default SigmaOS boot‑parameters.
 
 ## Usage
 ```bash

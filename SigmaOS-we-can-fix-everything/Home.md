@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-We Can Fix Everything component for SigmaOS.
+Guided fix-it support workflows
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component who — who(1)-compatible logged-in users reporter: faithful GNU who.c + readutmp.c port — utmp/wtmp parsing, all options, byte-identical output
+who(1)-compatible logged-in users reporter
 
 ## Build & Test
 ```sh

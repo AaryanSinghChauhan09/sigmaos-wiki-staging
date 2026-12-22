@@ -4,10 +4,7 @@ Thunderbird email for SigmaOS.
 
 ## Overview
 
-`sigmaos-thunderbird` — Thunderbird email.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Thunderbird email client integration for SigmaOS
 
 ## Commands
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component display — Display manager — wlr-randr/xrandr outputs, brightness via sysfs backlight, DPMS power, mirror.
+Wayland compositor for SigmaOS
 
 ## Usage
 ```bash

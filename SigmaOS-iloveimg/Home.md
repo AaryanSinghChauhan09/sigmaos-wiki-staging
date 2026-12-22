@@ -4,10 +4,7 @@ iLoveIMG for SigmaOS.
 
 ## Overview
 
-`sigmaos-iloveimg` — iLoveIMG.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+iLoveIMG image processing library
 
 ## Commands
 

@@ -4,10 +4,7 @@ Snowflake CLI for SigmaOS.
 
 ## Overview
 
-`sigmaos-snowflake` — Snowflake CLI.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Snowflake cloud data platform integration for SigmaOS
 
 ## Commands
 

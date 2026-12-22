@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component network — sigmaos-network — network manager for SigmaOS
+Network manager for SigmaOS — link state, connection profiles, and interface/address management
 
 ## Build & Test
 ```sh

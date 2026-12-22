@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS PF Firewall — declarative stateful packet filter and default-deny network policy engine**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+SigmaOS PF Firewall — declarative stateful packet filter and default-deny network policy engine
 
 ## See Also
 

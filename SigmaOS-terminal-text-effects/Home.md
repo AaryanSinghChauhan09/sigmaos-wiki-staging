@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Terminal Text Effects component for SigmaOS.
+Terminal text effects engine
 
 ## See Also
 

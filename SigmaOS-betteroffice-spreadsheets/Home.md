@@ -10,9 +10,7 @@
 
 ## Overview
 
-**SigmaOS BetterOffice — Spreadsheet component**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+BetterOffice spreadsheet formula engine and CSV exporter for SigmaOS
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

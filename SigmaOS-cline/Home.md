@@ -4,10 +4,7 @@ AI code editor for SigmaOS.
 
 ## Overview
 
-`sigmaos-cline` — AI code editor.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+AI-powered code editor integration for SigmaOS
 
 ## Commands
 

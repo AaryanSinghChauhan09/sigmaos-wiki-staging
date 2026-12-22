@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component log-aggregation — Log Aggregation
+Journal log aggregation and analysis.
 
 ## Build & Test
 ```sh

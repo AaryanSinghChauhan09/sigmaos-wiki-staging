@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component api-gateway — Simple API gateway with route-based request routing and middleware
+Simple API gateway with route-based request routing and middleware
 
 ## Build & Test
 ```sh

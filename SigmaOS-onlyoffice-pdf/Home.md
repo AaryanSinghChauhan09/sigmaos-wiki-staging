@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS OnlyOffice — PDF component**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+OnlyOffice PDF library
 
 ## See Also
 

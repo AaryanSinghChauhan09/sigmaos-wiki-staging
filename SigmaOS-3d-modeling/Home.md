@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component 3d-modeling — 3D modeling component for SigmaOS
+Wavefront OBJ mesh parser & validator
 
 ## Build & Test
 ```sh

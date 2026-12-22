@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ucf — Conffile update tool: three-way merge of .ucf-old/.ucf-new/.ucf-dist with keep/new/merge/force actions
+ucf-compatible conffile manager: md5sum state registry, debconf prompting, three-way merge, dpkg-divert awareness
 
 ## Usage
 ```bash

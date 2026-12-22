@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A little bar widget for managing SSH port forwards without keeping a terminal open. Define forwards once, then flip them on/off from the bar.
+Scaffold stub - network port-forwarding component (implementation pending)
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

@@ -4,7 +4,7 @@ Raven integration for SigmaOS - Windows application runner.
 
 ## Overview
 
-SigmaOS Raven provides a tool for running Windows applications on Linux. Integration with SigmaOS theme system and security policies.
+Raven sandboxed application environment for SigmaOS
 
 ## Features
 

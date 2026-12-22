@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component snapshot-manager — BTRFS snapshot lifecycle management with Command, Factory, Singleton patterns
+BTRFS snapshot lifecycle management with Command, Factory, Singleton patterns
 
 ## Usage
 ```bash

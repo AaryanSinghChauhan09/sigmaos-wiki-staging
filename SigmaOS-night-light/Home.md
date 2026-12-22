@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component night-light — night light
+real night-light control via `gsettings`
 
 ## Build & Test
 ```sh

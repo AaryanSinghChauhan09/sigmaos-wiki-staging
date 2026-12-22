@@ -4,7 +4,7 @@ LibreOffice Writer integration for SigmaOS - word processor.
 
 ## Overview
 
-SigmaOS LibreOffice Writer provides word processing software for creating documents. Integration with SigmaOS office and writing systems.
+LibreOffice Writer document processor integration for SigmaOS
 
 ## Features
 

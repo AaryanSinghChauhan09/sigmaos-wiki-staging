@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-System backup tool for SigmaOS.
+System snapshot and restore tool using rsync-style and Btrfs snapshot modes for SigmaOS
 
 ## Commands
 

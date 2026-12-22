@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Upgrade Info component for SigmaOS.
+SigmaOS-upgrade-info — Package Management component for SigmaOS, inspired by Debian do-release-upgrade.
 
 ## See Also
 

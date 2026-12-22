@@ -10,7 +10,7 @@
 
 ## Overview
 
-Apache Superset BI service manager
+Apache Superset BI service manager.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

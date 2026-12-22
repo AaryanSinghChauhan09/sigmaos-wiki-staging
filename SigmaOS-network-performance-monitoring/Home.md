@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component network-performance-monitoring — Network Performance Monitoring
+Real network metrics.
 
 ## Build & Test
 ```sh

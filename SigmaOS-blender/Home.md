@@ -4,7 +4,7 @@ Blender project/file manager for SigmaOS — reads `.blend` file metadata includ
 
 ## Overview
 
-`SigmaOS-blender` provides a Rust library and CLI for extracting Blender file metadata without loading the full file.
+SigmaOS integration for 3D creation suite: package management, config deployment, and CLI helpers.
 
 ## Features
 

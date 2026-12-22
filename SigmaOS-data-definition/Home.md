@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component data-definition — > Data Science Tools — Definition — Data science and analytics integration. Part of the SigmaOS ecosystem.
+Scaffold stub — consolidated into SigmaOS-data-catalog
 
 ## Usage
 ```bash

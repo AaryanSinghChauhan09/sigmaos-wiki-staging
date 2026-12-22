@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component boot-environment-management — Boot Environment Management
+Boot environment management — kernel command line and boot entry control
 
 ## Build & Test
 ```sh

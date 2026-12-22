@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component iwd — iwd
+SigmaOS-iwd — Networking component for SigmaOS, inspired by Debian iwd.
 
 ## Build & Test
 ```sh

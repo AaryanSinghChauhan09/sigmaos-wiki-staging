@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS NativePHP — desktop app runtime for PHP**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+SigmaOS NativePHP — desktop app runtime for PHP
 
 ## See Also
 

@@ -10,9 +10,7 @@
 
 ## Overview
 
-**SigmaOS BetterOffice — Presentation slides component**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+BetterOffice presentation slides engine for SigmaOS
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

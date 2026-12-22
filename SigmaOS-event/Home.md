@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component event — Typed pub/sub EventBus with wildcard topics, unsubscribe, bounded history; publish/repl/stats CLI
+typed publish/subscribe event bus
 
 ## Build & Test
 ```sh

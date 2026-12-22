@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-archiso-based ISO image builder component (upstream port) for SigmaOS.
+SigmaOS iso-builder component - archiso image builder
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component acct — Provides process accounting functionality for tracking system usage, including command execution, resource consumption, and user activity.
+Provides process accounting functionality for tracking system usage, including command execution, resource consumption, and user activity.
 
 ## Build & Test
 ```sh

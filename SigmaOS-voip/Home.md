@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Voip component for SigmaOS.
+Parses SIP request and status messages (RFC 3261 subset): start line, Via/From/To/CSeq/Call-ID/Contact/Max-Forwards headers, Content-Length body split, and compact-header forms. Std-only
 
 ## See Also
 

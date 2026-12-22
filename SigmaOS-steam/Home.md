@@ -10,7 +10,7 @@
 
 ## Overview
 
-Steam client launcher with optional gamemode
+Steam client launcher with optional gamemode.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

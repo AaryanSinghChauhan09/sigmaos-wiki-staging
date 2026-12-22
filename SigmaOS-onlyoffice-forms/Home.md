@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS OnlyOffice — Forms component**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+OnlyOffice forms library
 
 ## See Also
 

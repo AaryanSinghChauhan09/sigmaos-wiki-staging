@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component early-userspace — early userspace component
+initramfs content audit
 
 ## Build & Test
 ```sh

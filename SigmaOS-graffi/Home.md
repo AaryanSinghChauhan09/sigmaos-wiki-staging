@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component graffi — R/GTK GUI model — R expression parser, GTK ctor/pack/signal/setter handling
+graffi multicall CLI - backend dispatch over system tools
 
 ## Build & Test
 ```sh

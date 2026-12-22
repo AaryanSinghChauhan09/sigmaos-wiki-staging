@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS email component — RFC 5322 message parsing utilities. Safe, allocation-conscious parsing of internet message headers and MIME-lite body separation. No network access; pure parsing. SigmaOS component: **email**.
+Email/mail component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

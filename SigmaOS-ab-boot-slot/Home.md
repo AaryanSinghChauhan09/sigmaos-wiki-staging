@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ab-boot-slot — ab boot slot component
+A/B boot slot management
 
 ## Build & Test
 ```sh

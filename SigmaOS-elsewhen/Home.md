@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A world clock for the SigmaOS shell: a globe in the bar that opens a panel of clocks, one row per city, with a spinnable globe behind it.
+World clock for the SigmaOS shell — bar globe opening a panel of per-city clocks
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

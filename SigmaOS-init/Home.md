@@ -4,7 +4,7 @@ System initialization and service/session management for SigmaOS.
 
 ## Overview
 
-SigmaOS-init exposes `SigmaInit` (aliased as `InitSystem`) along with service state machines, restart policies, systemd-style unit parsing, login session models, and timesyncd configuration. It is the userspace anchor that brings up services after kernel handoff.
+Init-system detector and unified service-command adapter for SigmaOS
 
 ## Features
 

@@ -4,7 +4,7 @@ Python integration for SigmaOS - Python programming language runtime.
 
 ## Overview
 
-SigmaOS Python provides the Python programming language runtime with SigmaOS-specific configurations and package management.
+SigmaOS Python — managed Python runtime & virtual environment bridge
 
 ## Features
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component grep — Pattern search: grep/egrep/fgrep with -i -n -v -r -l -c -w -x -A -B -C -F -o
+Pattern search: grep/egrep/fgrep/rgrep with -i -n -v -r -l -c -w -x -A -B -C -F
 
 ## Usage
 ```bash

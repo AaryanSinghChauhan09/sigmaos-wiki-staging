@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Package downgrade tool for SigmaOS.
+Package downgrade tool for SigmaOS. Allows downgrading packages to previous versions using the package cache or remote archives. Inspired by Arch Linux downgrade.
 
 ## Commands
 

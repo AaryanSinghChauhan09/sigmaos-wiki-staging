@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cgroup-manager — cgroup v2 resource control management
+cgroup v2 resource control management
 
 ## Usage
 ```bash

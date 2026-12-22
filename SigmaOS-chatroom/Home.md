@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component chatroom — LAN chat server & client
+LAN chat server & client
 
 ## Build & Test
 ```sh

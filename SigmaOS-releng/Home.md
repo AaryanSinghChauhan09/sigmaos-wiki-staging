@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component releng — SigmaOS releng component (Arch Linux inspired) (upstream: archlinux/releng)
+Rust implementation of `archlinux/releng` release-engineering tooling
 
 ## Build & Test
 ```sh

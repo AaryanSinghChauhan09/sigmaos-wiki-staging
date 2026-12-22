@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-The King & Queen of the Computer, in the land of [SigmaOS](https://sigmaos.org). Live at [sigmaos-community-site.fyi](https://sigmaos-community-site.fyi).
+Community artwork assets for SigmaOS
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

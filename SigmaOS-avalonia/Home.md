@@ -4,10 +4,7 @@ Avalonia UI framework for SigmaOS.
 
 ## Overview
 
-`sigmaos-avalonia` — Avalonia UI framework.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Avalonia UI cross-platform .NET GUI integration for SigmaOS
 
 ## Commands
 

@@ -6,10 +6,7 @@ Vulkan loader diagnostics for SigmaOS.
 
 ## Overview
 
-`sigmaos-vulkan-loader` — Vulkan loader diagnostics.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Vulkan loader: ICD and layer dispatch
 
 ## Commands
 

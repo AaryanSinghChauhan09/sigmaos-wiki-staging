@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Theme Engine component for SigmaOS.
+SigmaOS Theme Engine — theme rendering and color synthesis
 
 ## See Also
 

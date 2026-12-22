@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dos-ms — MS-DOS execution and interrupt vector bridge for SigmaOS
+MS-DOS execution and interrupt vector bridge for SigmaOS
 
 ## Usage
 ```bash

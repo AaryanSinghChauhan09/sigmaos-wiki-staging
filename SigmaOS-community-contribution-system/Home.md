@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component community-contribution-system — Community Contribution System
+Community contribution system — contributor attribution and recognition
 
 ## Build & Test
 ```sh

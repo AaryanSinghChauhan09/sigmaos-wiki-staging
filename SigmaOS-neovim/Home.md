@@ -10,7 +10,7 @@
 
 ## Overview
 
-Neovim launcher with SigmaOS config-dir support
+Neovim launcher with SigmaOS config-dir support.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

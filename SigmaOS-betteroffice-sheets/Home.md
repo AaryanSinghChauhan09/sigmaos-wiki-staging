@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component betteroffice-sheets — betteroffice sheets component
+BetterOffice Sheets: sparse cell grid with formula evaluation stubs
 
 ## Build & Test
 ```sh

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-ZeroMQ messaging for SigmaOS.
+SigmaOS ZeroMQ messaging integration component (Messaging)
 
 ## Commands
 

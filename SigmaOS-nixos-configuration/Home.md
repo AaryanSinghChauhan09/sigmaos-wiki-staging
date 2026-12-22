@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component nixos-configuration — NixOS configuration model plus backend dispatch
+NixOS configuration model + backend dispatch.
 
 ## Build & Test
 ```sh

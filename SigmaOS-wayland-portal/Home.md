@@ -12,10 +12,7 @@
 
 ## Overview
 
-**Sandboxed desktop portal for SigmaOS applications.**
-
-Applications running inside SigmaOS jails or capability sandboxes communicate
-with the portal broker instead of accessing system resources directly.
+Sandboxed desktop portal for file chooser, notifications, and screen capture
 
 ## See Also
 

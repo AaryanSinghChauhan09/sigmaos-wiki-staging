@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component factor — factor(1)-compatible integer factorization
+factor(1)-compatible integer factorization
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS pkg-core — package management core. Provides a local package database, dependency resolution, and transaction planning for the SigmaOS package manager. Backed by JSON on disk. SigmaOS component: **pkg-core** — see docs/FUTURE_PLAN_DISTROS.md in the main SigmaOS repository for rationale.
+Package format core — name/version validation, dependency parsing, version-constraint matching
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

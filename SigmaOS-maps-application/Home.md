@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component maps-application — Maps Application
+Maps application — geospatial data and location-services client
 
 ## Build & Test
 ```sh

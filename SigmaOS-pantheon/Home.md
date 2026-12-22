@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pantheon — Consolidated into [SigmaOS-desktop-environment](../Component-SigmaOS-desktop-environment).
+Consolidated into SigmaOS-desktop-environment (archived duplicate)
 
 ## Build & Test
 ```sh

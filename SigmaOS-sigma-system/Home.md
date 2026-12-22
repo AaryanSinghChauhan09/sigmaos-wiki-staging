@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sigma-system — SigmaOS sigma-system - modular Rust crate for the SigmaOS system
+Scaffold stub — consolidated into SigmaOS-init
 
 ## Build & Test
 ```sh

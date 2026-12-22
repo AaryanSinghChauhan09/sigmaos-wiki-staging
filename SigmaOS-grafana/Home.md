@@ -4,7 +4,7 @@ Grafana integration for SigmaOS - open-source analytics and interactive visualiz
 
 ## Overview
 
-SigmaOS Grafana provides a comprehensive analytics and visualization platform for metrics, logs, and traces. Connect to multiple data sources and create powerful dashboards.
+Grafana dashboard provisioning for SigmaOS
 
 ## Features
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Panel layout and position config model.
+Panel layout and position config model
 
 ## Build & Test
 ```sh

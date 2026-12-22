@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS Photino — web-based lightweight desktop shell**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+SigmaOS Photino — web-based lightweight desktop shell
 
 ## See Also
 

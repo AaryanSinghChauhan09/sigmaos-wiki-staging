@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mint-drivers — Driver registry — PCI/USB/modalias matching, install planning
+sigmaos-mint-drivers — hardware driver matcher & install planner CLI
 
 ## Build & Test
 ```sh

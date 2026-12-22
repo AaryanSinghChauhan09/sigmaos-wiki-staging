@@ -4,10 +4,7 @@ Flutter framework for SigmaOS.
 
 ## Overview
 
-`sigmaos-flutter` — Flutter framework.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Flutter desktop and embedded UI runtime for SigmaOS
 
 ## Commands
 

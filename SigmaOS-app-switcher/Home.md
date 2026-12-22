@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component app-switcher —  app switcher
+window inventory & switch modeling
 
 ## Build & Test
 ```sh

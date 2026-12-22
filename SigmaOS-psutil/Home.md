@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component psutil — SigmaOS system resource monitoring tool with CPU, memory, and disk information
+SigmaOS system resource monitoring tool with CPU, memory, and disk information
 
 ## Usage
 ```bash

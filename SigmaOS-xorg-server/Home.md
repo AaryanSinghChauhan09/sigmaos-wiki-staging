@@ -3,8 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-X display output configuration for SigmaOS — display outputs, video modes, multi-monitor geometry. Rust crate with a pure, testable library
-(`#![forbid(unsafe_code)]`) plus a JSON-persisted CLI.
+Xorg server LTS build & config
 
 ## Commands
 

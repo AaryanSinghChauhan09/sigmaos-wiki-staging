@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component keepalived — Keepalived
+keepalived-style VRRP + health-checked high availability for SigmaOS services
 
 ## Build & Test
 ```sh

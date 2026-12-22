@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kernel-image — kernel image component
+Installed kernel image inventory and boot-pairing audit
 
 ## Build & Test
 ```sh

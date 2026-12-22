@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component chgrp — chgrp: change group ownership of files
+chgrp(1)-compatible group ownership changer
 
 ## Build & Test
 ```sh

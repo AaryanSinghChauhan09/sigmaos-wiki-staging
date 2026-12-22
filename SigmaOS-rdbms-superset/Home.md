@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS RDBMS — Apache Superset BI on relational data**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+SigmaOS RDBMS — Apache Superset BI on relational data
 
 ## See Also
 

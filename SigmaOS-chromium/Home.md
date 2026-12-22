@@ -4,10 +4,7 @@ Chromium browser for SigmaOS.
 
 ## Overview
 
-`sigmaos-chromium` — Chromium browser.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Chromium browser profile and policy management for SigmaOS
 
 ## Commands
 

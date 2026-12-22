@@ -10,11 +10,7 @@
 
 ## Overview
 
-SigmaOS component: **pipewire-studio** — audio graph manager (PipeWire-inspired). The system audio graph is a set of Nodes (sinks, sources, filters, virtual devices) exposing Ports; Links connect output to input ports; Policy rules auto-route streams. Graph bookkeeping layer — real-time scheduling stays in the audio server.
-
-- `src/lib.rs` — library implementation
-- `src/main.rs` — CLI entry point
-- `docs/` — architecture, principles, testing, security docs
+Low-latency audio graph manager with nodes, ports, and routing policy.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

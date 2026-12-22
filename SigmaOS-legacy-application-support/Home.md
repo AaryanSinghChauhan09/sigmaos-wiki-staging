@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component legacy-application-support — Legacy Application Support
+32-bit / multiarch compatibility layer audit, inspired by Debian multiarch and Linux IA32 emulation.
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component user-daemon-2 — SigmaOS sigmaos-user-daemon-2 component
+user manager runtime inspection
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component animation-tool — Animation tool component for SigmaOS
+real desktop animation settings
 
 ## Build & Test
 ```sh

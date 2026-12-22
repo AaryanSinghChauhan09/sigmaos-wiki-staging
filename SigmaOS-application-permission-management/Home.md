@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component application-permission-management — Application Permission Management
+Application permission management — Flatpak permission inspection and control
 
 ## Build & Test
 ```sh

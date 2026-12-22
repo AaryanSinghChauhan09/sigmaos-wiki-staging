@@ -10,7 +10,7 @@
 
 ## Overview
 
-SigmaOS component: **SigmaOS-theme-gentoo** — theme-gentoo component for the SigmaOS ecosystem.
+SigmaOS visual theme for gentoo-based systems
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

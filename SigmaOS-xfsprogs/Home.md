@@ -4,10 +4,7 @@ allowlisted xfsprogs wrapper for SigmaOS.
 
 ## Overview
 
-`sigmaos-xfsprogs` — allowlisted xfsprogs wrapper.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+sigmaos-xfsprogs — allowlisted xfsprogs tool wrapper for SigmaOS
 
 ## Commands
 

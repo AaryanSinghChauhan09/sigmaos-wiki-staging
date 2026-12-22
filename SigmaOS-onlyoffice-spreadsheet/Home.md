@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS OnlyOffice — Spreadsheet component**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+OnlyOffice spreadsheet library
 
 ## See Also
 

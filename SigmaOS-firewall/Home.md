@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component firewall — Reusable firewall rule, chain, NAT, and connection-tracking policy models; no host rules are applied by this crate
+ufw/nftables rule validator and safe-default policy generator for SigmaOS
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component server — Server component for SigmaOS
+systemd service inventory and health report
 
 ## Build & Test
 ```sh

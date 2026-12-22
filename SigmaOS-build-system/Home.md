@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-- **Category:** DevOps - **Engine:** build_ci - **Language:** Rust
+SigmaOS package build system — build orchestration and packaging pipeline
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `2`, Stability: `scaffold`)

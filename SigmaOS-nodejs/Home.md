@@ -10,7 +10,7 @@
 
 ## Overview
 
-Node.js runtime helper
+Node.js runtime helper — version/which/run/list.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

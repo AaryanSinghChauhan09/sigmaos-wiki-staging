@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS notebooks component — Jupyter notebook (.ipynb) handling. Parses notebook JSON into structured cells, extracts code/markdown, and computes notebook statistics. Safe Rust, no unsafe code. Uses only `serde_json`-free minimal parsing via manual JSON walk — kept dependency-free for portability.
+Jupyter notebook (.ipynb) handling — parses notebook JSON into structured cells; includes a Jupyter launcher
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

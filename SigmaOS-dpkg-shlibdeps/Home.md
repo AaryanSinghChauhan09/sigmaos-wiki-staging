@@ -5,9 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Faithful Rust port of upstream `dpkg-shlibdeps.pl` (dpkg 1.22.6ubuntu6.6):
-ELF `DT_NEEDED` analysis, soname resolution via shlibs/symbols files and
-the dpkg database, `#MINVER#` version templating, substvars output.
+dpkg-shlibdeps-compatible shared library dependency resolver: analyses ELF binaries, resolves NEEDED libs via shlibs/symbols files, writes shlibs:Depends into debian/substvars
 
 ## Verification status
 - 10 AAA CLI integration tests; clippy `-D warnings` + fmt clean.

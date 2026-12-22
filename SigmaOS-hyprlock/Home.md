@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component hyprlock — SigmaOS SigmaOS-hyprlock component
+hyprlock — SigmaOS lock-screen config tool
 
 ## Build & Test
 ```sh

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Package info query tool for SigmaOS.
+Package query tool for SigmaOS. Extracts information from package databases using custom format strings. Inspired by Arch Linux expac.
 
 ## Commands
 

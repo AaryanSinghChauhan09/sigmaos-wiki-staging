@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Power and session manager (logind/wlogout-style) for SigmaOS.
+Pure Rust policy for lid-close and idle-timeout decisions; delegates hardware actions to integration backends
 
 ## Features
 

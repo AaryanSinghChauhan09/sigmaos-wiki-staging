@@ -4,10 +4,7 @@ scikit-learn for SigmaOS.
 
 ## Overview
 
-`sigmaos-scikit-learn` — scikit-learn.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+scikit-learn ML pipeline management for SigmaOS
 
 ## Commands
 

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-User Configs component for SigmaOS.
+per-user configuration tree inventory
 
 ## See Also
 

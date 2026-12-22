@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component adium — Provides instant messaging functionality including chat protocols, contact management, message history, and multi-protocol support.
+Provides instant messaging functionality including chat protocols, contact management, message history, and multi-protocol support.
 
 ## Build & Test
 ```sh

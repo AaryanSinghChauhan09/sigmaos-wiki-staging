@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bsd-fury — SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant
+SigmaOS BSD Fury - Realtime scheduling and high-performance BSD variant
 
 ## Usage
 ```bash

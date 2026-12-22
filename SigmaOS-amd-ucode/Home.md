@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component amd-ucode — SigmaOS SigmaOS-amd-ucode component
+amd-ucode — AMD CPU microcode container tool
 
 ## Build & Test
 ```sh

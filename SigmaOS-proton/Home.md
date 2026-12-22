@@ -4,7 +4,7 @@ Proton integration for SigmaOS - Wine-based compatibility layer for gaming.
 
 ## Overview
 
-SigmaOS Proton provides a Wine-based compatibility layer for running Windows games on Linux. Integration with SigmaOS performance optimizations and theme system.
+Proton/Steam Play integration for SigmaOS
 
 ## Features
 

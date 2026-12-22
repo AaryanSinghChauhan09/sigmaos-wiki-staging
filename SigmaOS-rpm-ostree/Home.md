@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rpm-ostree — rpm-ostree ostree deployment model — status parsing, layering
+rpm-ostree — ostree deployment model + backend dispatch
 
 ## Build & Test
 ```sh

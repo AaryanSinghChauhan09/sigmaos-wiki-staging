@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Travel component for SigmaOS.
+timezone/world-clock utilities for travel planning
 
 ## See Also
 

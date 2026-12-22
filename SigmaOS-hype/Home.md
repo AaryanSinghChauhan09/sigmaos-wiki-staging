@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Simple presentations, written in Markdown. Big headlines, images, video, and code—with a visual editor to put everything in order.
+Markdown-based presentation app for SigmaOS — visual editor, PDF and PowerPoint export
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

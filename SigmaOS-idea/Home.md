@@ -10,7 +10,7 @@
 
 ## Overview
 
-JetBrains IDE launcher
+JetBrains IDE launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

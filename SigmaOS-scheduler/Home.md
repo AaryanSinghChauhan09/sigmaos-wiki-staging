@@ -4,7 +4,7 @@ CPU scheduling implementation for SigmaOS, inspired by Linux kernel CFS/EEVDF de
 
 ## Overview
 
-SigmaOS-scheduler implements the runqueue and scheduling-policy layer: task selection, priority/vruntime accounting, and the interfaces the kernel uses to pick the next runnable task.
+CPU scheduling implementation for SigmaOS inspired by Linux kernel CFS and EEVDF
 
 ## Features
 

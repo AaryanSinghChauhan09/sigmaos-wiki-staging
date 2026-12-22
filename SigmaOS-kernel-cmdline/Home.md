@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kernel-cmdline — kernel cmdline component
+kernel command line parsing and editing
 
 ## Build & Test
 ```sh

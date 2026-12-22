@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A dark Neovim colorscheme with WCAG accessible contrast ratios, direct color injection, and broad plugin support.
+Neovim aether plugin for SigmaOS
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

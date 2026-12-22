@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Hadoop component for SigmaOS.
+SigmaOS Tools Hadoop - HDFS distributed block manager and replicator
 
 ## See Also
 

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-GRUB bootloader configuration manager for SigmaOS.
+SigmaOS GRUB bootloader configuration manager
 
 ## Commands
 

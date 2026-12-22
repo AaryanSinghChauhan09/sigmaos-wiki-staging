@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component task-automation — Task automation — systemd .path units: run commands on file/dir change.
+Task automation — systemd .path units: run commands on file/dir change.
 
 ## Usage
 ```bash

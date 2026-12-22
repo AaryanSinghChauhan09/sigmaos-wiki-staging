@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS data-wrangling — ETL pipeline engine. Declarative pipelines over JSON records: filter, map, aggregate, sort, limit, dedup. Sources read JSON files/arrays; sinks write JSON. SigmaOS component: **data-wrangling**.
+ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

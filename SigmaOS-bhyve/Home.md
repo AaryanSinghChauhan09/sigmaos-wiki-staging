@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bhyve — FreeBSD bhyve hypervisor model — device strings, VM launch args, rc.conf vars
+bhyve multicall CLI - backend dispatch over system tools
 
 ## Build & Test
 ```sh

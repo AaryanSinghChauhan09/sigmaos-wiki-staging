@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component automated-installation — Unattended-install answer-file model plus backend dispatch
+Automated installation — unattended-install answer-file model plus preflight checks
 
 ## Build & Test
 ```sh

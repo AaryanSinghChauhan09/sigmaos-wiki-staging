@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-pacnew/pacsave merger for SigmaOS.
+Compare pacnew/pacsave files with original configs. Interactive merge tool for package upgrade configuration files. Inspired by Arch Linux pacdiff.
 
 ## Commands
 

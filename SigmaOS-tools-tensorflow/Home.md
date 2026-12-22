@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Tensorflow component for SigmaOS.
+TensorFlow tensor shape and dtype model for SigmaOS ML pipeline bridge
 
 ## See Also
 

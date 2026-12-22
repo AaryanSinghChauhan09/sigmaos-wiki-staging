@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Build task runner for SigmaOS.
+Build runner and QEMU orchestrator for SigmaOS kernel and userspace
 
 ## Commands
 

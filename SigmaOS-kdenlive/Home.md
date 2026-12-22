@@ -10,7 +10,7 @@
 
 ## Overview
 
-Kdenlive video editor launcher
+Kdenlive video editor launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

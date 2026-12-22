@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Apple Music downloader model.
+Apple Music downloader model
 
 ## Build & Test
 ```sh

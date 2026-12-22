@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component wireguard — SigmaOS integration component
+SigmaOS WireGuard CLI — thin front-end over the `SigmaOS-wireguard` library
 
 ## Usage
 ```bash

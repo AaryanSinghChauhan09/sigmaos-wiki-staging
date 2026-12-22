@@ -4,7 +4,7 @@
 
 ## Overview
 
-SigmaOS kernel variant optimized for gentoo. Provides kernel configuration and build parameters for the gentoo platform.
+Gentoo kernel meta‑component for SigmaOS. Installs sys-kernel/gentoo-sources (or linux) via emerge and applies the distro‑specific boot‑parameters.
 
 ## Component Metadata
 

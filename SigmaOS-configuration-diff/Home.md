@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component configuration-diff — Configuration Diff
+Real file and directory diffing.
 
 ## Build & Test
 ```sh

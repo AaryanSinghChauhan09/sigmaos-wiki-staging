@@ -4,7 +4,7 @@ Apache NiFi integration for SigmaOS - automated data flow platform.
 
 ## Overview
 
-SigmaOS Apache NiFi provides an automated data flow platform for data routing, transformation, and system mediation logic.
+SigmaOS Apache NiFi — automated dataflow management & routing
 
 ## Features
 

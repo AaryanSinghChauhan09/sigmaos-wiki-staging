@@ -4,7 +4,7 @@ Hadoop integration for SigmaOS - distributed computing framework.
 
 ## Overview
 
-SigmaOS Hadoop provides a distributed computing framework for big data processing. Integration with SigmaOS big data and distributed systems.
+Apache Hadoop cluster and HDFS management for SigmaOS
 
 ## Features
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Privilege manager (sudo/doas replacement) for SigmaOS.
+SigmaOS privilege manager for sudo/doas-like privilege escalation
 
 ## Commands
 

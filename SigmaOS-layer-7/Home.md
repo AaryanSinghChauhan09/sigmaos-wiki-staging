@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component layer-7 — SigmaOS sigmaos-layer-7 component
+OSI layer 7 (application): HTTP/1.1 message parsing - request/status lines, header block, body splitting
 
 ## Build & Test
 ```sh

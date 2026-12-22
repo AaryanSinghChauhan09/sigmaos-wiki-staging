@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component settings — System settings UI for SigmaOS
+System settings management for display, network, sound, power, and appearance
 
 ## Build & Test
 ```sh

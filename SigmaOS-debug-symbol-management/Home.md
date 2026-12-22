@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component debug-symbol-management — Debug Symbol Management
+Debug symbol inventory & lookup.
 
 ## Build & Test
 ```sh

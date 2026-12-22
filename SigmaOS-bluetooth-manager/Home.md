@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bluetooth-manager — Bluetooth manager for SigmaOS
+sigmaos-bluetooth-manager — Bluetooth adapter control via bluetoothctl
 
 ## Build & Test
 ```sh

@@ -4,10 +4,7 @@ DeepSeek Coder for SigmaOS.
 
 ## Overview
 
-`sigmaos-deepseek-coder` — DeepSeek Coder.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+DeepSeek Coder AI integration for SigmaOS
 
 ## Commands
 

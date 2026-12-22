@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component log-viewer — Log viewer component for SigmaOS
+structured log viewer & query engine
 
 ## Build & Test
 ```sh

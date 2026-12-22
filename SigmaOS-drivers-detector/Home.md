@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component drivers-detector — Driver detector for SigmaOS
+Driver detector for SigmaOS
 
 ## Build & Test
 ```sh

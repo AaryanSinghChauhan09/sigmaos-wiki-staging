@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component udisks2 — udisks2 device manager — mount/umount/unlock/eject via udisksctl.
+udisks2 device manager — mount/umount/unlock/eject via udisksctl.
 
 ## Usage
 ```bash

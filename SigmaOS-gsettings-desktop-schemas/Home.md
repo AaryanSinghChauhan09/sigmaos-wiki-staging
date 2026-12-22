@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gsettings-desktop-schemas — SigmaOS SigmaOS-gsettings-desktop-schemas component
+SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool
 
 ## Build & Test
 ```sh

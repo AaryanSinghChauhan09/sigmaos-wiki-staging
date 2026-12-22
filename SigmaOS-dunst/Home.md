@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dunst — Notification daemon control — dunstctl count/list/dismiss/pause.
+Notification daemon control — dunstctl count/list/dismiss/pause.
 
 ## Usage
 ```bash

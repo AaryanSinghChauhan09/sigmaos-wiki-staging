@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-**Want SigmaOS on your Mac?** Use the [SigmaOS Installer](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer), or `brew install SigmaOS/mac/sigmaos`. This repository holds the packages it installs. It is not an installer, and it is not a copy of SigmaOS.
+SigmaOS macOS package set
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

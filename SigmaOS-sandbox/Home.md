@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Sandbox manager for SigmaOS.
+SigmaOS sandbox manager
 
 ## Commands
 

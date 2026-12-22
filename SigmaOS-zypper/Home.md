@@ -4,7 +4,7 @@
 
 ## Overview
 
-SigmaOS-compatible wrapper for the zypper package manager. Delegates to the system's zypper while tracking installations in the SigmaOS solver database.
+openSUSE / SUSE zypper wrapper for SigmaOS. Delegates to the system's zypper while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions. Reads /etc/os-release to select the correct SUSE repository.
 
 ## Usage
 

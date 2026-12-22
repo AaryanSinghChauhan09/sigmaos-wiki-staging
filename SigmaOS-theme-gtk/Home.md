@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Theme Gtk component for SigmaOS.
+SigmaOS integration for GTK3 theme settings: package management, config deployment, and CLI helpers.
 
 ## See Also
 

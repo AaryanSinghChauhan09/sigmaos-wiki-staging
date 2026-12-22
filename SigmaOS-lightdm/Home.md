@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component lightdm — LightDM control — status/config/sessions/greeter/restart.
+LightDM control — status/config/sessions/greeter/restart.
 
 ## Usage
 ```bash

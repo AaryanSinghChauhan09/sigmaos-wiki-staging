@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cups-filters — CUPS Filters
+real CUPS filter-chain engine data + runner
 
 ## Build & Test
 ```sh

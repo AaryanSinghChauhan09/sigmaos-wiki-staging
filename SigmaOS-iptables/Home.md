@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component iptables — Firewall manager — nftables/iptables ruleset view + gated mutations.
+Firewall manager — nftables preferred, iptables fallback; --yes-gated mutations.
 
 ## Usage
 ```bash

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Theme engine — color model, built-in presets (Catppuccin/Tokyo Night/Nord), palette generation, hot reload.
+Wallust-style dynamic theme engine
 
 ## See Also
 

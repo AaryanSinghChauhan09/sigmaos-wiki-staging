@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component artwork-share — Artwork sharing for SigmaOS
+SigmaOS-artwork-share — shared desktop artwork inventory
 
 ## Build & Test
 ```sh

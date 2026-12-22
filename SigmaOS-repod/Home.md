@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component repod — SigmaOS repod component (Arch Linux inspired) (upstream: archlinux/repod)
+Rust implementation of `archlinux/repod`: the repository database file
 
 ## Build & Test
 ```sh

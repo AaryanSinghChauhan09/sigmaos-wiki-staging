@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rsync — Rsync
+rsync backend-dispatch wrapper - file sync CLI
 
 ## Build & Test
 ```sh

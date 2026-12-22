@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component atomic-counters — atomic counters component
+kernel atomic/REFCOUNT hardening audit
 
 ## Build & Test
 ```sh

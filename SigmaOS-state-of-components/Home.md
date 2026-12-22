@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-State Of Components component for SigmaOS.
+Dashboard of component health & parity gaps
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component boot-performance-analyzer — boot performance analyzer
+boot performance analyzer
 
 ## Build & Test
 ```sh

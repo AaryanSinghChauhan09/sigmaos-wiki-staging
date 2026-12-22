@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component anntil — SigmaOS sigmaos-anntil component
+anntil component for SigmaOS — minimal scaffold; see STATUS.md for maturity and next steps
 
 ## Build & Test
 ```sh

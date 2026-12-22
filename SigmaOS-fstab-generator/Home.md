@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component fstab-generator — Fstab generator for SigmaOS
+SigmaOS-fstab-generator — fstab tool
 
 ## Build & Test
 ```sh

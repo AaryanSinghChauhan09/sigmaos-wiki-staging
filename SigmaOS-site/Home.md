@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS site — static site builder. Builds a static site from a content directory: markdown-ish pages get a base HTML template with {{title}}/{{content}} substitution, assets are copied verbatim, and an index page links everything. SigmaOS component inspired by the corresponding SigmaOS repository. See `docs/OMARCHY_INSPIRATION.md` in the main SigmaOS repository.
+Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

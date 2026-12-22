@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component network-interface — Network interface component for SigmaOS
+real `ip(8)`-backed interface management
 
 ## Build & Test
 ```sh

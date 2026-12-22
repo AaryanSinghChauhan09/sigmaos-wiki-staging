@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component lm-sensors — lm-sensors wrapper — temps/fans/volts per chip.
+lm-sensors wrapper — temps/fans/volts per chip, hottest-first.
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component betteroffice-docs — betteroffice docs component
+BetterOffice Docs: document model with paragraphs, inline styles, export
 
 ## Build & Test
 ```sh

@@ -4,10 +4,7 @@ Electrobun runtime for SigmaOS.
 
 ## Overview
 
-`sigmaos-electrobun` — Electrobun runtime.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework
 
 ## Commands
 

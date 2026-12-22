@@ -4,7 +4,7 @@ Firefox profile and extension manager in Rust for SigmaOS.
 
 ## Overview
 
-`SigmaOS-firefox` manages Firefox profiles, extensions, `profiles.ini`, and `user.js` preferences.
+Firefox profile and extension manager in Rust
 
 ## Links
 

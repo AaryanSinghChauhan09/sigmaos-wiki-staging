@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-System Certificate Store component for SigmaOS.
+TLS trust store inspection.
 
 ## See Also
 

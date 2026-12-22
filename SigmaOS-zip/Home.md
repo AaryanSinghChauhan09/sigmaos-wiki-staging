@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component zip — zip(1)-compatible ZIP archive creator
+zip(1)-compatible ZIP archive creator
 
 ## Build & Test
 ```sh

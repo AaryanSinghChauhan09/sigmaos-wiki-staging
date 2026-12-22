@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS DOS component — PC-DOS/MS-DOS/FreeDOS compatibility layer. Parses DOS executable formats (MZ .EXE, raw .COM) into structured metadata for emulation/inspection. Pure safe Rust, zero unsafe. SigmaOS component: **dos**.
+PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

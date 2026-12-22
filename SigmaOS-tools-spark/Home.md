@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Spark component for SigmaOS.
+SigmaOS Tools Spark - Apache Spark RDD transformation and action engine
 
 ## See Also
 

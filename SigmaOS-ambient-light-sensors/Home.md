@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ambient-light-sensors — Ambient Light Sensors
+Real IIO ambient light sensor reader.
 
 ## Build & Test
 ```sh

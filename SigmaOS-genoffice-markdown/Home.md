@@ -4,10 +4,7 @@ GenOffice Markdown for SigmaOS.
 
 ## Overview
 
-`sigmaos-genoffice-markdown` — GenOffice Markdown.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+GenOffice Markdown editor library
 
 ## Commands
 

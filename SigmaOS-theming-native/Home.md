@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Theming Native component for SigmaOS.
+Native (CSD-less) theming engine
 
 ## See Also
 

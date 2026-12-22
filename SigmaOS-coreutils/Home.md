@@ -4,7 +4,7 @@ Core userland utility library for SigmaOS commands.
 
 ## Overview
 
-SigmaOS Coreutils is the shared library backing the `sigmaos-*` command family: human-readable sizes, path split/join with lexical normalization, file helpers (read, line count, recursive size), tilde expansion, and filename validation.
+Core utilities component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
 
 ## Features
 

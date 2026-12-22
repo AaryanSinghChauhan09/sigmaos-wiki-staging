@@ -4,7 +4,7 @@ Metabase integration for SigmaOS - simple, open-source business intelligence too
 
 ## Overview
 
-SigmaOS Metabase provides an easy-to-use business intelligence tool for data analysis and visualization. No SQL required for basic queries.
+Metabase BI integration for SigmaOS
 
 ## Features
 

@@ -4,7 +4,7 @@ Rust integration for SigmaOS - Rust programming language runtime.
 
 ## Overview
 
-SigmaOS Rust provides the Rust programming language runtime with SigmaOS-specific configurations and package management.
+Rust toolchain manifest parsing, channel/profile/target resolution, and toolchain discovery for SigmaOS.
 
 ## Features
 

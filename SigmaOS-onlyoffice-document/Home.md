@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS OnlyOffice — Document editor component**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+OnlyOffice document editor library
 
 ## See Also
 

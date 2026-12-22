@@ -4,10 +4,7 @@ diagrams tool for SigmaOS.
 
 ## Overview
 
-`sigmaos-drawio` — diagrams tool.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Draw.io diagram management for SigmaOS
 
 ## Commands
 

@@ -4,10 +4,7 @@ Warp terminal for SigmaOS.
 
 ## Overview
 
-`sigmaos-warp` — Warp terminal.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Warp terminal profile config manager in Rust
 
 ## Commands
 

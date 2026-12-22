@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component nvtop — GPU monitor — nvtop/nvidia-smi/sysfs fallback.
+GPU monitor — nvtop/nvidia-smi/sysfs fallback.
 
 ## Usage
 ```bash

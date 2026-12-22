@@ -3,8 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-VPN profile manager for SigmaOS. WireGuard/OpenVPN/IPsec/OpenConnect profiles with autoconnect. Rust crate with a pure, testable library
-(`#![forbid(unsafe_code)]`) plus a JSON-persisted CLI.
+VPN manager (PIA-style profiles)
 
 ## Commands
 

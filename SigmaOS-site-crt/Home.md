@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A CRT boot experiment, live at [crt.sigmaos.org](https://crt.sigmaos.org). An old green-phosphor monitor powers on, runs POST, laser-etches the SigmaOS logo, and drops you into a terminal with the essentials from [sigmaos.org](https://sigmaos.org). Press any key (or click) to boot.
+Static website source for crt.sigmaos.org — the SigmaOS web presence
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

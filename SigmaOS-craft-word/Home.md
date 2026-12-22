@@ -3,10 +3,7 @@
 Craft desktop publishing and word studio for SigmaOS
 
 ## Overview
-- **Category**: `craft`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-craft-word](https://github.com/AaryanSinghChauhan09/SigmaOS-craft-word)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+Craft desktop publishing and word studio for SigmaOS
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

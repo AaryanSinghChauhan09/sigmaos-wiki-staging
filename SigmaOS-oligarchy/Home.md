@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A Cloudflare Worker serving one static page for `oligarchy.fyi`: the OLIGARCHY banner over a tagline that rotates through the pitch for SigmaOS's patronage model — billionaire money in, free operating system out.
+Oligarchy — SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

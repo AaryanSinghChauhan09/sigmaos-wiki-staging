@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component keyring — SigmaOS component. GPL-3.0-or-later. cargo build && cargo test
+Credential/keyring component for SigmaOS (security & identity domain)
 
 ## Build & Test
 ```sh

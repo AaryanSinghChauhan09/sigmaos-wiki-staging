@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A dark jade theme: deep green-black surfaces, a sage-green accent, warm parchment text, and sage folder icons. Osaka Jade shipped with SigmaOS until it was replaced by [Jade Horse](https://github.com/dhh/sigmaos-jade-horse-theme), and lives on here.
+Osaka Jade dark jade desktop theme for SigmaOS — deep green-black surfaces, sage accent, parchment text
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

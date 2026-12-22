@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component module-deps — Kernel module dependency files — modules.dep/alias parsing, load ordering
+module-deps — depmod `modules.dep`/`modules.order`/`modules.builtin`
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component official-images — SigmaOS official-images component (Arch Linux inspired) (upstream: archlinux/official-images)
+Arch official-images port — official container image definitions and release tag plan
 
 ## Build & Test
 ```sh

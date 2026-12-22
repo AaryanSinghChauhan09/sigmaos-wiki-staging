@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component lightdm-settings — Lightdm settings component for SigmaOS
+LightDM configuration audit
 
 ## Build & Test
 ```sh

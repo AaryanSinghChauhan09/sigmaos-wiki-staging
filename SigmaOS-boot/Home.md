@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component boot — Boot protocol, image, and verified-boot primitives for SigmaOS.
+Boot protocol, image, and verified-boot primitives for SigmaOS.
 
 ## Usage
 ```bash

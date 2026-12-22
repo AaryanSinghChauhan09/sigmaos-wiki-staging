@@ -4,11 +4,7 @@
 
 ## Overview
 
-Faithful Rust port of `dpkg-repack` — rebuilds `.deb` packages from
-installed package data via `dpkg-query`/`dpkg-deb` subprocesses, with
-`fakeroot -u` re-exec for non-root use, `Dpkg::Control` field-transfer
-and ordering rules, Getopt::Long option semantics, and perl-style
-diagnostics.
+dpkg-repack(1)-compatible repackager: installed package -> .deb archive
 
 ## Usage
 

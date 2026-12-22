@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-State component for SigmaOS.
+Rust implementation of `archlinux/state`: the git packaging repository
 
 ## See Also
 

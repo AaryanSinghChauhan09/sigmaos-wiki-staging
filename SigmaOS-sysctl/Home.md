@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sysctl — Kernel runtime parameter management
+Kernel runtime parameter management
 
 ## Usage
 ```bash

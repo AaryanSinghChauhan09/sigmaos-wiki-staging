@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-User Daemons component for SigmaOS.
+fleet-wide per-user daemon inventory
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bsd-hardened — SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification
+SigmaOS BSD Hardened - Security-hardened BSD with ASLR and canary verification
 
 ## Usage
 ```bash

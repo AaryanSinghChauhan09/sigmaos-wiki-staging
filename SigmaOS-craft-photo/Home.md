@@ -3,10 +3,7 @@
 Craft raster photo retouching studio for SigmaOS
 
 ## Overview
-- **Category**: `craft`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-craft-photo](https://github.com/AaryanSinghChauhan09/SigmaOS-craft-photo)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+Craft raster photo retouching studio for SigmaOS
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

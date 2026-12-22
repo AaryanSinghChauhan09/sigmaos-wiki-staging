@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component auto-mounter — Automount manager — fstab entries + udisksctl mounts.
+Automount manager — fstab entries + udisksctl mounts.
 
 ## Usage
 ```bash

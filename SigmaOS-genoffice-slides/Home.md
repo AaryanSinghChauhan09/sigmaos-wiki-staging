@@ -4,10 +4,7 @@ GenOffice slides for SigmaOS.
 
 ## Overview
 
-`sigmaos-genoffice-slides` — GenOffice slides.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+GenOffice presentation slides library
 
 ## Commands
 

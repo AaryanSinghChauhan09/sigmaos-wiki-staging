@@ -10,7 +10,7 @@
 
 ## Overview
 
-SigmaOS welcome/cheatsheet — shows the welcome screen once per user (--force to repeat).
+SigmaOS welcome/cheatsheet — shows the welcome screen once per user
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

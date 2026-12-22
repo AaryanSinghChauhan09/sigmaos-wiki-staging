@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component alert-system — Alert system component for SigmaOS
+desktop notifications via `notify-send`
 
 ## Build & Test
 ```sh

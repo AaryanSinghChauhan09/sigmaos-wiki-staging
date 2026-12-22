@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component md5sum — md5sum(1)-compatible MD5 checksum
+md5sum — compute MD5 message digest
 
 ## Build & Test
 ```sh

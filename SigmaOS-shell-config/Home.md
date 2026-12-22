@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS shell-config — declarative shell configuration manager. Manages bar, dock, launcher, and theming configuration for the SigmaOS desktop shell (Quickshell-based). All configuration is declarative TOML; this crate validates, merges, and applies it idempotently. SigmaOS component inspired by the corresponding SigmaOS repository.
+sigmaos-shell-config — SigmaOS shell configuration CLI
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

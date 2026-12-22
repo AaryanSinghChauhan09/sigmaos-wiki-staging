@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Signed component for SigmaOS.
+SigmaOS Tools signed - Cryptographic PDF signing utility (AaryanSinghChauhan09/signed parity)
 
 ## See Also
 

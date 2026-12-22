@@ -4,7 +4,7 @@ Pandas integration for SigmaOS - Python data analysis library.
 
 ## Overview
 
-SigmaOS Pandas provides the Python pandas library for data manipulation and analysis. Essential for data science and data wrangling workflows.
+SigmaOS Pandas — tabular data manipulation & analysis
 
 ## Features
 

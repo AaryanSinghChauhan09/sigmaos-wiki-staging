@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component signoff — SigmaOS arch-signoff component (Arch Linux inspired) (upstream: archlinux/arch-signoff)
+Local pacman database reader
 
 ## Build & Test
 ```sh

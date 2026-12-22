@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component app-center — SigmaOS Curated Application Discovery & Store GUI
+Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI
 
 ## Build & Test
 ```sh

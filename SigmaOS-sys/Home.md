@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Sys component for SigmaOS.
+Safe syscall handler table, capability checks, and errno boundary; runtime integration pending.
 
 ## See Also
 

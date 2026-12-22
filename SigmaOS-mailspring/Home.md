@@ -4,7 +4,7 @@ Mailspring integration for SigmaOS - modern email client.
 
 ## Overview
 
-SigmaOS Mailspring provides a modern, fast email client with a clean interface. Built on Mailspring with SigmaOS theme integration.
+Mailspring email client integration for SigmaOS
 
 ## Features
 

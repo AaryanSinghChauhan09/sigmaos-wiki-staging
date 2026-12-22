@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-File-to-package mapper for SigmaOS.
+File-to-package lookup for SigmaOS. Finds which package owns a file using local database or remote sync. Inspired by Arch Linux pkgfile.
 
 ## Commands
 

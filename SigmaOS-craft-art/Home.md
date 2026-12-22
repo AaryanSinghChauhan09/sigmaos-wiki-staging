@@ -3,10 +3,7 @@
 Craft digital painting and illustration studio for SigmaOS
 
 ## Overview
-- **Category**: `craft`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-craft-art](https://github.com/AaryanSinghChauhan09/SigmaOS-craft-art)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+Craft digital painting and illustration studio for SigmaOS
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

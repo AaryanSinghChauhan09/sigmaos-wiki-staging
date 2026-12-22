@@ -4,10 +4,7 @@ BigQuery CLI for SigmaOS.
 
 ## Overview
 
-`sigmaos-bigquery` — BigQuery CLI.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+BigQuery serverless data warehouse client for SigmaOS
 
 ## Commands
 

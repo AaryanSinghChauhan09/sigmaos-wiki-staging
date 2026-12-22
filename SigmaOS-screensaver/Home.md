@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-The [SigmaOS](https://sigmaos.org) screensaver: a native Wayland overlay on every display that animates your branding text with [ttfx](https://github.com/AaryanSinghChauhan09/SigmaOS-ttfx) effects. A key press, click, scroll or mouse movement dismisses it.
+Native Wayland screensaver overlay for SigmaOS — animates branding text, dismisses on input
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component efi-variables — efi variables component
+EFI variable store inspector
 
 ## Build & Test
 ```sh

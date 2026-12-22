@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component craft-libs — > CraftLibs — Shared Libraries — Creative application module in the 20-module Craft Suite. Part of the SigmaOS ecosystem.
+Shared creative libraries for SigmaOS — color management, ICC profiles, font loading, codec abstractions
 
 ## Usage
 ```bash

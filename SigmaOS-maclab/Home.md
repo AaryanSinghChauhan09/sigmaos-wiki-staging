@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS Mac Lab tests SigmaOS on real Apple Silicon Macs and publishes what it finds. This repository, `sigmaos-maclab`, holds all of it.
+Mac lab — tests SigmaOS on real Apple Silicon Macs and publishes what it finds
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

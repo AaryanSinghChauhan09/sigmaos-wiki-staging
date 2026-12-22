@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bsd-desktop — SigmaOS component: SigmaOS-bsd-desktop
+BSD system persona for SigmaOS
 
 ## Usage
 ```bash

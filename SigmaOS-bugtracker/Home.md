@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bugtracker — SigmaOS bugtracker component - SigmaOS bug tracking and issue management
+SigmaOS bugtracker - SigmaOS bug tracking and issue management
 
 ## Usage
 ```bash

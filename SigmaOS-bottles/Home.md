@@ -4,7 +4,7 @@ Wine-bottle manager for running Windows applications and games on SigmaOS.
 
 ## Overview
 
-`SigmaOS-bottles` manages Wine prefixes, runner configurations, DXVK/esync flags, and environment variables.
+Wine bottle (prefix) manager CLI — run Windows apps on SigmaOS
 
 ## Links
 

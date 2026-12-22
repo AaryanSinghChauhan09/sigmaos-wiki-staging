@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component audacity — Audacity audio editor integration for SigmaOS
+Audacity audio editor integration for SigmaOS
 
 ## Usage
 ```bash

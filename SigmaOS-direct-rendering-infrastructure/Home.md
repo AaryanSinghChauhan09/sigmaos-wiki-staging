@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component direct-rendering-infrastructure — Direct Rendering Infrastructure
+DRM/KMS/GBM inventory.
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bash-completion — SigmaOS SigmaOS-bash-completion component
+bash-completion — programmable completion engine for bash
 
 ## Build & Test
 ```sh

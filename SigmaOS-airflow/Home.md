@@ -4,13 +4,7 @@ Minimal DAG runner for SigmaOS — data engineering component.
 
 ## Overview
 
-`sigmaos-airflow` runs data pipelines defined as DAG directories. Each DAG is a
-directory containing an executable `run.sh`; run state (success/failed +
-timestamp) is recorded per DAG.
-
-- **Category**: data-wrangling / data engineering
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SigmaOS-airflow — minimal DAG runner for SigmaOS.
 
 ## Layout
 

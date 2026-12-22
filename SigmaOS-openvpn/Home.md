@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component openvpn — SigmaOS integration component
+SigmaOS OpenVPN CLI — thin front-end over the `SigmaOS-openvpn` library
 
 ## Usage
 ```bash

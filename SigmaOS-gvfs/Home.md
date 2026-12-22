@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gvfs — GVFS mount manager — smb/sftp/nfs/mtp/afc locations.
+GVFS mount manager — smb/sftp/nfs/mtp/afc locations.
 
 ## Usage
 ```bash

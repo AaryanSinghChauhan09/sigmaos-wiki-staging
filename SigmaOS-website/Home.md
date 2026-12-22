@@ -3,8 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Static site builder for SigmaOS — page registry, HTML rendering. Rust crate with a pure, testable library
-(`#![forbid(unsafe_code)]`) plus a JSON-persisted CLI.
+SigmaOS website & docs site generator
 
 ## Commands
 

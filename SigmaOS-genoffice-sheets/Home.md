@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component genoffice-sheets — genoffice sheets component
+GenOffice Sheets: named range registry and column statistics engine
 
 ## Build & Test
 ```sh

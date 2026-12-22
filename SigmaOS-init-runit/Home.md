@@ -10,7 +10,7 @@
 
 ## Overview
 
-SigmaOS component: **SigmaOS-init-runit** — init-runit component for the SigmaOS ecosystem.
+runit init system component for SigmaOS. Provides service scripts for SigmaOS services.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

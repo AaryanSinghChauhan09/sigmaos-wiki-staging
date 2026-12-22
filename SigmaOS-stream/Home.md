@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Stream component for SigmaOS.
+IPTV / m3u stream player
 
 ## See Also
 

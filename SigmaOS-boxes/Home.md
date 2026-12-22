@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component boxes — SigmaOS arch-boxes component (Arch Linux inspired) (upstream: archlinux/boxes)
+Disk image model — GPT partition layout for Arch images
 
 ## Build & Test
 ```sh

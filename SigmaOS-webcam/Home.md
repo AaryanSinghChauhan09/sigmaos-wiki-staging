@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component webcam — Webcam management — V4L2 device discovery, capability info, snapshot capture via fswebcam.
+Webcam management — V4L2 device discovery, capability info, snapshot capture via fswebcam.
 
 ## Usage
 ```bash

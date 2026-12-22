@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mac — macOS-style integration — defaults plist, URL schemes, pasteboard, osascript
+mac — multicall CLI over system backend(s)
 
 ## Build & Test
 ```sh

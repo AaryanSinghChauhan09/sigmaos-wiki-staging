@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS ports — ports tree manager. Manages a SigmaOS ports collection: categorized entries with version, dependencies, and build state. JSON-backed database. SigmaOS component: **ports** — see docs/FUTURE_PLAN_DISTROS.md in the main SigmaOS repository for rationale.
+BSD pkgsrc-style source ports tree — category index, dependency build plans, build-state tracking
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

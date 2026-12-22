@@ -10,9 +10,7 @@
 
 ## Overview
 
-**SigmaOS BetterOffice — Diagramming component**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+BetterOffice diagramming and flowchart engine for SigmaOS
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

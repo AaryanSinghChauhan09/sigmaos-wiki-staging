@@ -10,7 +10,7 @@
 
 ## Overview
 
-Creative tools suite manager (gimp/inkscape/darktable/kdenlive/audacity/obs)
+Creative tools suite manager — installs/checks the creative suite via sigmaos-pm.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

@@ -10,7 +10,7 @@
 
 ## Overview
 
-SigmaOS component: **SigmaOS-init-openrc** — init-openrc component for the SigmaOS ecosystem.
+OpenRC init system component for SigmaOS. Provides /etc/init.d/ service scripts for SigmaOS services and sets the default runlevel to boot. The installer can select this init system via the TUI.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

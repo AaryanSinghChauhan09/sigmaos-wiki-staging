@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Arbitrum L2 blockchain model.
+Arbitrum L2 blockchain model
 
 ## Build & Test
 ```sh

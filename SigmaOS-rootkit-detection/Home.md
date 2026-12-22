@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rootkit-detection — chkrootkit/rkhunter-style integrity checks plus backend dispatch
+Rootkit detection — chkrootkit/rkhunter-style integrity checks
 
 ## Build & Test
 ```sh

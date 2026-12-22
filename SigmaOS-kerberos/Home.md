@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kerberos — Kerberos
+Kerberos authentication — tickets, principals, and keytab handling for SigmaOS services
 
 ## Build & Test
 ```sh

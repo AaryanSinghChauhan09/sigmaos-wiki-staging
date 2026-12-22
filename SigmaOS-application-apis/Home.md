@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component application-apis — Application APIs component for SigmaOS
+freedesktop D-Bus API inventory
 
 ## Build & Test
 ```sh

@@ -4,10 +4,7 @@ iLovePDF for SigmaOS.
 
 ## Overview
 
-`sigmaos-ilovepdf` — iLovePDF.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+iLovePDF manipulation library
 
 ## Commands
 

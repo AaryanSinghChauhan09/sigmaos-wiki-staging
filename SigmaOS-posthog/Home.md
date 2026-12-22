@@ -4,7 +4,7 @@ PostHog integration for SigmaOS - open-source product analytics platform.
 
 ## Overview
 
-SigmaOS PostHog provides a comprehensive product analytics platform with session replay, feature flags, and surveys. All-in-one product insights.
+PostHog product analytics management for SigmaOS
 
 ## Features
 

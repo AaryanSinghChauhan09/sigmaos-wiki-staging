@@ -4,7 +4,7 @@ Plotly integration for SigmaOS - interactive visualization library.
 
 ## Overview
 
-SigmaOS Plotly provides an interactive visualization library for Python, R, and JavaScript. Integration with SigmaOS data science and visualization systems.
+Plotly interactive chart management for SigmaOS
 
 ## Features
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mosh — mosh mobile shell helper — connect/server/info.
+Mosh mobile shell helper with roaming UDP sessions
 
 ## Usage
 ```bash

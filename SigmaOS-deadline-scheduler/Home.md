@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component deadline-scheduler — deadline scheduler component
+SCHED_DEADLINE admission control
 
 ## Build & Test
 ```sh

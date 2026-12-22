@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A notification daemon for [SigmaOS](https://sigmaos.org) with grouped notifications, inline actions and screen-sharing detection. Replaces the built-in notification service and follows your SigmaOS theme.
+Notification daemon for SigmaOS — grouped notifications, inline actions, screen-share snooze
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

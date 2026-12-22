@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS libadwaita — GNOME modern UI library integration**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+libadwaita GNOME modern UI library
 
 ## See Also
 

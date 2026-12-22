@@ -5,8 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Crafting system for SigmaOS — item registry, recipes, inventory. Rust crate with a pure, testable library
-(`#![forbid(unsafe_code)]`) plus a JSON-persisted CLI.
+Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence
 
 ## Commands
 

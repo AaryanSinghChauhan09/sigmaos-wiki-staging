@@ -4,7 +4,7 @@ Lutris integration for SigmaOS - gaming platform.
 
 ## Overview
 
-SigmaOS Lutris provides a gaming platform for managing games across multiple platforms. Integration with SigmaOS theme system and performance optimizations.
+Lutris game launcher management for SigmaOS
 
 ## Features
 

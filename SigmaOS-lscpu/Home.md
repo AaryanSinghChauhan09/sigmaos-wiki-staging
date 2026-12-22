@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component lscpu — lscpu(1)-compatible CPU information reporter
+lscpu(1)-compatible CPU information reporter
 
 ## Usage
 ```bash

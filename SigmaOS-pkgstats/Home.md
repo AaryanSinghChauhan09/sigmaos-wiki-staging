@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Package statistics for SigmaOS.
+Package statistics and reporting. Show package counts, sizes, repository distribution, orphans, and updates. Export statistics in various formats. Inspired by Arch Linux pkgstats.
 
 ## Commands
 

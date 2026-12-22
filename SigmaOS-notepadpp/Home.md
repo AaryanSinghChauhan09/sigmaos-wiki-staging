@@ -4,12 +4,7 @@ Launcher for Notepad++ on SigmaOS.
 
 ## Overview
 
-`sigmaos-notepadpp` detects the best available Notepad++ binary
-(`notepad-plus-plus`, `notepadpp`, `notepad++`) and launches it.
-
-- **Category**: tools
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Notepad++ text editor integration for SigmaOS
 
 ## Commands
 

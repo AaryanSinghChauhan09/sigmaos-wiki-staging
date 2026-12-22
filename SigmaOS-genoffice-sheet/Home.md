@@ -4,10 +4,7 @@ GenOffice spreadsheet for SigmaOS.
 
 ## Overview
 
-`sigmaos-genoffice-sheet` — GenOffice spreadsheet.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+GenOffice spreadsheet library
 
 ## Commands
 

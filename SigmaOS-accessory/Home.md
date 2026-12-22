@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component accessory — Accessory component for SigmaOS
+USB/HID accessory device inventory
 
 ## Build & Test
 ```sh

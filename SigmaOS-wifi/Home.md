@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Wi-Fi network manager for SigmaOS.
+Wi-Fi device discovery, firmware lifecycle, interface control, and link events
 
 ## Commands
 

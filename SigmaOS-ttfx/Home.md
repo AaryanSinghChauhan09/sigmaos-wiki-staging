@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Terminal text effects as a single static binary. Pipe text in, pick an effect:
+Terminal text effects - pipe text through a single static binary and pick an effect
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

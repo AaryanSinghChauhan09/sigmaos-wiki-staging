@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Install using `sigmaos-theme-install https://github.com/SigmaOS-io/sigmaos-synthwave84-theme.git`.
+Synthwave '84 neon desktop theme for SigmaOS
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

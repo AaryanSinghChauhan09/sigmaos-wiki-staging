@@ -10,7 +10,7 @@
 
 ## Overview
 
-GUI frameworks detector (extended)
+GUI frameworks detector (extended view).
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

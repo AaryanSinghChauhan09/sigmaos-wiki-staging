@@ -12,11 +12,7 @@
 
 ## Overview
 
-**Unified EFI boot entry manager with generation-aware ordering.**
-
-Maintains a list of `BootEntry` records (label + EFI path + cmdline).
-Exactly one entry is active at boot. Integrates with SigmaOS rollback
-generation management so older generations can be selected at boot time.
+Unified EFI boot entry manager with generation-aware ordering
 
 ## See Also
 

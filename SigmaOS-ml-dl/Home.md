@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS ML/DL component — foundational ML primitives. Linear regression with batch gradient descent, feature standardization, and regression metrics. Pure Rust, deterministic, no unsafe code. SigmaOS component: **ml-dl**.
+Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

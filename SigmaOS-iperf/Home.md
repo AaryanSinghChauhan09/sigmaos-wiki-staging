@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component iperf — iperf3 bandwidth test helper — server/client/udp/reverse.
+iperf3 bandwidth test helper — server/client/udp/reverse.
 
 ## Usage
 ```bash

@@ -4,10 +4,7 @@ KDE Connect for SigmaOS.
 
 ## Overview
 
-`sigmaos-kde-connect` — KDE Connect.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+KDE Connect device pairing for SigmaOS
 
 ## Commands
 

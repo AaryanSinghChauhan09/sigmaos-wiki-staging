@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-`SigmaOS-syncthing` is a modular component of the SigmaOS operating system providing `syncthing` functionality.
+SigmaOS continuous file synchronization
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

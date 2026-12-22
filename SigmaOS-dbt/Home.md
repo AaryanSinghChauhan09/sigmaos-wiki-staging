@@ -4,10 +4,7 @@ dbt data build tool for SigmaOS.
 
 ## Overview
 
-`sigmaos-dbt` — dbt data build tool.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SigmaOS dbt — SQL-first analytics engineering & transformation
 
 ## Commands
 

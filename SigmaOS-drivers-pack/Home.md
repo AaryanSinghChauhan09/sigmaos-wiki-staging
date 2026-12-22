@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component drivers-pack — Driver pack for SigmaOS
+Driver pack for SigmaOS
 
 ## Build & Test
 ```sh

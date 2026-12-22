@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Timer/cron-like scheduler for SigmaOS.
+SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers.
 
 ## Commands
 

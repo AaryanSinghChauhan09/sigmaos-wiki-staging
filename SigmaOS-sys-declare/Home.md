@@ -12,11 +12,7 @@
 
 ## Overview
 
-**Declarative system configuration with diff-and-apply semantics.**
-
-Describe the desired state of every SigmaOS component in a `SystemSpec`.
-The engine diffs against the current state and produces a minimal `DiffPlan`.
-Only the deltas are applied — idempotent, atomic, and rollback-safe.
+Declarative system configuration with diff-and-apply
 
 ## See Also
 

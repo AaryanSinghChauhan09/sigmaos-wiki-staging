@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode.
+A dead-simple calculator built with Qt Quick and C++ that automatically follows the SigmaOS theme and system dark/light mode
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

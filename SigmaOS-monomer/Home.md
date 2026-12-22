@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS Monomer — cross-platform Haskell-inspired declarative GUI**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+SigmaOS Monomer — cross-platform Haskell-inspired declarative GUI
 
 ## See Also
 

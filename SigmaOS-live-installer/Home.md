@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Live/OS installer engine — disk selection, partition planning, package selection, install flow modeling.
+System installer and Debian-style declarative preseed planner
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component wavemon — Wi-Fi link monitor — iw-based signal/bitrate watch.
+Wi-Fi link monitor — iw-based signal/bitrate watch.
 
 ## Usage
 ```bash

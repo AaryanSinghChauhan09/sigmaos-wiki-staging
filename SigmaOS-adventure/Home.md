@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component adventure — Adventure component for SigmaOS
+text-adventure world model
 
 ## Build & Test
 ```sh

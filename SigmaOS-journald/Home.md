@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component journald — Journald
+journald — journalctl output parsers (short/iso/json/verbose), syslog priority mapping, journalctl backend dispatch
 
 ## Build & Test
 ```sh

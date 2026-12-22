@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sleep — sleep(1)-compatible pause-for-interval tool
+sleep(1)-compatible pause-for-interval tool
 
 ## Build & Test
 ```sh

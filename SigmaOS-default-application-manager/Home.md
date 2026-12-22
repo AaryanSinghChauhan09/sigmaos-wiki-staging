@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component default-application-manager — Default Application Manager
+MIME default-app registry.
 
 ## Build & Test
 ```sh

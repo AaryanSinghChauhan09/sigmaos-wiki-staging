@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-- **Category:** Office - **Engine:** office - **Language:** Rust
+SigmaOS office-document suite meta-component — docs, HTML, Markdown, PDF, sheets, slides
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `3`, Stability: `beta`)

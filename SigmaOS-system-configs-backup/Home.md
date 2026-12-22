@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-System Configs Backup component for SigmaOS.
+SigmaOS-system-configs-backup — tar-based system config backup CLI
 
 ## See Also
 

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Wallpaper manager for SigmaOS.
+Wallpaper manager
 
 ## Commands
 

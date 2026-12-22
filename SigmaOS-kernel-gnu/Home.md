@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kernel-gnu — SigmaOS Kernel component - Rust implementation
+Gnu** — Kernel subsystem component for SigmaOS microkernel
 
 ## Usage
 ```bash

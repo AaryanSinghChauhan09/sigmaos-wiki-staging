@@ -4,10 +4,7 @@ CrewAI agent orchestration for SigmaOS.
 
 ## Overview
 
-`sigmaos-crewai` — CrewAI agent orchestration.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+CrewAI multi-agent orchestration for SigmaOS
 
 ## Commands
 

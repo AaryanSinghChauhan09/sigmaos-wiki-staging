@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Telnet component for SigmaOS.
+SigmaOS-telnet — Networking component for SigmaOS, inspired by Debian telnet. Declared scope; repository pending publication.
 
 ## See Also
 

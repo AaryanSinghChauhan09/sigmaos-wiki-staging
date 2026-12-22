@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools R Ds component for SigmaOS.
+R data frame model and ggplot2 layer builder for SigmaOS statistics bridge
 
 ## See Also
 

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Threejs component for SigmaOS.
+Three.js graphics runtime compatibility layer for SigmaOS
 
 ## See Also
 

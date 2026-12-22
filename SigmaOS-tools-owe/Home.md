@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Owe component for SigmaOS.
+SigmaOS Tools Owe - Hyprland live wallpaper engine
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bsd-ports — BSD ports/pkgsrc tree manager — categories, search, info, outdated, status.
+BSD ports/pkgsrc tree manager — categories, search, info, outdated, status.
 
 ## Usage
 ```bash

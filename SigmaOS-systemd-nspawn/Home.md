@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Systemd Nspawn component for SigmaOS.
+systemd-nspawn container configuration
 
 ## See Also
 

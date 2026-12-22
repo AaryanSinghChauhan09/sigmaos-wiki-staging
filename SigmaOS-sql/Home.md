@@ -4,10 +4,7 @@ SQL tools for SigmaOS.
 
 ## Overview
 
-`sigmaos-sql` — SQL tools.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SQL query engine and schema management for SigmaOS
 
 ## Commands
 

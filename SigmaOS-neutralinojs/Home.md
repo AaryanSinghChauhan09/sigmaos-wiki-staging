@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS Neutralino.js — lightweight web-based desktop apps**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+SigmaOS Neutralino.js — lightweight web-based desktop apps
 
 ## See Also
 

@@ -4,10 +4,7 @@ statsmodels for SigmaOS.
 
 ## Overview
 
-`sigmaos-statsmodels` — statsmodels.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Statsmodels statistical model management for SigmaOS
 
 ## Commands
 

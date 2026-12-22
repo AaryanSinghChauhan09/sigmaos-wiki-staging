@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mint-encryption-tool — Encryption tool for SigmaOS SigmaOS-native component
+SigmaOS-mint-encryption-tool — LUKS management CLI
 
 ## Build & Test
 ```sh

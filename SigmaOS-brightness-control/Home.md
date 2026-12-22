@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component brightness-control — Consolidated into [SigmaOS-brightnessctl](../Component-SigmaOS-brightnessctl).
+Display brightness control via sysfs backlight
 
 ## Build & Test
 ```sh

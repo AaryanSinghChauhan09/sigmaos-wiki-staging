@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bsd-karma — SigmaOS BSD Karma - Community-driven BSD with package reputation scoring
+SigmaOS BSD Karma - Community-driven BSD with package reputation scoring
 
 ## Usage
 ```bash

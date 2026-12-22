@@ -4,7 +4,7 @@ LibreOffice Impress integration for SigmaOS - presentation software.
 
 ## Overview
 
-SigmaOS LibreOffice Impress provides presentation software for creating slideshows. Integration with SigmaOS office and presentation systems.
+LibreOffice Impress presentation integration for SigmaOS
 
 ## Features
 

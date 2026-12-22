@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-You need an `aarch64-linux-gnu-gcc` cross-compiler toolchain (or a native one, if running on ARM64). You will also need to install the `aarch64-unknown-none-softfloat` toolchain for rust.
+m1n1 A17 bootloader port - Apple Silicon stage-1 bring-up (C core + Rust tooling)
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

@@ -4,7 +4,7 @@ Polars integration for SigmaOS - fast DataFrame library for Rust and Python.
 
 ## Overview
 
-SigmaOS Polars provides a high-performance DataFrame library for data manipulation. Written in Rust with Python bindings, it offers excellent performance for large datasets.
+Polars DataFrame pipeline management for SigmaOS
 
 ## Features
 

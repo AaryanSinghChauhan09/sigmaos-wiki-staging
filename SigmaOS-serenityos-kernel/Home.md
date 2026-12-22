@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component serenityos-kernel — SerenityOS kernel compatibility layer for SigmaOS with kernel abstractions and system calls
+SerenityOS kernel compatibility layer for SigmaOS with kernel abstractions and system calls
 
 ## Build & Test
 ```sh

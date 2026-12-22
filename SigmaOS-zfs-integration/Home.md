@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS zfs-integration — ZFS dataset management helpers. Tracks ZFS datasets, snapshot policy, and scrub schedule for SigmaOS. State is JSON-backed; actual zfs(8) operations are delegated by callers. SigmaOS component: **zfs-integration** — see docs/FUTURE_PLAN_DISTROS.md in the main SigmaOS repository for rationale.
+ZFS dataset and snapshot manager — add/remove datasets, snapshot targets, per-pool views, retention validation
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

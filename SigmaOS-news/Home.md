@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component news — SigmaOS news component - SigmaOS news feed and announcement management
+SigmaOS news - SigmaOS news feed and announcement management
 
 ## Usage
 ```bash

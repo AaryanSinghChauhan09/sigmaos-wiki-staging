@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS wiki-hub — documentation hub for SigmaOS components. Builds a searchable index of component Wiki pages (markdown files), grouped by category, with full-text search and JSON export. SigmaOS component: **wiki-hub** — see docs/FUTURE_PLAN_DISTROS.md in the main SigmaOS repository for rationale.
+Fleet wiki aggregator — page index build, search, browse by category, table of contents
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

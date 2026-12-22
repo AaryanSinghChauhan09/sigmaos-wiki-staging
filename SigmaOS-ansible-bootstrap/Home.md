@@ -4,7 +4,7 @@ Declarative host configuration management for SigmaOS.
 
 ## Overview
 
-SigmaOS Ansible Bootstrap provides playbook-based, declarative configuration of SigmaOS hosts. It manages an inventory of hosts, playbooks composed of module tasks, and validation before application.
+Ansible-based configuration bootstrap for SigmaOS
 
 ## Features
 

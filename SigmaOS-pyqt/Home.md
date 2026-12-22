@@ -3,10 +3,7 @@
 PyQt desktop application runtime for SigmaOS
 
 ## Overview
-- **Category**: `platform`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-pyqt](https://github.com/AaryanSinghChauhan09/SigmaOS-pyqt)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+PyQt desktop application runtime
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

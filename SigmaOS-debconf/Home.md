@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component debconf — debconf wire protocol (frontend/backend + ConfModule client), selections + question databases, full debconf tool suite + .deb overlay packaging
+debconf protocol: frontend/backend wire protocol, selections store, question database
 
 ## Build & Test
 ```sh

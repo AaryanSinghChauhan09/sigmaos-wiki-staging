@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS speedtest — network latency and throughput measurement. Measures TCP connect latency and download throughput against a target host. Uses only std::net — no external deps, safe code only. SigmaOS component inspired by the corresponding SigmaOS repository.
+Network latency and throughput measurement — TCP connect latency and download throughput against a target host
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

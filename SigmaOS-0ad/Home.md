@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Real-time strategy game model.
+real-time strategy game model.
 
 ## Build & Test
 ```sh

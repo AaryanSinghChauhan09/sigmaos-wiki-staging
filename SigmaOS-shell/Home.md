@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-shell — Desktop shell process: Wayland panel, app launcher widget, and notification center. Inspired by Quickshell / Waybar / Hyprpanel. Design principles: single responsibility, fail-fast, no unsafe code, deterministic unit-testable logic, policy in configuration. The SigmaOS desktop shell — a Quickshell/QML layer providing the bar, dock, launcher, and notification center for the Hyprland session.
+SigmaOS desktop shell — Quickshell/QML bar, dock, launcher, and notification center with Rust IPC bindings
 
 ## Architecture
 - **Language / Runtime:** `rust+qml` (Tier: `3`, Stability: `beta`)

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component radio-stream — Internet radio streamer
+Internet radio streamer
 
 ## Build & Test
 ```sh

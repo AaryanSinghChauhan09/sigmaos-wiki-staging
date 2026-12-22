@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component btrfs — Btrfs filesystem manager — subvolumes, snapshots, scrub, balance.
+Btrfs filesystem manager — subvolumes, snapshots, scrub, balance.
 
 ## Usage
 ```bash

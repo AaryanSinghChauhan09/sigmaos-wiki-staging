@@ -10,7 +10,7 @@
 
 ## Overview
 
-Java JDK helper
+Java JDK helper — version/which/home/list.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

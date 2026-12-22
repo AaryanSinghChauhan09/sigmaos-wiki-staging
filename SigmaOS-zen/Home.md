@@ -10,7 +10,7 @@
 
 ## Overview
 
-Zen Browser launcher
+Zen Browser launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

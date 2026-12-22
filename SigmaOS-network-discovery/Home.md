@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component network-discovery — Network discovery — mDNS browse/resolve, ARP-scan, SSDP.
+Network discovery — mDNS browse/resolve, ARP-scan, SSDP.
 
 ## Usage
 ```bash

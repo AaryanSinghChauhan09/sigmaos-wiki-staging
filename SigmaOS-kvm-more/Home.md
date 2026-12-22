@@ -10,7 +10,7 @@
 
 ## Overview
 
-KVM extended VM management
+KVM extended VM management — info, internal snapshots, stats.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Web proxy manager for SigmaOS.
+SigmaOS web proxy manager
 
 ## Commands
 

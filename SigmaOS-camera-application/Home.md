@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component camera-application — Camera Application
+V4L2 camera backend.
 
 ## Build & Test
 ```sh

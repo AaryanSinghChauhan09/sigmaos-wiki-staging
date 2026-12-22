@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gpart — SigmaOS SigmaOS-gpart component
+On-disk MBR partition-table I/O for [`crate::PartitionTable`]
 
 ## Build & Test
 ```sh

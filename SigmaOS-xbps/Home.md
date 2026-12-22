@@ -6,7 +6,7 @@
 
 ## Overview
 
-SigmaOS-compatible wrapper for the xbps package manager. Delegates to the system's xbps while tracking installations in the SigmaOS solver database.
+Void Linux xbps wrapper for SigmaOS. Delegates to the system's xbps‑install / xbps‑remove while tracking installs in the SigmaOS solver DB. Supports install, remove, and search actions.
 
 ## Usage
 

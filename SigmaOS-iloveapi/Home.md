@@ -4,10 +4,7 @@ iLoveAPI for SigmaOS.
 
 ## Overview
 
-`sigmaos-iloveapi` — iLoveAPI.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+iLoveAPI client library
 
 ## Commands
 

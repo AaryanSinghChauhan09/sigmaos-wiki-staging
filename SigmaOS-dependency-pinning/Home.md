@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dependency-pinning — Dependency Pinning
+Apt preferences(5) pinning.
 
 ## Build & Test
 ```sh

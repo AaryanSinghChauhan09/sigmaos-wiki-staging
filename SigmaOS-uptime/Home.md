@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component uptime — SigmaOS system uptime monitoring tool with human-readable and JSON output
+SigmaOS system uptime monitoring tool with human-readable and JSON output
 
 ## Usage
 ```bash

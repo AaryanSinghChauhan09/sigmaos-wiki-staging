@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ptx — ptx(1)-compatible permuted index generator
+ptx(1)-compatible permuted index generator
 
 ## Build & Test
 ```sh

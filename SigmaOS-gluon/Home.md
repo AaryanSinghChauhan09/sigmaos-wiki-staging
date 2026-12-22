@@ -4,10 +4,7 @@ Gluon framework for SigmaOS.
 
 ## Overview
 
-`sigmaos-gluon` — Gluon framework.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SigmaOS Gluon — framework for building JS desktop apps
 
 ## Commands
 

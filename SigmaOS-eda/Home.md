@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS EDA component — exploratory data analysis primitives. CSV parsing, column statistics, correlation, and missing-value counts. Pure Rust, no unsafe code, deterministic output. SigmaOS component: **eda**.
+Exploratory data analysis primitives — CSV parsing, column statistics, correlation, and missing-value counts
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

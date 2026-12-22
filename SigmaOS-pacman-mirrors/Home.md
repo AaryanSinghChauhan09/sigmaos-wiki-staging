@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pacman-mirrors — Package mirror management with ranking, speed testing, and sync
+Package mirror management with ranking, speed testing, and sync
 
 ## Build & Test
 ```sh

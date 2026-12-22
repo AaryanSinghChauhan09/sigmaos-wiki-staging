@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Hermes Agent component for SigmaOS.
+Hermes Agent — AI runtime agent with idle→running→stopped lifecycle state machine
 
 ## See Also
 

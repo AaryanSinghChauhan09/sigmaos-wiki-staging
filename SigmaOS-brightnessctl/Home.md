@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component brightnessctl — Backlight control — brightnessctl wrapper + sysfs fallback.
+Backlight control — brightnessctl wrapper + sysfs fallback.
 
 ## Usage
 ```bash

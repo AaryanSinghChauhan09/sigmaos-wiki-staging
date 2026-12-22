@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kernel-cluster — Distributed node registry and cluster management for SigmaOS.
+Distributed node registry and cluster management for SigmaOS.
 
 ## Build & Test
 ```sh

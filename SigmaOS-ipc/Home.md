@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ipc — SigmaOS inter-process communication primitives
+SigmaOS inter-process communication primitives
 
 ## Build & Test
 ```sh

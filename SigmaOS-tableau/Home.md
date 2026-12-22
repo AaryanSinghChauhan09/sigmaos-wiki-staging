@@ -4,10 +4,7 @@ Tableau Desktop for SigmaOS.
 
 ## Overview
 
-`sigmaos-tableau` — Tableau Desktop.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Tableau workbook and extract management for SigmaOS
 
 ## Commands
 

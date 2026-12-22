@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component yt-dlp — yt-dlp wrapper — video/audio/info/playlist downloads.
+yt-dlp wrapper — video/audio/info/playlist downloads.
 
 ## Usage
 ```bash

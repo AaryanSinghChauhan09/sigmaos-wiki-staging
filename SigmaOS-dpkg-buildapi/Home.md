@@ -3,11 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Faithful Rust port of `dpkg-buildapi` — reports the dpkg build API
-level from `Build-Depends*` (`dpkg-build-api (= N)`), with
-`DPKG_BUILD_API` override. Full `Dpkg::Control`/`Dpkg::Deps` semantics:
-deb822 stanza parsing, arch/profile-restricted deps, compression-aware
-control loading, perl `die`/`warning` diagnostics and ANSI color.
+dpkg-buildapi-compatible dpkg build API level reporter
 
 ## Build & Test
 ```sh

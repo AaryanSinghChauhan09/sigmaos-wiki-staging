@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tee component for SigmaOS.
+tee(1)-compatible utility
 
 ## See Also
 

@@ -12,11 +12,7 @@
 
 ## Overview
 
-**Process lifecycle supervision with restart policies and health tracking.**
-
-- [SigmaOS-jails](https://github.com/AaryanSinghChauhan09/SigmaOS-jails)
-- [SigmaOS-pledge-caps](https://github.com/AaryanSinghChauhan09/SigmaOS-pledge-caps)
-- [SigmaOS-generations](https://github.com/AaryanSinghChauhan09/SigmaOS-generations)
+Process lifecycle supervision with restart policies
 
 ## See Also
 

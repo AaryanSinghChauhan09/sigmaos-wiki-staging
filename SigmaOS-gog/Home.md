@@ -10,7 +10,7 @@
 
 ## Overview
 
-GOG Galaxy client launcher
+GOG Galaxy client launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

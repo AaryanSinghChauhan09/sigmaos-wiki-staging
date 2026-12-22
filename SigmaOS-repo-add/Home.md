@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Repo Add component for SigmaOS.
+Add packages to a local pacman repository. Build repository database and manage local packages. Inspired by Arch Linux repo-add.
 
 ## See Also
 

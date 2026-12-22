@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component apps — Curated default applications, integrations, and application profiles
+Default curated application metadata and suite profiles
 
 ## Build & Test
 ```sh

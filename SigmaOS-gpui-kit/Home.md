@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gpui-kit — gpui-kit platform GUI toolkit component
+UI component kit registry — parses .ui/.component manifests, registers components, validates references, resolves prop defaults
 
 ## Build & Test
 ```sh

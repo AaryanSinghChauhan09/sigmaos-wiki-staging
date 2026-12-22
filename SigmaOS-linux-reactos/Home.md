@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component linux-reactos — SigmaOS component: SigmaOS-linux-reactos
+Linux distribution persona for SigmaOS
 
 ## Usage
 ```bash

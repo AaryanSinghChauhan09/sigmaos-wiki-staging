@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sandcrawler — SigmaOS sandcrawler component (Arch Linux inspired) (upstream: gitlab.archlinux.org/archlinux/sandcrawler)
+Error types for the sandcrawler linter
 
 ## Build & Test
 ```sh

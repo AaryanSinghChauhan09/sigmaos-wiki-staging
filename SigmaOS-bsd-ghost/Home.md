@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bsd-ghost — SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization
+SigmaOS BSD Ghost - Privacy-preserving BSD with secure memory zeroization
 
 ## Usage
 ```bash

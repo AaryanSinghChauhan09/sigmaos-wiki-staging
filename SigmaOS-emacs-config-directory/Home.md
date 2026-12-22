@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component emacs-config-directory — SigmaOS component SigmaOS-emacs-config-directory
+sigmaos-emacs-config-directory — Emacs configuration CLI
 
 ## Build & Test
 ```sh

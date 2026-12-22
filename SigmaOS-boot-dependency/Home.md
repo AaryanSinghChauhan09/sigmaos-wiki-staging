@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component boot-dependency — boot dependency component
+boot-dependency — boot-path dependency audit
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pwd — pwd(1)-compatible print working directory
+pwd(1)-compatible print working directory
 
 ## Build & Test
 ```sh

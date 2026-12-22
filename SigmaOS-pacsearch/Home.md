@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Package search tool for SigmaOS.
+Enhanced package search with pretty output. Search by name, description, or files with colorized results. Inspired by Arch Linux pacsearch.
 
 ## Commands
 

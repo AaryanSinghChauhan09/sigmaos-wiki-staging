@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component extended-verification-module — Extended Verification Module
+LSM/integrity inspection.
 
 ## Build & Test
 ```sh

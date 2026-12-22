@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component automatic-mount-management — Automatic Mount Management
+Block-device mount automation via `udisksctl` and `lsblk`.
 
 ## Build & Test
 ```sh

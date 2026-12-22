@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component settings-manager — System-wide settings management
+System-wide settings management
 
 ## Usage
 ```bash

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component chroot — Arch chroot environment component for SigmaOS
+Faithful port of the GNU coreutils chroot(1) support core:
 
 ## Build & Test
 ```sh

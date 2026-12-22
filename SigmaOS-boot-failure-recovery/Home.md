@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component boot-failure-recovery — boot failure recovery component
+boot health diagnostics
 
 ## Build & Test
 ```sh

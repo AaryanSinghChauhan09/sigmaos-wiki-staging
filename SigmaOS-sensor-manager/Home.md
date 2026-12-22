@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sensor-manager — Hardware sensor monitoring
+Hardware sensor monitoring
 
 ## Usage
 ```bash

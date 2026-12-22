@@ -12,12 +12,7 @@
 
 ## Overview
 
-**Immutable root filesystem management with A/B boot slots.**
-
-SigmaOS maintains two root filesystem slots (A and B). The inactive slot is
-updated atomically; the active pointer is flipped in a single rename operation.
-On failure, the system boots from the previous slot automatically — no manual
-rollback required.
+Immutable root filesystem with A/B boot slot management
 
 ## See Also
 

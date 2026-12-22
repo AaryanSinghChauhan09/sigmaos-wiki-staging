@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component data-session-check-engine — > Data Science Tools — Session Check Engine — Data science and analytics integration. Part of the SigmaOS ecosystem.
+Execution-plan engine + CLI — ordered validated steps, fail-fast run (add/list/validate/run/clear/stats)
 
 ## Usage
 ```bash

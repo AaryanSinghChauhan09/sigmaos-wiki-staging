@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Storage component for SigmaOS.
+Models block devices, volume management, partition tables,
 
 ## See Also
 

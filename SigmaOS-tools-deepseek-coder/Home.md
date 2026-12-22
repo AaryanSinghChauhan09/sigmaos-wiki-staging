@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Deepseek Coder component for SigmaOS.
+DeepSeek Coder integration — AI coding assistant model (prompts, completions, context, validation)
 
 ## See Also
 

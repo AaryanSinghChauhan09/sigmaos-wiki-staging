@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component efi-manager — EFI boot entry manager via efibootmgr.
+EFI boot entry manager via efibootmgr.
 
 ## Usage
 ```bash

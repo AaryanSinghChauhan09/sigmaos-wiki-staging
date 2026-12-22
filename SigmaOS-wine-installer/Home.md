@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Wine installation helper for SigmaOS.
+Wine prefix setup & Windows app installer
 
 ## Commands
 

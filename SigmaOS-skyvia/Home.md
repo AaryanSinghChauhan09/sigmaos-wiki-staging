@@ -4,10 +4,7 @@ Skyvia integration for SigmaOS.
 
 ## Overview
 
-`sigmaos-skyvia` — Skyvia integration.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Skyvia cloud data integration and backup for SigmaOS
 
 ## Commands
 

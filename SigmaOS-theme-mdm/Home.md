@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Theme Mdm component for SigmaOS.
+Greeter (MDM) theme pack
 
 ## See Also
 

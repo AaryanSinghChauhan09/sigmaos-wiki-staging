@@ -4,10 +4,7 @@ Electron framework for SigmaOS.
 
 ## Overview
 
-`sigmaos-electron` — Electron framework.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Electron desktop web application runtime for SigmaOS
 
 ## Commands
 

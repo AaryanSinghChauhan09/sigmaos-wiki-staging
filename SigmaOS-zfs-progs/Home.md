@@ -10,10 +10,7 @@
 
 ## Overview
 
-Low-level ZFS wrapper for SigmaOS. Passes allowlisted `zfs`/`zpool`
-subcommands through to the system tools with dataset/pool name
-validation, plus convenience commands for pool status, scrubbing,
-dataset listing, and snapshot listing.
+Low-level ZFS wrapper — allowlisted zfs/zpool passthrough with dataset-name validation and convenience summaries.
 
 ## Commands
 

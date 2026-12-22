@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component csh — C shell command interpreter with parsing, history, and basic command execution
+C shell command interpreter with parsing, history, and basic command execution
 
 ## Build & Test
 ```sh

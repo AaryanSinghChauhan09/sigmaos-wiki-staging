@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Systemd Fsck component for SigmaOS.
+systemd-fsck backend — filesystem check
 
 ## See Also
 

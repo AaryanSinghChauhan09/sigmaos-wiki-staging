@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component data-processing — Data processing engine with jobs, tasks, dependencies, and validation
+Data processing engine with jobs, tasks, dependencies, and validation
 
 ## Usage
 ```bash

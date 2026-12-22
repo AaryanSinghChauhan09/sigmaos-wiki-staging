@@ -6,7 +6,7 @@ Boot manager component for SigmaOS: boot entry discovery, selection, and handoff
 
 ## Overview
 
-SigmaOS-boot-manager handles the pre-OS boot stage: discovering installed kernels and boot entries, presenting or auto-selecting a boot target, and handing control to the kernel with the correct command line and initrd.
+systemd-boot/GRUB-style boot entry manager
 
 ## Features
 

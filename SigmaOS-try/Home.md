@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Try component for SigmaOS.
+Try SigmaOS in a container/VM
 
 ## See Also
 

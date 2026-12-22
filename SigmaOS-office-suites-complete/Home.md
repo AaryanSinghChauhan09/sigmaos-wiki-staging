@@ -10,7 +10,7 @@
 
 ## Overview
 
-Office suites manager (libreoffice/onlyoffice/abiword/gnumeric)
+Office suites manager.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

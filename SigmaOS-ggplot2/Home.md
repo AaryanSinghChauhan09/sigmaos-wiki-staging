@@ -4,10 +4,7 @@ ggplot2 plotting for SigmaOS.
 
 ## Overview
 
-`sigmaos-ggplot2` — ggplot2 plotting.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SigmaOS ggplot2 — grammar of graphics declarative plotting
 
 ## Commands
 

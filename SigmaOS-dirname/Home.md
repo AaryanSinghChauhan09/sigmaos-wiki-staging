@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dirname — dirname(1)-compatible last-component stripper
+dirname(1)-compatible last-component stripper
 
 ## Build & Test
 ```sh

@@ -3,10 +3,7 @@
 MS PowerBI semantic model and report bridge for SigmaOS
 
 ## Overview
-- **Category**: `data-science`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-ms-powerbi](https://github.com/AaryanSinghChauhan09/SigmaOS-ms-powerbi)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+MS PowerBI semantic model and report bridge for SigmaOS
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

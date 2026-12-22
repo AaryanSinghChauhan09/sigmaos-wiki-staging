@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component daemon-apt — Privileged apt D-Bus daemon
+Privileged apt D-Bus daemon
 
 ## Build & Test
 ```sh

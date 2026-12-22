@@ -3,10 +3,7 @@
 Tauri desktop webview application runtime for SigmaOS
 
 ## Overview
-- **Category**: `platform`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-tauri](https://github.com/AaryanSinghChauhan09/SigmaOS-tauri)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+SigmaOS Tauri desktop webview runtime — app discovery and toolchain management
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component hyprland-config — Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integration
+Hyprland Wayland compositor configuration for SigmaOS persona with keybindings, window rules, and theme integration
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-installer — installer component for SigmaOS Installer component for SigmaOS — installation state machine for the partition/copy/bootloader flow. Disk operations are future work.
+Consolidated into SigmaOS-install (real installer implementation; stub removal pending).
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `2`, Stability: `beta`)

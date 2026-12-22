@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component desktop-library — Shared desktop library (settings, icons, xapp glue)
+Shared desktop library (settings, icons, xapp glue)
 
 ## Build & Test
 ```sh

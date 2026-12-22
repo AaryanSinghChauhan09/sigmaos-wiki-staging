@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component data-quality-monitoring — > Data Science Tools — Quality Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem.
+Data-quality monitoring registry CLI with persistent key/value store
 
 ## Usage
 ```bash

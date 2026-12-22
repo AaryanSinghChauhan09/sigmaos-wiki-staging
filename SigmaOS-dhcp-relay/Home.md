@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dhcp-relay — DHCP Relay
+DHCP relay management via dnsmasq
 
 ## Build & Test
 ```sh

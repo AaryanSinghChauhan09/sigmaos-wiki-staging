@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-initramfs — SigmaOS initramfs component following standard Linux initramfs conventions. Ordered execution plan: validated steps executed fail-fast, first error aborts. Principles: single responsibility, fail-fast, defensive programming, component isolation, stable API, deterministic tests. Initramfs builder with two layers:
+Initramfs builder with cpio/pack image generation plus a hook planner
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `2`, Stability: `beta`)

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pwgen — pwgen(1)-compatible random password generator
+pwgen(1)-compatible random password generator
 
 ## Build & Test
 ```sh

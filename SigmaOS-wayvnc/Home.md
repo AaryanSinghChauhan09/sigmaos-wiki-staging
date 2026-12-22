@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component wayvnc — wayvnc VNC server control — start/stop/status/config.
+wayvnc VNC server control — start/stop/status/config.
 
 ## Usage
 ```bash

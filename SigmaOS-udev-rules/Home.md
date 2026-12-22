@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Udev Rules component for SigmaOS.
+SigmaOS-udev-rules — CLI over udev/sysctl-style rule files
 
 ## See Also
 

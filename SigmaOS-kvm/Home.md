@@ -10,7 +10,7 @@
 
 ## Overview
 
-KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher
+SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

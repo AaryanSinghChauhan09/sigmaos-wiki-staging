@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ffmpegthumbnailer — Video thumbnail generator — single/batch/sprite.
+Video thumbnail generator — single/batch/sprite.
 
 ## Usage
 ```bash

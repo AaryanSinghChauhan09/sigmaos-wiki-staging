@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component lamp — LAMP stack: Linux Apache MySQL PHP bundle
+LAMP stack: Linux Apache MySQL PHP bundle
 
 ## Build & Test
 ```sh

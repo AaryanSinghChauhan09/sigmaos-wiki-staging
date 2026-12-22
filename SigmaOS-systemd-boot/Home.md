@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Systemd Boot component for SigmaOS.
+systemd-boot loader configuration
 
 ## See Also
 

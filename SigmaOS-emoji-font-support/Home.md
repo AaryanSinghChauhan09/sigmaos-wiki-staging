@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component emoji-font-support — Emoji Font Support
+Color emoji font detection.
 
 ## Build & Test
 ```sh

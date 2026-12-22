@@ -10,7 +10,7 @@
 
 ## Overview
 
-QEMU disk image helper — create/info/convert/resize/check/list via qemu-img
+SigmaOS QEMU disk image helper — create/info/convert/resize/check/list via qemu-img.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

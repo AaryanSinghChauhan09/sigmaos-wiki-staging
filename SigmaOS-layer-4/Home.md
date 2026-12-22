@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component layer-4 — SigmaOS sigmaos-layer-4 component
+OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling
 
 ## Build & Test
 ```sh

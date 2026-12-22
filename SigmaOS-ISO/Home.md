@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS ISO Builder — multi-architecture live ISO image builder with bootloader integration, a live Hyprland session, and the release pipeline. Principles: ZERO-COPY file operations, FAIL-FAST validation, layered design (mechanism vs policy), KISS. This repository produces the downloadable `.iso` and ships the `sigmaos-install` script that turns it into an installed system — with single-select choice of session, bootloader, kernel, display manager, shell, and theme.
+Build the SigmaOS live ISOs (Arch archiso + Debian trixie live-build) from manifests
 
 ## Architecture
 - **Language / Runtime:** `rust` library (`installer`, `iso` modules) + `bash` shipped scripts (Tier: `0`, Stability: `active`)

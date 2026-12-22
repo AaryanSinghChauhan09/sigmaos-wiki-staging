@@ -10,7 +10,7 @@
 
 ## Overview
 
-Battle.net client launcher
+Battle.net client launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

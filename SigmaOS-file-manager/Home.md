@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-File manager for SigmaOS.
+File manager core - navigation, operations, previews; file registry CLI
 
 ## See Also
 

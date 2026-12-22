@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component split — split(1)-compatible file splitter
+split(1)-compatible file splitter
 
 ## Build & Test
 ```sh

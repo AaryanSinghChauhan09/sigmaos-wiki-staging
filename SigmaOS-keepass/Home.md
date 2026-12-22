@@ -4,10 +4,7 @@ KeePassXC for SigmaOS.
 
 ## Overview
 
-`sigmaos-keepass` — KeePassXC.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+KeePass password database management for SigmaOS
 
 ## Commands
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component checkinstall — checkinstall(8)-compatible install-manifest to .deb/dpkg-record generator
+checkinstall(8)-compatible install-manifest to .deb/dpkg-record generator
 
 ## Usage
 ```bash

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component SigmaOS-localectl.
+Locale and keyboard configuration
 
 ## See Also
 

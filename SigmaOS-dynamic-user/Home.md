@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dynamic-user —  dynamic user
+user account lifecycle management
 
 ## Build & Test
 ```sh

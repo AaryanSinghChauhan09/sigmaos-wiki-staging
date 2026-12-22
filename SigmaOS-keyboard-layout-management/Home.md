@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component keyboard-layout-management — Keyboard Layout Management
+Real keyboard layout backend.
 
 ## Build & Test
 ```sh

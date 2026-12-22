@@ -4,7 +4,7 @@ Wine integration for SigmaOS - Windows compatibility layer.
 
 ## Overview
 
-SigmaOS Wine provides a compatibility layer for running Windows applications on Linux. Integration with SigmaOS theme system and security policies.
+Wine compatibility wrapper management for SigmaOS
 
 ## Features
 

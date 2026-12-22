@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Desktop environment built on Wayland/Hyprland with a modular Rust configuration engine for SigmaOS.
+SigmaOS Deskland — Web browser-based desktop environment clone
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

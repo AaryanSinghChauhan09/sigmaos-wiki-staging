@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Wayland clipboard manager for SigmaOS.
+Wayland clipboard manager — wl-copy/paste/persist wrapper.
 
 ## Commands
 

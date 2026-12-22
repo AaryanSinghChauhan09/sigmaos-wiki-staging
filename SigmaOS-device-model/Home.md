@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component device-model — device model component
+hardware device model inspector
 
 ## Build & Test
 ```sh

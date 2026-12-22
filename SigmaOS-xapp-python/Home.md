@@ -3,8 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Python application registry for SigmaOS. Register Python scripts and launch them with venv/interpreter. Rust crate with a pure, testable library
-(`#![forbid(unsafe_code)]`) plus a JSON-persisted CLI.
+Python bindings for XApp
 
 ## Commands
 

@@ -4,10 +4,7 @@ Scala language for SigmaOS.
 
 ## Overview
 
-`sigmaos-scala` — Scala language.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Scala toolchain and build integration for SigmaOS
 
 ## Commands
 

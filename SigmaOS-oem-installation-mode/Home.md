@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component oem-installation-mode — OEM Installation Mode
+OEM / factory-mode detection.
 
 ## Build & Test
 ```sh

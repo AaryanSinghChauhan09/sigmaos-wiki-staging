@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-The local-model engine, recipe catalog and internals reference for SigmaOS. The system package `sigmaos-local-ai` installs this tree to `/usr/share/sigmaos-local-ai` and symlinks `/usr/bin/sigmaos-local-ai` to its executable entry script. SigmaOS's thin `sigmaos-models` wrapper exposes it as `sigmaos models <command>`.
+SigmaOS local-AI engine for running LLMs locally
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

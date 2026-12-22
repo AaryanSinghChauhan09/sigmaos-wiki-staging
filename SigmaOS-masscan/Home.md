@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component masscan — Fast port scanner — masscan wrapper, rate-limited, banner grab.
+Fast port scanner — masscan wrapper, rate-limited, banner grab.
 
 ## Usage
 ```bash

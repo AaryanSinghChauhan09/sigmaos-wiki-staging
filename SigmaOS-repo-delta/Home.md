@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component repo-delta — Generate binary delta packages between repository package versions. Inspired by Arch Linux repo-delta.
+Generate binary delta packages between repository package versions. Inspired by Arch Linux repo-delta.
 
 ## Usage
 ```bash

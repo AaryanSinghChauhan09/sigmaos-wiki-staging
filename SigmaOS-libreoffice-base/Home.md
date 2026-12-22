@@ -4,7 +4,7 @@ LibreOffice Base integration for SigmaOS - database management.
 
 ## Overview
 
-SigmaOS LibreOffice Base provides database management software for creating and managing databases. Integration with SigmaOS office and database systems.
+LibreOffice Base database frontend integration for SigmaOS
 
 ## Features
 

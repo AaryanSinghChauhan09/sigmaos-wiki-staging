@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component storage-manager — Storage Manager for SigmaOS
+Storage device and filesystem management
 
 ## Usage
 ```bash

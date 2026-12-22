@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component irq-management — irq management component
+interrupt inventory & affinity inspection
 
 ## Build & Test
 ```sh

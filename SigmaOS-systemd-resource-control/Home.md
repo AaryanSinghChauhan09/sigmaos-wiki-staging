@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Systemd Resource Control component for SigmaOS.
+systemd resource control
 
 ## See Also
 

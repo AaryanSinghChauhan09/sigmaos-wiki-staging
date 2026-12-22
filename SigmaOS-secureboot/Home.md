@@ -10,7 +10,7 @@
 
 ## Overview
 
-Secure Boot enrolment — MOK creation, firmware enrolment, and EFI binary signing for installed SigmaOS systems.
+Secure Boot enrolment and EFI binary signing for installed SigmaOS systems
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

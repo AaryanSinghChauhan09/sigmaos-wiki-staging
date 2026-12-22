@@ -4,10 +4,7 @@ FreeDOS integration for SigmaOS.
 
 ## Overview
 
-`sigmaos-freedos` — FreeDOS integration.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+FreeDOS compatibility environment for SigmaOS
 
 ## Commands
 

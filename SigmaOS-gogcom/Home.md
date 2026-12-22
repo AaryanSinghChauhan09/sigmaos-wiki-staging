@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gogcom — SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers.
+SigmaOS integration for GOG.com launcher: package management, config deployment, and CLI helpers.
 
 ## Build & Test
 ```sh

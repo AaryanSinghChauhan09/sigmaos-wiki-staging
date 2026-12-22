@@ -4,7 +4,7 @@
 
 ## Overview
 
-SigmaOS kernel variant optimized for debian. Provides kernel configuration and build parameters for the debian platform.
+Debian Trixie kernel meta-component for SigmaOS. Tracks linux-image-amd64 and validates boot parameters.
 
 ## Component Metadata
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component linux-slackware — SigmaOS component: SigmaOS-linux-slackware
+Linux distribution persona for SigmaOS
 
 ## Usage
 ```bash

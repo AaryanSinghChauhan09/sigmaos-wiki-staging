@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component printer-discovery — Printer Discovery
+Real printer discovery backends.
 
 ## Build & Test
 ```sh

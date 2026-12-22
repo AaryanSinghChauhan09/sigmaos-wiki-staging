@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Ms Powerbi component for SigmaOS.
+Power BI dataset model and DAX measure registry for SigmaOS BI integration
 
 ## See Also
 

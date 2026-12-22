@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cinnamon-desktop — Cinnamon desktop component for SigmaOS
+Provides desktop environment functionality following SOLID principles
 
 ## Build & Test
 ```sh

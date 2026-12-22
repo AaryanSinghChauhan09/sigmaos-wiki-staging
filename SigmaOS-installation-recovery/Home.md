@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component installation-recovery — Boot-entry inventory and recovery detection plus backend dispatch
+Installation recovery — boot-entry inventory and recovery detection
 
 ## Build & Test
 ```sh

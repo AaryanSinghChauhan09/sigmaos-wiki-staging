@@ -10,7 +10,7 @@
 
 ## Overview
 
-SigmaOS component: **SigmaOS-profile-spec** — profile-spec component for the SigmaOS ecosystem.
+JSON schema specification for SigmaOS system profiles. Defines the structure for declarative system configuration profiles.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

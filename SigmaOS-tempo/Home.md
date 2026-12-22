@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tempo component for SigmaOS.
+SigmaOS-tempo — Components component for SigmaOS, inspired by Tempo. Declared scope; repository pending publication.
 
 ## See Also
 

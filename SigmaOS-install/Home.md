@@ -10,7 +10,7 @@
 
 ## Overview
 
-SigmaOS system installer — Btrfs layout with selectable session, bootloader, kernel, DM, and theme. Defaults to dry-run; real installs require --destructive and --confirm-disk.
+SigmaOS installer — Btrfs layout with selectable session, bootloader, kernel, display manager, and theme
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS system profile — declarative whole-system configuration. A `system.toml` profile composes per-component configs into one declarative system definition using the SigmaOS config system design. The profile names which components are enabled and where each component's config lives; `resolve` merges them into a single effective view for validation and generation. Declarative whole-system configuration — a SigmaOS declarative config-style `system.toml` that composes every component's config into one system definition.
+Declarative whole-system profile composing all component configs
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

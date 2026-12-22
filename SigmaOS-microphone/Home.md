@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component microphone — Microphone/input-device management — wpctl source list/select/volume/mute (GNOME Settings input panel-style).
+Microphone/input-device management — wpctl source list/select/volume/mute (GNOME Settings input panel-style).
 
 ## Usage
 ```bash

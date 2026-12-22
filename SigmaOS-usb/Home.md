@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Usb component for SigmaOS.
+USB device-driver component and live-USB writer tool for SigmaOS.
 
 ## See Also
 

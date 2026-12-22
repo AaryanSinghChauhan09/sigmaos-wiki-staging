@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Gliff component for SigmaOS.
+SigmaOS Tools Gliff - Hyprland remote desktop protocol and stream orchestrator
 
 ## See Also
 

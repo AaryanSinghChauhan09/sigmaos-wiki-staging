@@ -10,7 +10,7 @@
 
 ## Overview
 
-MongoDB Compass GUI launcher
+MongoDB Compass GUI launcher.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

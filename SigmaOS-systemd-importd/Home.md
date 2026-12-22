@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Systemd Importd component for SigmaOS.
+SigmaOS disk image import component — format detection, tar inspection, and import planning
 
 ## See Also
 

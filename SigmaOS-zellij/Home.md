@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Terminal multiplexer for SigmaOS.
+Zellij session manager — ls/new/attach/kill/action.
 
 ## Commands
 

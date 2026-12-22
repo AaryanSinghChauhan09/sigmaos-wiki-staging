@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cliphist — Clipboard history — cliphist list/search/copy-back.
+Clipboard history — cliphist list/search/copy-back.
 
 ## Usage
 ```bash

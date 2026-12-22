@@ -4,7 +4,7 @@
 
 ## Overview
 
-SigmaOS kernel variant optimized for fedora. Provides kernel configuration and build parameters for the fedora platform.
+Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters.
 
 ## Component Metadata
 

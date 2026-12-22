@@ -4,10 +4,7 @@ RustDesk for SigmaOS.
 
 ## Overview
 
-`sigmaos-rustdesk` — RustDesk.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+RustDesk remote desktop management for SigmaOS
 
 ## Commands
 

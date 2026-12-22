@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component software-manager — GUI/CLI software store (search, install, remove)
+GUI/CLI software store (search, install, remove)
 
 ## Build & Test
 ```sh

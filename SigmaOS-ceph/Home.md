@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ceph — Ceph
+ceph.conf parser and cluster config manager
 
 ## Build & Test
 ```sh

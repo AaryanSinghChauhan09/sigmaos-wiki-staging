@@ -5,19 +5,7 @@ lock/unlock lifecycle, and mount-point bookkeeping.
 
 ## Overview
 
-`sigmaos-cryptomator` manages encrypted vault registrations for SigmaOS.
-Each vault records its storage path, optional mount path, and state
-(`Locked`, `Unlocked`, `Missing`). State persists as JSON under
-`$XDG_STATE_HOME/sigmaos/cryptomator.json` (default
-`~/.local/state/sigmaos/cryptomator.json`).
-
-Backed by the `sigmaos_cryptomator` library (`CryptomatorManager`,
-`CryptomatorVault`, `VaultState`), which enforces vault-state transitions:
-double-unlock and locking a locked vault are rejected.
-
-- **Category**: tools / security
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Cryptomator vault management for SigmaOS
 
 ## Commands
 

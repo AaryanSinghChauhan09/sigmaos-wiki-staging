@@ -10,7 +10,7 @@
 
 ## Overview
 
-darktable photo workflow launcher
+darktable photo workflow launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

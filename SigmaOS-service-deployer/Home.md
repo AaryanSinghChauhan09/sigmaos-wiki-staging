@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component service-deployer — Service deployment manager (units, rollback)
+Service deployment manager (units, rollback)
 
 ## Build & Test
 ```sh

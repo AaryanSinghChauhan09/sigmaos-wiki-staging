@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Submit one public GitHub repository containing the required manifest, README, and license through the [plugin submission form](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-tools/issues/new?template=submit-plugin.yml). Choose a category and one to three tags, then review the [CLI and AI submission guide](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-tools/blob/main/docs/SUBMISSION.md) and [security policy and baseline](../Security). New listings require a fresh exact-commit scan and an explicit `approved-and-verified` maintainer decision before publication.
+SigmaOS Plugins marketplace — community plugin discovery, inspection, and install site
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

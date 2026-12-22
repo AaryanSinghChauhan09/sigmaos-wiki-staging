@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component repository-synchronization — Repository Synchronization
+Package-repository mirror sync.
 
 ## Build & Test
 ```sh

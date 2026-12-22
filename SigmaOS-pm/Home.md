@@ -12,7 +12,7 @@
 
 ## Overview
 
-SigmaOS component: **SigmaOS-pm** — pm component for the SigmaOS ecosystem.
+Package manager for SigmaOS
 
 ## See Also
 

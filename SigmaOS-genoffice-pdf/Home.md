@@ -4,10 +4,7 @@ GenOffice PDF for SigmaOS.
 
 ## Overview
 
-`sigmaos-genoffice-pdf` — GenOffice PDF.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+GenOffice PDF editor library
 
 ## Commands
 

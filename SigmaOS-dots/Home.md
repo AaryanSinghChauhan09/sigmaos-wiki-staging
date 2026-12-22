@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Shared user dotfiles and shell configs for SigmaOS: starship, tmux, git, mise, shared bash/zsh shell config, fish config, zsh templates, and helper scripts. This repository consolidates the former `SigmaOS-fish` and `SigmaOS-zsh` split repos.
+Shared user dotfiles and shell configs for SigmaOS: starship, tmux, git,
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

@@ -10,7 +10,7 @@
 
 ## Overview
 
-HandBrake video transcoder launcher
+HandBrake video transcoder launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

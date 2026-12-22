@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ntp — NTP
+NTP client configuration and SNTP synchronization — ntpd/chrony-style server config with persistent store
 
 ## Build & Test
 ```sh

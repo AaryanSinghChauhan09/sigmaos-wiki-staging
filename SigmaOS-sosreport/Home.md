@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sosreport — System diagnostics and reporting tool for SigmaOS — collects system information, logs, and configuration for troubleshooting
+System diagnostics and reporting tool for SigmaOS — collects system information, logs, and configuration for troubleshooting
 
 ## Usage
 ```bash

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pacman-keyring — pacman keyring component for SigmaOS
+pacman keyring management - key import, trust, and listing
 
 ## Usage
 ```bash

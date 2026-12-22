@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Log rotation manager for SigmaOS.
+sigmaos-logrotate — log rotation policy and execution CLI
 
 ## Commands
 

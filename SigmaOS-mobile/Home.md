@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mobile — Mobile device detection — sysfs USB inventory merged by vid:pid
+mobile/phone device detection plus backend dispatch
 
 ## Build & Test
 ```sh

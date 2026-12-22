@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component SigmaOS-mirror-sync.
+mirror-sync port — pacman mirror selection
 
 ## See Also
 - [Registry entry](../Component-SigmaOS-mirror-sync.md)

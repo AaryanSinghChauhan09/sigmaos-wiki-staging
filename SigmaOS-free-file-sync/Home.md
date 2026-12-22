@@ -4,10 +4,7 @@ file sync for SigmaOS.
 
 ## Overview
 
-`sigmaos-free-file-sync` — file sync.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+FreeFileSync folder synchronization for SigmaOS
 
 ## Commands
 

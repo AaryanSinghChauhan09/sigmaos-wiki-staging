@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tcpdump — Packet capture helper — presets, ring buffer, pcap read.
+Packet capture helper — presets, ring buffer, pcap read.
 
 ## Usage
 ```bash

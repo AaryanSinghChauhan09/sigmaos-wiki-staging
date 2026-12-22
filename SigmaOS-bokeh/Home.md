@@ -4,10 +4,7 @@ interactive visualizations for SigmaOS.
 
 ## Overview
 
-`sigmaos-bokeh` — interactive visualizations.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Bokeh interactive visualization management for SigmaOS
 
 ## Commands
 

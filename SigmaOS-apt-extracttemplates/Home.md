@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component apt-extracttemplates — debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup. + .deb overlay packaging
+debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup.
 
 ## Build & Test
 ```sh

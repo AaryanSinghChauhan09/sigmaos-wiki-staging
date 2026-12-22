@@ -4,7 +4,7 @@ Matplotlib integration for SigmaOS - Python plotting library.
 
 ## Overview
 
-SigmaOS Matplotlib provides a comprehensive plotting library for Python. Integration with SigmaOS data science and visualization systems.
+Matplotlib figure and subplot management for SigmaOS
 
 ## Features
 

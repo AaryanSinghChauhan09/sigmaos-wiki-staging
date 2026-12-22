@@ -6,10 +6,7 @@ wiki staging repo manager for SigmaOS.
 
 ## Overview
 
-`sigmaos-wiki-integration` — wiki staging repo manager.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Wiki integration for SigmaOS inspired by Arch Linux
 
 ## Commands
 

@@ -10,7 +10,7 @@
 
 ## Overview
 
-Browser devtools suite launcher
+Browser devtools suite launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

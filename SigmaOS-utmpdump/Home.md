@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component utmpdump — utmpdump(1)-compatible utmp binary dump/replay (util-linux)
+utmp binary dump/replay (util-linux utmpdump)
 
 ## Build & Test
 ```sh

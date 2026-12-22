@@ -3,10 +3,7 @@
 Craft digital audio workstation for SigmaOS
 
 ## Overview
-- **Category**: `craft`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-craft-sound](https://github.com/AaryanSinghChauhan09/SigmaOS-craft-sound)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+Craft digital audio workstation for SigmaOS
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

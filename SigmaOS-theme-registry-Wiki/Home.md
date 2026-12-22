@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Theme Registry Wiki component for SigmaOS.
+Wiki documentation repository for SigmaOS-theme-registry
 
 ## See Also
 

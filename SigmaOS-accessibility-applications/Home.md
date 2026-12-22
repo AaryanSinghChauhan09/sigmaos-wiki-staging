@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component accessibility-applications — Accessibility Applications
+Accessibility applications — real assistive-technology launcher and settings
 
 ## Build & Test
 ```sh

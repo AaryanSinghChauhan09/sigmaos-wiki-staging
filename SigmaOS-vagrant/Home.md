@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Vagrant component for SigmaOS.
+SigmaOS-vagrant — Virtualization component for SigmaOS, inspired by Debian Vagrant. Declared scope; repository pending publication.
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-An Omakase Terminal Setup by DHH. Think of it as a headless [SigmaOS](https://sigmaos.org).
+Omaterm - headless terminal environment setup: bash with starship, fzf, eza, zoxide, tmux
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

@@ -12,12 +12,7 @@
 
 ## Overview
 
-SigmaOS component: **pkg-solver** — backtracking dependency solver
-(Apt/edsp-style) split from `sigmaos-pkg-core` per DISTRO_INSPIRATION_PLAN.
-
-- `src/lib.rs` — library implementation
-- `src/main.rs` — CLI entry point
-- `docs/` — architecture, principles, testing, security docs
+Backtracking dependency solver for SigmaOS with version selection, virtual provides, and conflict resolution
 
 ## CLI Commands
 

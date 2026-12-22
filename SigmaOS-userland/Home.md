@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Userland layer component: agents, applications, bin scripts and config for SigmaOS.
+SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution
 
 ## See Also
 

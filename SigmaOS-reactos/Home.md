@@ -4,7 +4,7 @@ ReactOS integration for SigmaOS - open-source Windows-compatible OS.
 
 ## Overview
 
-SigmaOS ReactOS provides an open-source Windows-compatible operating system for running Windows applications. Integration with SigmaOS virtualization and theme systems.
+ReactOS compatibility runtime for SigmaOS
 
 ## Features
 

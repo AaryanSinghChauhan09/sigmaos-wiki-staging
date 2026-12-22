@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component greetd — greetd control — status/sessions/config/restart.
+greetd control — status/sessions/config/restart.
 
 ## Usage
 ```bash

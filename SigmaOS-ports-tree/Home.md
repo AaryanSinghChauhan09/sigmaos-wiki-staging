@@ -10,11 +10,7 @@
 
 ## Overview
 
-SigmaOS component: **ports-tree** — ports tree index (BSD-ports-inspired). Every ported package has a category-keyed directory with port.toml metadata, pkg-descr (DESCRIPTION + COMMENT), and MOVES relocation history. This crate is the index sigmaos-ports queries; build recipes live in the tree itself.
-
-- `src/lib.rs` — library implementation
-- `src/main.rs` — CLI entry point
-- `docs/` — architecture, principles, testing, security docs
+BSD-ports-style tree index of ported package metadata.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Display manager (sddm/gdm/lightdm) for SigmaOS.
+Wayland/X11 greeter and seat management for user login
 
 ## Commands
 

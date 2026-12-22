@@ -4,10 +4,7 @@ Crossover compatibility layer for SigmaOS.
 
 ## Overview
 
-`sigmaos-crossover` — Crossover compatibility layer.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+CrossOver application compatibility bottle manager for SigmaOS
 
 ## Commands
 

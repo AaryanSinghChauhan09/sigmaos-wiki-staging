@@ -12,13 +12,7 @@
 
 ## Overview
 
-SigmaOS component: **ab-boot** — A/B boot slot management for safe
-system updates. Two boot slots (`a`, `b`) hold staged boot images;
-updates write to the inactive slot and the `active` pointer only
-flips after the new slot survives its try-boot budget, giving
-automatic rollback to the last-known-good slot on boot failure.
-
-Model (Android `boot_control`-inspired state machine):
+A/B bootloader slot management with try-boot and auto-rollback.
 
 ## See Also
 

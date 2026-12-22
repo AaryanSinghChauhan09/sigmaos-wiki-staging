@@ -3,10 +3,7 @@
 Rust GTK4 bindings and widget integration for SigmaOS
 
 ## Overview
-- **Category**: `platform`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-gtk-rs](https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-rs)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+Rust GTK4 bindings and widget integration for SigmaOS
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

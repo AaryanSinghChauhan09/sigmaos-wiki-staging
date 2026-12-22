@@ -4,7 +4,7 @@ OBS Studio integration for SigmaOS - video recording and live streaming.
 
 ## Overview
 
-SigmaOS OBS Studio provides video recording and live streaming software. Integration with SigmaOS media and streaming systems.
+SigmaOS integration for OBS — defaults, config templates, MIME associations, and CLI helpers.
 
 ## Features
 

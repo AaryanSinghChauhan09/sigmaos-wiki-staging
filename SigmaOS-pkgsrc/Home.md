@@ -6,7 +6,7 @@
 
 ## Overview
 
-SigmaOS-compatible wrapper for the pkgsrc package manager. Delegates to the system's pkgsrc while tracking installations in the SigmaOS solver database.
+NetBSD pkgsrc wrapper for SigmaOS. Bootstraps pkgsrc from the official NetBSD master site and provides pkgsrc‑style installs (pkgin install <pkg>) while tracking installs in the SigmaOS solver DB. Intended for advanced users who want a pkgsrc‑based package manager on non‑glibc systems (e.g., Alpine musl).
 
 ## Usage
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component apache-data — Consolidated into [SigmaOS-userland](../Component-SigmaOS-userland).
+Scaffold stub — consolidated into SigmaOS-userland
 
 ## Build & Test
 ```sh

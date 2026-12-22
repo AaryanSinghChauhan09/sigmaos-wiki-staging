@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-System Scripts component for SigmaOS.
+system-scripts — script inventory and hygiene audit
 
 ## See Also
 

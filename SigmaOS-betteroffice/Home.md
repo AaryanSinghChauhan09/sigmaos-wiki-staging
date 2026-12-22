@@ -5,8 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Office document model for SigmaOS — text/sheet/slides document format. Rust crate with a pure, testable library
-(`#![forbid(unsafe_code)]`) plus a JSON-persisted CLI.
+Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format
 
 ## Commands
 

@@ -4,7 +4,7 @@ Looker Studio integration for SigmaOS - Google data visualization and BI platfor
 
 ## Overview
 
-SigmaOS Looker Studio provides a data visualization and BI platform. Integration with SigmaOS data analysis and visualization systems.
+Looker Studio report and datasource connector for SigmaOS
 
 ## Features
 

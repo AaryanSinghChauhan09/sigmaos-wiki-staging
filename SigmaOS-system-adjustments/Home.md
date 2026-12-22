@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component system-adjustments — Kernel sysctl manager — get/set/persist/profiles.
+Kernel sysctl manager — get/set/persist/profiles.
 
 ## Usage
 ```bash

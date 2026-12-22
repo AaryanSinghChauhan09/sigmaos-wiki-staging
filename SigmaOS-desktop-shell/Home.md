@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component desktop-shell —  desktop shell
+desktop shell inventory & validation
 
 ## Build & Test
 ```sh

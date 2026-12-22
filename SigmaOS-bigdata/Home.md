@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS bigdata — distributed data processing primitives. Partitioning strategies, job tracking, and dataset statistics for large-scale data processing. JSON-backed job store. SigmaOS component: **bigdata**.
+Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

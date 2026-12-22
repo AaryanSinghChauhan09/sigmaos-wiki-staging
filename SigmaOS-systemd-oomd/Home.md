@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Systemd Oomd component for SigmaOS.
+userspace OOM daemon pressure model
 
 ## See Also
 

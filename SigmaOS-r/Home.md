@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component r — R package management — DESCRIPTION parser, dependency resolution, library layout
+R package management: DESCRIPTION parsing, library layout,
 
 ## Usage
 ```bash

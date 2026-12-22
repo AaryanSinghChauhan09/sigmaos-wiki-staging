@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mk-build-deps — mk-build-deps(1)-compatible build-dependency installer
+mk-build-deps(1)-compatible build-dependency installer
 
 ## Usage
 ```bash

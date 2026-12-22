@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component godot-rust — Godot .tscn scene model — node tree, ext/sub-resources, signal connections
+Godot Rust runtime compatibility layer for SigmaOS
 
 ## Build & Test
 ```sh

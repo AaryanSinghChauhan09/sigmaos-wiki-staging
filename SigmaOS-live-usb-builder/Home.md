@@ -4,7 +4,7 @@ Live USB image creation and device flashing for SigmaOS.
 
 ## Overview
 
-SigmaOS Live USB Builder manages bootable image sources and flash jobs for writing SigmaOS live images to USB and SD devices. It enforces safe-target rules: mounted devices and internal NVMe/system disks are refused.
+Live USB image creation and device flashing tool for SigmaOS
 
 ## Features
 

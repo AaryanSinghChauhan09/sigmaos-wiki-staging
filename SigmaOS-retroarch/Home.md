@@ -10,7 +10,7 @@
 
 ## Overview
 
-RetroArch libretro frontend launcher
+RetroArch libretro frontend launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

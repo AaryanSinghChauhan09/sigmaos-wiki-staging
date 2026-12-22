@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Sas component for SigmaOS.
+SAS data step variable and format model for SigmaOS statistical bridge
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rdbms-duckdb — SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with AAA tests
+SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with AAA tests
 
 ## Usage
 ```bash

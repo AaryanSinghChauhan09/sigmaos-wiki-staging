@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component ssh-port-forward-plugin — SSH port-forward manager plugin
+SSH port-forward manager plugin
 
 ## Build & Test
 ```sh

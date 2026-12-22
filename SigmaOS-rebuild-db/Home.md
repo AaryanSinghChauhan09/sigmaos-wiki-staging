@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component rebuild-db — SigmaOS rebuild-db component - SigmaOS rebuild database tool for dependency tracking
+SigmaOS rebuild-db - SigmaOS rebuild database tool for dependency tracking
 
 ## Usage
 ```bash

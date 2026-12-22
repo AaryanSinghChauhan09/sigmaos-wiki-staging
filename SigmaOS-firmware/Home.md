@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component firmware — Firmware component for SigmaOS
+firmware interfaces and detection
 
 ## Build & Test
 ```sh

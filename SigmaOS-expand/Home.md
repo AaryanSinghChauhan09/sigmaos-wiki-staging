@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component expand — expand(1)-compatible tab-to-space converter with configurable tab stops
+Convert tabs to spaces with configurable tab stops (GNU expand-compatible)
 
 ## Build & Test
 ```sh

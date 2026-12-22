@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools write - writing and text editor component for SigmaOS.
+SigmaOS Tools omawrite - Writing and text editor (AaryanSinghChauhan09/omawrite parity)
 
 ## See Also
 

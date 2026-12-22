@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component appimage-toolbox — Consolidated into [SigmaOS-appimage](../Component-SigmaOS-appimage).
+Ordered execution plan: validated steps executed fail-fast, first error aborts
 
 ## Build & Test
 ```sh

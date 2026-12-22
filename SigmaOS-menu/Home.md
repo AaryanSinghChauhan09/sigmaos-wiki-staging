@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Omarchy application menu for SigmaOS.
+Menu/panel system manager
 
 ## Commands
 

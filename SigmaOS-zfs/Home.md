@@ -10,13 +10,7 @@
 
 ## Overview
 
-SigmaOS-native ZFS dataset and snapshot manager. Provides commands for
-listing, creating, and destroying datasets; creating and listing
-snapshots (`sigmaos-YYYYMMDD-HHMMSS` names); rollback; snapshot
-deletion; and pool status.
-
-Dataset names are validated before dispatch; requires `zfs-utils` on
-the system.
+ZFS dataset and snapshot manager — SigmaOS-native wrapper around zfs/zpool for datasets, snapshots, and rollback.
 
 ## Commands
 

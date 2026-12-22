@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component live-environment — Live-boot environment detection (archiso cmdline/os-release) plus dispatch
+Live environment — archiso/live-boot environment detection
 
 ## Build & Test
 ```sh

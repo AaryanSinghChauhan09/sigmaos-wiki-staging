@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Polkit action and defaults authorization model.
+Polkit action and defaults authorization model
 
 ## Build & Test
 ```sh

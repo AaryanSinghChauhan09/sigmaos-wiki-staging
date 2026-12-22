@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Chromium-family browser integration — browser detection, profile management, launch-arg construction.
+Chromium browser integration manager
 
 ## See Also
 

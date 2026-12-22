@@ -3,10 +3,7 @@
 JavaFX rich client GUI framework integration for SigmaOS
 
 ## Overview
-- **Category**: `platform`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-javafx](https://github.com/AaryanSinghChauhan09/SigmaOS-javafx)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+JavaFX rich client GUI framework integration for SigmaOS
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

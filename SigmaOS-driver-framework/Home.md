@@ -4,7 +4,7 @@ Driver registration, compatible-ID device matching, and lifecycle management.
 
 ## Overview
 
-SigmaOS Driver Framework is the device-model layer between buses and drivers. Drivers register compatible ID lists; devices present compatible strings from firmware (ACPI/DT/PCI); the framework scores matches, binds the best driver, and tracks the Registered → Bound → Suspended → Removed lifecycle.
+Driver registration, compatible-ID device matching, and probe/bind/remove lifecycle for SigmaOS
 
 ## Features
 

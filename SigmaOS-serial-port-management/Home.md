@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component serial-port-management — Serial Port Management
+UART/serial device inventory.
 
 ## Build & Test
 ```sh

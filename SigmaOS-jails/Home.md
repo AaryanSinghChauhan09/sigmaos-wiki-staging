@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS Jails — lightweight process, filesystem, and capability isolation**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+SigmaOS Jails — lightweight process, filesystem, and capability isolation
 
 ## See Also
 

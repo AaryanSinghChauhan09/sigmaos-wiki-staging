@@ -12,7 +12,7 @@
 
 ## Overview
 
-SigmaOS component: **SigmaOS-init-systemd** — init-systemd component for the SigmaOS ecosystem.
+Systemd init system component for SigmaOS. Provides systemd unit files for SigmaOS services and sets the default target to multi‑user. The installer can select this init system via the TUI.
 
 ## See Also
 

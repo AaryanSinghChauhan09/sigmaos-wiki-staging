@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gobject — GObject-style type system — GType hierarchy, signals, ParamSpec validation
+GObject library compatibility layer for SigmaOS
 
 ## Build & Test
 ```sh

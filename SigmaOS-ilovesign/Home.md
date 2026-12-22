@@ -4,10 +4,7 @@ iLoveSIGN for SigmaOS.
 
 ## Overview
 
-`sigmaos-ilovesign` — iLoveSIGN.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+iLoveSign digital signature library
 
 ## Commands
 

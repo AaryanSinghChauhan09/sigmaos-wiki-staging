@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-plugin-marketplace — plugin catalog & installer. A marketplace is a catalog of available plugins (metadata + download info) with search, install, update, and uninstall workflows. It delegates actual installation to a `MarketBackend` (which typically wraps the plugin-registry + a fetch source). Keeps an install history and supports pinned versions.
+Applet/desklet/extension marketplace
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `3`, Stability: `active`)

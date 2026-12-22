@@ -5,12 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Faithful Rust port of `dpkg-scansources` (dpkg 1.22.x): recursive `.dsc`
-scanner emitting a Debian Sources index — deb822 parse, Source→Package
-rename, checksum/Directory synthesis, three override-file types,
-File::Find-faithful traversal, and perl-compatible diagnostics.
-Differential-verified 118/118 scenarios byte-identical vs the reference
-binary.
+dpkg-scansources-compatible Sources index generator: .dsc parsing, Source->Package rename, Directory/checksum synthesis (verified vs dpkg 1.22)
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component distribution-testing-infrastructure — Distribution Testing Infrastructure
+Test suite discovery.
 
 ## Build & Test
 ```sh

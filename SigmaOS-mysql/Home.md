@@ -10,7 +10,7 @@
 
 ## Overview
 
-MySQL/MariaDB service manager
+MySQL/MariaDB service manager — systemd status/start/stop/logs with port checks.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component appimaged — Consolidated into [SigmaOS-appimage](../Component-SigmaOS-appimage).
+Scaffold stub Consolidated into SigmaOS-appimage (stub removal 2026-12-08)
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS sec-audit — security audit scanner. Scans directories for common security issues: world-writable files, private keys with loose permissions, hardcoded secrets in configs, and setuid/setgid binaries. Read-only; reports findings. SigmaOS component: **sec-audit** — see docs/FUTURE_PLAN_DISTROS.md in the main SigmaOS repository for rationale.
+Cross-repo security audit scanner — severity counts, critical-finding detection, text report rendering
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

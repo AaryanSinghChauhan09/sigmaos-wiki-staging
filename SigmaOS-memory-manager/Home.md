@@ -4,7 +4,7 @@ Physical frame allocator and memory region management for SigmaOS.
 
 ## Overview
 
-SigmaOS Memory Manager implements a free-range-list physical frame allocator: contiguous allocation, region reservation (kernel, initramfs) with overlap detection, and freeing with automatic coalescing. It exposes allocation statistics and fragmentation metrics for the kernel's memory subsystem.
+Physical frame allocator with contiguous allocation, region reservation, and statistics for SigmaOS
 
 ## Features
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component agetty —  agetty
+terminal getty — spawns a login session on a tty
 
 ## Build & Test
 ```sh

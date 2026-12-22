@@ -3,8 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Document reader handler registry for SigmaOS — extension->command handlers for documents. Rust crate with a pure, testable library
-(`#![forbid(unsafe_code)]`) plus a JSON-persisted CLI.
+Document / eBook & comic reader
 
 ## Commands
 

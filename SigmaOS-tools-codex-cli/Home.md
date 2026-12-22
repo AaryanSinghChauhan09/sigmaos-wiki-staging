@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Codex Cli component for SigmaOS.
+Codex CLI command generation request/response model for SigmaOS terminal
 
 ## See Also
 

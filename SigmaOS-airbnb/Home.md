@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component airbnb — Airbnb component for SigmaOS
+iCalendar (RFC 5545) parser for booking/lodging
 
 ## Build & Test
 ```sh

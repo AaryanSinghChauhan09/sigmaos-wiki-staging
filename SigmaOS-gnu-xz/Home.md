@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component gnu-xz — XZ Utils compatible multicall (xz/unxz/xzcat/lzma) over system xz backend
+XZ Utils compatible multicall (xz/unxz/xzcat/lzma) over system xz backend
 
 ## Build & Test
 ```sh

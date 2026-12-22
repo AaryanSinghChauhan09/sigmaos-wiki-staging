@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component nginx — Nginx
+nginx-compatible web server — HTTP reverse proxy, static file serving, TLS termination
 
 ## Build & Test
 ```sh

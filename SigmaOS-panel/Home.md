@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component panel — Taskbar / panel applet host
+Desktop panel/taskbar with app launcher, system tray, and workspace indicator
 
 ## Build & Test
 ```sh

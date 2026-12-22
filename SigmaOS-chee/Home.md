@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A Cloudflare Worker serving one static page for `sigmaos-chee.org`, a common misspelling of [sigmaos.org](https://sigmaos.org):
+Scaffold stub - chee component (implementation pending)
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

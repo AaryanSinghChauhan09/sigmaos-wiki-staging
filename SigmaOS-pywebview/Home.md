@@ -3,10 +3,7 @@
 pywebview lightweight Python webview wrapper for SigmaOS
 
 ## Overview
-- **Category**: `platform`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-pywebview](https://github.com/AaryanSinghChauhan09/SigmaOS-pywebview)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+pywebview lightweight Python webview wrapper
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

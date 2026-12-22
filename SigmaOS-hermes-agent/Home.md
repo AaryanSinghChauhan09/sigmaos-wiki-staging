@@ -4,10 +4,7 @@ Hermes agent for SigmaOS.
 
 ## Overview
 
-`sigmaos-hermes-agent` — Hermes agent.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Hermes AI agent integration for SigmaOS
 
 ## Commands
 

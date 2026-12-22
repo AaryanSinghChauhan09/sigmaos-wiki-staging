@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component action-center — Consolidated into [SigmaOS-notifications](../Component-SigmaOS-notifications).
+Scaffold stub Consolidated into SigmaOS-notifications (stub removal 2026-12-08)
 
 ## Build & Test
 ```sh

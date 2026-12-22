@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Timezone manager for SigmaOS.
+System timezone management — validates zone names against zoneinfo db, applies Debian /etc/localtime + /etc/timezone layout
 
 ## Commands
 

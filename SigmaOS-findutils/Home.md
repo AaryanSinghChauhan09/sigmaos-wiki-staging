@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component findutils — File search and argument batching: find predicates, xargs batching, locate database
+File search and argument batching: find, xargs, locate
 
 ## Usage
 ```bash

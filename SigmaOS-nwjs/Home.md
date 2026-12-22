@@ -3,10 +3,7 @@
 NW.js desktop web runtime integration for SigmaOS
 
 ## Overview
-- **Category**: `platform`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-nwjs](https://github.com/AaryanSinghChauhan09/SigmaOS-nwjs)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+NW.js desktop web runtime integration for SigmaOS
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

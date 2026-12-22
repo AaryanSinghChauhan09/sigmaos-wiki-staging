@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS bi-analytics — business intelligence metrics and dashboards. Define metrics over JSON record datasets, compute aggregations (count, sum, avg, min, max, group-by), and assemble dashboards. SigmaOS component: **bi-analytics**.
+Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

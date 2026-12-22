@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS rebuild — system rebuild orchestrator. Plans and executes ordered system rebuild steps (initramfs, kernel modules, DKMS modules, bootloader, initramfs tools) with dry-run support and per-step status tracking. SigmaOS component: **rebuild** — see docs/FUTURE_PLAN_DISTROS.md in the main SigmaOS repository for rationale.
+Declarative system rebuild engine (NixOS-style) — profile standard/validate/describe/execute, kernel and saved-state records
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

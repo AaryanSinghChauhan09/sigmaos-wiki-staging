@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component irqbalance — SigmaOS SigmaOS-irqbalance component
+SigmaOS-irqbalance — IRQ balancing CLI over real `/proc` data
 
 ## Build & Test
 ```sh

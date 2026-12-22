@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dosfstools — dosfstools(1)-compatible mkfs.fat filesystem creator
+dosfstools(1)-compatible mkfs.fat filesystem creator
 
 ## Usage
 ```bash

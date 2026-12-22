@@ -4,7 +4,7 @@ Terminal git client session and repository manager for SigmaOS.
 
 ## Overview
 
-SigmaOS Git GUI manages git sessions over repositories: file selection, commit message composition, and a state machine covering browsing, reviewing, committing, and pushing. Repository bookmarks with pinning are persisted across sessions.
+Terminal git client session and repository manager for SigmaOS
 
 ## Features
 

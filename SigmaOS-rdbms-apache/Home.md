@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS RDBMS — Apache database integrations component**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+RDBMS Apache integrations library
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tac — tac(1)-compatible reverse line-order file writer (GNU tac-inspired)
+tac — write each file to standard output, last line first (GNU tac-inspired)
 
 ## Build & Test
 ```sh

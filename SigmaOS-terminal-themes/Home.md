@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Terminal Themes component for SigmaOS.
+terminal color theme parser/editor
 
 ## See Also
 

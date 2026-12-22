@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component networkmanager-applet — SigmaOS SigmaOS-networkmanager-applet component
+sigmaos-networkmanager-applet — registry CLI with persistent key/value store
 
 ## Build & Test
 ```sh

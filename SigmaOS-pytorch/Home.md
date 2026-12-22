@@ -4,7 +4,7 @@ PyTorch integration for SigmaOS - open-source machine learning framework.
 
 ## Overview
 
-SigmaOS PyTorch provides an open-source machine learning framework for Python. Integration with SigmaOS ML/DL systems and GPU support.
+PyTorch model lifecycle management for SigmaOS
 
 ## Features
 

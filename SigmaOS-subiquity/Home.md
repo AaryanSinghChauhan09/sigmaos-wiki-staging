@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Subiquity component for SigmaOS.
+Curtin storage config parser — storage.config rows, curtin commands
 
 ## See Also
 

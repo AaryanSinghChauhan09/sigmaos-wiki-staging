@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component qrencode — SigmaOS SigmaOS-qrencode component
+SigmaOS-qrencode — QR code generator CLI
 
 ## Build & Test
 ```sh

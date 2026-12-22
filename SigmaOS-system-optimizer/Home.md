@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-System Optimizer component for SigmaOS.
+sysctl tuning advisor for SigmaOS
 
 ## See Also
 

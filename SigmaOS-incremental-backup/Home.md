@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component incremental-backup — Incremental Backup
+Manifest-driven incremental snapshots.
 
 ## Build & Test
 ```sh

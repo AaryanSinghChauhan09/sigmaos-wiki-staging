@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-English · <a href="README.zh-CN.md">简体中文</a> </p>
+Agent session runtime for SigmaOS — persistent server hosting coding-agent terminals with status tracking and socket API
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

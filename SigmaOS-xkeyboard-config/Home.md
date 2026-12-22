@@ -4,10 +4,7 @@ X11 keyboard layout control for SigmaOS.
 
 ## Overview
 
-`sigmaos-xkeyboard-config` — X11 keyboard layout control.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap
 
 ## Commands
 

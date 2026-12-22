@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component asana — Asana project management compatibility layer for SigmaOS
+SigmaOS integration for Asana tasks: package management, config deployment, and CLI helpers.
 
 ## Build & Test
 ```sh

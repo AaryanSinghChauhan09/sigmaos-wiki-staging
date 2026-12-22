@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component grub-configurator — GRUB bootloader manager — entries, default, cmdline params.
+GRUB bootloader manager — entries, default, cmdline params.
 
 ## Usage
 ```bash

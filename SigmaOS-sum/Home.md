@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sum — sum(1)/cksum-compatible file checksum
+sum(1)/cksum-compatible file checksum
 
 ## Build & Test
 ```sh

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component input-manager — Input device manager for keyboard, mouse, touchpad
+Input device manager for keyboard, mouse, touchpad
 
 ## Usage
 ```bash

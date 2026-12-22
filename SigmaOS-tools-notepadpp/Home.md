@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Notepadpp component for SigmaOS.
+Notepad++ editor compatibility bridge — Scintilla lexer integration and plugin protocol handler
 
 ## See Also
 

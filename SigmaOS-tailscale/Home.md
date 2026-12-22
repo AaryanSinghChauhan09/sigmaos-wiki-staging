@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tailscale — SigmaOS integration component
+SigmaOS Tailscale CLI — thin front-end over the `SigmaOS-tailscale` library
 
 ## Usage
 ```bash

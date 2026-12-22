@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kernel-minix — Minix 3 multiserver and reincarnation server integration for SigmaOS
+Minix 3 multiserver and reincarnation server integration for SigmaOS
 
 ## Usage
 ```bash

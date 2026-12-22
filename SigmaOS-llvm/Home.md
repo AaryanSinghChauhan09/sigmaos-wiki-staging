@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component llvm — SigmaOS SigmaOS-llvm
+systemd-style rule file parser - match+action tokens, fail-fast validation, deterministic render
 
 ## Build & Test
 ```sh

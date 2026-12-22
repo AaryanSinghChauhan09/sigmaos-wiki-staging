@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS live-media — live wallpaper / animated background manager. Manages animated wallpapers (video, shader, or image-sequence) for the SigmaOS desktop. Declarative TOML configuration, atomic apply, pause on battery saver. SigmaOS component: **live-media** — see docs/FUTURE_PLAN_DISTROS.md in the main SigmaOS repository for rationale.
+Live-media session manager — wallpaper/theme state load, validate, apply, TOML serialization
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

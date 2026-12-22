@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component audit-manager — Security audit event logging
+Security audit event logging
 
 ## Usage
 ```bash

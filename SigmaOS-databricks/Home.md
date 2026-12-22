@@ -4,10 +4,7 @@ Databricks CLI for SigmaOS.
 
 ## Overview
 
-`sigmaos-databricks` — Databricks CLI.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Databricks lakehouse workspace and job integration for SigmaOS
 
 ## Commands
 

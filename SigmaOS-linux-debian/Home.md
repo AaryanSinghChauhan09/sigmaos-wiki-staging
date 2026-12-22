@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Real Debian packaging, control-file and dpkg compatibility core.
+Debian packaging, deb-control(5), dpkg compatibility, and APT release-pinning bridge for SigmaOS
 
 ## Usage
 ```bash

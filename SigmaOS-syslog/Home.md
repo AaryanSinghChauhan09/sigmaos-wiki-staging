@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component syslog — SigmaOS system logging daemon with severity levels and facility codes
+SigmaOS system logging daemon with severity levels and facility codes
 
 ## Usage
 ```bash

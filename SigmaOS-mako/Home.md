@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mako — Mako notification daemon control — makoctl wrapper.
+Mako notification daemon control — makoctl wrapper.
 
 ## Usage
 ```bash

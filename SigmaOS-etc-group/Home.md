@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component etc-group —  etc group
+/etc/group management (groupadd/groupmod/gpasswd)
 
 ## Build & Test
 ```sh

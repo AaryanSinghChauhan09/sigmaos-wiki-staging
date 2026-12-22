@@ -3,10 +3,7 @@
 MS-DOS legacy runtime compatibility layer for SigmaOS
 
 ## Overview
-- **Category**: `dos`
-- **Repository**: [AaryanSinghChauhan09/SigmaOS-ms-dos](https://github.com/AaryanSinghChauhan09/SigmaOS-ms-dos)
-- **License**: GPL-3.0-or-later
-- **Release Model**: Rolling release (`0.1.0`, no release tags)
+MS-DOS legacy runtime compatibility layer for SigmaOS
 
 ## Architecture & Principles
 - `#![forbid(unsafe_code)]` enforced

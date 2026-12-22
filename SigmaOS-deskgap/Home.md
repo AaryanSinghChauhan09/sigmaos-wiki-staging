@@ -4,10 +4,7 @@ Deskgap desktop for SigmaOS.
 
 ## Overview
 
-`sigmaos-deskgap` — Deskgap desktop.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SigmaOS DeskGap — desktop app framework using system WebView
 
 ## Commands
 

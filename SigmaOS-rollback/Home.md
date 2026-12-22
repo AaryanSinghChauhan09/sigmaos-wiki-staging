@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS rollback component. Pacman-style transaction journal: callers record the changes a transaction made, and `rollback_last` yields the inverse steps so the most recent transaction can be undone. SigmaOS System rollback: BTRFS snapshot management, pre-update snapshots, restore on failure.
+System rollback: BTRFS snapshot management, pre-update snapshots, restore on failure
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `2`, Stability: `scaffold`)

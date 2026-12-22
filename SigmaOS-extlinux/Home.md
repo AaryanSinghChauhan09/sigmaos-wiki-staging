@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component extlinux — extlinux component
+extlinux/syslinux boot config parser
 
 ## Build & Test
 ```sh

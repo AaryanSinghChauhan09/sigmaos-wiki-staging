@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component pacman-hooks — Pacman hooks component for SigmaOS
+pacman hook scripts - install/upgrade transaction triggers
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component refresh — Factory-defaults refresher — copy shipped defaults to ~/.config with backups.
+Factory-defaults refresher — copy shipped defaults to ~/.config with backups.
 
 ## Usage
 ```bash

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-System resource monitor — CPU/memory/swap/load/uptime/disk/network/temperature/battery collection from /proc and /sys.
+htop/btop-style system resource monitor — CPU, memory, swap, load, uptime, disk, network, temperature, and battery stats collected from /proc and /sys
 
 ## See Also
 

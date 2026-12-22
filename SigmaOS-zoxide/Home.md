@@ -6,7 +6,7 @@ SigmaOS component repository.
 
 ## Overview
 
-This repository contains the SigmaOS-zoxide component for SigmaOS.
+Frecency-based directory jumper — tracks visited directories and ranks them for fast jumping, inspired by zoxide.
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Term component for SigmaOS.
+Terminal launcher wrapper (foot/ghostty/kitty)
 
 ## See Also
 

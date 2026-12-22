@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component absvolume — Audio volume manager with channels, levels, and mixer control
+Audio volume manager with channels, levels, and mixer control
 
 ## Build & Test
 ```sh

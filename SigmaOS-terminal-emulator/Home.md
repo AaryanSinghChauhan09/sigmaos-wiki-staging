@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Terminal Emulator component for SigmaOS.
+VT/ANSI terminal parser, cell grid model, and terminal emulator engine
 
 ## See Also
 

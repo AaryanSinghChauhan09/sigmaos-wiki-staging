@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component craft-core — Shared creative project manifests, path-safe asset metadata, and format plugin registry
+Shared creative project manifests, path-safe asset metadata, and format plugin registry
 
 ## Usage
 ```bash

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component base — SigmaOS integration component
+SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library
 
 ## Usage
 ```bash

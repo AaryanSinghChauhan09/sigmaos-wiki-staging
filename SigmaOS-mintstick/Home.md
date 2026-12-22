@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mintstick — Mint stick component for SigmaOS
+Live USB writer (mintstick model) - device detection and image-write planning
 
 ## Build & Test
 ```sh

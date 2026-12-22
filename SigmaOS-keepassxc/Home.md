@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-`SigmaOS-keepassxc` is a modular component of the SigmaOS operating system providing `keepassxc` functionality.
+**Scaffold component** — placeholder slot for a KeePassXC-compatible
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

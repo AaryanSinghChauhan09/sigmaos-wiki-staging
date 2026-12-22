@@ -10,7 +10,7 @@
 
 ## Overview
 
-Inkscape vector editor launcher
+Inkscape vector editor launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

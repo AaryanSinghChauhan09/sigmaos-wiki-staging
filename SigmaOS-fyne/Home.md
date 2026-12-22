@@ -4,10 +4,7 @@ Fyne GUI framework for SigmaOS.
 
 ## Overview
 
-`sigmaos-fyne` — Fyne GUI framework.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+SigmaOS Fyne — Go-based cross-platform GUI toolkit
 
 ## Commands
 

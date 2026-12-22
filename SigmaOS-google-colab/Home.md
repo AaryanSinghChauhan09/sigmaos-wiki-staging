@@ -4,10 +4,7 @@ Google Colab for SigmaOS.
 
 ## Overview
 
-`sigmaos-google-colab` — Google Colab.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Colab-compatible cloud notebook runtime bridge for SigmaOS
 
 ## Commands
 

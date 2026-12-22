@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dependency-version-solver — Dependency Version Solver
+Dependency version solver — Debian version comparison and constraint solving
 
 ## Build & Test
 ```sh

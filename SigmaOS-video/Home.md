@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Omareel is a native screen recorder and editor for SigmaOS and Hyprland. It captures the screen without the system cursor, records pointer and keyboard activity separately, and then renders a smooth synthetic cursor, click effects, rounded framing, backgrounds, and automatic cursor-following zooms. Finished projects export to MP4 or GIF.
+Omareel - native screen recorder/editor for SigmaOS and Hyprland: synthetic cursor, click effects, rounded framing
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

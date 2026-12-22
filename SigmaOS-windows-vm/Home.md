@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-<source media="(prefers-reduced-motion: reduce)" srcset="docs/images/try-sigmaos-windows-still.jpg">
+Try SigmaOS for Windows - Windows VM guest image tooling and qualification
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

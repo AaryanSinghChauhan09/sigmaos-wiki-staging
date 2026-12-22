@@ -4,7 +4,7 @@ Lightdash integration for SigmaOS - open-source business intelligence built on d
 
 ## Overview
 
-SigmaOS Lightdash provides a modern BI platform that works directly with your dbt project. Explore data, build charts, and share insights.
+Lightdash metric and explore management for SigmaOS
 
 ## Features
 

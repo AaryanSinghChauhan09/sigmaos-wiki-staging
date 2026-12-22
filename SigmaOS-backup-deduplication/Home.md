@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component backup-deduplication — Backup Deduplication
+Backup deduplication — content-defined chunking and duplicate elimination
 
 ## Build & Test
 ```sh

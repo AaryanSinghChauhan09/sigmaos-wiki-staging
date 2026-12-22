@@ -10,7 +10,7 @@
 
 ## Overview
 
-Heroic Games Launcher launcher
+Heroic Games Launcher launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component vpn-manager — VPN profile and connection management
+VPN profile and connection management
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS dkms — kernel module (DKMS) manager. Tracks third-party kernel modules, their versions, and build status per kernel release. JSON-backed state; build/install delegated to dkms(8). SigmaOS component: **dkms** — see docs/FUTURE_PLAN_DISTROS.md in the main SigmaOS repository for rationale.
+Out-of-tree kernel module manager — add/remove modules, per-kernel coverage checks, status tracking
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

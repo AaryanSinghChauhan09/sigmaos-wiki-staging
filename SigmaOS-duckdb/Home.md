@@ -4,7 +4,7 @@ DuckDB integration layer — query planner wrappers and embedded analytics in Ru
 
 ## Overview
 
-`SigmaOS-duckdb` provides typed query plan construction, schema validation, SQL rendering, and cost estimation for embedded analytical queries.
+DuckDB integration layer with query planner wrappers and embedded analytics in Rust
 
 ## Features
 

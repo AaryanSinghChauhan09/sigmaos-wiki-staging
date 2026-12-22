@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-The hosted plugin registry for [SigmaOS](https://sigmaos.org) — `plugins.sigmaos.org`. A Rails control plane serving a crates.io-style static data plane: append-only JSON index + immutable, checksummed tarballs, with registry-native accounts, automated review, and a kill-bit for revoking already-installed plugins.
+Plugin registry — hosted plugin catalog and metadata service (scaffold; implementation pending)
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

@@ -4,7 +4,7 @@
 
 ## Overview
 
-SigmaOS DHCP client — a lightweight DHCP lease management tool with JSON state persistence. Provides add/list/enable/disable/path commands for managing DHCP leases on SigmaOS systems.
+SigmaOS DHCP client — lease management with JSON state persistence
 
 ## Commands
 

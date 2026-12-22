@@ -4,10 +4,7 @@ Altair GUI framework for SigmaOS.
 
 ## Overview
 
-`sigmaos-altair` — Altair GUI framework.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Altair declarative chart specification management for SigmaOS
 
 ## Commands
 

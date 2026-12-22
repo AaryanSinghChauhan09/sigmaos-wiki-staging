@@ -4,10 +4,7 @@ R language for SigmaOS.
 
 ## Overview
 
-`sigmaos-r-lang` — R language.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+R statistical computing environment for SigmaOS
 
 ## Commands
 

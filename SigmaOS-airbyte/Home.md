@@ -4,10 +4,7 @@ Airbyte data integration for SigmaOS.
 
 ## Overview
 
-`sigmaos-airbyte` — Airbyte data integration.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Airbyte ELT connector management for SigmaOS
 
 ## Commands
 

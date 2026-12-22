@@ -12,13 +12,7 @@
 
 ## Overview
 
-SigmaOS component: **pockets** — Debian-style release pockets
-(stable/testing/unstable + updates/security) with apt-style pin
-priorities, per DISTRO_INSPIRATION_PLAN.
-
-- `src/lib.rs` — library implementation
-- `src/main.rs` — CLI entry point
-- `docs/` — architecture, principles, testing, security docs
+Debian-style release pockets — packages in named pockets with apt-style pin priorities
 
 ## See Also
 

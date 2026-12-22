@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component notification-center-plugin — Notification centre plugin (history, do-not-disturb)
+Notification centre plugin (history, do-not-disturb)
 
 ## Build & Test
 ```sh

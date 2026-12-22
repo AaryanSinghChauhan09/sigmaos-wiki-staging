@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component fan-control — Fan Control
+real fan control via hwmon sysfs
 
 ## Build & Test
 ```sh

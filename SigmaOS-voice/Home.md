@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component voice — Voice & speech — speech-dispatcher TTS: say/voices/volume/rate/modules.
+Voice & speech — speech-dispatcher TTS: say/voices/volume/rate/modules.
 
 ## Usage
 ```bash

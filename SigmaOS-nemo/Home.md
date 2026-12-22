@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component nemo — Nemo file manager component for SigmaOS
+Nemo file manager component port
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component hdr-display-support — HDR Display Support
+Display capability inspection.
 
 ## Build & Test
 ```sh

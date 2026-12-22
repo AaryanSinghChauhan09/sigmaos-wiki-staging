@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component toggle — Hardware feature toggles — Wi-Fi/BT/WWAN/airplane via rfkill+nmcli/bluetoothctl.
+Hardware feature toggles — Wi-Fi/BT/WWAN/airplane via rfkill+nmcli/bluetoothctl.
 
 ## Usage
 ```bash

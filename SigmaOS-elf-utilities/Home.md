@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component elf-utilities — ELF Utilities
+ELF header/section/program-header parser
 
 ## Build & Test
 ```sh

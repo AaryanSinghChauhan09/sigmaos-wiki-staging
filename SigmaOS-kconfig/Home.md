@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kconfig — Kconfig language and .config file model (kernel-style)
+kconfig multicall CLI - backend dispatch over system tools
 
 ## Build & Test
 ```sh

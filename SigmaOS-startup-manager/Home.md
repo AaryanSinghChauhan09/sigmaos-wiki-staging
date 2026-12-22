@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Startup Manager component for SigmaOS.
+XDG autostart inventory and audit
 
 ## See Also
 

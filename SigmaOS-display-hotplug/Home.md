@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component display-hotplug — Display Hotplug
+DRM connector enumeration and udev hotplug event parsing.
 
 ## Build & Test
 ```sh

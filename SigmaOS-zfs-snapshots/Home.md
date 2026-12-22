@@ -10,11 +10,7 @@
 
 ## Overview
 
-SigmaOS component: **zfs-snapshots** — ZFS-style dataset snapshots. Datasets hold named snapshots; policies schedule creation (hourly/daily/weekly) and retention (keep N newest). Snapshots are immutable point-in-time records; rollback clones dataset state from a snapshot. Policy/bookkeeping layer — CoW block ops are delegated to sigmaos-zfs-integration.
-
-- `src/lib.rs` — library implementation
-- `src/main.rs` — CLI entry point
-- `docs/` — architecture, principles, testing, security docs
+ZFS-style dataset snapshots with scheduled policies and retention.
 
 ## See Also
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — the shipping Arch-based distribution image

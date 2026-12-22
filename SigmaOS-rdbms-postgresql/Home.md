@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS RDBMS — PostgreSQL integration component**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+PostgreSQL RDBMS integration - connection, query, and schema management
 
 ## See Also
 

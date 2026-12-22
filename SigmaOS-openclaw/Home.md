@@ -4,10 +4,7 @@ OpenClaw for SigmaOS.
 
 ## Overview
 
-`sigmaos-openclaw` — OpenClaw.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+OpenClaw autonomous agent integration for SigmaOS
 
 ## Commands
 

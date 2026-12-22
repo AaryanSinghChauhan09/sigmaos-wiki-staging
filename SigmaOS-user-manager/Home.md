@@ -12,10 +12,7 @@
 
 ## Overview
 
-**User and group management with capability-aware privilege model.**
-
-No hardcoded UIDs. Users are identified by name and assigned UIDs uniquely.
-Group membership is tracked bidirectionally: `user.groups` and `group.members`.
+User and group management with capability-aware privilege model
 
 ## See Also
 

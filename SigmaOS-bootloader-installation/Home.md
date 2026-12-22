@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bootloader-installation — Bootloader Installation
+Bootloader detection and install.
 
 ## Build & Test
 ```sh

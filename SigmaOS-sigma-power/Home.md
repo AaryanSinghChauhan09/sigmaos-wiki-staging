@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component sigma-power — Power profile manager — powerprofilesctl, battery/AC.
+Power management — powerprofilesctl wrapper for platform profiles, battery/AC status, thermal pressure, suspend guidance.
 
 ## Usage
 ```bash

@@ -4,10 +4,7 @@ Compose Multiplatform for SigmaOS.
 
 ## Overview
 
-`sigmaos-compose-multiplatform` — Compose Multiplatform.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Compose Multiplatform declarative UI runtime for SigmaOS
 
 ## Commands
 

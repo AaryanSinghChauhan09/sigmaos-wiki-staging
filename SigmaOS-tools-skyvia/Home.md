@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Skyvia component for SigmaOS.
+Skyvia integration pipeline and mapping model for SigmaOS cloud ETL
 
 ## See Also
 

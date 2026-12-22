@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component logical-volume-snapshotting — Logical Volume Snapshotting
+LVM2 snapshot management.
 
 ## Build & Test
 ```sh

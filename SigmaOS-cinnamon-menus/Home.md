@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cinnamon-menus — Part of SigmaOS multi-repository architecture
+XDG desktop menu file parser and registry - submenu walk, launchable entries
 
 ## Build & Test
 ```sh

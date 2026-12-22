@@ -4,7 +4,7 @@ LangChain integration for SigmaOS - LLM application framework.
 
 ## Overview
 
-SigmaOS LangChain provides a framework for building applications with large language models. Integration with SigmaOS AI and LLM systems.
+LangChain AI framework compatibility layer for SigmaOS
 
 ## Features
 

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Python Ds component for SigmaOS.
+Python notebook cell model and kernel execution bridge for SigmaOS Jupyter-compat
 
 ## See Also
 

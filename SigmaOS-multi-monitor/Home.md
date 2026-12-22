@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component multi-monitor —  multi monitor
+xrandr output/mode inventory
 
 ## Build & Test
 ```sh

@@ -10,7 +10,7 @@
 
 ## Overview
 
-VS Code-compatible editor launcher (code/codium/vscodium/code-oss)
+VS Code-compatible editor launcher — picks code/codium/vscodium/code-oss.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

@@ -10,7 +10,7 @@
 
 ## Overview
 
-VMware Workstation launcher
+VMware Workstation launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

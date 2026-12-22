@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component kernel-ubuntu — Ubuntu kernel meta-component for SigmaOS fallback compatibility.
+Ubuntu kernel meta-component for SigmaOS fallback compatibility.
 
 ## Build & Test
 ```sh

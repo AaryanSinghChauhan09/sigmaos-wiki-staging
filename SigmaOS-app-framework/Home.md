@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component app-framework — Shared library for SigmaOS desktop applications providing widgets, layout primitives, theming, accessibility, and IPC
+Shared library for SigmaOS desktop applications providing widgets, layout primitives, theming, accessibility, and IPC
 
 ## Build & Test
 ```sh

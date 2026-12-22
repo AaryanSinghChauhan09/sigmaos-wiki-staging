@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component apt-listbugs — debian-bugs/apt-listbugs parser: severity-tagged bug entries, tags, at_least/has_serious filters.
+debian-bugs/apt-listbugs parser: severity-tagged bug entries, tags, at_least/has_serious filters.
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dnssec-validation — DNSSEC Validation
+Real DNSSEC validation via `dig`/`delv`.
 
 ## Build & Test
 ```sh

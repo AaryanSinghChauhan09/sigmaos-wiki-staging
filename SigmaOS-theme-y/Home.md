@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Theme Y component for SigmaOS.
+Mint-Y GTK theme
 
 ## See Also
 

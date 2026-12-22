@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cache — Cache manager — ~/.cache/pacman/journal/thumbs size report and --apply-gated cleaning.
+Cache manager — ~/.cache/pacman/journal/thumbs size report and --apply-gated cleaning.
 
 ## Usage
 ```bash

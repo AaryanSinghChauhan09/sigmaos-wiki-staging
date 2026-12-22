@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component chmod — chmod(1)-compatible file mode changer
+chmod — change file mode bits
 
 ## Build & Test
 ```sh

@@ -12,9 +12,7 @@
 
 ## Overview
 
-**SigmaOS NodeGUI — Node.js native Qt desktop GUI framework**
-
-Part of [SigmaOS](https://github.com/AaryanSinghChauhan09/Sigma).
+SigmaOS NodeGUI — Node.js native Qt desktop GUI framework
 
 ## See Also
 

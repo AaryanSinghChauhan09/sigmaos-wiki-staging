@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Try Windows component for SigmaOS.
+Try SigmaOS from Windows (WSL/boot)
 
 ## See Also
 

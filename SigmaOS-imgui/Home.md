@@ -4,10 +4,7 @@ immediate mode GUI for SigmaOS.
 
 ## Overview
 
-`sigmaos-imgui` — immediate mode GUI.
-
-- **Language**: Rust (`#![forbid(unsafe_code)]`)
-- **License**: GPL-3.0-or-later
+Dear ImGui immediate-mode GUI integration for SigmaOS
 
 ## Commands
 

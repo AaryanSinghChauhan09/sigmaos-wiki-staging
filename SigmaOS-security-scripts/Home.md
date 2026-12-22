@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component security-scripts — Security scripts component for SigmaOS
+sudoers security linter
 
 ## Build & Test
 ```sh

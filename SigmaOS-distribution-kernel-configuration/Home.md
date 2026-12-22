@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component distribution-kernel-configuration — Distribution Kernel Configuration
+Kernel .config audit.
 
 ## Build & Test
 ```sh

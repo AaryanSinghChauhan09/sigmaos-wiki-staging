@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS bootloader — Multiboot2 boot header and tag generation. Produces the MB2 header embedded in the kernel image: magic, arch, header length, checksum, and header tags requesting framebuffer, memory map, and module loading. SigmaOS sigma-bootloader - modular Rust crate for the SigmaOS system
+SigmaOS sigma-bootloader - modular Rust crate for the SigmaOS system
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `2`, Stability: `scaffold`)

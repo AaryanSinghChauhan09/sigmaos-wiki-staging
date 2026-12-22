@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component krita — SigmaOS integration for Krita digital painting: default configs, MIME associations, and CLI helpers.
+Krita graphics editor integration for SigmaOS
 
 ## Usage
 ```bash

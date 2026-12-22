@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component clock-global — Global timezone and world clock indicator applet
+Global timezone and world clock indicator applet
 
 ## Build & Test
 ```sh

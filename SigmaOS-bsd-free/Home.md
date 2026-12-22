@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bsd-free — SigmaOS BSD component - Rust implementation
+BSD system persona for SigmaOS
 
 ## Usage
 ```bash

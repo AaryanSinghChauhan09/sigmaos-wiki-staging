@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component hdd — HDD component for SigmaOS
+real disk inventory and health (smartctl/lsblk)
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-A cross-framework UI kit for apps that look and feel like SigmaOS, in any toolkit. It has three parts:
+Cross-framework UI kit for SigmaOS apps — shared design tokens resolved live from the active theme
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component app-store — App store: software manager GUI, search, ratings, one-click install, update notifications
+App store: software manager GUI, search, ratings, one-click install, update notifications
 
 ## Build & Test
 ```sh

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component initramfs-tools — mkinitramfs-style initramfs builder — conf.d parsing, hooks, image naming
+initramfs-tools — Debian mkinitramfs/update-initramfs model
 
 ## Build & Test
 ```sh

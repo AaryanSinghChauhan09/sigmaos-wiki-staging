@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Mirror manager for SigmaOS.
+Mirror speed tester and automatic selector for SigmaOS
 
 ## Commands
 

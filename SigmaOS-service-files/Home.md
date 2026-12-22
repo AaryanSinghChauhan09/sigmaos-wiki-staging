@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component service-files — Service files component for SigmaOS
+systemd unit file management
 
 ## Build & Test
 ```sh

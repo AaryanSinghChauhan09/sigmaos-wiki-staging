@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Network configuration (hosts/resolver) for SigmaOS.
+SigmaOS network configuration for hosts, DNS, and network interfaces
 
 ## Commands
 

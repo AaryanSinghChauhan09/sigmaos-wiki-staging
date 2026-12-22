@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component dos-reactos — SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
+SigmaOS DOS ReactOS - ReactOS DOS subsystem INT 21h compatibility
 
 ## Usage
 ```bash

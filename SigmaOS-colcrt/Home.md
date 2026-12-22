@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component colcrt — colcrt(1)-compatible text filter for output with backspaces/underline emulation
+util-linux colcrt text filter
 
 ## Build & Test
 ```sh

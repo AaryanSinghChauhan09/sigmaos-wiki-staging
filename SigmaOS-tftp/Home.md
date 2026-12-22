@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tftp — TFTP client helper — get/put/list via tftp-hpa.
+TFTP client helper — get/put/list via tftp-hpa.
 
 ## Usage
 ```bash

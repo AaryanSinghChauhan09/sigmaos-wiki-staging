@@ -4,7 +4,7 @@
 
 ## Overview
 
-SigmaOS theme variant for Arch Linux aesthetic. Provides Hyprland and Waybar configurations matching the Arch Linux look and feel.
+SigmaOS visual theme for arch-based systems
 
 ## Component Metadata
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bsd-liberty — SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement
+SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement
 
 ## Usage
 ```bash

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component mangohud — SigmaOS SigmaOS-mangohud component
+mangohud — real-time performance overlay data source for SigmaOS
 
 ## Build & Test
 ```sh

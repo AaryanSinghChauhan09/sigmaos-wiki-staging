@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component bounce-keys — Bounce Keys
+Accessibility filter — bounce keys & slow keys (key debounce/delay) for SigmaOS input
 
 ## Build & Test
 ```sh

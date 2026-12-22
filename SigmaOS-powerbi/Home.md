@@ -10,7 +10,7 @@
 
 ## Overview
 
-Power BI Desktop launcher
+Power BI Desktop launcher.
 
 ## See Also
 - [SigmaOS-menu](../SigmaOS-menu/Home) — application launcher

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS platform — hardware and platform capability detection. Reads /proc, /sys, and os-release to report CPU, memory, GPU hints, init system, and session type. Pure safe reads, no unsafe code. SigmaOS component: **platform**.
+Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release
 
 ## Architecture
 - **Language / Runtime:** `rust` (Tier: `standard`, Stability: `active`)

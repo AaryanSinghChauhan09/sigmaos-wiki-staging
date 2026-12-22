@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component linux-labs — Linux labs integration component for SigmaOS
+kernel self-test & debugging tooling inventory
 
 ## Build & Test
 ```sh

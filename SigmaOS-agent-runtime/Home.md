@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component agent-runtime — Consolidated into [SigmaOS-herdr](../Component-SigmaOS-herdr).
+Scaffold stub — consolidated into SigmaOS-herdr
 
 ## Build & Test
 ```sh

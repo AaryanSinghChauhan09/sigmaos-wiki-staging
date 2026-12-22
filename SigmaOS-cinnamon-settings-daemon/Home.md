@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component cinnamon-settings-daemon — Part of SigmaOS multi-repository architecture
+Cinnamon settings-daemon supervisor - service records, pid tracking, start/stop
 
 ## Build & Test
 ```sh

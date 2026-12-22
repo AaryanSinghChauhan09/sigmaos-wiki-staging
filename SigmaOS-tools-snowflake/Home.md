@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Tools Snowflake component for SigmaOS.
+Snowflake Virtual Warehouse Router & Credit Calculator for SigmaOS
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component signstar — SigmaOS signstar component (Arch Linux inspired) (upstream: archlinux/signstar)
+GPG-backed signing backend
 
 ## Build & Test
 ```sh
