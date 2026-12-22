@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CLI for sigmaos-platform |
+| `description` | Hardware and platform capability detection — CPU, memory, GPU hints, init system, and session type via /proc, /sys, os-release |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-platform |
 | `engine` | hardware |
 | `category` | Hardware |

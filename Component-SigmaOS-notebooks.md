@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-notebooks — Notebooks for SigmaOS |
+| `description` | Jupyter notebook (.ipynb) handling — parses notebook JSON into structured cells; includes a Jupyter launcher |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-notebooks |
 | `engine` | office |
 | `category` | Office |

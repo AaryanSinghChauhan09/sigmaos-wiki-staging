@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ml-dl — linear regression CLI |
+| `description` | Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ml-dl |
 | `engine` | scientific |
 | `category` | Science |

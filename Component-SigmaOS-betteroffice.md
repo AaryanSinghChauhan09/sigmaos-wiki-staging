@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | BetterOffice office suite compatibility layer for SigmaOS with document, spreadsheet, and presentation management |
+| `description` | Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice |
 | `engine` | Rust |
 | `category` | Office |

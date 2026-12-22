@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | RDBMS compatibility layer for SigmaOS with database management and query execution |
+| `description` | Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms |
 | `engine` | Rust |
 | `category` | Database |

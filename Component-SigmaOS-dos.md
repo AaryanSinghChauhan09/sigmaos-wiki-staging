@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-dos CLI — inspect a DOS executable |
+| `description` | PC-DOS/MS-DOS/FreeDOS compatibility layer — parses MZ .EXE and raw .COM executables into structured metadata |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dos |
 | `engine` | compatibility |
 | `category` | Compatibility |

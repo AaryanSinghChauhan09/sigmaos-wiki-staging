@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS data wrangling / ETL pipeline engine (JSON/CSV transforms). |
+| `description` | ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

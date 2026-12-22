@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CLI for sigmaos-app-env |
+| `description` | Application runtime environment manager — sandboxed app profiles (env vars, filesystem mounts, network access, resource hints) that generate launch commands |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-env |
 | `engine` | messaging |
 | `category` | Messaging |

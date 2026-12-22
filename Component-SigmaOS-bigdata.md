@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CLI for sigmaos-bigdata |
+| `description` | Distributed data processing primitives — partitioning strategies, job tracking, and dataset statistics with a JSON-backed job store |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bigdata |
 | `engine` | data_engineering |
 | `category` | Big Data |

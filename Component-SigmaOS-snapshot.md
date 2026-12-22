@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for GNOME Snapshot: package management, config deployment, and CLI helpers. |
+| `description` | Btrfs system snapshot and rollback controller — create, list, restore, delete, diff, and clean snapshots with pacman hook integration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-snapshot |
 | `engine` | app_integration |
 | `category` | Applications |

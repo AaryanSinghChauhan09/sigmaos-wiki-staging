@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CLI for sigmaos-bi-analytics |
+| `description` | Business intelligence metrics and dashboards — count/sum/avg/min/max/group-by aggregations over JSON record datasets |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bi-analytics |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

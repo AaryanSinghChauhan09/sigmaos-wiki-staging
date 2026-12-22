@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | CLI for sigmaos-craft |
+| `description` | Crafting system — item registry, recipes (ingredient to output), inventory management with atomic state persistence |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft |
 | `engine` | craft_core |
 | `category` | Creative |
