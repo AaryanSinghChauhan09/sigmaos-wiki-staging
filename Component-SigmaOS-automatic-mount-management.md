@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Automatic Mount Management |
+| `description` | block-device mount automation via `udisksctl` and `lsblk`. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-automatic-mount-management |
 | `engine` | filesystem |
 | `category` | Filesystem |

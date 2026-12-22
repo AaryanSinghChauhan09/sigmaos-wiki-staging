@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Application Permission Management |
+| `description` | Application permission management — Flatpak permission inspection and control |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-application-permission-management |
 | `engine` | deployment |
 | `category` | Deployment |

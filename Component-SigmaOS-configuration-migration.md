@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Configuration Migration |
+| `description` | config format migration planner. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-migration |
 | `engine` | installer |
 | `category` | Installer |

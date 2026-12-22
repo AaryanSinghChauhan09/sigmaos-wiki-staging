@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Differential Backup |
+| `description` | full + differential snapshots. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-differential-backup |
 | `engine` | backup |
 | `category` | Backup |

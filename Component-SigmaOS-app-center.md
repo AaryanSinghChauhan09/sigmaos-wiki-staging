@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Curated Application Discovery & Store GUI |
+| `description` | Consolidated into SigmaOS-app-store2 — curated application discovery & store GUI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-center |
 | `engine` | app_store |
 | `category` | Applications |

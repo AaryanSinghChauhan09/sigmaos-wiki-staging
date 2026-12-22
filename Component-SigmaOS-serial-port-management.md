@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Serial Port Management |
+| `description` | UART/serial device inventory. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-serial-port-management |
 | `engine` | printing |
 | `category` | Printing |

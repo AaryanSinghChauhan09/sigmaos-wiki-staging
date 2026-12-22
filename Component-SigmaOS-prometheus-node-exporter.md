@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Prometheus exposition parser + collector registry model |
+| `description` | Prometheus node_exporter metrics endpoint — backend-dispatch library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-prometheus-node-exporter |
 | `engine` | observability |
 | `category` | Observability |

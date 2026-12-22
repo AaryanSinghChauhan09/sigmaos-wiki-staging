@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Community Contribution System |
+| `description` | Community contribution system — contributor attribution and recognition |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-community-contribution-system |
 | `engine` | distribution |
 | `category` | Distribution |

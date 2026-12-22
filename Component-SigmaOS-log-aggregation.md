@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Log Aggregation |
+| `description` | journal log aggregation and analysis. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-log-aggregation |
 | `engine` | observability |
 | `category` | Observability |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Incremental Backup |
+| `description` | manifest-driven incremental snapshots. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-incremental-backup |
 | `engine` | backup |
 | `category` | Backup |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Camera Application |
+| `description` | V4L2 camera backend. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-camera-application |
 | `engine` | desktop_applications |
 | `category` | Desktop Applications |

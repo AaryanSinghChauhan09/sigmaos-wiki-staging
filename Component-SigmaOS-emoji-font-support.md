@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Emoji Font Support |
+| `description` | color emoji font detection. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emoji-font-support |
 | `engine` | localization |
 | `category` | Localization |

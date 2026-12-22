@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System Performance Profiling |
+| `description` | cumulative resource profiling. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-performance-profiling |
 | `engine` | observability |
 | `category` | Observability |

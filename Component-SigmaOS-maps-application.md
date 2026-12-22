@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Maps Application |
+| `description` | Maps application — geospatial data and location-services client |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-maps-application |
 | `engine` | desktop_applications |
 | `category` | Desktop Applications |

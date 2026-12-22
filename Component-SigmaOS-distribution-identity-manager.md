@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Distribution Identity Manager |
+| `description` | OS & machine identity. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distribution-identity-manager |
 | `engine` | distribution |
 | `category` | Distribution |

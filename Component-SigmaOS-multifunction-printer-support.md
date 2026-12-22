@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Multifunction Printer Support |
+| `description` | real MFP detection. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-multifunction-printer-support |
 | `engine` | printing |
 | `category` | Printing |

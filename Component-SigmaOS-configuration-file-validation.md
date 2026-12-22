@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Configuration File Validation |
+| `description` | config syntax validator. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-configuration-file-validation |
 | `engine` | declarative_config |
 | `category` | Declarative Config |

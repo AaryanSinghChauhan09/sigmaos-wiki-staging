@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dependency Version Solver |
+| `description` | Dependency version solver — Debian version comparison and constraint solving |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-version-solver |
 | `engine` | package_infra |
 | `category` | Package Infrastructure |

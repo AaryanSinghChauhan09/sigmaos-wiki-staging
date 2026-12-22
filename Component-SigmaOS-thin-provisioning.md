@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | LVM thin-provisioning model — sparse chunk mapping, thin IDs |
+| `description` | Thin provisioning — backend-dispatch library for SigmaOS storage components |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-thin-provisioning |
 | `engine` | filesystem |
 | `category` | Filesystem |

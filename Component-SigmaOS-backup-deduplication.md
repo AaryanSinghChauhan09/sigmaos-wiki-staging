@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Backup Deduplication |
+| `description` | Backup deduplication — content-defined chunking and duplicate elimination |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-backup-deduplication |
 | `engine` | backup |
 | `category` | Backup |

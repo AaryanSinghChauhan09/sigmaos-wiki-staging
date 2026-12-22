@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dependency Conflict Resolver |
+| `description` | apt dependency analysis. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-conflict-resolver |
 | `engine` | package_infra |
 | `category` | Package Infrastructure |

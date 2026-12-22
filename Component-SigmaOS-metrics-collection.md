@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Metrics collection manager model plus backend dispatch |
+| `description` | Metrics collection — backend-dispatch library for SigmaOS observability components |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-metrics-collection |
 | `engine` | observability |
 | `category` | Observability |

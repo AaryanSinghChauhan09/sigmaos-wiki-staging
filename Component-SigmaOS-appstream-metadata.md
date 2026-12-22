@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | AppStream Metadata |
+| `description` | AppStream metainfo validation and component metadata indexing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-appstream-metadata |
 | `engine` | deployment |
 | `category` | Deployment |

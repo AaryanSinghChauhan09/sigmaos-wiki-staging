@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Unattended-install answer-file model plus backend dispatch |
+| `description` | Automated installation — unattended-install answer-file model plus preflight checks |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-automated-installation |
 | `engine` | cloud |
 | `category` | Cloud |

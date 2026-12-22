@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Extended Verification Module |
+| `description` | LSM/integrity inspection. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-extended-verification-module |
 | `engine` | security |
 | `category` | Security |

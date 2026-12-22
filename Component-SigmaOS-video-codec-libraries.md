@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Codec registry — fourcc/RFC6381/ffmpeg tags, stream probing |
+| `description` | Video codec libraries — backend-dispatch library for SigmaOS codec components |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-video-codec-libraries |
 | `engine` | multimedia |
 | `category` | Multimedia |

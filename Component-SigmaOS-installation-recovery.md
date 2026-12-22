@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Boot-entry inventory and recovery detection plus backend dispatch |
+| `description` | Installation recovery — boot-entry inventory and recovery detection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-installation-recovery |
 | `engine` | installer |
 | `category` | Installer |

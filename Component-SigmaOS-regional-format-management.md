@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Locale & regional format audit plus backend dispatch |
+| `description` | locale & regional format audit. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-regional-format-management |
 | `engine` | localization |
 | `category` | Localization |

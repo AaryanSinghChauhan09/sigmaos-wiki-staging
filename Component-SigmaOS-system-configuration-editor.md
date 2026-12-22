@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System Configuration Editor |
+| `description` | System configuration editor — structured config file editing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-configuration-editor |
 | `engine` | system_utilities |
 | `category` | System Utilities |

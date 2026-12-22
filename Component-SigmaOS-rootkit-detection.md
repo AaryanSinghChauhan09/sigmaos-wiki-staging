@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | chkrootkit/rkhunter-style integrity checks plus backend dispatch |
+| `description` | Rootkit detection — chkrootkit/rkhunter-style integrity checks |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rootkit-detection |
 | `engine` | security |
 | `category` | Security |

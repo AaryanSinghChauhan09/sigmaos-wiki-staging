@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Environment Reproducibility |
+| `description` | environment fingerprinting. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-environment-reproducibility |
 | `engine` | declarative_config |
 | `category` | Declarative Config |

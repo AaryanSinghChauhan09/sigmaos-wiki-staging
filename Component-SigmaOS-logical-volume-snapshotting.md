@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Logical Volume Snapshotting |
+| `description` | LVM2 snapshot management. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logical-volume-snapshotting |
 | `engine` | filesystem |
 | `category` | Filesystem |

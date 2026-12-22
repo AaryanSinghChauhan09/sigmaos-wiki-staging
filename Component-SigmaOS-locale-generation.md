@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Locale Generation |
+| `description` | real locale.gen management. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-locale-generation |
 | `engine` | localization |
 | `category` | Localization |

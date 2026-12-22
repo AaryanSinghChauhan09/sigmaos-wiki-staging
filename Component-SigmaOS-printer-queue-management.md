@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Printer Queue Management |
+| `description` | CUPS print-queue administration. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-printer-queue-management |
 | `engine` | printing |
 | `category` | Printing |

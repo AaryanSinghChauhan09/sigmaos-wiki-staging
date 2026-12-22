@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Default Application Manager |
+| `description` | MIME default-app registry. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-default-application-manager |
 | `engine` | deployment |
 | `category` | Deployment |
