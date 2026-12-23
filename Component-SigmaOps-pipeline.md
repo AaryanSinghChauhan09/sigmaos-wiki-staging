@@ -17,6 +17,7 @@ The linked component repository owns implementation details; this page records i
 | `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
+| `status` | archived |
 
 ## Dependencies
 
