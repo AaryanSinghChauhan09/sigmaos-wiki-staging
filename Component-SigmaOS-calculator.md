@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Calculator utility for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
+| `description` | Safe arithmetic expression evaluator for SigmaOS — CLI one-shot + stdin REPL, 18 functions, 3 constants |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-calculator |
 | `engine` | calc |
 | `category` | Utilities |

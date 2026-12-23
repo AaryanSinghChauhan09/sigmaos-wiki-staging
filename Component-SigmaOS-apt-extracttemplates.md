@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | debconf Templates index parser: Template/Description/md5/Type/Section fields, by_package + by_name lookup. |
+| `description` | apt-extracttemplates(1)-compatible .deb template/config extractor for debconf; faithful port of the APT 2.8.4 tool. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-extracttemplates |
 | `engine` | package_manager |
 | `category` | Package Management |

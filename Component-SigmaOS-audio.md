@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Audio stack component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
+| `description` | Audio control for SigmaOS — pactl/wpctl-style CLI over PipeWire/PulseAudio: sink/source listing, volume, mute, default-device routing, server info |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-audio |
 | `engine` | audio_tuner |
 | `category` | System Services |

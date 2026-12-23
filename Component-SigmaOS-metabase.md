@@ -16,6 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | app_integration |
 | `category` | Data Tools |
 | `language` | unknown |
+| `visibility` | public |
 
 ## Dependencies
 

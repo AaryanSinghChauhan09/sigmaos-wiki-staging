@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-chromium4](https://github.com/AaryanSinghChauhan09/SigmaOS-chromium4)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-chromium4` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 
@@ -16,6 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | component |
 | `category` | Browser |
 | `language` | rust |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies

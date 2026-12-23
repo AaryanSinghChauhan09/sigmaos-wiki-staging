@@ -16,6 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | app_integration |
 | `category` | AI Tool |
 | `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 

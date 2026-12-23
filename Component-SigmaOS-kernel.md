@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
+| `description` | Kernel interface for SigmaOS userspace — read-only inspection: release/version, boot cmdline, loaded modules, sysctl params, feature probes (namespaces, cgroups, eBPF, io_uring, LSM) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel |
 | `engine` | kernel_core |
 | `category` | System Services |

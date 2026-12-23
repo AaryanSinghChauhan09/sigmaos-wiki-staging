@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-glibc-compat](https://github.com/AaryanSinghChauhan09/SigmaOS-glibc-compat)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-glibc-compat` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 
@@ -16,6 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | component |
 | `category` | Libraries |
 | `language` | rust |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies

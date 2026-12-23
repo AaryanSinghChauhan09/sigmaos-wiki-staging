@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Clipboard manager component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
+| `description` | Clipboard manager for SigmaOS — get/set/history/watch over the system clipboard with persistent capped history |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-clipboard |
 | `engine` | sysadmin |
 | `category` | System Services |

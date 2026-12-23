@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Bluetooth component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
+| `description` | Bluetooth control CLI for SigmaOS over org.bluez D-Bus — devices/info/power/pairable/discoverable/scan/pair/connect/disconnect/remove |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth |
 | `engine` | bluetooth |
 | `category` | Drivers & Hardware |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | dpkg-scanpackages/dpkg-scanbinaries: Packages/Sources index generation |
+| `description` | .deb control extraction and deb822 parsing; delegates Packages/Sources index generation to dpkg-scanpackages/dpkg-scansources |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan |
 | `engine` | packaging |
 | `category` | System |

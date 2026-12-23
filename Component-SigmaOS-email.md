@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Email/mail component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
+| `description` | Local mail reader for SigmaOS — maildir + mbox list/read/count with MIME text/plain extraction (QP + base64) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-email |
 | `engine` | messaging |
 | `category` | Messaging |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Credential/keyring component for SigmaOS (security & identity domain) |
+| `description` | Credential store CLI for SigmaOS over the freedesktop Secret Service — store/get/list/delete with secret-tool-style attributes |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-keyring |
 | `engine` | user_management |
 | `category` | User Management |

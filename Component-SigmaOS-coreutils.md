@@ -11,11 +11,12 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Core utilities component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
+| `description` | Core utilities suite dispatcher for SigmaOS — busybox-style multicall resolving sigmaos-<applet> binaries on PATH |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-coreutils |
 | `engine` | component |
 | `category` | Utilities |
 | `language` | rust |
+| `visibility` | public |
 
 ## Dependencies
 

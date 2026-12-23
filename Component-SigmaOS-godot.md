@@ -16,6 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | app_integration |
 | `category` | Game Development |
 | `language` | shell |
+| `visibility` | public |
 
 ## Dependencies
 

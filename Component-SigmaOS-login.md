@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Login/session component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
+| `description` | Console login/authentication for SigmaOS — crypt(3) password verification (sha512crypt/md5crypt, pure Rust), /etc/passwd+/etc/shadow lookup, login-shell spawn |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-login |
 | `engine` | user_management |
 | `category` | User Management |

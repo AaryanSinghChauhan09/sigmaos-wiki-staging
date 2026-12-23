@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-haiku-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-haiku-kernel)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-haiku-kernel` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 
@@ -16,6 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | component |
 | `category` | Kernel |
 | `language` | rust |
+| `visibility` | public |
 | `status` | planned |
 
 ## Dependencies
