@@ -5,7 +5,7 @@
 > sweeps, then breadth). Each item names the owning repo and the
 > verification command — pick the top unchecked item and work it.
 >
-> Last refreshed: 2026-12-21. Regenerate rather than append; mark items
+> Last refreshed: 2026-12-23. Regenerate rather than append; mark items
 > done by deleting them and noting the evidence in `Development-Log`.
 
 ## How to use this page
@@ -30,12 +30,15 @@ The Debian edition is the next shippable artifact. Gate order follows
 - [x] **ISO installer e2e green** — PASSED 2026-12-21, run 50739144257
       (`debian-installer-e2e` workflow_dispatch on `main`, 38m):
       unattended install → filesystem verify → installed-system boot.
-- [ ] **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos`
-      + `-security` via reprepro with GPG-signed `InRelease`, served over
-      HTTPS and referenced by `SIGMAOS_DEB_REPO_URL`.
-- [ ] **GPG custody + reproducibility** — release/signing keys held by
-      maintainers (not CI secrets alone); reproducible double-build
-      SHA-256 match verified.
+- [~] **Overlay repo live** — `SigmaOS-pkgs-deb` publishes `trixie-sigmaos`
+      via reprepro to GitHub Pages
+      (`https://aaryansinghchauhan09.github.io/SigmaOS-pkgs-deb/`, verified
+      apt-consumable, run `51041204229`); `SIGMAOS_DEB_REPO_URL` set.
+      Remaining: GPG-signed `InRelease` once key custody lands.
+- [ ] **GPG custody** — release/signing keys held by maintainers (not CI
+      secrets alone). Runbook: `SigmaOS-pkgs-deb/wiki/pkgs-deb_Wiki.md`.
+      ~~reproducible double-build SHA-256 match~~ — VERIFIED 2026-12-22,
+      run `51010218156` byte-identical.
 - [ ] **`.deb` lintian sweep stays green** — every `scripts/build-deb.sh`
       repo passes lintian (changelog, conffiles, stripped binaries,
       copyright `License-Reference`). Fleet sweep done 2026-12; keep it
@@ -58,7 +61,7 @@ binaries. Reusable ports already exist for `Dpkg::Control`/`Deps`/
 `Checksums`/`File::Find`/perl-`$!` semantics across the verified set —
 copy the patterns, don't reinvent.
 
-**Verified vs upstream (21 components, byte-identical differential
+**Verified vs upstream (22 components, byte-identical differential
 harnesses):**
 
 | Component | Reference | Scenarios |
@@ -86,6 +89,11 @@ harnesses):**
 | dpkg-statoverride | dpkg-statoverride | verified |
 | dpkg-trigger | dpkg-trigger | verified |
 | dpkg-vendor | dpkg-vendor | 37/37 |
+| apt-config | apt-config 2.8.4 | ~90 scenarios byte-identical |
+| apt-extracttemplates | apt-extracttemplates 2.8.4 | ~30 scenarios byte-identical |
+| dpkg-parsechangelog | dpkg-parsechangelog 1.22.6 | 14,088 comparisons byte-identical |
+| dpkg-query | dpkg-query 1.22.6 | 496/504 (only --version branding) |
+| dpkg-source | dpkg-source 1.22.6 | 26/27 CLI + byte-identical -b/-x artifacts |
 
 **Remaining queue** (pick in this order — smallest/most self-contained
 first; reuse sibling port patterns):
@@ -95,21 +103,27 @@ first; reuse sibling port patterns):
 - [ ] `SigmaOS-dpkg-md5sums` — same, no installed reference; may need
       `dpkg-genchanges`-era fixtures.
 - [ ] `SigmaOS-dpkg-shlibs` — no installed reference.
-- [ ] `SigmaOS-dpkg-source` — 872 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-scan` — 884 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-parsechangelog` — 3776 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-query` — 5227 LOC exists; needs pass (largest).
-- [ ] `SigmaOS-dpkg-shlibdeps` — 2443 LOC exists; needs pass.
-- [ ] `SigmaOS-dpkg-genbuildinfo` — 2774 LOC exists; needs pass.
+- [x] `SigmaOS-dpkg-source` — DONE 2026-12-23: faithful port of
+      dpkg-source 1.22.6 (full module chain + perl `$!`/`$?`/`$@`
+      exit-status model); 26/27 CLI scenarios byte-identical (sole diff
+      = tempfile-name readdir nondeterminism), `-b` artifacts
+      byte-identical for 1.0/3.0-native/3.0-quilt, `-x` .dsc trees+streams
+      identical.
+- [x] `SigmaOS-dpkg-scan` — DONE 2026-12-23: delegates to the verified `dpkg-scanpackages`/`dpkg-scansources` ports; native `.deb` control library retained for `dpkg-name`/`dpkg-vendor`.
+- [x] `SigmaOS-dpkg-parsechangelog` — DONE 2026-12-23: 14,088 comparisons byte-identical vs dpkg-parsechangelog 1.22.6 (2,348 real changelogs x 6 option sets) + edge cases; known edges: `--distribution` SigmaOS extension, non-UTF-8 body passthrough.
+- [x] `SigmaOS-dpkg-query` — DONE: 496/504 differential vs dpkg-query 1.22.6, sole diffs intentional `--version` branding (verified 2026-12-23).
+- [x] `SigmaOS-dpkg-shlibdeps` — DONE 2026-12-23: re-verified vs dpkg-shlibdeps 1.22.6 on synthetic ELF+shlibs fixtures; joined-option scenarios byte-identical; edges: --version branding, -v stream interleave, perl-hash order.
+- [x] `SigmaOS-dpkg-genbuildinfo` — DONE 2026-12-23: re-verified vs dpkg-genbuildinfo 1.22.6 on synthetic build tree; all scenarios byte-identical incl. full .buildinfo; fixed eval-N diag + empty -c/-u edges.
 
 **apt family audit (2026-12-21 sweep)** — 26 `SigmaOS-apt-*`/`SigmaOS-aptdaemon`
-repos exist (365–3,652 src LOC each, all with unit tests). None has an
-upstream differential harness yet — `apt-cacher` and `apt-rdepends` ship
-the only harness-like test dirs. `apt-sortpkgs` (3,652 LOC) and `apt`
-(1,310 LOC) are the largest/most complete ports. Next step: pick the
-apt tools that shadow real Debian binaries (`apt-get`, `apt-cache`,
-`apt-mark`, `apt-sortpkgs`) and build byte-identical differential
-harnesses against the installed tools, reusing the dpkg port patterns.
+repos exist (365–3,652 src LOC each, all with unit tests). `apt-config`
+(~90 scenarios) and `apt-extracttemplates` (~30 scenarios) are now
+differential-verified byte-identical vs apt 2.8.4, and `apt-sortpkgs`
+ships its own harness; `apt-cacher` and `apt-rdepends` have harness-like
+test dirs. `apt` (1,310 LOC) and `apt-sortpkgs` (3,652 LOC) are the
+largest ports. Next step: `apt-get`, `apt-cache`, `apt-mark`,
+`aptitude`-class tools — build byte-identical differential harnesses
+against the installed tools, reusing the dpkg/apt port patterns.
 
 ## P2 — Fleet breadth
 
