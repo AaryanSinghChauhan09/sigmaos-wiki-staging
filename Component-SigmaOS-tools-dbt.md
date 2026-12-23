@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools dbt - DAG compiler and model topological sorter |
+| `description` | DAG compiler and model topological sorter |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-dbt |
 | `engine` | component |
 | `category` | Components |

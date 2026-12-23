@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-dbt — SigmaOS Tools dbt - DAG compiler and model topological sorter
+SigmaOS component tools-dbt — DAG compiler and model topological sorter
 
 ## Build & Test
 ```sh

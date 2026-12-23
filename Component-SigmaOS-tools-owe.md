@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools Owe - Hyprland live wallpaper engine |
+| `description` | Hyprland live wallpaper engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-owe |
 | `engine` | component |
 | `category` | Components |

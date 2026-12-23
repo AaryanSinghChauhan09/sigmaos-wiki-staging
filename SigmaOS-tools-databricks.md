@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-databricks — SigmaOS Tools Databricks - Interactive notebook cell execution environment
+SigmaOS component tools-databricks — Interactive notebook cell execution environment
 
 ## Build & Test
 ```sh

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools omacalc - Desktop calculator engine (AaryanSinghChauhan09/omacalc parity) |
+| `description` | Desktop calculator engine (AaryanSinghChauhan09/omacalc parity) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-calc |
 | `engine` | component |
 | `category` | Components |

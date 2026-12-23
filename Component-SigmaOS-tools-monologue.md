@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools Monologue - Webcam & Audio recording engine with timeline trimming |
+| `description` | Webcam & Audio recording engine with timeline trimming |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-monologue |
 | `engine` | component |
 | `category` | Components |

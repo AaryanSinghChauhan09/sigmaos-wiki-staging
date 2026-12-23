@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS Tools folio - Fast native file manager (AaryanSinghChauhan09/folio parity)
+Fast native file manager (AaryanSinghChauhan09/folio parity)
 
 ## See Also
 

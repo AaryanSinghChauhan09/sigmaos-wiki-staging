@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools ttfx - Terminal text animation effects (AaryanSinghChauhan09/ttfx parity) |
+| `description` | Terminal text animation effects (AaryanSinghChauhan09/ttfx parity) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-ttfx |
 | `engine` | component |
 | `category` | Components |

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS Tools Monologue - Webcam & Audio recording engine with timeline trimming
+Webcam & Audio recording engine with timeline trimming
 
 ## See Also
 

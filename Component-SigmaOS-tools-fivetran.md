@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools Fivetran - Connector schema validation and sync engine |
+| `description` | Connector schema validation and sync engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-fivetran |
 | `engine` | component |
 | `category` | Components |

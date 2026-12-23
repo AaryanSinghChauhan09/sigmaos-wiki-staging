@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools Airbyte - ELT data pipeline connector engine |
+| `description` | ELT data pipeline connector engine |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-airbyte |
 | `engine` | component |
 | `category` | Components |

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS component tools-fivetran — SigmaOS Tools Fivetran - Connector schema validation and sync engine
+SigmaOS component tools-fivetran — Connector schema validation and sync engine
 
 ## Build & Test
 ```sh

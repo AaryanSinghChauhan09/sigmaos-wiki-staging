@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tools Plain - Configuration file text editor |
+| `description` | Configuration file text editor |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools-plain |
 | `engine` | component |
 | `category` | Components |

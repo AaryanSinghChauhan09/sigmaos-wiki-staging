@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS Tools Airbyte - ELT data pipeline connector engine
+ELT data pipeline connector engine
 
 ## See Also
 

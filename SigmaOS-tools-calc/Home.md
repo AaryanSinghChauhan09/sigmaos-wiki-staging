@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS Tools omacalc - Desktop calculator engine (AaryanSinghChauhan09/omacalc parity)
+Desktop calculator engine (AaryanSinghChauhan09/omacalc parity)
 
 ## See Also
 

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS Tools BigQuery - Columnar SQL query planner and cost estimator
+Columnar SQL query planner and cost estimator
 
 ## See Also
 
