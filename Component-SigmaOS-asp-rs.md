@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | None integration for SigmaOS |
+| `description` | asp-rs ASP runtime component for SigmaOS (Rust) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-asp-rs |
 | `engine` | component |
 | `category` | Components |
