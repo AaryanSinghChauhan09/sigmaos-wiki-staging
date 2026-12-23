@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-xfsprogs — allowlisted xfsprogs tool wrapper for SigmaOS |
+| `description` | Allowlisted xfsprogs tool wrapper for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xfsprogs |
 | `engine` | component |
 | `category` | Components |

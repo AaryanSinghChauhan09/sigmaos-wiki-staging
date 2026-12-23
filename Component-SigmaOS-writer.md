@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-writer CLI — front-end over the `SigmaOS_writer` integration library |
+| `description` | Front-end over the `SigmaOS_writer` integration library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-writer |
 | `engine` | office |
 | `category` | Office |

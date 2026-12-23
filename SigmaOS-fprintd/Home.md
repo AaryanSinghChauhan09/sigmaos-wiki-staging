@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-sigmaos-fprintd — fingerprint service CLI (fprintd-style)
+Fingerprint service CLI (fprintd-style)
 
 ## Build & Test
 ```sh

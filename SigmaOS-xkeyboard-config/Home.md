@@ -4,7 +4,7 @@ X11 keyboard layout control for SigmaOS.
 
 ## Overview
 
-sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap
+X11 keyboard layout control via setxkbmap
 
 ## Commands
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-emacs-config-file — INI config file CLI
+INI config file CLI
 
 ## Build & Test
 ```sh

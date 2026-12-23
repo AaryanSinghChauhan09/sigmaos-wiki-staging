@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-system-tools — system maintenance toolkit
+System maintenance toolkit
 
 ## See Also
 

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-main is a component of the SigmaOS operating system
+Central connector repo for the SigmaOS component fleet — registry, hub tooling, and fleet coordination.
 
 ## See Also
 

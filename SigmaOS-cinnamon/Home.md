@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-cinnamon — asset registry CLI
+Asset registry CLI
 
 ## Build & Test
 ```sh

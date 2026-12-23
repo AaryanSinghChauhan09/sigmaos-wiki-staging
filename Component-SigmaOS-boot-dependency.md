@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | boot-dependency — boot-path dependency audit |
+| `description` | Boot-path dependency audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-boot-dependency |
 | `engine` | boot |
 | `category` | Boot |

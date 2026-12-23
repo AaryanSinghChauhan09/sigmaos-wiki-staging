@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-screenshot — Applications component for SigmaOS, inspired by Debian flameshot.
+Applications component for SigmaOS, inspired by Debian flameshot.
 
 ## Architecture
 - **Language / Runtime:** `multi-language` (Tier: `standard`, Stability: `active`)

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-iwd — Networking component for SigmaOS, inspired by Debian iwd. |
+| `description` | Networking component for SigmaOS, inspired by Debian iwd. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iwd |
 | `engine` | networking |
 | `category` | Networking |

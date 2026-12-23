@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-irqbalance — IRQ balancing CLI over real `/proc` data |
+| `description` | IRQ balancing CLI over real `/proc` data |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-irqbalance |
 | `engine` | component |
 | `category` | Components |

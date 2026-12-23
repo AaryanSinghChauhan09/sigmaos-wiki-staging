@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-fallback-boot — boot counting and fallback entry selection
+Boot counting and fallback entry selection
 
 ## Build & Test
 ```sh

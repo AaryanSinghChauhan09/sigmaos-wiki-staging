@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | cinnamon — asset registry CLI |
+| `description` | Asset registry CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cinnamon |
 | `engine` | desktop_env |
 | `category` | Desktop/UI |

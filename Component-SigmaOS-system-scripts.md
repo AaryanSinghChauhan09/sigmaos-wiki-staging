@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | system-scripts — script inventory and hygiene audit |
+| `description` | Script inventory and hygiene audit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-scripts |
 | `engine` | system_core |
 | `category` | System Services |

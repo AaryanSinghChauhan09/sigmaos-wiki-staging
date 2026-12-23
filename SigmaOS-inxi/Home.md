@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-sigmaos-inxi — system information reporter (inxi-style)
+System information reporter (inxi-style)
 
 ## Build & Test
 ```sh

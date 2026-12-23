@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | system-services — SysV init script catalog and status |
+| `description` | SysV init script catalog and status |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-services |
 | `engine` | system_core |
 | `category` | System Services |

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-mesa-utils — GPU/OpenGL/Vulkan information tools
+GPU/OpenGL/Vulkan information tools
 
 ## Build & Test
 ```sh

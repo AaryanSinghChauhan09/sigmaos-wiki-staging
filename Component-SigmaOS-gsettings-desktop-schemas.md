@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-gsettings-desktop-schemas — gschema.xml + INI tool |
+| `description` | Gschema.xml + INI tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gsettings-desktop-schemas |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library |
+| `description` | Front-end over the `SigmaOS_base` integration library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-base |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-system-configs-backup — tar-based system config backup CLI |
+| `description` | Tar-based system config backup CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-configs-backup |
 | `engine` | config_backup |
 | `category` | Utilities |

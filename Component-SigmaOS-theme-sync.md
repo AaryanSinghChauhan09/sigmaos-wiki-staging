@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-theme-sync — Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks. |
+| `description` | Desktop/UI component for SigmaOS, inspired by Debian GNOME Tweaks. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-sync |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |

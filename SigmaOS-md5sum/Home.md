@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-md5sum — compute MD5 message digest
+Compute MD5 message digest
 
 ## Build & Test
 ```sh

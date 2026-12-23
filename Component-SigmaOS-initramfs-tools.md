@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | initramfs-tools — Debian mkinitramfs/update-initramfs model |
+| `description` | Debian mkinitramfs/update-initramfs model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs-tools |
 | `engine` | boot |
 | `category` | Boot |

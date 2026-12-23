@@ -4,7 +4,7 @@ cargo workspace manager for SigmaOS.
 
 ## Overview
 
-SigmaOS-workspace — Cargo workspace consolidation for core components.
+Cargo workspace consolidation for core components.
 
 ## Commands
 

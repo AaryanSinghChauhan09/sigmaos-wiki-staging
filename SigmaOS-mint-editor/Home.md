@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-mint-editor — multicall CLI over system backend(s)
+Multicall CLI over system backend(s)
 
 ## Build & Test
 ```sh

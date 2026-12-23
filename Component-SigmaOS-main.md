@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-main is a component of the SigmaOS operating system |
+| `description` | Central connector repo for the SigmaOS component fleet — registry, hub tooling, and fleet coordination. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-main |
 | `engine` | os_root |
 | `category` | System Services |

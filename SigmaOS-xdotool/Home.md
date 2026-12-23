@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-sigmaos-xdotool — CLI wrapper around xdotool for SigmaOS
+CLI wrapper around xdotool for SigmaOS
 
 ## Commands
 

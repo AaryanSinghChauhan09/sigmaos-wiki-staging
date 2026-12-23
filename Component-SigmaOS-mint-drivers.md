@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-mint-drivers — hardware driver matcher & install planner CLI |
+| `description` | Hardware driver matcher & install planner CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drivers |
 | `engine` | storage |
 | `category` | Storage |

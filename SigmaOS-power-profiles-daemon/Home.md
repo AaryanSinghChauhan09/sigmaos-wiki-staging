@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-power-profiles-daemon — power profile CLI
+Power profile CLI
 
 ## Build & Test
 ```sh

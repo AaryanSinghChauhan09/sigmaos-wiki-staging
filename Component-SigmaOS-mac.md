@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mac — multicall CLI over system backend(s) |
+| `description` | Multicall CLI over system backend(s) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mac |
 | `engine` | common_lib |
 | `category` | Developer Tools |

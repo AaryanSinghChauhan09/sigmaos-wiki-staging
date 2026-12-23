@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-tmp-configs — systemd-tmpfiles.d rule model and /tmp aging,
+Systemd-tmpfiles.d rule model and /tmp aging,
 
 ## See Also
 

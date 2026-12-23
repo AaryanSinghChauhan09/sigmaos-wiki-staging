@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-hyprpicker — SigmaOS color picker utilities
+SigmaOS color picker utilities
 
 ## Build & Test
 ```sh

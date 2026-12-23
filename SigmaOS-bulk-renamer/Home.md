@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-bulk-renamer — batch file rename planner
+Batch file rename planner
 
 ## Build & Test
 ```sh

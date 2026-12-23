@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-networkmanager-applet — registry CLI with persistent key/value store |
+| `description` | Registry CLI with persistent key/value store |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-networkmanager-applet |
 | `engine` | component |
 | `category` | Components |

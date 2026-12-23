@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-system-plugins — plugin manifest discovery and registry resolution
+Plugin manifest discovery and registry resolution
 
 ## See Also
 

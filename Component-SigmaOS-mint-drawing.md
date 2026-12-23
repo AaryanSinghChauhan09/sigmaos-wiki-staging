@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mint-drawing — multicall CLI over system backend(s) |
+| `description` | Multicall CLI over system backend(s) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-drawing |
 | `engine` | image_graphics |
 | `category` | Graphics |

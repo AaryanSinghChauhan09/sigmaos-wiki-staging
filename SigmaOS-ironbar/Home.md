@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-ironbar — SigmaOS bar configuration tool
+SigmaOS bar configuration tool
 
 ## Build & Test
 ```sh

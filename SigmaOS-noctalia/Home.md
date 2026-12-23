@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-noctalia — SigmaOS/Hyprland-style desktop config tool
+SigmaOS/Hyprland-style desktop config tool
 
 ## Build & Test
 ```sh

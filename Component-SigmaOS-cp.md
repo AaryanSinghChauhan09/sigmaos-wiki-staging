@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | cp — copy files and directories |
+| `description` | Copy files and directories |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cp |
 | `engine` | system_tool |
 | `category` | System Utilities |

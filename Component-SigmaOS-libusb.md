@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | libusb — execution plan CLI |
+| `description` | Execution plan CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libusb |
 | `engine` | component |
 | `category` | Components |

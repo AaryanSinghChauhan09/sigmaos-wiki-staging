@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-libusb — execution plan CLI
+Execution plan CLI
 
 ## Build & Test
 ```sh

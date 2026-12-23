@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-update-notifier — pending-updates CLI
+Pending-updates CLI
 
 ## See Also
 

@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-procps-ng — procps output parsers (ps, free, uptime, w, pidof/pgrep)
+Procps output parsers (ps, free, uptime, w, pidof/pgrep)
 
 ## Build & Test
 ```sh

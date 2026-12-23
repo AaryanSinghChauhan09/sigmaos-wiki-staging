@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | cksum — CRC checksum and byte count |
+| `description` | CRC checksum and byte count |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cksum |
 | `engine` | system_tool |
 | `category` | System Utilities |

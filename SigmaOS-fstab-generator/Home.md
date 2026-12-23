@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-fstab-generator — fstab tool
+fstab(5)-compatible filesystem table generator and validator
 
 ## Build & Test
 ```sh

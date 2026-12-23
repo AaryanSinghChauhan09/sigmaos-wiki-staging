@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-hwdb — udev hardware database CLI |
+| `description` | Udev hardware database CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hwdb |
 | `engine` | component |
 | `category` | Components |

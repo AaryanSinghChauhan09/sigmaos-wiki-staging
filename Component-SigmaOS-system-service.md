@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | system-service — systemd unit-file catalog |
+| `description` | Systemd unit-file catalog |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-service |
 | `engine` | system_core |
 | `category` | System Services |

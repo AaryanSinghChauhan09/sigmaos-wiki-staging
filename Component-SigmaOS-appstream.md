@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-appstream — query the installed application catalog |
+| `description` | Query the installed application catalog |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-appstream |
 | `engine` | appstream |
 | `category` | Utilities |

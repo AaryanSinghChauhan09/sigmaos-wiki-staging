@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ironbar — SigmaOS bar configuration tool |
+| `description` | SigmaOS bar configuration tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ironbar |
 | `engine` | component |
 | `category` | Components |

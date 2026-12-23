@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-xdotool — CLI wrapper around xdotool for SigmaOS |
+| `description` | CLI wrapper around xdotool for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xdotool |
 | `engine` | component |
 | `category` | Components |

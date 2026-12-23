@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | mint-editor — multicall CLI over system backend(s) |
+| `description` | Multicall CLI over system backend(s) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mint-editor |
 | `engine` | text_editor |
 | `category` | Text Editors |

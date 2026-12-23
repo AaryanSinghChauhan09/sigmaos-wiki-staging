@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-sigmaos-efivar — read/write UEFI variables via efivarfs
+Read/write UEFI variables via efivarfs
 
 ## Build & Test
 ```sh

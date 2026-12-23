@@ -4,7 +4,7 @@ Minimal DAG runner for SigmaOS — data engineering component.
 
 ## Overview
 
-SigmaOS-airflow — minimal DAG runner for SigmaOS.
+Minimal DAG runner for SigmaOS.
 
 ## Layout
 

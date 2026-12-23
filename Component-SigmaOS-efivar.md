@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-efivar — read/write UEFI variables via efivarfs |
+| `description` | Read/write UEFI variables via efivarfs |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-efivar |
 | `engine` | component |
 | `category` | Components |

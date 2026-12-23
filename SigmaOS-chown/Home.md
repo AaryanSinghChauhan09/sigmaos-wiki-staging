@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-chown — change file owner and group
+Change file owner and group
 
 ## Build & Test
 ```sh

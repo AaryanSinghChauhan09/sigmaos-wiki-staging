@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-writer CLI — front-end over the `SigmaOS_writer` integration library
+Front-end over the `SigmaOS_writer` integration library
 
 ## Usage
 ```bash

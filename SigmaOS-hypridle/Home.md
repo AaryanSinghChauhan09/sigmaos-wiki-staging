@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-hypridle — SigmaOS idle daemon config tool
+SigmaOS idle daemon config tool
 
 ## Build & Test
 ```sh

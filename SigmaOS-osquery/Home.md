@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-osquery CLI — front-end over the `SigmaOS_osquery` integration library
+Front-end over the `SigmaOS_osquery` integration library
 
 ## Usage
 ```bash

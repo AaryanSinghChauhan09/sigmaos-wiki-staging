@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | amd-ucode — AMD CPU microcode container tool |
+| `description` | AMD CPU microcode container tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amd-ucode |
 | `engine` | component |
 | `category` | Components |

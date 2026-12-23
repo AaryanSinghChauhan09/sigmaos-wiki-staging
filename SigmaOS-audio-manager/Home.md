@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-sigmaos-audio-manager — PipeWire/PulseAudio control via pactl
+PipeWire/PulseAudio control via pactl
 
 ## Build & Test
 ```sh

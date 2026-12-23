@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-cksum — CRC checksum and byte count
+CRC checksum and byte count
 
 ## Build & Test
 ```sh

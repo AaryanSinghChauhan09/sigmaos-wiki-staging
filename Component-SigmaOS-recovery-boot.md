@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | recovery-boot — failed-boot diagnosis and recovery planning |
+| `description` | Failed-boot diagnosis and recovery planning |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-boot |
 | `engine` | boot |
 | `category` | Boot |

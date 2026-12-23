@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | system-call — syscall inspection and tracing summaries |
+| `description` | Syscall inspection and tracing summaries |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system-call |
 | `engine` | system_core |
 | `category` | System Services |

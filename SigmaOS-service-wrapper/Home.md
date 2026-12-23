@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-sigmaos-service-wrapper — generate SysV/systemd service wrappers
+Generate SysV/systemd service wrappers
 
 ## Build & Test
 ```sh

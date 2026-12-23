@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-Samba — SMB/CIFS file and printer sharing for SigmaOS
+SMB/CIFS file and printer sharing for SigmaOS
 
 ## Build & Test
 ```sh

@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-swaync — swaync notification-daemon IPC client for SigmaOS
+Swaync notification-daemon IPC client for SigmaOS
 
 ## See Also
 

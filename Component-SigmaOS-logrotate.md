@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-logrotate — log rotation policy and execution CLI |
+| `description` | Log rotation policy and execution CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logrotate |
 | `engine` | sysadmin |
 | `category` | System Services |

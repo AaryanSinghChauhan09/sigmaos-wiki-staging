@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-shell-config — SigmaOS shell configuration CLI |
+| `description` | SigmaOS shell configuration CLI |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-shell-config |
 | `engine` | shell |
 | `category` | Shell |

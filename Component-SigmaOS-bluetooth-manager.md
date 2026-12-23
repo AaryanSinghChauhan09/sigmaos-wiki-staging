@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-bluetooth-manager — Bluetooth adapter control via bluetoothctl |
+| `description` | Bluetooth adapter control via bluetoothctl |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bluetooth-manager |
 | `engine` | bluetooth_manager |
 | `category` | Drivers & Hardware |

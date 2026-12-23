@@ -4,7 +4,7 @@ allowlisted xfsprogs wrapper for SigmaOS.
 
 ## Overview
 
-sigmaos-xfsprogs — allowlisted xfsprogs tool wrapper for SigmaOS
+Allowlisted xfsprogs tool wrapper for SigmaOS
 
 ## Commands
 

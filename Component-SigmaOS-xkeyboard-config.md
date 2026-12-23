@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-xkeyboard-config — X11 keyboard layout control via setxkbmap |
+| `description` | X11 keyboard layout control via setxkbmap |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xkeyboard-config |
 | `engine` | component |
 | `category` | Components |

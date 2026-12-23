@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-SigmaOS-networkmanager-openvpn — OpenVPN profile manager CLI
+OpenVPN profile manager CLI
 
 ## Build & Test
 ```sh

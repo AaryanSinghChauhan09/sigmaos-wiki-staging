@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | sigmaos-fprintd — fingerprint service CLI (fprintd-style) |
+| `description` | Fingerprint service CLI (fprintd-style) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fprintd |
 | `engine` | component |
 | `category` | Components |

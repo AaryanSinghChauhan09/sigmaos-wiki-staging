@@ -5,7 +5,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-system-service — systemd unit-file catalog
+Systemd unit-file catalog
 
 ## See Also
 

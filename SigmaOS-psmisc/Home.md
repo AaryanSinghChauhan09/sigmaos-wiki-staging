@@ -3,7 +3,7 @@
 > Part of [SigmaOS](https://github.com/AaryanSinghChauhan09) — a modular, rolling-release operating system.
 
 ## Overview
-psmisc — /proc-based process utilities (pstree, killall matching,
+/proc-based process utilities (pstree, killall matching,
 
 ## Build & Test
 ```sh
