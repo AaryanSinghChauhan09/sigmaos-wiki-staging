@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-office-interop |
 | `engine` | office |
 | `category` | Office |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

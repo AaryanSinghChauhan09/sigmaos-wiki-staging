@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-manager |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

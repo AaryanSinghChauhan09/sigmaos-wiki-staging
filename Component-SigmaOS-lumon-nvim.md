@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lumon.nvim |
 | `engine` | nvim_distro |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

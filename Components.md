@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4349 declarations**, **4349 distinct component names**, **0 names with repeated declarations**, and **4349 distinct repository URLs**.
+Registry snapshot: **4353 declarations**, **4353 distinct component names**, **0 names with repeated declarations**, and **4353 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3303,6 +3303,7 @@ Registry snapshot: **4349 declarations**, **4349 distinct component names**, **0
 - [SigmaOS-aurutils](Component-SigmaOS-aurutils.md)
 - [SigmaOS-aurvote](Component-SigmaOS-aurvote.md)
 - [SigmaOS-aurweb](Component-SigmaOS-aurweb.md)
+- [SigmaOS-autopkgtest](Component-SigmaOS-autopkgtest.md)
 - [SigmaOS-bin-packages](Component-SigmaOS-bin-packages.md)
 - [SigmaOS-bsd-ports](Component-SigmaOS-bsd-ports.md)
 - [SigmaOS-captain](Component-SigmaOS-captain.md)
@@ -3359,6 +3360,7 @@ Registry snapshot: **4349 declarations**, **4349 distinct component names**, **0
 - [SigmaOS-pacman-keyring](Component-SigmaOS-pacman-keyring.md)
 - [SigmaOS-pamac](Component-SigmaOS-pamac.md)
 - [SigmaOS-pamac-aur](Component-SigmaOS-pamac-aur.md)
+- [SigmaOS-piuparts](Component-SigmaOS-piuparts.md)
 - [SigmaOS-pkg-core](Component-SigmaOS-pkg-core.md)
 - [SigmaOS-pkg-solver](Component-SigmaOS-pkg-solver.md)
 - [SigmaOS-pkgfile-speedup](Component-SigmaOS-pkgfile-speedup.md)
@@ -3373,6 +3375,7 @@ Registry snapshot: **4349 declarations**, **4349 distinct component names**, **0
 - [SigmaOS-pyalpm](Component-SigmaOS-pyalpm.md)
 - [SigmaOS-pytest-pacman](Component-SigmaOS-pytest-pacman.md)
 - [SigmaOS-reflector](Component-SigmaOS-reflector.md)
+- [SigmaOS-sbuild](Component-SigmaOS-sbuild.md)
 - [SigmaOS-screensaver-package](Component-SigmaOS-screensaver-package.md)
 - [SigmaOS-snapshot-manager](Component-SigmaOS-snapshot-manager.md)
 - [SigmaOS-software-center](Component-SigmaOS-software-center.md)
@@ -3605,6 +3608,7 @@ Registry snapshot: **4349 declarations**, **4349 distinct component names**, **0
 - [SigmaOS-spamassassin](Component-SigmaOS-spamassassin.md)
 - [SigmaOS-system-certificate-store](Component-SigmaOS-system-certificate-store.md)
 - [SigmaOS-tpm](Component-SigmaOS-tpm.md)
+- [SigmaOS-ufw](Component-SigmaOS-ufw.md)
 - [SigmaOS-yama-lsm](Component-SigmaOS-yama-lsm.md)
 
 ## Shell

@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dots |
 | `engine` | dots |
 | `category` | Utilities |
-| `language` | unknown |
+| `language` | shell |
 | `visibility` | public |
 
 ## Dependencies

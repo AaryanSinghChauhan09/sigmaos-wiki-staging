@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-shell |
 | `engine` | shell_config |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust+qml |
 | `visibility` | public |
 
 ## Dependencies

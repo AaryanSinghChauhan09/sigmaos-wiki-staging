@@ -24,8 +24,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- upower
-- systemd-logind
+- upower; systemd-logind
 
 ## Wiki pages
 
