@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 1 source file(s), ~23 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** wiki: sync Overview sections to canonical component descriptions (1,938 pages) (2026-12-23)
+- **Last commit:** regen: component pages for manifest description fixes (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
