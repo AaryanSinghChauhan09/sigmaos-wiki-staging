@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-openshot` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-openshot](https://github.com/AaryanSinghChauhan09/SigmaOS-openshot)
 
 ## Registered metadata
 
@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | app_integration |
 | `category` | Creative |
 | `language` | unknown |
-| `visibility` | unspecified |
+| `status` | planned |
 
 ## Dependencies
 

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-finger.git](https://github.com/AaryanSinghChauhan09/SigmaOS-finger.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-finger](https://github.com/AaryanSinghChauhan09/SigmaOS-finger)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | finger(1)-compatible user information tool |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-finger.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-finger |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

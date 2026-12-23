@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-distaddfile-compatible debian/files dist-list entry manager |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-distaddfile |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

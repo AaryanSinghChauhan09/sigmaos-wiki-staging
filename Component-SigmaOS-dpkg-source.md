@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-source-compatible Debian source package builder (.dsc + tarballs) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-source |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

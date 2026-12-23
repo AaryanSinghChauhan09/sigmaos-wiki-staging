@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-install-info.git](https://github.com/AaryanSinghChauhan09/SigmaOS-install-info.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-install-info](https://github.com/AaryanSinghChauhan09/SigmaOS-install-info)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | install-info-compatible Info dir manager: START-INFO-DIR-ENTRY/INFO-DIR-SECTION parsing, sorted sectioned dir file, add/remove/test (verified vs texinfo 7.1) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-install-info.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-install-info |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-wall.git](https://github.com/AaryanSinghChauhan09/SigmaOS-wall.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-wall](https://github.com/AaryanSinghChauhan09/SigmaOS-wall)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | wall(1)-compatible message broadcast to all users |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wall.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wall |
 | `engine` | system_tool |
 | `category` | System Utilities |
 | `language` | rust |

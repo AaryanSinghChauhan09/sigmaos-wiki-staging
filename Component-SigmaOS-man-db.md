@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-man-db.git](https://github.com/AaryanSinghChauhan09/SigmaOS-man-db.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-man-db](https://github.com/AaryanSinghChauhan09/SigmaOS-man-db)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Manual page system: mandb index, man page lookup, roff-subset renderer, whatis/apropos |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-man-db.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-man-db |
 | `engine` | documentation |
 | `category` | Documentation |
 | `language` | rust |

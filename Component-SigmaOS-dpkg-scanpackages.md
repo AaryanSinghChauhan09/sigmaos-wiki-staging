@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scanpackages.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scanpackages.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scanpackages](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scanpackages)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-scanpackages-compatible Packages index generator: File::Find .deb discovery, dpkg-deb control extraction, checksums, maintainer overrides, multiversion |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scanpackages.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scanpackages |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

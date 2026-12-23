@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuilddeps.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuilddeps.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuilddeps](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuilddeps)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-genbuilddeps-compatible build-deps generator wrapper (devscripts) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuilddeps.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genbuilddeps |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

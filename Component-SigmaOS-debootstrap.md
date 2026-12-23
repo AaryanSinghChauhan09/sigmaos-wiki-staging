@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap](https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Base system builder: Packages index resolution, .deb download/extract, apt sources |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debootstrap |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

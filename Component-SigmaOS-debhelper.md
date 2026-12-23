@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper](https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | debhelper-style dh_* sequencer for debian/rules |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debhelper |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

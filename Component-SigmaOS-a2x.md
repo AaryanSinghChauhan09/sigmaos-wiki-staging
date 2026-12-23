@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-a2x.git](https://github.com/AaryanSinghChauhan09/SigmaOS-a2x.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-a2x](https://github.com/AaryanSinghChauhan09/SigmaOS-a2x)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | a2x-compatible asciidoc toolchain driver: backend registry (docbook45/5, xhtml11, htmlhelp, manpage, text, pdf) with aliases, -a/-D attribute model, doctype validation, asciidoc/xmlto/dblatex argv + output-name resolution |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-a2x.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-a2x |
 | `engine` | docs |
 | `category` | Documentation |
 | `language` | rust |

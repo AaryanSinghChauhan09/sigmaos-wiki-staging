@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-mesg.git](https://github.com/AaryanSinghChauhan09/SigmaOS-mesg.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-mesg](https://github.com/AaryanSinghChauhan09/SigmaOS-mesg)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | mesg(1)-compatible terminal write-access control |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mesg.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mesg |
 | `engine` | system_tool |
 | `category` | System Utilities |
 | `language` | rust |

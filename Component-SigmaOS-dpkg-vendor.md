@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-vendor-compatible Debian vendor identification tool |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-vendor |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-which.git](https://github.com/AaryanSinghChauhan09/SigmaOS-which.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-which](https://github.com/AaryanSinghChauhan09/SigmaOS-which)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | which(1)-compatible PATH search: first/all matches, -s silent, slash-path direct check, executability test |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-which.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-which |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

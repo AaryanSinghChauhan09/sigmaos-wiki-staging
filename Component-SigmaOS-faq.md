@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-faq` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-faq](https://github.com/AaryanSinghChauhan09/SigmaOS-faq)
 
 ## Registered metadata
 
@@ -17,6 +17,7 @@ The linked component repository owns implementation details; this page records i
 | `category` | Documentation |
 | `language` | markdown |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

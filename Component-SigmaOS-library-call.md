@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-library-call` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-library-call](https://github.com/AaryanSinghChauhan09/SigmaOS-library-call)
 
 ## Registered metadata
 
@@ -17,6 +17,7 @@ The linked component repository owns implementation details; this page records i
 | `category` | Developer Tools |
 | `language` | unknown |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

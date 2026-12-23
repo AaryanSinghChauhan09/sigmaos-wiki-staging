@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-unzip.git](https://github.com/AaryanSinghChauhan09/SigmaOS-unzip.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-unzip](https://github.com/AaryanSinghChauhan09/SigmaOS-unzip)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | unzip(1)-compatible ZIP archive extractor |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-unzip.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-unzip |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

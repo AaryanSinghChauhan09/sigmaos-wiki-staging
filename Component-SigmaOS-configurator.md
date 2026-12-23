@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | This has been rolled into the [SigmaOS ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) project |
+| `description` | First-boot system configurator for SigmaOS ISO installs — interactive installer script run by sigmaos-install |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-configurator |
 | `engine` | configurator |
 | `category` | System Services |

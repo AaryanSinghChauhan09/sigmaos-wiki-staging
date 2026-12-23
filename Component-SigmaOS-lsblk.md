@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-lsblk.git](https://github.com/AaryanSinghChauhan09/SigmaOS-lsblk.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-lsblk](https://github.com/AaryanSinghChauhan09/SigmaOS-lsblk)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | lsblk(8)-compatible block device tree lister |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lsblk.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lsblk |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

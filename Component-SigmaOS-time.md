@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-time.git](https://github.com/AaryanSinghChauhan09/SigmaOS-time.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-time](https://github.com/AaryanSinghChauhan09/SigmaOS-time)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | time(1)-compatible command timing utility |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-time.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-time |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-safari-browser` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-safari-browser](https://github.com/AaryanSinghChauhan09/SigmaOS-safari-browser)
 
 ## Registered metadata
 
@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | component |
 | `category` | Browser |
 | `language` | rust |
-| `visibility` | unspecified |
+| `status` | planned |
 
 ## Dependencies
 

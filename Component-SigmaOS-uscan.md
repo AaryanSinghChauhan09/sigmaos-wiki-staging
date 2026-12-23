@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-uscan.git](https://github.com/AaryanSinghChauhan09/SigmaOS-uscan.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-uscan](https://github.com/AaryanSinghChauhan09/SigmaOS-uscan)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | uscan-compatible debian/watch parser, upstream version extraction (regex capture groups), and dpkg version comparison |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-uscan.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-uscan |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

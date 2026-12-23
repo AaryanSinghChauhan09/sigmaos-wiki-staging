@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-memtester.git](https://github.com/AaryanSinghChauhan09/SigmaOS-memtester.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-memtester](https://github.com/AaryanSinghChauhan09/SigmaOS-memtester)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | memtester(8)-compatible memory test |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-memtester.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-memtester |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

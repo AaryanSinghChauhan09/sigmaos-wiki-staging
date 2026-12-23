@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-statoverride-compatible binary control file generator |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-statoverride |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

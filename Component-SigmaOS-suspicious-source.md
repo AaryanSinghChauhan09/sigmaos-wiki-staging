@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source.git](https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source](https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | suspicious-source-compatible non-free-file finder (devscripts) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

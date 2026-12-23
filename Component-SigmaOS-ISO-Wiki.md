@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-ISO-Wiki.git](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO-Wiki.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-ISO-Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO-Wiki)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Wiki content repository for the SigmaOS ISO handbook. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ISO-Wiki.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ISO-Wiki |
 | `engine` | docs_site |
 | `category` | Documentation |
 | `language` | shell |

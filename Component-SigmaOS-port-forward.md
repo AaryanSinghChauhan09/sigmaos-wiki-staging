@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub - network port-forwarding component (implementation pending) |
+| `description` | Network port-forwarding panel for SigmaOS shell — Quickshell app for managing forwarded ports |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-port-forward |
 | `engine` | network_tool |
 | `category` | Network |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-parsechangelog-compatible Debian changelog parser (JSON/deb822 output) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-parsechangelog |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debc.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debc.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debc](https://github.com/AaryanSinghChauhan09/SigmaOS-debc)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | debc-compatible display of .deb/.udeb control info and contents from a .changes file |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debc.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debc |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

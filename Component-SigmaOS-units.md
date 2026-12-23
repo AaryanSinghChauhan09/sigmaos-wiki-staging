@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-units.git](https://github.com/AaryanSinghChauhan09/SigmaOS-units.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-units](https://github.com/AaryanSinghChauhan09/SigmaOS-units)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Physical unit conversion (GNU units-inspired): length, mass, temperature, data, time, speed, pressure, energy |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-units.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-units |
 | `engine` | unit_converter |
 | `category` | Utilities |
 | `language` | rust |

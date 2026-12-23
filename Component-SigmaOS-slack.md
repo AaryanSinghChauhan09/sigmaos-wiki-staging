@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-slack` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-slack](https://github.com/AaryanSinghChauhan09/SigmaOS-slack)
 
 ## Registered metadata
 
@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | app_integration |
 | `category` | Collaboration |
 | `language` | unknown |
-| `visibility` | unspecified |
+| `status` | planned |
 
 ## Dependencies
 

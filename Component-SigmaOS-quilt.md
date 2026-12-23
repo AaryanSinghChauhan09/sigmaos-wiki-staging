@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-quilt.git](https://github.com/AaryanSinghChauhan09/SigmaOS-quilt.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-quilt](https://github.com/AaryanSinghChauhan09/SigmaOS-quilt)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | quilt-compatible patch-series stack manager |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-quilt.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-quilt |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

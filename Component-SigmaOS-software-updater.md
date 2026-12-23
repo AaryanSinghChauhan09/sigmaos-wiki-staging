@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-software-updater` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-software-updater](https://github.com/AaryanSinghChauhan09/SigmaOS-software-updater)
 
 ## Registered metadata
 
@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | app_integration |
 | `category` | System |
 | `language` | unknown |
-| `visibility` | unspecified |
+| `status` | planned |
 
 ## Dependencies
 

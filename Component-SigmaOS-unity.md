@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-unity` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-unity](https://github.com/AaryanSinghChauhan09/SigmaOS-unity)
 
 ## Registered metadata
 
@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | app_integration |
 | `category` | Game Development |
 | `language` | unknown |
-| `visibility` | unspecified |
+| `status` | planned |
 
 ## Dependencies
 

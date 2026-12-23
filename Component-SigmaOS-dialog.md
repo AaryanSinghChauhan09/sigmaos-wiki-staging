@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dialog.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dialog.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dialog](https://github.com/AaryanSinghChauhan09/SigmaOS-dialog)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Console dialog TUI: msgbox/yesno/inputbox/menu/checklist/textbox + whiptail argv0 compat |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dialog.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dialog |
 | `engine` | ui |
 | `category` | User Interface |
 | `language` | rust |

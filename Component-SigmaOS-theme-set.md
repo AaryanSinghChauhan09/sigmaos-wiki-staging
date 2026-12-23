@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-theme-set.git](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-set.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-theme-set](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-set)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Native theme-set CLI and .theme palette engine for SigmaOS |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-set.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-set |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |
 | `language` | rust |

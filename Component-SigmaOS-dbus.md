@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dbus.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dbus.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dbus](https://github.com/AaryanSinghChauhan09/SigmaOS-dbus)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | D-Bus-compatible message bus: method-call/signal routing, name ownership, activation, match rules |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dbus.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dbus |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

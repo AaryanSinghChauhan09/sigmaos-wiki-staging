@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-tempfile.git](https://github.com/AaryanSinghChauhan09/SigmaOS-tempfile.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-tempfile](https://github.com/AaryanSinghChauhan09/SigmaOS-tempfile)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | tempfile(1)-compatible safe temp file creator: TMPDIR, prefix/suffix/mode, literal -n names, O_EXCL collision retry (verified vs tempfile 5.17) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tempfile.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tempfile |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

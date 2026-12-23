@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-annotate-output.git](https://github.com/AaryanSinghChauhan09/SigmaOS-annotate-output.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-annotate-output](https://github.com/AaryanSinghChauhan09/SigmaOS-annotate-output)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | annotate-output-compatible runner that prefixes program stdout/stderr lines with timestamps (devscripts) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-annotate-output.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-annotate-output |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches.git](https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches](https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | diff2patches-compatible .diff.gz patch extractor (devscripts) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-diff2patches |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

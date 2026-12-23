@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-hexdump.git](https://github.com/AaryanSinghChauhan09/SigmaOS-hexdump.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-hexdump](https://github.com/AaryanSinghChauhan09/SigmaOS-hexdump)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | hexdump(1)-compatible file display tool (-b/-c/-C/-d/-o/-x presets, -e/-f BSD format specs) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hexdump.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hexdump |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

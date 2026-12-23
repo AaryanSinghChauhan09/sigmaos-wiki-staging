@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-pv.git](https://github.com/AaryanSinghChauhan09/SigmaOS-pv.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-pv](https://github.com/AaryanSinghChauhan09/SigmaOS-pv)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Pipe progress monitor (pv-inspired): rate, ETA, percentage through stdin/stdout with human-readable stats |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pv.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pv |
 | `engine` | pipe_monitor |
 | `category` | Utilities |
 | `language` | rust |

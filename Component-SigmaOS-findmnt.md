@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt.git](https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt](https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | findmnt(1)-compatible mount table tree lister |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-findmnt |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

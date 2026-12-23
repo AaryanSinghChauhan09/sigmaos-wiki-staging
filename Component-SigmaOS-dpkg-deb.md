@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-deb(1)-compatible .deb archive tool (-b/-c/-I/-f/-W/-e/-x/-X/-R, tarfile ops, compression) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-deb |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5.git](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-5 |
 | `engine` | protocol_lib |
 | `category` | Networking |
 | `language` | rust |

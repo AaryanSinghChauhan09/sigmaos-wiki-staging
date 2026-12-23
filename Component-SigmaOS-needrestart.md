@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart.git](https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart](https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | needrestart-style scan: deleted shared libs in use, outdated kernel/modules, service restart hints |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-needrestart |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

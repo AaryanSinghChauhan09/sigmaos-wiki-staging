@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-whereis.git](https://github.com/AaryanSinghChauhan09/SigmaOS-whereis.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-whereis](https://github.com/AaryanSinghChauhan09/SigmaOS-whereis)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | whereis(1)-compatible binary/source/man locator: fixed+PATH bin dirs, man-section matching, /usr/src expansion, -b/-m/-s/-B/-M/-S/-f/-l/-g/-u |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-whereis.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-whereis |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

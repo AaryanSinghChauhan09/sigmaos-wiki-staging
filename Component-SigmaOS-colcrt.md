@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt.git](https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt](https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | util-linux colcrt text filter |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-colcrt |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

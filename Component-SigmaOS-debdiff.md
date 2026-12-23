@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff](https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | debdiff-compatible comparison of .deb/.udeb/.changes/.dsc package sets (file lists, moved files, control files via wdiff) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debdiff |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

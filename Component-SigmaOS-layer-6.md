@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6.git](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicalization codecs |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-6 |
 | `engine` | protocol_lib |
 | `category` | Networking |
 | `language` | rust |

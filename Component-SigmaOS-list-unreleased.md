@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-list-unreleased.git](https://github.com/AaryanSinghChauhan09/SigmaOS-list-unreleased.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-list-unreleased](https://github.com/AaryanSinghChauhan09/SigmaOS-list-unreleased)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | list-unreleased-compatible scanner for debian/changelog UNRELEASED entries (devscripts) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-list-unreleased.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-list-unreleased |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

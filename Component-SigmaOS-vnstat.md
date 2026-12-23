@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-vnstat.git](https://github.com/AaryanSinghChauhan09/SigmaOS-vnstat.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-vnstat](https://github.com/AaryanSinghChauhan09/SigmaOS-vnstat)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Network traffic accounting — summary/daily/monthly/live. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vnstat.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vnstat |
 | `engine` | network_tool |
 | `category` | Network |
 | `language` | bash |

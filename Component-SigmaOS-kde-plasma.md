@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-kde-plasma` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-kde-plasma](https://github.com/AaryanSinghChauhan09/SigmaOS-kde-plasma)
 
 ## Registered metadata
 
@@ -17,6 +17,7 @@ The linked component repository owns implementation details; this page records i
 | `category` | Desktop/UI |
 | `language` | shell |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

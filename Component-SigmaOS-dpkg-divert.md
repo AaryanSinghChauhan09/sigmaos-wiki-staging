@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-divert-compatible binary control file generator |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-divert |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

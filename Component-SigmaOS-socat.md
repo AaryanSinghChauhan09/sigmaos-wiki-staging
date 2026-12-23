@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-socat.git](https://github.com/AaryanSinghChauhan09/SigmaOS-socat.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-socat](https://github.com/AaryanSinghChauhan09/SigmaOS-socat)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | socat relay helper — TCP/UDP/exec/file/pipe relays. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-socat.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-socat |
 | `engine` | network_tool |
 | `category` | Network |
 | `language` | bash |

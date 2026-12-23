@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-whois.git](https://github.com/AaryanSinghChauhan09/SigmaOS-whois.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-whois](https://github.com/AaryanSinghChauhan09/SigmaOS-whois)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | WHOIS client: TCP port-43 queries with IANA referral following |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-whois.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-whois |
 | `engine` | network |
 | `category` | Network |
 | `language` | rust |

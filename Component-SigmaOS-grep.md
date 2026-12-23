@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-grep.git](https://github.com/AaryanSinghChauhan09/SigmaOS-grep.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-grep](https://github.com/AaryanSinghChauhan09/SigmaOS-grep)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Pattern search: grep/egrep/fgrep/rgrep with -i -n -v -r -l -c -w -x -A -B -C -F |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-grep.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-grep |
 | `engine` | text_search |
 | `category` | Utilities |
 | `language` | rust |

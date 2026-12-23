@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debsums.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debsums.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debsums](https://github.com/AaryanSinghChauhan09/SigmaOS-debsums)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | debsums-compatible check of installed package files against dpkg md5sums metadata |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debsums.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debsums |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

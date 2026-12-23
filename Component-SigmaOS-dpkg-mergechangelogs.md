@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-mergechangelogs-compatible 3-way Debian changelog merger |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-mergechangelogs |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-colrm.git](https://github.com/AaryanSinghChauhan09/SigmaOS-colrm.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-colrm](https://github.com/AaryanSinghChauhan09/SigmaOS-colrm)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | util-linux colrm text filter |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-colrm.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-colrm |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

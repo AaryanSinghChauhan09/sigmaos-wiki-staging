@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debclean.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debclean.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debclean](https://github.com/AaryanSinghChauhan09/SigmaOS-debclean)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | debclean-compatible build-artifact cleaner: classifier (debhelper stamps/logs/substvars/files/.deb/.changes/.dsc/.buildinfo/.pc/diff.gz), dry-run plan, root-confined apply |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debclean.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debclean |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

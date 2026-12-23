@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-pwgen.git](https://github.com/AaryanSinghChauhan09/SigmaOS-pwgen.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-pwgen](https://github.com/AaryanSinghChauhan09/SigmaOS-pwgen)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | pwgen(1)-compatible random password generator |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pwgen.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pwgen |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

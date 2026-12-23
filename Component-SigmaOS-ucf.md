@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-ucf.git](https://github.com/AaryanSinghChauhan09/SigmaOS-ucf.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-ucf](https://github.com/AaryanSinghChauhan09/SigmaOS-ucf)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | ucf-compatible conffile manager: md5sum state registry, debconf prompting, three-way merge, dpkg-divert awareness |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ucf.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ucf |
 | `engine` | conffile_mgr |
 | `category` | System |
 | `language` | rust |

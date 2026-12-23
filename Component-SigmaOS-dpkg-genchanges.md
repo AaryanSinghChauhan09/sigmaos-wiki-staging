@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-genchanges-compatible .changes file generator |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-genchanges |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

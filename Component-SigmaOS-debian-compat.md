@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Debian application compatibility layer for SigmaOS: LSB compliance, multiarch library path mapping, ldconfig shim generation, and runtime link compatibility checks. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debian-compat |
 | `engine` | compatibility |
 | `category` | Compatibility |
 | `language` | rust |

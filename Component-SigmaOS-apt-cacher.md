@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher.git](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | apt-cacher(8)-compatible configuration model |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-cacher |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

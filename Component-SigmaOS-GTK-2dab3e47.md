@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-.git](https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-](https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Scaffold stub — consolidated into SigmaOS-gtk4 |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-GTK-.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-GTK- |
 | `engine` | component |
 | `category` | Desktop/UI |
 | `language` | rust |

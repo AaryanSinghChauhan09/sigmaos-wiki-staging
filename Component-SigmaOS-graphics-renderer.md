@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-graphics-renderer` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-graphics-renderer](https://github.com/AaryanSinghChauhan09/SigmaOS-graphics-renderer)
 
 ## Registered metadata
 
@@ -17,6 +17,7 @@ The linked component repository owns implementation details; this page records i
 | `category` | Drivers & Hardware |
 | `language` | c |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

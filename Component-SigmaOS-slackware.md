@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-slackware` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-slackware](https://github.com/AaryanSinghChauhan09/SigmaOS-slackware)
 
 ## Registered metadata
 
@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | component |
 | `category` | Distribution |
 | `language` | rust |
-| `visibility` | unspecified |
+| `status` | planned |
 
 ## Dependencies
 

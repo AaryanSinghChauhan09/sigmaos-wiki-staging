@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dosfstools.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dosfstools.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dosfstools](https://github.com/AaryanSinghChauhan09/SigmaOS-dosfstools)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dosfstools(1)-compatible mkfs.fat filesystem creator |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dosfstools.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dosfstools |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

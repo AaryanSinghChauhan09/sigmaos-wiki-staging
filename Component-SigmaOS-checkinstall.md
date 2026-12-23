@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall.git](https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall](https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | checkinstall(8)-compatible install-manifest to .deb/dpkg-record generator |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-checkinstall |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

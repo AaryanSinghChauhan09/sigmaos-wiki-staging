@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-lintian.git](https://github.com/AaryanSinghChauhan09/SigmaOS-lintian.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-lintian](https://github.com/AaryanSinghChauhan09/SigmaOS-lintian)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | lintian-style Debian source package policy checker |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lintian.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lintian |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

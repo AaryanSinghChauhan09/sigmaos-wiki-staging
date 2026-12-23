@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-sensors.git](https://github.com/AaryanSinghChauhan09/SigmaOS-sensors.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-sensors](https://github.com/AaryanSinghChauhan09/SigmaOS-sensors)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | sensors(1)-compatible hwmon sensor reader |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sensors.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sensors |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

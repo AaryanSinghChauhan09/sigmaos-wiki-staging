@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand.git](https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand](https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Convert blanks to tabs with configurable tab stops (GNU unexpand-compatible) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-unexpand |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

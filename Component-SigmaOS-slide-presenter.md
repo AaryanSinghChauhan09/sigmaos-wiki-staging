@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-slide-presenter` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-slide-presenter](https://github.com/AaryanSinghChauhan09/SigmaOS-slide-presenter)
 
 ## Registered metadata
 
@@ -17,6 +17,7 @@ The linked component repository owns implementation details; this page records i
 | `category` | Creative |
 | `language` | shell |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

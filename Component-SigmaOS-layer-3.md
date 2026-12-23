@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3.git](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | OSI layer 3 (network): IPv4 header codec — IHL/options, fragmentation, DSCP/ECN, internet checksum |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-3 |
 | `engine` | protocol_lib |
 | `category` | Networking |
 | `language` | rust |

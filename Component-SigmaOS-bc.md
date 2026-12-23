@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-bc.git](https://github.com/AaryanSinghChauhan09/SigmaOS-bc.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-bc](https://github.com/AaryanSinghChauhan09/SigmaOS-bc)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Arbitrary-precision calculator (bc/dc): decimal math, scale, variables, functions |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bc.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bc |
 | `engine` | calc |
 | `category` | Userland |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd.git](https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd](https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Firmware update daemon for SigmaOS — device firmware flashing and verification |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fwupd |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

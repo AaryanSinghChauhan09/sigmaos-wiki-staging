@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg.git](https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg](https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Converts .deb binary packages into Arch-compatible PKGBUILD + pacman packages, enabling Debian applications to run on SigmaOS. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deb-to-pkg |
 | `engine` | package_manager |
 | `category` | Package Management |
 | `language` | rust |

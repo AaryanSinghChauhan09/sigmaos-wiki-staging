@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-fsharp` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-fsharp](https://github.com/AaryanSinghChauhan09/SigmaOS-fsharp)
 
 ## Registered metadata
 
@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | app_integration |
 | `category` | Runtime |
 | `language` | unknown |
-| `visibility` | unspecified |
+| `status` | planned |
 
 ## Dependencies
 

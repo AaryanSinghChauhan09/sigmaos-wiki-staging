@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio.git](https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio](https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | rpm2cpio(1)-compatible RPM-to-cpio extractor |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-md5sums-compatible DEBIAN/md5sums generator |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-md5sums |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

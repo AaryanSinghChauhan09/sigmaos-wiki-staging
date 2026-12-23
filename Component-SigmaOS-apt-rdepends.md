@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-apt-rdepends.git](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-rdepends.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-apt-rdepends](https://github.com/AaryanSinghChauhan09/SigmaOS-apt-rdepends)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | apt-rdepends(1)-compatible recursive dependency walker |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-rdepends.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apt-rdepends |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

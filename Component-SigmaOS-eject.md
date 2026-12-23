@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-eject.git](https://github.com/AaryanSinghChauhan09/SigmaOS-eject.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-eject](https://github.com/AaryanSinghChauhan09/SigmaOS-eject)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | eject(1)-compatible removable media eject/lock tool |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-eject.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-eject |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

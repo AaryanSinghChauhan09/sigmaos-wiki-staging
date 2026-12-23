@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag.git](https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag](https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Network path diagnostics — ping/mtr/trace/tcping/arping/fping. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-netdiag |
 | `engine` | network_tool |
 | `category` | Network |
 | `language` | bash |

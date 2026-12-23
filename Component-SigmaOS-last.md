@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-last.git](https://github.com/AaryanSinghChauhan09/SigmaOS-last.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-last](https://github.com/AaryanSinghChauhan09/SigmaOS-last)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | utmp session listing with durations and reboots |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-last.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-last |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

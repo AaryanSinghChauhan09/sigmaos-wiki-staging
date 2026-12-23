@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-mk-build-deps.git](https://github.com/AaryanSinghChauhan09/SigmaOS-mk-build-deps.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-mk-build-deps](https://github.com/AaryanSinghChauhan09/SigmaOS-mk-build-deps)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | mk-build-deps(1)-compatible build-dependency installer |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mk-build-deps.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mk-build-deps |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

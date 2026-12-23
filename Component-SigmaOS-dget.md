@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dget.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dget.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dget](https://github.com/AaryanSinghChauhan09/SigmaOS-dget)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dget-compatible Debian source fetcher: package-spec parsing (.dsc/.changes/URL/pkg=version), Files: field extraction, Sources-index resolution, ordered download URLs, curl/wget download mode |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dget.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dget |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

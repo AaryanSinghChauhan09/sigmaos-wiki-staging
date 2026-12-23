@@ -16,7 +16,6 @@ The linked component repository owns implementation details; this page records i
 | `engine` | app_integration |
 | `category` | Terminal |
 | `language` | rust |
-| `visibility` | unspecified |
 
 ## Dependencies
 

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-run-parts.git](https://github.com/AaryanSinghChauhan09/SigmaOS-run-parts.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-run-parts](https://github.com/AaryanSinghChauhan09/SigmaOS-run-parts)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Run-parts: execute scripts in a directory in lexical order with LSB status conventions |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-run-parts.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-run-parts |
 | `engine` | init_helper |
 | `category` | System |
 | `language` | rust |

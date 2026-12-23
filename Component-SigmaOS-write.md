@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-write.git](https://github.com/AaryanSinghChauhan09/SigmaOS-write.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-write](https://github.com/AaryanSinghChauhan09/SigmaOS-write)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | write(1)-compatible terminal message sender |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-write.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-write |
 | `engine` | system_tool |
 | `category` | System Utilities |
 | `language` | rust |

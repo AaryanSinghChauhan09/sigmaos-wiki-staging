@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-script.git](https://github.com/AaryanSinghChauhan09/SigmaOS-script.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-script](https://github.com/AaryanSinghChauhan09/SigmaOS-script)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | script(1)-compatible terminal session recorder: real pty via portable-pty, typescript header/footer, -c/-q/-e/-f/-I/-O/-B/-T/-t/-E, timing v1 records |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-script.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-script |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

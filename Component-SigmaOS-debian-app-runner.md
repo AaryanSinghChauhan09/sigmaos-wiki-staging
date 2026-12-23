@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Manages debootstrap Debian chroots on SigmaOS, enabling native execution of Debian applications. Handles chroot creation, app installation, and sandboxed launch. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debian-app-runner |
 | `engine` | compatibility |
 | `category` | Compatibility |
 | `language` | rust |

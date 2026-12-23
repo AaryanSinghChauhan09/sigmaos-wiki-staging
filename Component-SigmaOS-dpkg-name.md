@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-name-compatible .deb/.udeb renamer to the underscores convention |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-name |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

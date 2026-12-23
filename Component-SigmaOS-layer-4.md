@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4.git](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | OSI layer 4 (transport): UDP datagram + TCP segment codecs with pseudo-header checksums and flag handling |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-4 |
 | `engine` | protocol_lib |
 | `category` | Networking |
 | `language` | rust |

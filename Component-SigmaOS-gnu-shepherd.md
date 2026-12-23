@@ -16,7 +16,6 @@ The linked component repository owns implementation details; this page records i
 | `engine` | component |
 | `category` | Init System |
 | `language` | rust |
-| `visibility` | unspecified |
 
 ## Dependencies
 

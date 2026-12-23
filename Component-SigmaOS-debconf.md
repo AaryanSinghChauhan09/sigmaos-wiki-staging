@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debconf.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debconf.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debconf](https://github.com/AaryanSinghChauhan09/SigmaOS-debconf)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | debconf protocol: frontend/backend wire protocol, selections store, question database |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debconf.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debconf |
 | `engine` | config |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-log.git](https://github.com/AaryanSinghChauhan09/SigmaOS-log.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-log](https://github.com/AaryanSinghChauhan09/SigmaOS-log)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Structured system logging daemon for SigmaOS |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-log.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-log |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

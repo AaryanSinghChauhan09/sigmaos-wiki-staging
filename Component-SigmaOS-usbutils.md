@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-usbutils.git](https://github.com/AaryanSinghChauhan09/SigmaOS-usbutils.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-usbutils](https://github.com/AaryanSinghChauhan09/SigmaOS-usbutils)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | usbutils(1)-compatible USB device listing tools (lsusb) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-usbutils.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-usbutils |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -16,7 +16,6 @@ The linked component repository owns implementation details; this page records i
 | `engine` | app_integration |
 | `category` | Virtualization |
 | `language` | shell |
-| `visibility` | unspecified |
 
 ## Dependencies
 

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update.git](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update](https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Update notifier and management. Check for and install system updates with desktop notifications. Inspired by Arch Linux arch-update. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-arch-update |
 | `engine` | system |
 | `category` | System |
 | `language` | bash |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config.git](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | pkg-config-compatible .pc file query tool (--cflags/--libs/--modversion/--exists) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-config |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

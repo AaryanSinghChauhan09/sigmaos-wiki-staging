@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs.git](https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs](https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Per-process network bandwidth monitor. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nethogs |
 | `engine` | network_tool |
 | `category` | Network |
 | `language` | bash |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-buildpackage-compatible Debian package build orchestrator |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildpackage |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info](https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | debian-distro-info-compatible Debian release database query tool |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debian-distro-info |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

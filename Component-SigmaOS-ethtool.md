@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool.git](https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool](https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Ethernet interface diagnostics — link, driver, stats, offload. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ethtool |
 | `engine` | network_tool |
 | `category` | Network |
 | `language` | bash |

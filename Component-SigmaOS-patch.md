@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-patch.git](https://github.com/AaryanSinghChauhan09/SigmaOS-patch.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-patch](https://github.com/AaryanSinghChauhan09/SigmaOS-patch)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Unified diff parsing and application: hunks, fuzz offsets, file create/delete/rename |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-patch.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-patch |
 | `engine` | diff_patch |
 | `category` | Utilities |
 | `language` | rust |

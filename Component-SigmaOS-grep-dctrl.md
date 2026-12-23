@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl.git](https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl](https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | grep-dctrl(1)-compatible Debian control-file search |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-grep-dctrl |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

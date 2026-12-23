@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff.git](https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff](https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | nmudiff-compatible Debian metadata differ: deb822/.dsc/.changes parser with multiline Files/Checksums fields, field-level diff (added/removed/changed), file-list row comparison |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nmudiff |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

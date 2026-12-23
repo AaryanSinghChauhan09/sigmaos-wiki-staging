@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-ed.git](https://github.com/AaryanSinghChauhan09/SigmaOS-ed.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-ed](https://github.com/AaryanSinghChauhan09/SigmaOS-ed)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | ed(1)-compatible line editor |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ed.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ed |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-logsave.git](https://github.com/AaryanSinghChauhan09/SigmaOS-logsave.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-logsave](https://github.com/AaryanSinghChauhan09/SigmaOS-logsave)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | logsave(1)-compatible command output logger (log + typescript) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logsave.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logsave |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildtree.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildtree.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildtree](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildtree)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-buildtree-compatible build tree artifact cleaner |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildtree.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildtree |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

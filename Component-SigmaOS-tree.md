@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-tree.git](https://github.com/AaryanSinghChauhan09/SigmaOS-tree.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-tree](https://github.com/AaryanSinghChauhan09/SigmaOS-tree)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | tree(1)-compatible recursive directory listing |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tree.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tree |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

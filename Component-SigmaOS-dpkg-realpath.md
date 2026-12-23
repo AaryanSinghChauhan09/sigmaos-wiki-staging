@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-realpath-compatible userspace path canonicalizer with root prefix |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-realpath |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

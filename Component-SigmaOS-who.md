@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-who.git](https://github.com/AaryanSinghChauhan09/SigmaOS-who.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-who](https://github.com/AaryanSinghChauhan09/SigmaOS-who)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | who(1)-compatible logged-in users reporter |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-who.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-who |
 | `engine` | system_tool |
 | `category` | System Utilities |
 | `language` | rust |

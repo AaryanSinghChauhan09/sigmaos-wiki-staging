@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils](https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | DNS resolver toolkit: dig/host/nslookup over real DNS wire protocol |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dnsutils |
 | `engine` | network |
 | `category` | Network |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-look.git](https://github.com/AaryanSinghChauhan09/SigmaOS-look.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-look](https://github.com/AaryanSinghChauhan09/SigmaOS-look)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | binary search sorted file |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-look.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-look |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

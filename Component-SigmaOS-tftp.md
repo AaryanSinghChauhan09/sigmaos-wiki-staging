@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-tftp.git](https://github.com/AaryanSinghChauhan09/SigmaOS-tftp.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-tftp](https://github.com/AaryanSinghChauhan09/SigmaOS-tftp)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | TFTP client helper — get/put/list via tftp-hpa. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tftp.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tftp |
 | `engine` | network_tool |
 | `category` | Network |
 | `language` | bash |

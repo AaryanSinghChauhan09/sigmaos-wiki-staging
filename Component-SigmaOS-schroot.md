@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-schroot.git](https://github.com/AaryanSinghChauhan09/SigmaOS-schroot.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-schroot](https://github.com/AaryanSinghChauhan09/SigmaOS-schroot)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | schroot-compatible chroot config model: schroot.conf [group] sections + chroot.d/*.conf parsing, typed fields (type/location/users/groups/root-users/run-scripts/scripts), user access resolution |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-schroot.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-schroot |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

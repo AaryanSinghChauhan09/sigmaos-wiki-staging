@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging.git` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging](https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Centralized wiki staging repository for SigmaOS component documentation — 260+ component wiki pages. |
-| `repo` | https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/sigmaos-wiki-staging |
 | `engine` | docs |
 | `category` | Documentation |
 | `language` | markdown |

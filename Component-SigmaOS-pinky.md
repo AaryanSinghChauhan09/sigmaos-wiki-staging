@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-pinky.git](https://github.com/AaryanSinghChauhan09/SigmaOS-pinky.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-pinky](https://github.com/AaryanSinghChauhan09/SigmaOS-pinky)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | pinky(1)-compatible lightweight finger user information reporter |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pinky.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pinky |
 | `engine` | system_tool |
 | `category` | System Utilities |
 | `language` | rust |

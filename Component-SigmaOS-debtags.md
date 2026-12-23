@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-debtags.git](https://github.com/AaryanSinghChauhan09/SigmaOS-debtags.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-debtags](https://github.com/AaryanSinghChauhan09/SigmaOS-debtags)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | debtags(1)-compatible package tag database |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debtags.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-debtags |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

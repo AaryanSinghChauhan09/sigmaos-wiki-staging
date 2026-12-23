@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-udev.git](https://github.com/AaryanSinghChauhan09/SigmaOS-udev.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-udev](https://github.com/AaryanSinghChauhan09/SigmaOS-udev)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | SigmaOS device event processor, udev rules engine, and persistent device naming CLI |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-udev.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-udev |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2.git](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-2 |
 | `engine` | protocol_lib |
 | `category` | Networking |
 | `language` | rust |

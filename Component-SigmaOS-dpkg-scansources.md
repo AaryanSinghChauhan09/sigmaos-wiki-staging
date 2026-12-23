@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-scansources-compatible Sources index generator: .dsc parsing, Source->Package rename, Directory/checksum synthesis (verified vs dpkg 1.22) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scansources |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

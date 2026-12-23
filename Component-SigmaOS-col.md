@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-col.git](https://github.com/AaryanSinghChauhan09/SigmaOS-col.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-col](https://github.com/AaryanSinghChauhan09/SigmaOS-col)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | filter reverse linefeeds/backspaces into overstrike columns |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-col.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-col |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

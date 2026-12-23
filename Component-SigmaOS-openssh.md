@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-openssh.git](https://github.com/AaryanSinghChauhan09/SigmaOS-openssh.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-openssh](https://github.com/AaryanSinghChauhan09/SigmaOS-openssh)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | SSH server and client for SigmaOS — secure remote access and file transfer |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openssh.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openssh |
 | `engine` | security |
 | `category` | Security |
 | `language` | rust |

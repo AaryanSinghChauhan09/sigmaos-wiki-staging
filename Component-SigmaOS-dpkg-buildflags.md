@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-buildflags-compatible build flags query/export tool |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-buildflags |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

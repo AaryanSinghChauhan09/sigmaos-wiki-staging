@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper.git](https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper](https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | deb-systemd-helper-compatible systemd unit enable-state manager for maintainer scripts |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-helper |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

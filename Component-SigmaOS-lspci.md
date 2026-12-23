@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-lspci.git](https://github.com/AaryanSinghChauhan09/SigmaOS-lspci.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-lspci](https://github.com/AaryanSinghChauhan09/SigmaOS-lspci)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | lspci(8)-compatible PCI device lister |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lspci.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lspci |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

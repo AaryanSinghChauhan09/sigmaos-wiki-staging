@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-checkbuilddeps-compatible Build-Depends satisfiability checker |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-checkbuilddeps |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

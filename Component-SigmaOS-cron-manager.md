@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-cron-manager` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-cron-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-cron-manager)
 
 ## Registered metadata
 
@@ -17,6 +17,7 @@ The linked component repository owns implementation details; this page records i
 | `category` | System Services |
 | `language` | unknown |
 | `visibility` | public |
+| `status` | planned |
 
 ## Dependencies
 

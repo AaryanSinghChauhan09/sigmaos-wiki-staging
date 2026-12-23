@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-equivs.git](https://github.com/AaryanSinghChauhan09/SigmaOS-equivs.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-equivs](https://github.com/AaryanSinghChauhan09/SigmaOS-equivs)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | equivs-style metapackage .deb builder from a control file |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-equivs.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-equivs |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

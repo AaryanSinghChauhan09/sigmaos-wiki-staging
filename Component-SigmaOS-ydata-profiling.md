@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling.git](https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling](https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | ydata-profiling automated dataset profiling for SigmaOS |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ydata-profiling |
 | `engine` | data_engineering |
 | `category` | Data Engineering |
 | `language` | rust |

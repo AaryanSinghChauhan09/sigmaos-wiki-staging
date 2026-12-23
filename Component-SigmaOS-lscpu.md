@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu.git](https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu](https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | lscpu(1)-compatible CPU information reporter |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lscpu |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

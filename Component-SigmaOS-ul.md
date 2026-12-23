@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-ul.git](https://github.com/AaryanSinghChauhan09/SigmaOS-ul.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-ul](https://github.com/AaryanSinghChauhan09/SigmaOS-ul)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | util-linux ul text filter — nroff overstrike/underline filter with compiled-terminfo reader |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ul.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ul |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

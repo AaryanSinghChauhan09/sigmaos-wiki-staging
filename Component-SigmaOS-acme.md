@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-acme.git](https://github.com/AaryanSinghChauhan09/SigmaOS-acme.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-acme](https://github.com/AaryanSinghChauhan09/SigmaOS-acme)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | ACME certificate manager — certbot/acme.sh issue/renew/list. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-acme.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-acme |
 | `engine` | security |
 | `category` | Security |
 | `language` | bash |

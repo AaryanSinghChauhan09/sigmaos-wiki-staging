@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-reprepro.git](https://github.com/AaryanSinghChauhan09/SigmaOS-reprepro.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-reprepro](https://github.com/AaryanSinghChauhan09/SigmaOS-reprepro)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | reprepro-compatible Debian archive manager: reprepro.conf parser (top-level fields, Update/Pull stanzas), pool/first-letter layout, dists/ index paths, Release header model, includedeb/includedsc/includechanges pool copy + conf/override component resolution + Packages/Sources/Contents/Release index + pdiff regeneration + by-hash index copies (Packages + Release level) + GPG InRelease/Release.gpg signing (apt signed-by verified) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-reprepro.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-reprepro |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

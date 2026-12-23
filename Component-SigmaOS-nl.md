@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-nl.git](https://github.com/AaryanSinghChauhan09/SigmaOS-nl.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-nl](https://github.com/AaryanSinghChauhan09/SigmaOS-nl)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | nl-compatible line numbering tool (GNU nl-inspired, Rust) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nl.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nl |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

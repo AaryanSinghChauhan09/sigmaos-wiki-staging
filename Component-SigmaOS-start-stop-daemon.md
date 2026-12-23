@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon.git](https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon](https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-start-stop-daemon |
 | `engine` | init_helper |
 | `category` | System |
 | `language` | rust |

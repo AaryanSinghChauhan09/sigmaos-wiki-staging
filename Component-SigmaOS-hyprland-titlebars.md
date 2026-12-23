@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Scaffold stub - Hyprland titlebar/border component (implementation pending) |
+| `description` | Hyprland titlebar/border plugin for SigmaOS — C++ plugin with bar rendering, pointer tools, and verify harness |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hyprland-titlebars |
 | `engine` | window_manager |
 | `category` | Desktop |

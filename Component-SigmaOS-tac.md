@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-tac.git](https://github.com/AaryanSinghChauhan09/SigmaOS-tac.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-tac](https://github.com/AaryanSinghChauhan09/SigmaOS-tac)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Write each file to standard output, last line first (GNU tac-inspired) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tac.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tac |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

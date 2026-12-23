@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-maintscript-helper-compatible conffile/symlink transition helper for maintainer scripts |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-maintscript-helper |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

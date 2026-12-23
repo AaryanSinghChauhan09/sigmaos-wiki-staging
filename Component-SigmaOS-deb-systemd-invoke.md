@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke.git](https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke](https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | deb-systemd-invoke-compatible systemctl wrapper respecting policy-rc.d |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deb-systemd-invoke |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

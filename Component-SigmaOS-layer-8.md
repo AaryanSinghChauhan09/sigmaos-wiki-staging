@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8.git](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | SigmaOS inter-component messaging: length-prefixed framed envelope codec with type tags and CRC checksums |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-8 |
 | `engine` | messaging |
 | `category` | Messaging |
 | `language` | rust |

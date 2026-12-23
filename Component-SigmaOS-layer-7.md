@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7.git](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7](https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | OSI layer 7 (application): HTTP/1.1 message parsing - request/status lines, header block, body splitting |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-layer-7 |
 | `engine` | protocol_lib |
 | `category` | Networking |
 | `language` | rust |

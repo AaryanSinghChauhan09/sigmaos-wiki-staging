@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-iperf.git](https://github.com/AaryanSinghChauhan09/SigmaOS-iperf.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-iperf](https://github.com/AaryanSinghChauhan09/SigmaOS-iperf)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | iperf3 bandwidth test helper — server/client/udp/reverse. |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iperf.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-iperf |
 | `engine` | network_tool |
 | `category` | Network |
 | `language` | bash |

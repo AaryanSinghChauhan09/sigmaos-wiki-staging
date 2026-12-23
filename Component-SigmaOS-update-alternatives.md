@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-update-alternatives.git](https://github.com/AaryanSinghChauhan09/SigmaOS-update-alternatives.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-update-alternatives](https://github.com/AaryanSinghChauhan09/SigmaOS-update-alternatives)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | update-alternatives-compatible symlink group manager (/etc/alternatives) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-update-alternatives.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-update-alternatives |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

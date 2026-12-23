@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-astrodon` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-astrodon](https://github.com/AaryanSinghChauhan09/SigmaOS-astrodon)
 
 ## Registered metadata
 
@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | component |
 | `category` | Platform |
 | `language` | rust |
-| `visibility` | unspecified |
+| `status` | planned |
 
 ## Dependencies
 

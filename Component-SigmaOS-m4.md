@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-m4.git](https://github.com/AaryanSinghChauhan09/SigmaOS-m4.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-m4](https://github.com/AaryanSinghChauhan09/SigmaOS-m4)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | m4(1)-compatible macro processor |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-m4.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-m4 |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

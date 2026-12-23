@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-mergechanges.git](https://github.com/AaryanSinghChauhan09/SigmaOS-mergechanges.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-mergechanges](https://github.com/AaryanSinghChauhan09/SigmaOS-mergechanges)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | mergechanges-compatible merger of .changes Architecture:/Files:/checksums fields (devscripts) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mergechanges.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mergechanges |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

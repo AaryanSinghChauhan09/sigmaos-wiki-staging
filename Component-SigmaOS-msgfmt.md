@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-msgfmt.git](https://github.com/AaryanSinghChauhan09/SigmaOS-msgfmt.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-msgfmt](https://github.com/AaryanSinghChauhan09/SigmaOS-msgfmt)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | msgfmt(1)-compatible .po to .mo binary message catalog compiler: msgctxt/msgid/msgid_plural/msgstr[N] parsing, fuzzy/untranslated filtering, PJW hash table with double hashing (byte-identical .mo vs msgfmt 0.21) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-msgfmt.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-msgfmt |
 | `engine` | system |
 | `category` | i18n |
 | `language` | rust |

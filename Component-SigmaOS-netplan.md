@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-netplan.git](https://github.com/AaryanSinghChauhan09/SigmaOS-netplan.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-netplan](https://github.com/AaryanSinghChauhan09/SigmaOS-netplan)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Declarative network configuration for SigmaOS — YAML netplan-compatible network setup |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-netplan.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-netplan |
 | `engine` | system |
 | `category` | Network |
 | `language` | rust |

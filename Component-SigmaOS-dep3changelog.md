@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dep3changelog.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dep3changelog.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dep3changelog](https://github.com/AaryanSinghChauhan09/SigmaOS-dep3changelog)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dep3changelog-compatible DEP3 patch-header changelog updater (devscripts) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dep3changelog.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dep3changelog |
 | `engine` | packaging |
 | `category` | Package Management |
 | `language` | rust |

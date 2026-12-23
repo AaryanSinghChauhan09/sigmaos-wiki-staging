@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-findutils.git](https://github.com/AaryanSinghChauhan09/SigmaOS-findutils.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-findutils](https://github.com/AaryanSinghChauhan09/SigmaOS-findutils)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | File search and argument batching: find, xargs, locate |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-findutils.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-findutils |
 | `engine` | find_utils |
 | `category` | Utilities |
 | `language` | rust |

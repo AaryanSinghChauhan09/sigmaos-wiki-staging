@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel.git](https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel](https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | tasksel-compatible task selection: .desc task definitions (Task/Relevance/Section/Description), relevance ordering, task-<name> pseudo-package resolution to apt-get argv, installed-task state |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tasksel |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

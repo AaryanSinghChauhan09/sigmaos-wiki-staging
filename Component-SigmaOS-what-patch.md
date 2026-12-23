@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch.git](https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch](https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | what-patch-compatible Debian patch-system detector (devscripts) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-what-patch |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

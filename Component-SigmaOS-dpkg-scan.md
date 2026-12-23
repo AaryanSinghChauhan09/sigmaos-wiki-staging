@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-scanpackages/dpkg-scanbinaries: Packages/Sources index generation |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-scan |
 | `engine` | packaging |
 | `category` | System |
 | `language` | rust |

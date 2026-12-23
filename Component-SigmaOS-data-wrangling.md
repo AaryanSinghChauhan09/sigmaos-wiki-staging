@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git](https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling](https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | ETL pipeline engine — declarative filter/map/aggregate/sort/limit/dedup pipelines over JSON records |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-wrangling |
 | `engine` | data_engineering |
 | `category` | Data Engineering |
 | `language` | rust |

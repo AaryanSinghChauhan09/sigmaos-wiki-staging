@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-logger.git](https://github.com/AaryanSinghChauhan09/SigmaOS-logger.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-logger](https://github.com/AaryanSinghChauhan09/SigmaOS-logger)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | syslog(1) client: /dev/log unix socket, remote UDP/TCP RFC 5424/3164/6587, journald entries |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logger.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logger |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

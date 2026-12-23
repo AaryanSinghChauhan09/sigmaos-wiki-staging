@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-split.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-split.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-split](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-split)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-split(1)-compatible .deb archive splitter/joiner (-s/-j/-I/-a/-l/-d) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-split.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-split |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

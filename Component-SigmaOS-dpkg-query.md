@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query.git](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | dpkg-query(1)-compatible package database query tool (-l/-W/-s/-S/-L) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-query |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

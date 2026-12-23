@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-blkid.git](https://github.com/AaryanSinghChauhan09/SigmaOS-blkid.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-blkid](https://github.com/AaryanSinghChauhan09/SigmaOS-blkid)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | blkid(8)-compatible block device filesystem prober |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-blkid.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-blkid |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb.git](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | SigmaOS Debian binary overlay repository tooling: reprepro trixie-sigmaos suite layout, signed .deb publish pipeline, and dpkg-deb validation |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs-deb |
 | `engine` | system |
 | `category` | System |
 | `language` | bash |

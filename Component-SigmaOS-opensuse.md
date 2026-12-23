@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-opensuse` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-opensuse](https://github.com/AaryanSinghChauhan09/SigmaOS-opensuse)
 
 ## Registered metadata
 
@@ -16,7 +16,7 @@ The linked component repository owns implementation details; this page records i
 | `engine` | component |
 | `category` | Distribution |
 | `language` | rust |
-| `visibility` | unspecified |
+| `status` | planned |
 
 ## Dependencies
 

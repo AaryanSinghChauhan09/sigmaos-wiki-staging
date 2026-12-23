@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump.git](https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump](https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | utmp binary dump/replay (util-linux utmpdump) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-utmpdump |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

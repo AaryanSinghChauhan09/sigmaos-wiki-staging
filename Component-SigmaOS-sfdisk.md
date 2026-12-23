@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk.git](https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk](https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | sfdisk(8)-compatible partition table tool |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sfdisk |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-expand.git](https://github.com/AaryanSinghChauhan09/SigmaOS-expand.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-expand](https://github.com/AaryanSinghChauhan09/SigmaOS-expand)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Convert tabs to spaces with configurable tab stops (GNU expand-compatible) |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-expand.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-expand |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |

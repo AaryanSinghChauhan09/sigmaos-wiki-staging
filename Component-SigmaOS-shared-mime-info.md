@@ -5,14 +5,14 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info.git](https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info.git)
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info](https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | shared-mime-info(1)-compatible freedesktop MIME database compiler |
-| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info.git |
+| `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-shared-mime-info |
 | `engine` | system |
 | `category` | System |
 | `language` | rust |
