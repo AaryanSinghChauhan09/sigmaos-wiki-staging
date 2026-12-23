@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Java JDK helper — version/which/home/list. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-java |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Runtime |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

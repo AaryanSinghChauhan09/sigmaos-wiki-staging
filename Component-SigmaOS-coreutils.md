@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Core utilities component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-coreutils |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Utilities |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

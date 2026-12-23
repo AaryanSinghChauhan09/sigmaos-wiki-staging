@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nmap |
 | `engine` | app_integration |
 | `category` | Data Tools |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS-systemd-compat — Init System component for SigmaOS, inspired by Debian systemd. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-compat |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Init System |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

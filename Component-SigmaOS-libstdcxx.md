@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libstdcxx |
 | `engine` | app_integration |
 | `category` | GNU Tools |
-| `language` | unspecified |
+| `language` | unknown |
 | `visibility` | unspecified |
 
 ## Dependencies

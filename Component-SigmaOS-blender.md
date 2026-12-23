@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-blender |
 | `engine` | app_integration |
 | `category` | Application |
-| `language` | unspecified |
+| `language` | shell |
 | `visibility` | unspecified |
 
 ## Dependencies

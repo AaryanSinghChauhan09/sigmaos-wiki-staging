@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bash |
 | `engine` | app_integration |
 | `category` | Shell |
-| `language` | unspecified |
+| `language` | shell |
 | `visibility` | unspecified |
 
 ## Dependencies

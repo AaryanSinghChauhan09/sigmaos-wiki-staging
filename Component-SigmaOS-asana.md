@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-asana |
 | `engine` | app_integration |
 | `category` | Collaboration |
-| `language` | unspecified |
+| `language` | shell |
 | `visibility` | unspecified |
 
 ## Dependencies

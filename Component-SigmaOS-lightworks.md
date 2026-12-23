@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lightworks |
 | `engine` | app_integration |
 | `category` | Creative |
-| `language` | unspecified |
+| `language` | unknown |
 | `visibility` | unspecified |
 
 ## Dependencies

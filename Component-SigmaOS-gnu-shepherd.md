@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | GNU Shepherd init system compatibility layer with Guile-based configuration and provision-based dependencies |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnu-shepherd |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Init System |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

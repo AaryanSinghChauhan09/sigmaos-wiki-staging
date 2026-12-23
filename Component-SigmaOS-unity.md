@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-unity |
 | `engine` | app_integration |
 | `category` | Game Development |
-| `language` | unspecified |
+| `language` | unknown |
 | `visibility` | unspecified |
 
 ## Dependencies

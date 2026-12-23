@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Avalonia UI cross-platform .NET GUI integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-avalonia |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Platform |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | OpenRC init system compatibility layer with service management, runlevels, dependency resolution, and service scripts |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openrc |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Init System |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

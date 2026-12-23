@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Zen Browser workspace, theme, and profile integration in Rust |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zen-browser |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Browser |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

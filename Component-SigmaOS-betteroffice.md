@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Office document model — unified text docs, spreadsheets, and slides serializing to the SigmaOS .sdoc JSON format |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-betteroffice |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Office |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

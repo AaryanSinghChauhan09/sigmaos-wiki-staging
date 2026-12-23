@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Data science tools compatibility layer for SigmaOS with data analysis, visualization, and machine learning |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-science-tools |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Data Science |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

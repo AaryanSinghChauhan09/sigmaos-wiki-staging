@@ -15,7 +15,7 @@ The linked component repository owns implementation details; this page records i
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-upstart |
 | `engine` | app_integration |
 | `category` | Init System |
-| `language` | unspecified |
+| `language` | shell |
 | `visibility` | unspecified |
 
 ## Dependencies

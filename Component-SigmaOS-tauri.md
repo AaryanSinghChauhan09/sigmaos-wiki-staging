@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | SigmaOS Tauri desktop webview runtime — app discovery and toolchain management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tauri |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Application Framework |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

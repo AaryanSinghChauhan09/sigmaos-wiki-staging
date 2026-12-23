@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Hermes AI agent integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hermes-agent |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | AI Framework |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies

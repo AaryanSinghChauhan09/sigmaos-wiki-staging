@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Database interoperability primitives — SQL identifier quoting per dialect and connection-string parsing |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms |
-| `engine` | Rust |
+| `engine` | component |
 | `category` | Database |
-| `language` | unspecified |
+| `language` | rust |
 | `visibility` | unspecified |
 
 ## Dependencies
