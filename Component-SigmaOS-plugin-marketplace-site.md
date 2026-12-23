@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | **This repository has been archived.** |
+| `description` | Archived: plugin marketplace site — superseded by SigmaOS-plugin-marketplace |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-marketplace-site |
 | `engine` | plugin_registry |
 | `category` | Utilities |

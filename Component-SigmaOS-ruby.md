@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component repository |
+| `description` | Ruby language runtime integration for SigmaOS (Debian ruby inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ruby |
 | `engine` | component |
 | `category` | Components |
