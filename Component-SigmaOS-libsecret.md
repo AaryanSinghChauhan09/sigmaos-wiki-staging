@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-libsecret component |
+| `description` | libsecret integration for SigmaOS (Debian libsecret inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libsecret |
 | `engine` | component |
 | `category` | Components |

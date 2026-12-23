@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-char component |
+| `description` | Linux kernel integration for SigmaOS (Linux kernel inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-char |
 | `engine` | component |
 | `category` | Components |

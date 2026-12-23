@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-playerctl component |
+| `description` | playerctl integration for SigmaOS (Debian playerctl inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-playerctl |
 | `engine` | component |
 | `category` | Components |

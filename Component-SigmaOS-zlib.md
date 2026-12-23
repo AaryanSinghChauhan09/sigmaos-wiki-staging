@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-zlib component |
+| `description` | zlib integration for SigmaOS (Debian zlib inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zlib |
 | `engine` | component |
 | `category` | Components |

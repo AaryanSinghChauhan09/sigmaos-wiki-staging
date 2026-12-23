@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-provides component |
+| `description` | dpkg integration for SigmaOS (dpkg inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-provides |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-krb5 component |
+| `description` | Kerberos integration for SigmaOS (Debian Kerberos inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-krb5 |
 | `engine` | component |
 | `category` | Components |

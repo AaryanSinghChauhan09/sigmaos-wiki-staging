@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-eza component |
+| `description` | eza integration for SigmaOS (Debian eza inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-eza |
 | `engine` | component |
 | `category` | Components |

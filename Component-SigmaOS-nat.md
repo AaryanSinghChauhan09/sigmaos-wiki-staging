@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-nat component |
+| `description` | nftables integration for SigmaOS (Debian nftables inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nat |
 | `engine` | component |
 | `category` | Components |

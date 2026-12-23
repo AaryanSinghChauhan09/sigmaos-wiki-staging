@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-archlinuxarm-keyring component |
+| `description` | gnome-keyring integration for SigmaOS (Debian gnome-keyring inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinuxarm-keyring |
 | `engine` | component |
 | `category` | Components |

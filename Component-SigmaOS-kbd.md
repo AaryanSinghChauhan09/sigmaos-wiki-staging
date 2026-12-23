@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-kbd component |
+| `description` | kbd integration for SigmaOS (Debian kbd inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kbd |
 | `engine` | component |
 | `category` | Components |

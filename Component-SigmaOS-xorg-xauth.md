@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-xorg-xauth component |
+| `description` | xauth integration for SigmaOS (Debian xauth inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xorg-xauth |
 | `engine` | component |
 | `category` | Components |

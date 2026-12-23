@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-packaging component |
+| `description` | debhelper integration for SigmaOS (Debian debhelper inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-packaging |
 | `engine` | component |
 | `category` | Components |

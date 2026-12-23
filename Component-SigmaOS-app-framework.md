@@ -21,7 +21,7 @@ The linked component repository owns implementation details; this page records i
 ## Dependencies
 
 - [SigmaOS-theme-engine](Component-SigmaOS-theme-engine.md)
-- [SigmaOS-compositor](Component-SigmaOS-compositor.md)
+- [SigmaOS-desktop-environment](Component-SigmaOS-desktop-environment.md)
 
 ## Inspirations
 

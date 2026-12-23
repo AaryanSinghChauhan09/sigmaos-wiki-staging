@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-cups-pk-helper component |
+| `description` | cups-pk-helper integration for SigmaOS (Debian cups-pk-helper inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cups-pk-helper |
 | `engine` | component |
 | `category` | Components |

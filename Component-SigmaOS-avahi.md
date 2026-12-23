@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-avahi component |
+| `description` | Avahi integration for SigmaOS (Debian Avahi inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-avahi |
 | `engine` | component |
 | `category` | Components |

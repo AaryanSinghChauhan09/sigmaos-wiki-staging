@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-gdb-multiarch component |
+| `description` | gdb-multiarch integration for SigmaOS (Debian gdb-multiarch inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gdb-multiarch |
 | `engine` | component |
 | `category` | Components |

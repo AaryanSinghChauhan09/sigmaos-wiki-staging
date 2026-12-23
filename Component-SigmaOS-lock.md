@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-lock component |
+| `description` | swaylock integration for SigmaOS (swaylock inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lock |
 | `engine` | component |
 | `category` | Components |

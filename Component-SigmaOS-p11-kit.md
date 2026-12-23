@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-p11-kit component |
+| `description` | p11-kit integration for SigmaOS (Debian p11-kit inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-p11-kit |
 | `engine` | component |
 | `category` | Components |

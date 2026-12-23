@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-nss component |
+| `description` | NSS integration for SigmaOS (Debian NSS inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nss |
 | `engine` | component |
 | `category` | Components |

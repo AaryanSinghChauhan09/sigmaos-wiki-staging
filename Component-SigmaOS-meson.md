@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-meson component |
+| `description` | meson integration for SigmaOS (Debian meson inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-meson |
 | `engine` | component |
 | `category` | Components |

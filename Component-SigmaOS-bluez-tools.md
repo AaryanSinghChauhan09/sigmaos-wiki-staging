@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-bluez-tools component |
+| `description` | bluez-tools integration for SigmaOS (Debian bluez-tools inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bluez-tools |
 | `engine` | component |
 | `category` | Components |

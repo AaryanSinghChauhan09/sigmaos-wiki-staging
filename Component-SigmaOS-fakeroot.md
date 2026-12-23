@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-fakeroot component |
+| `description` | fakeroot integration for SigmaOS (Debian fakeroot inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fakeroot |
 | `engine` | component |
 | `category` | Components |

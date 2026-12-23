@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-nspr component |
+| `description` | NSPR integration for SigmaOS (Debian NSPR inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nspr |
 | `engine` | component |
 | `category` | Components |

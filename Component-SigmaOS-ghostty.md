@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-ghostty component |
+| `description` | Ghostty integration for SigmaOS (Debian Ghostty inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ghostty |
 | `engine` | component |
 | `category` | Components |

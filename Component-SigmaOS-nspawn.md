@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-nspawn component |
+| `description` | systemd-nspawn integration for SigmaOS (systemd-nspawn inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nspawn |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-gpm component |
+| `description` | gpm integration for SigmaOS (Debian gpm inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gpm |
 | `engine` | component |
 | `category` | Components |

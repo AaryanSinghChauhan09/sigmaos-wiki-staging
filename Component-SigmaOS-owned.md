@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-owned component |
+| `description` | None integration for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-owned |
 | `engine` | component |
 | `category` | Components |

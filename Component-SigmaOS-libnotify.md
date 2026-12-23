@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-libnotify component |
+| `description` | libnotify integration for SigmaOS (libnotify inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libnotify |
 | `engine` | component |
 | `category` | Components |

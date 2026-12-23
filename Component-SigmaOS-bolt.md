@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-bolt component |
+| `description` | bolt integration for SigmaOS (Debian bolt inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bolt |
 | `engine` | component |
 | `category` | Components |

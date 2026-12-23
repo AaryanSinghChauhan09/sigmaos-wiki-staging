@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-btop-gui component |
+| `description` | btop integration for SigmaOS (Debian btop inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-btop-gui |
 | `engine` | component |
 | `category` | Components |

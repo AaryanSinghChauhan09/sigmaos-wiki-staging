@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-multilib component |
+| `description` | glibc integration for SigmaOS (glibc inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-multilib |
 | `engine` | component |
 | `category` | Components |

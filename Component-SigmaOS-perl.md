@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-arch-perl component |
+| `description` | perl integration for SigmaOS (Debian perl inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-perl |
 | `engine` | component |
 | `category` | Components |

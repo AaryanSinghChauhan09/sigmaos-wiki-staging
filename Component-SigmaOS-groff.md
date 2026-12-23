@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-groff component |
+| `description` | groff integration for SigmaOS (Debian groff inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-groff |
 | `engine` | component |
 | `category` | Components |

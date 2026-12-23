@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SigmaOS-hunspell component |
+| `description` | hunspell integration for SigmaOS (Debian hunspell inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hunspell |
 | `engine` | component |
 | `category` | Components |
