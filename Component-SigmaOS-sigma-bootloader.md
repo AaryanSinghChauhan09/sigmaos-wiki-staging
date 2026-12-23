@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigma-bootloader - modular Rust crate for the SigmaOS system |
+| `description` | Multiboot2 boot header and tag generation — produces the MB2 header embedded in the kernel image (magic, arch, header length, checksum, header tags for framebuffer, memory map, and module loading) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-bootloader |
 | `engine` | boot |
 | `category` | Boot |

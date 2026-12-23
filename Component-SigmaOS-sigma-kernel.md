@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigma-kernel - modular Rust crate for the SigmaOS system |
+| `description` | no_std operating system core — boot info parsing (Multiboot2/Limine), physical memory management, VFS with cpio initramfs, 16550 UART, VirtIO-MMIO queues, syscall ABI, and linear framebuffer output |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-kernel |
 | `engine` | kernel_core |
 | `category` | Kernel |

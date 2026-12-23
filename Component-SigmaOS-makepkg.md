@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | [[SigmaOS-pm]] - Package manager dispatcher [[SigmaOS-pkg-solver]] - Dependency solver |
+| `description` | Arch PKGBUILD parser and package-build model — parses PKGBUILD bash-assignment syntax into a validated Pkgbuild struct and renders back deterministically |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg |
 | `engine` | package_manager |
 | `category` | Package Management |
