@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4354 declarations**, **4354 distinct component names**, **0 names with repeated declarations**, and **4354 distinct repository URLs**.
+Registry snapshot: **4355 declarations**, **4355 distinct component names**, **0 names with repeated declarations**, and **4355 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3393,6 +3393,7 @@ Registry snapshot: **4354 declarations**, **4354 distinct component names**, **0
 - [SigmaOS-upgrade-legacy](Component-SigmaOS-upgrade-legacy.md)
 - [SigmaOS-upgrade-service](Component-SigmaOS-upgrade-service.md)
 - [SigmaOS-wallpaper-package](Component-SigmaOS-wallpaper-package.md)
+- [SigmaOS-whodepends](Component-SigmaOS-whodepends.md)
 - [SigmaOS-xbps](Component-SigmaOS-xbps.md)
 - [SigmaOS-zypper](Component-SigmaOS-zypper.md)
 
