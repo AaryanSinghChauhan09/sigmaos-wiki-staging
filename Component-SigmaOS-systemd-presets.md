@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-systemd-presets — System Services component for SigmaOS, inspired by Debian systemd. |
+| `description` | Systemd-presets — System Services component for SigmaOS, inspired by Debian systemd. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-systemd-presets |
 | `engine` | systemd_presets |
 | `category` | System Services |

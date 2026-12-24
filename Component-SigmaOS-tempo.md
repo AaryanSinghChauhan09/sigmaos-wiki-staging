@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-tempo — Components component for SigmaOS, inspired by Tempo. Declared scope; repository pending publication. |
+| `description` | Tempo — Components component for SigmaOS, inspired by Tempo. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tempo |
 | `engine` | component |
 | `category` | Components |

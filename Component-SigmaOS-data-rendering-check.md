@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-data-rendering-check — Graphics component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Data-rendering-check — Graphics component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-rendering-check |
 | `engine` | image_graphics |
 | `category` | Graphics |

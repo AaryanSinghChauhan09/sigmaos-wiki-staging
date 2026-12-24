@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-apache — Web Services component for SigmaOS, inspired by Apache httpd. Declared scope; repository pending publication. |
+| `description` | Apache — Web Services component for SigmaOS, inspired by Apache httpd. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apache |
 | `engine` | web_server |
 | `category` | Web Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-craft-animation — Office component for SigmaOS, inspired by Blender. |
+| `description` | Craft-animation — Office component for SigmaOS, inspired by Blender. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-craft-animation |
 | `engine` | creative_suite |
 | `category` | Office |

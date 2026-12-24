@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS GTK+ application suite - Bluetooth manager and media player |
+| `description` | GTK+ application suite - Bluetooth manager and media player |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gtk-plus |
 | `engine` | gtk_apps |
 | `category` | Utilities |

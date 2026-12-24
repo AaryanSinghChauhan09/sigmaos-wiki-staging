@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS rebuild-db - SigmaOS rebuild database tool for dependency tracking |
+| `description` | Rebuild-db - SigmaOS rebuild database tool for dependency tracking |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-db |
 | `engine` | database |
 | `category` | Databases |

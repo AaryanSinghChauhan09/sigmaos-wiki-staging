@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS RDBMS — Apache Superset BI on relational data |
+| `description` | RDBMS — Apache Superset BI on relational data |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-superset |
 | `engine` | component |
 | `category` | Components |

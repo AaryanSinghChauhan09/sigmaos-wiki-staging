@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-elixir — Languages component for SigmaOS, inspired by Elixir. Declared scope; repository pending publication. |
+| `description` | Elixir — Languages component for SigmaOS, inspired by Elixir. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-elixir |
 | `engine` | language_runtime |
 | `category` | Languages |

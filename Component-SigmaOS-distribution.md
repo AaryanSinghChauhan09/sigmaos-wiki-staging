@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-distribution — Messaging component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Distribution — Messaging component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distribution |
 | `engine` | messaging |
 | `category` | Messaging |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-screen — Components component for SigmaOS, inspired by Arch Linux. |
+| `description` | Archlinux-screen — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-screen |
 | `engine` | component |
 | `category` | Components |

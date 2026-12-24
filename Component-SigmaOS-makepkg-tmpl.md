@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-makepkg-tmpl — Package Management component for SigmaOS, inspired by makepkg. Declared scope; repository pending publication. |
+| `description` | Makepkg-tmpl — Package Management component for SigmaOS, inspired by makepkg. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-makepkg-tmpl |
 | `engine` | package_manager |
 | `category` | Package Management |

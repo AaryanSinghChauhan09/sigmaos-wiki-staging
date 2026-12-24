@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS battery and power management tool |
+| `description` | Battery and power management tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-battery |
 | `engine` | app_integration |
 | `category` | Applications |

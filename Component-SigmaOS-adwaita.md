@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-adwaita — Desktop component for SigmaOS, inspired by Debian libadwaita. Declared scope; repository pending publication. |
+| `description` | Adwaita — Desktop component for SigmaOS, inspired by Debian libadwaita. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adwaita |
 | `engine` | theme_engine |
 | `category` | Desktop |

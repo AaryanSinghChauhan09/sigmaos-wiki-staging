@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-environment — Messaging component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Environment — Messaging component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-environment |
 | `engine` | messaging |
 | `category` | Messaging |

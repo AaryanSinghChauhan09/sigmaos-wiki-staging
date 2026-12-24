@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for FeatherPad editor: package management, config deployment, and CLI helpers. |
+| `description` | Integration for FeatherPad editor: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-featherpad |
 | `engine` | app_integration |
 | `category` | Applications |

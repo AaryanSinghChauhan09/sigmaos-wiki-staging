@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for SMPlayer media player: package management, config deployment, and CLI helpers. |
+| `description` | Integration for SMPlayer media player: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-smplayer |
 | `engine` | app_integration |
 | `category` | Applications |

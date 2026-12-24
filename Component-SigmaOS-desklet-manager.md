@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS desklet manager for desktop widgets and applets |
+| `description` | Desklet manager for desktop widgets and applets |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-desklet-manager |
 | `engine` | desktop_core |
 | `category` | Desktop/UI |

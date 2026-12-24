@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-sendmail — System Services component for SigmaOS, inspired by Debian sendmail. Declared scope; repository pending publication. |
+| `description` | Sendmail — System Services component for SigmaOS, inspired by Debian sendmail. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sendmail |
 | `engine` | mail_server |
 | `category` | System Services |

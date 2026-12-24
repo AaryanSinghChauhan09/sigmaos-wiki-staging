@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-irssi — Messaging component for SigmaOS, inspired by Debian irssi. Declared scope; repository pending publication. |
+| `description` | Irssi — Messaging component for SigmaOS, inspired by Debian irssi. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-irssi |
 | `engine` | irc_client |
 | `category` | Messaging |

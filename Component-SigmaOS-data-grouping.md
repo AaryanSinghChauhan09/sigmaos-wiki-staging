@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-data-grouping — User Management component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Data-grouping — User Management component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-grouping |
 | `engine` | user_management |
 | `category` | User Management |

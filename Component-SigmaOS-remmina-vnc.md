@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-remmina-vnc — Applications component for SigmaOS, inspired by SigmaOS-remmina-vnc. |
+| `description` | Remmina-vnc — Applications component for SigmaOS, inspired by SigmaOS-remmina-vnc. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-remmina-vnc |
 | `engine` | app_integration |
 | `category` | Applications |

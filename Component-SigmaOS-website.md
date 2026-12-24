@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS website & docs site generator |
+| `description` | Website & docs site generator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-website |
 | `engine` | docs_site |
 | `category` | Documentation |

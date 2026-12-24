@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-popd — Shell component for SigmaOS, inspired by Debian bash. Declared scope; repository pending publication. |
+| `description` | Popd — Shell component for SigmaOS, inspired by Debian bash. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-popd |
 | `engine` | shell_tool |
 | `category` | Shell |

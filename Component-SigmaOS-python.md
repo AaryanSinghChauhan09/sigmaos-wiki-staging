@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Python — managed Python runtime & virtual environment bridge |
+| `description` | Python — managed Python runtime & virtual environment bridge |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-python |
 | `engine` | component |
 | `category` | Components |

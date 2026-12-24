@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kdeconnect-gui — Applications component for SigmaOS, inspired by SigmaOS-kdeconnect-gui. |
+| `description` | Kdeconnect-gui — Applications component for SigmaOS, inspired by SigmaOS-kdeconnect-gui. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kdeconnect-gui |
 | `engine` | app_integration |
 | `category` | Applications |

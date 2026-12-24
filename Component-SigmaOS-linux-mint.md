@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Linux Mint — reference integration and compatibility layer |
+| `description` | Linux Mint — reference integration and compatibility layer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-mint |
 | `engine` | distro_reference |
 | `category` | Linux |

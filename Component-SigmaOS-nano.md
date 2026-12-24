@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-nano — Text Editors component for SigmaOS, inspired by Debian nano. Declared scope; repository pending publication. |
+| `description` | Nano — Text Editors component for SigmaOS, inspired by Debian nano. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nano |
 | `engine` | text_editor |
 | `category` | Text Editors |

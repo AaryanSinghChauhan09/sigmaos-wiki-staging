@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-akonadi — System Services component for SigmaOS, inspired by Debian Akonadi. Declared scope; repository pending publication. |
+| `description` | Akonadi — System Services component for SigmaOS, inspired by Debian Akonadi. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-akonadi |
 | `engine` | desktop_service |
 | `category` | System Services |

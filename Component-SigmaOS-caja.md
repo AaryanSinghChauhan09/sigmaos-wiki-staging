@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-caja — File Manager component for SigmaOS, inspired by Debian caja. Declared scope; repository pending publication. |
+| `description` | Caja — File Manager component for SigmaOS, inspired by Debian caja. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-caja |
 | `engine` | file_manager |
 | `category` | File Manager |

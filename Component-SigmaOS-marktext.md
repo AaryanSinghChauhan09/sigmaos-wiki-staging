@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for MarkText markdown editor: package management, config deployment, and CLI helpers. |
+| `description` | Integration for MarkText markdown editor: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-marktext |
 | `engine` | app_integration |
 | `category` | Applications |

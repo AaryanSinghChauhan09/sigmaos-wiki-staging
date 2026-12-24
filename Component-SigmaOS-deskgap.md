@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS DeskGap — desktop app framework using system WebView |
+| `description` | DeskGap — desktop app framework using system WebView |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deskgap |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-data-quality-reports — Version Control component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Data-quality-reports — Version Control component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-quality-reports |
 | `engine` | vcs |
 | `category` | Version Control |

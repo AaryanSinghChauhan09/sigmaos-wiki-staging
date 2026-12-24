@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher. |
+| `description` | KVM virtualization helper — status, VM listing, and QEMU/KVM guest launcher. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kvm |
 | `engine` | virtualization |
 | `category` | Virtualization |

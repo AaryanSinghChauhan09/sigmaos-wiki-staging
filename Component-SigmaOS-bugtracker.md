@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS bugtracker - SigmaOS bug tracking and issue management |
+| `description` | Bugtracker - SigmaOS bug tracking and issue management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bugtracker |
 | `engine` | app_integration |
 | `category` | Applications |

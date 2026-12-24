@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS news - SigmaOS news feed and announcement management |
+| `description` | News - SigmaOS news feed and announcement management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-news |
 | `engine` | app_integration |
 | `category` | Applications |

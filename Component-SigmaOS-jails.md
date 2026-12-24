@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Jails — lightweight process, filesystem, and capability isolation |
+| `description` | Jails — lightweight process, filesystem, and capability isolation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jails |
 | `engine` | virtualization |
 | `category` | Virtualization |

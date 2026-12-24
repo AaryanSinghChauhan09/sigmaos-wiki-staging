@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ark — File Manager component for SigmaOS, inspired by Debian ark. Declared scope; repository pending publication. |
+| `description` | Ark — File Manager component for SigmaOS, inspired by Debian ark. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ark |
 | `engine` | file_manager |
 | `category` | File Manager |

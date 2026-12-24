@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem |
+| `description` | DOS BASIC - GW-BASIC / QBasic interpreter for DOS subsystem |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dos-basic |
 | `engine` | language_runtime |
 | `category` | Languages |

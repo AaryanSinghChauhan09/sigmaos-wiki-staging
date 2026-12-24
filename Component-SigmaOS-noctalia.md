@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS/Hyprland-style desktop config tool |
+| `description` | Hyprland-style desktop config tool |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-noctalia |
 | `engine` | component |
 | `category` | Components |

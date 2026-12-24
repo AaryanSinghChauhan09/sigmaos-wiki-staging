@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Linux LFS - Linux From Scratch build orchestrator |
+| `description` | Linux LFS - Linux From Scratch build orchestrator |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-linux-lfs |
 | `engine` | component |
 | `category` | Components |

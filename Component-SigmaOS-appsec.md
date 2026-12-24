@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-appsec — Security component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Appsec — Security component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-appsec |
 | `engine` | security_tool |
 | `category` | Security |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Command Code — terminal AI coding assistant & runner |
+| `description` | Command Code — terminal AI coding assistant & runner |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-command-code |
 | `engine` | app_integration |
 | `category` | AI Tool |

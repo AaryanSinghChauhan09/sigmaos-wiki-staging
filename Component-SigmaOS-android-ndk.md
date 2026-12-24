@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-android-ndk — Languages component for SigmaOS, inspired by Android NDK. Declared scope; repository pending publication. |
+| `description` | Android-ndk — Languages component for SigmaOS, inspired by Android NDK. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-android-ndk |
 | `engine` | language_runtime |
 | `category` | Languages |

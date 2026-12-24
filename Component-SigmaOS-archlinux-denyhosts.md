@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-denyhosts — Components component for SigmaOS, inspired by Debian denyhosts. |
+| `description` | Archlinux-denyhosts — Components component for SigmaOS, inspired by Debian denyhosts. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-denyhosts |
 | `engine` | component |
 | `category` | Components |

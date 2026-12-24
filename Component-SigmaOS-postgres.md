@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-postgres — Databases component for SigmaOS, inspired by PostgreSQL. Declared scope; repository pending publication. |
+| `description` | Postgres — Databases component for SigmaOS, inspired by PostgreSQL. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-postgres |
 | `engine` | database |
 | `category` | Databases |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-amarok — Multimedia component for SigmaOS, inspired by Debian Amarok. Declared scope; repository pending publication. |
+| `description` | Amarok — Multimedia component for SigmaOS, inspired by Debian Amarok. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amarok |
 | `engine` | media_player |
 | `category` | Multimedia |

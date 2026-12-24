@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS system recovery and rollback system |
+| `description` | System recovery and rollback system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-recovery-system |
 | `engine` | backup |
 | `category` | Backup |

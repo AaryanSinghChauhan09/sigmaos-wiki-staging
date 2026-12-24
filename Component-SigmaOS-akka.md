@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-akka — Languages component for SigmaOS, inspired by Debian Akka. Declared scope; repository pending publication. |
+| `description` | Akka — Languages component for SigmaOS, inspired by Debian Akka. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-akka |
 | `engine` | language_runtime |
 | `category` | Languages |

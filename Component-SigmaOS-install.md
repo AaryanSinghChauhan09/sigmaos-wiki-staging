@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS installer — Btrfs layout with selectable session, bootloader, kernel, display manager, and theme |
+| `description` | Installer — Btrfs layout with selectable session, bootloader, kernel, display manager, and theme |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-install |
 | `engine` | installer |
 | `category` | Installer |

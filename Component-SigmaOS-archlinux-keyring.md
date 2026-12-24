@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-keyring — Components component for SigmaOS, inspired by archlinux/archlinux-keyring. |
+| `description` | Archlinux-keyring — Components component for SigmaOS, inspired by archlinux/archlinux-keyring. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-keyring |
 | `engine` | component |
 | `category` | Components |

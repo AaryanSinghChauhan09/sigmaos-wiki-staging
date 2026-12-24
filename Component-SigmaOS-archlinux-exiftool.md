@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-exiftool — Components component for SigmaOS, inspired by Debian libimage-exiftool-perl. |
+| `description` | Archlinux-exiftool — Components component for SigmaOS, inspired by Debian libimage-exiftool-perl. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-exiftool |
 | `engine` | component |
 | `category` | Components |

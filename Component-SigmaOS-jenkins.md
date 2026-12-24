@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-jenkins — DevOps component for SigmaOS, inspired by Debian Jenkins. Declared scope; repository pending publication. |
+| `description` | Jenkins — DevOps component for SigmaOS, inspired by Debian Jenkins. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jenkins |
 | `engine` | build_ci |
 | `category` | DevOps |

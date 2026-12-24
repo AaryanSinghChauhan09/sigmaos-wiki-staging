@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-awesome — Window Manager component for SigmaOS, inspired by Debian awesome. Declared scope; repository pending publication. |
+| `description` | Awesome — Window Manager component for SigmaOS, inspired by Debian awesome. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-awesome |
 | `engine` | window_manager |
 | `category` | Window Manager |

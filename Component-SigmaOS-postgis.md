@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-postgis — Databases component for SigmaOS, inspired by Debian postgis. Declared scope; repository pending publication. |
+| `description` | Postgis — Databases component for SigmaOS, inspired by Debian postgis. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-postgis |
 | `engine` | database_extension |
 | `category` | Databases |

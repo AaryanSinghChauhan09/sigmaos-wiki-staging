@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-fetchmail — System Utilities component for SigmaOS, inspired by Debian fetchmail. Declared scope; repository pending publication. |
+| `description` | Fetchmail — System Utilities component for SigmaOS, inspired by Debian fetchmail. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fetchmail |
 | `engine` | mail_agent |
 | `category` | System Utilities |

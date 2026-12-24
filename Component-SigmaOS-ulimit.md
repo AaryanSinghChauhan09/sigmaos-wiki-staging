@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ulimit — User Management component for SigmaOS, inspired by Debian prlimit. |
+| `description` | Ulimit — User Management component for SigmaOS, inspired by Debian prlimit. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ulimit |
 | `engine` | user_management |
 | `category` | User Management |

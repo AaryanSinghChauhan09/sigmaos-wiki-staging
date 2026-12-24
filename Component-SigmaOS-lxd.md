@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-lxd — Virtualization component for SigmaOS, inspired by LXD. Declared scope; repository pending publication. |
+| `description` | Lxd — Virtualization component for SigmaOS, inspired by LXD. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lxd |
 | `engine` | virtualization |
 | `category` | Virtualization |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Jellyfin media server: default configs, MIME associations, and CLI helpers. |
+| `description` | Integration for Jellyfin media server: default configs, MIME associations, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-jellyfin |
 | `engine` | app_integration |
 | `category` | Applications |

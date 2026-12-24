@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-dependency-manager — Messaging component for SigmaOS, inspired by apt. Declared scope; repository pending publication. |
+| `description` | Dependency-manager — Messaging component for SigmaOS, inspired by apt. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-manager |
 | `engine` | messaging |
 | `category` | Messaging |

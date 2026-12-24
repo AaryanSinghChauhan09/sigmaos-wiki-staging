@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-alsa — Device Drivers component for SigmaOS, inspired by ALSA. Declared scope; repository pending publication. |
+| `description` | Alsa — Device Drivers component for SigmaOS, inspired by ALSA. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-alsa |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |

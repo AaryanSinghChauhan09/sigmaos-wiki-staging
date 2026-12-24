@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-micro — Text Editors component for SigmaOS, inspired by None. Declared scope; repository pending publication. |
+| `description` | Micro — Text Editors component for SigmaOS, inspired by None. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-micro |
 | `engine` | text_editor |
 | `category` | Text Editors |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-compile — Messaging component for SigmaOS, inspired by Arch Linux. |
+| `description` | Archlinux-compile — Messaging component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-compile |
 | `engine` | messaging |
 | `category` | Messaging |

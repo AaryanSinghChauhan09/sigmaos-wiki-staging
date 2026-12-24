@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-dart — Languages component for SigmaOS, inspired by Dart. Declared scope; repository pending publication. |
+| `description` | Dart — Languages component for SigmaOS, inspired by Dart. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dart |
 | `engine` | language_runtime |
 | `category` | Languages |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-gstreamer0.10 — Components component for SigmaOS, inspired by Arch Linux. |
+| `description` | Archlinux-gstreamer0.10 — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-gstreamer0.10 |
 | `engine` | component |
 | `category` | Components |

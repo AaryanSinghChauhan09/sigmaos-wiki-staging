@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS OpenPGP key manager |
+| `description` | OpenPGP key manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openpgpkey |
 | `engine` | security |
 | `category` | Security |

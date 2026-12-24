@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS component integration layer and glue code |
+| `description` | Component integration layer and glue code |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-integration |
 | `engine` | common_lib |
 | `category` | Developer Tools |

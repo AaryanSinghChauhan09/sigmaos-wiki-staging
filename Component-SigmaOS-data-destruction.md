@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-data-destruction — Data Engineering component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Data-destruction — Data Engineering component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-destruction |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

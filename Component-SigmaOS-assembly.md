@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-assembly — Messaging component for SigmaOS, inspired by binutils. Declared scope; repository pending publication. |
+| `description` | Assembly — Messaging component for SigmaOS, inspired by binutils. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-assembly |
 | `engine` | messaging |
 | `category` | Messaging |

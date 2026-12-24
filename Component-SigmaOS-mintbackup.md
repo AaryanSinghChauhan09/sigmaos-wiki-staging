@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-mintbackup — Utilities component for SigmaOS, inspired by Debian mintbackup. |
+| `description` | Mintbackup — Utilities component for SigmaOS, inspired by Debian mintbackup. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mintbackup |
 | `engine` | backup |
 | `category` | Utilities |

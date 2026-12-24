@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Mission Center monitor: package management, config deployment, and CLI helpers. |
+| `description` | Integration for Mission Center monitor: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mission-center |
 | `engine` | app_integration |
 | `category` | Applications |

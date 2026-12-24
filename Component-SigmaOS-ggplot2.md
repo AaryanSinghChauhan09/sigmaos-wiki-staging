@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS ggplot2 — grammar of graphics declarative plotting |
+| `description` | Ggplot2 — grammar of graphics declarative plotting |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ggplot2 |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS visual theme for debian-based systems |
+| `description` | Visual theme for debian-based systems |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-debian |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |

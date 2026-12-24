@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-antora — Documentation component for SigmaOS, inspired by Debian Antora. Declared scope; repository pending publication. |
+| `description` | Antora — Documentation component for SigmaOS, inspired by Debian Antora. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-antora |
 | `engine` | documentation |
 | `category` | Documentation |

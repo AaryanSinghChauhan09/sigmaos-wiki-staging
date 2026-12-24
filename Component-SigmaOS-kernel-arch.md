@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS kernel meta-component: installs linux from the SigmaOS repository and applies default SigmaOS boot parameters |
+| `description` | Kernel meta-component: installs linux from the SigmaOS repository and applies default SigmaOS boot parameters |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-arch |
 | `engine` | kernel_modules |
 | `category` | System Services |

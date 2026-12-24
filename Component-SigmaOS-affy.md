@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-affy — Languages component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Affy — Languages component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-affy |
 | `engine` | language_runtime |
 | `category` | Languages |

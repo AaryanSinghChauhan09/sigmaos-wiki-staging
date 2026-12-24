@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS visual theme for arch-based systems |
+| `description` | Visual theme for arch-based systems |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-theme-arch |
 | `engine` | messaging |
 | `category` | Messaging |

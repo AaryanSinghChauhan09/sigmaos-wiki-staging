@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-active-monitoring — System Services component for SigmaOS, inspired by Prometheus. Declared scope; repository pending publication. |
+| `description` | Active-monitoring — System Services component for SigmaOS, inspired by Prometheus. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-active-monitoring |
 | `engine` | service_daemon |
 | `category` | System Services |

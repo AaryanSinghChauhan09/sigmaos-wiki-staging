@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-ci — DevOps component for SigmaOS, inspired by Arch Linux. |
+| `description` | Archlinux-ci — DevOps component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-ci |
 | `engine` | build_ci |
 | `category` | DevOps |

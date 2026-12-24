@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS privilege manager for sudo/doas-like privilege escalation |
+| `description` | Privilege manager for sudo/doas-like privilege escalation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-privilege-manager |
 | `engine` | security |
 | `category` | Security |

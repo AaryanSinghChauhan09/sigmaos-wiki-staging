@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-vncserver — System Services component for SigmaOS, inspired by TigerVNC. Declared scope; repository pending publication. |
+| `description` | Vncserver — System Services component for SigmaOS, inspired by TigerVNC. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vncserver |
 | `engine` | service_daemon |
 | `category` | System Services |

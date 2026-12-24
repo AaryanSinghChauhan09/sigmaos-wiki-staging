@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for AFFiNE: package management, config deployment, and CLI helpers. |
+| `description` | Integration for AFFiNE: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-affine |
 | `engine` | app_integration |
 | `category` | Applications |

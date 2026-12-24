@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-app-menu — Desktop component for SigmaOS, inspired by GlobalMenu. Declared scope; repository pending publication. |
+| `description` | App-menu — Desktop component for SigmaOS, inspired by GlobalMenu. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-menu |
 | `engine` | desktop_component |
 | `category` | Desktop |

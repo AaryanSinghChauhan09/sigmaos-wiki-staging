@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kernel-builder — System Services component for SigmaOS, inspired by linux-source. |
+| `description` | Kernel-builder — System Services component for SigmaOS, inspired by linux-source. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-builder |
 | `engine` | kernel_builder |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-cmake — Compilers component for SigmaOS, inspired by Debian cmake. Declared scope; repository pending publication. |
+| `description` | Cmake — Compilers component for SigmaOS, inspired by Debian cmake. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cmake |
 | `engine` | compiler_toolchain |
 | `category` | Compilers |

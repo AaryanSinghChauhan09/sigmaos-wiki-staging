@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-zipkin — Debugging component for SigmaOS, inspired by Zipkin. Declared scope; repository pending publication. |
+| `description` | Zipkin — Debugging component for SigmaOS, inspired by Zipkin. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-zipkin |
 | `engine` | debugging |
 | `category` | Debugging |

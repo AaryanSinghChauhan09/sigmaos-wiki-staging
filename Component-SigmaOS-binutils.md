@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS binutils: ar archives, ELF inspection |
+| `description` | Binutils: ar archives, ELF inspection |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-binutils |
 | `engine` | compiler_toolchain |
 | `category` | Compilers |

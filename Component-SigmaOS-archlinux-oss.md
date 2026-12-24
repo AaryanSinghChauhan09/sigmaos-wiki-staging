@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-oss — Components component for SigmaOS, inspired by Arch Linux. |
+| `description` | Archlinux-oss — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-oss |
 | `engine` | component |
 | `category` | Components |

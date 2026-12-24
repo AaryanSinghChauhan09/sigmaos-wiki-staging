@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-amqp — Messaging component for SigmaOS, inspired by RabbitMQ. Declared scope; repository pending publication. |
+| `description` | Amqp — Messaging component for SigmaOS, inspired by RabbitMQ. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amqp |
 | `engine` | messaging |
 | `category` | Messaging |

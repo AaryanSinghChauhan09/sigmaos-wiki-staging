@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS system monitoring metrics and telemetry |
+| `description` | System monitoring metrics and telemetry |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-monitoring |
 | `engine` | monitoring |
 | `category` | System Services |

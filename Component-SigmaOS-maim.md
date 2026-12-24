@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-maim — System Utilities component for SigmaOS, inspired by Debian maim. Declared scope; repository pending publication. |
+| `description` | Maim — System Utilities component for SigmaOS, inspired by Debian maim. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-maim |
 | `engine` | screenshot_tool |
 | `category` | System Utilities |

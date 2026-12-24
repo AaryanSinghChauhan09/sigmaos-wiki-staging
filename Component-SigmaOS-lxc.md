@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-lxc — Virtualization component for SigmaOS, inspired by Debian lxc. Declared scope; repository pending publication. |
+| `description` | Lxc — Virtualization component for SigmaOS, inspired by Debian lxc. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lxc |
 | `engine` | virtualization |
 | `category` | Virtualization |

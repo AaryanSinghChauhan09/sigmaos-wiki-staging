@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-lyx — Office component for SigmaOS, inspired by Debian lyx. Declared scope; repository pending publication. |
+| `description` | Lyx — Office component for SigmaOS, inspired by Debian lyx. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lyx |
 | `engine` | document_processor |
 | `category` | Office |

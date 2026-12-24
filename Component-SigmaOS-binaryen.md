@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-binaryen — Messaging component for SigmaOS, inspired by Debian binaryen. Declared scope; repository pending publication. |
+| `description` | Binaryen — Messaging component for SigmaOS, inspired by Debian binaryen. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-binaryen |
 | `engine` | messaging |
 | `category` | Messaging |

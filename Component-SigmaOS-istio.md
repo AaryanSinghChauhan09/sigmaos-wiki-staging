@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-istio — Cloud component for SigmaOS, inspired by Istio. Declared scope; repository pending publication. |
+| `description` | Istio — Cloud component for SigmaOS, inspired by Istio. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-istio |
 | `engine` | service_mesh |
 | `category` | Cloud |

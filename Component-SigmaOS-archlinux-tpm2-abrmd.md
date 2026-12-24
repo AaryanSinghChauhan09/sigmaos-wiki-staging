@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-tpm2-abrmd — Components component for SigmaOS, inspired by Arch Linux. |
+| `description` | Archlinux-tpm2-abrmd — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-abrmd |
 | `engine` | component |
 | `category` | Components |

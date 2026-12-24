@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS security hardening, vulnerability auditing, and CIS/STIG compliance |
+| `description` | Security hardening, vulnerability auditing, and CIS/STIG compliance |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-security-hardening |
 | `engine` | security |
 | `category` | Security |

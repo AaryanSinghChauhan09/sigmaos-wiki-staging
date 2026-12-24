@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-cpp — Messaging component for SigmaOS, inspired by Debian cpp. Declared scope; repository pending publication. |
+| `description` | Cpp — Messaging component for SigmaOS, inspired by Debian cpp. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cpp |
 | `engine` | messaging |
 | `category` | Messaging |

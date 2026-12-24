@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-lxterminal — Shell component for SigmaOS, inspired by Debian lxterminal. Declared scope; repository pending publication. |
+| `description` | Lxterminal — Shell component for SigmaOS, inspired by Debian lxterminal. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lxterminal |
 | `engine` | shell |
 | `category` | Shell |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-adaptive-ui — GUI Frameworks component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Adaptive-ui — GUI Frameworks component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-ui |
 | `engine` | ui_framework |
 | `category` | GUI Frameworks |

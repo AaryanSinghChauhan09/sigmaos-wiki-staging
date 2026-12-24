@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-data-adaptation-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Data-adaptation-check — Data Engineering component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-adaptation-check |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

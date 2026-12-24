@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-gvfs-gphoto2 — Applications component for SigmaOS, inspired by gvfs camera backend. |
+| `description` | Gvfs-gphoto2 — Applications component for SigmaOS, inspired by gvfs camera backend. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-gphoto2 |
 | `engine` | app_integration |
 | `category` | Applications |

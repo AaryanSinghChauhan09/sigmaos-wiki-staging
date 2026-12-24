@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-tools — Utilities component for SigmaOS. |
+| `description` | Tools — Utilities component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tools |
 | `engine` | installer |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ardour — Multimedia component for SigmaOS, inspired by Debian ardour. Declared scope; repository pending publication. |
+| `description` | Ardour — Multimedia component for SigmaOS, inspired by Debian ardour. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ardour |
 | `engine` | audio_tool |
 | `category` | Multimedia |

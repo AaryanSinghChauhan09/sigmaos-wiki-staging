@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-aide — Components component for SigmaOS, inspired by Arch Linux. |
+| `description` | Archlinux-aide — Components component for SigmaOS, inspired by Arch Linux. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-aide |
 | `engine` | component |
 | `category` | Components |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-conflicts — Messaging component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Conflicts — Messaging component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-conflicts |
 | `engine` | messaging |
 | `category` | Messaging |

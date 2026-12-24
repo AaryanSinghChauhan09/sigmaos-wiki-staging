@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-browser_handoff — System Services component for SigmaOS, inspired by xdg-utils. |
+| `description` | Browser_handoff — System Services component for SigmaOS, inspired by xdg-utils. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-browser_handoff |
 | `engine` | configurator |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS SDL2 windowing/input layer integration — runtime detection and environment management |
+| `description` | SDL2 windowing/input layer integration — runtime detection and environment management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sdl2 |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

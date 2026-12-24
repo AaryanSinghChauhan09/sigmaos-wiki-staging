@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-hardened — Messaging component for SigmaOS, inspired by Debian hardening. Declared scope; repository pending publication. |
+| `description` | Hardened — Messaging component for SigmaOS, inspired by Debian hardening. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-hardened |
 | `engine` | messaging |
 | `category` | Messaging |

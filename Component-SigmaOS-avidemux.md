@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-avidemux — Multimedia component for SigmaOS, inspired by Debian Avidemux. Declared scope; repository pending publication. |
+| `description` | Avidemux — Multimedia component for SigmaOS, inspired by Debian Avidemux. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-avidemux |
 | `engine` | media_tool |
 | `category` | Multimedia |

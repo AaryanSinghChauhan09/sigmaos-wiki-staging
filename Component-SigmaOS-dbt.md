@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS dbt — SQL-first analytics engineering & transformation |
+| `description` | Dbt — SQL-first analytics engineering & transformation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dbt |
 | `engine` | app_integration |
 | `category` | Data Tools |

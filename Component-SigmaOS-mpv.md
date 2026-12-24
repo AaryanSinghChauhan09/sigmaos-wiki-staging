@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for mpv media player: default configs, MIME associations, and CLI helpers. |
+| `description` | Integration for mpv media player: default configs, MIME associations, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mpv |
 | `engine` | app_integration |
 | `category` | Applications |

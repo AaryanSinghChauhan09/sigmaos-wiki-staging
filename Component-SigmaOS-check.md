@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-check — Messaging component for SigmaOS, inspired by coreutils. Declared scope; repository pending publication. |
+| `description` | Check — Messaging component for SigmaOS, inspired by coreutils. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-check |
 | `engine` | messaging |
 | `category` | Messaging |

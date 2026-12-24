@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-data-mirroring — Data Engineering component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Data-mirroring — Data Engineering component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-data-mirroring |
 | `engine` | data_engineering |
 | `category` | Data Engineering |

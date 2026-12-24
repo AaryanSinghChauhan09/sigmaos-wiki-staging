@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-mintupdate — Package Management component for SigmaOS, inspired by Debian mintupdate. |
+| `description` | Mintupdate — Package Management component for SigmaOS, inspired by Debian mintupdate. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mintupdate |
 | `engine` | update_checker |
 | `category` | Package Management |

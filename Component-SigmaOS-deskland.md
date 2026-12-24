@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Deskland — Web browser-based desktop environment clone |
+| `description` | Deskland — Web browser-based desktop environment clone |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-deskland |
 | `engine` | web_desktop |
 | `category` | Desktop/UI |

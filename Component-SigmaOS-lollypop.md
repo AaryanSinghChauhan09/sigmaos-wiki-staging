@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Lollypop music: package management, config deployment, and CLI helpers. |
+| `description` | Integration for Lollypop music: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lollypop |
 | `engine` | app_integration |
 | `category` | Applications |

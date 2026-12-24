@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Fyne — Go-based cross-platform GUI toolkit |
+| `description` | Fyne — Go-based cross-platform GUI toolkit |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fyne |
 | `engine` | gui_toolkit |
 | `category` | GUI Frameworks |

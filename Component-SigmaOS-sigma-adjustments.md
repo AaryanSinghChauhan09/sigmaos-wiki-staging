@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sigma-adjustments - modular Rust crate for the SigmaOS system |
+| `description` | Sigma-adjustments - modular Rust crate for the SigmaOS system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-adjustments |
 | `engine` | sigmaos_component |
 | `category` | System Services |

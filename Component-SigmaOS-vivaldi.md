@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-vivaldi — Browser component for SigmaOS, inspired by Vivaldi. Declared scope; repository pending publication. |
+| `description` | Vivaldi — Browser component for SigmaOS, inspired by Vivaldi. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-vivaldi |
 | `engine` | browser |
 | `category` | Browser |

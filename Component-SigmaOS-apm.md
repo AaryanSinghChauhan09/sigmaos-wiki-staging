@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-apm — Debugging component for SigmaOS, inspired by Prometheus. Declared scope; repository pending publication. |
+| `description` | Apm — Debugging component for SigmaOS, inspired by Prometheus. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-apm |
 | `engine` | observability |
 | `category` | Debugging |

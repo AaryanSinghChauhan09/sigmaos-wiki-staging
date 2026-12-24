@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-bug-reporter — Version Control component for SigmaOS, inspired by Debian reportbug. Declared scope; repository pending publication. |
+| `description` | Bug-reporter — Version Control component for SigmaOS, inspired by Debian reportbug. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bug-reporter |
 | `engine` | vcs |
 | `category` | Version Control |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-haskell — Languages component for SigmaOS, inspired by GHC. Declared scope; repository pending publication. |
+| `description` | Haskell — Languages component for SigmaOS, inspired by GHC. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-haskell |
 | `engine` | language_runtime |
 | `category` | Languages |

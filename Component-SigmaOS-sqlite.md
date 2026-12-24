@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-sqlite — Databases component for SigmaOS, inspired by Debian SQLite. Declared scope; repository pending publication. |
+| `description` | Sqlite — Databases component for SigmaOS, inspired by Debian SQLite. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sqlite |
 | `engine` | database |
 | `category` | Databases |

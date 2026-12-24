@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-app-platform — Applications component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | App-platform — Applications component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-app-platform |
 | `engine` | app_framework |
 | `category` | Applications |

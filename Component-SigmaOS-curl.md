@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-curl — Networking component for SigmaOS, inspired by Debian curl. Declared scope; repository pending publication. |
+| `description` | Curl — Networking component for SigmaOS, inspired by Debian curl. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-curl |
 | `engine` | network_tool |
 | `category` | Networking |

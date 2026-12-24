@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS wget HTTP client model |
+| `description` | Wget HTTP client model |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wget |
 | `engine` | network_tool |
 | `category` | Networking |

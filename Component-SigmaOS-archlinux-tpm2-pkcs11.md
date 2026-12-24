@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-tpm2-pkcs11 — Components component for SigmaOS, inspired by Debian OpenSC. |
+| `description` | Archlinux-tpm2-pkcs11 — Components component for SigmaOS, inspired by Debian OpenSC. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-tpm2-pkcs11 |
 | `engine` | component |
 | `category` | Components |

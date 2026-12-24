@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for rclone Browser GUI: package management, config deployment, and CLI helpers. |
+| `description` | Integration for rclone Browser GUI: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-rclone-gui |
 | `engine` | app_integration |
 | `category` | Applications |

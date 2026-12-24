@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-pluma — Text Editors component for SigmaOS, inspired by Debian pluma. Declared scope; repository pending publication. |
+| `description` | Pluma — Text Editors component for SigmaOS, inspired by Debian pluma. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-pluma |
 | `engine` | text_editor |
 | `category` | Text Editors |

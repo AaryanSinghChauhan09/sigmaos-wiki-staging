@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-amd — Device Drivers component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Amd — Device Drivers component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-amd |
 | `engine` | hardware_driver |
 | `category` | Device Drivers |

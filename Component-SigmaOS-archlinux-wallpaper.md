@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-archlinux-wallpaper — Components component for SigmaOS, inspired by Debian nitrogen. |
+| `description` | Archlinux-wallpaper — Components component for SigmaOS, inspired by Debian nitrogen. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archlinux-wallpaper |
 | `engine` | component |
 | `category` | Components |

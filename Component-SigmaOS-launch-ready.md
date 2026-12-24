@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS launch readiness checks and startup validation |
+| `description` | Launch readiness checks and startup validation |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-launch-ready |
 | `engine` | common_lib |
 | `category` | Developer Tools |

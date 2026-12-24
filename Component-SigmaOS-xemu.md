@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for xemu original Xbox emulator: package management, config deployment, and CLI helpers. |
+| `description` | Integration for xemu original Xbox emulator: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xemu |
 | `engine` | app_integration |
 | `category` | Applications |

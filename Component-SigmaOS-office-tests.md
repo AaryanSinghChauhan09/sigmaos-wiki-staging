@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-office-tests — Office component for SigmaOS. |
+| `description` | Office-tests — Office component for SigmaOS. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-office-tests |
 | `engine` | office |
 | `category` | Office |

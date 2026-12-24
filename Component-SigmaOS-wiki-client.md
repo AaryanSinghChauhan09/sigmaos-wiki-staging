@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS wiki-client - SigmaOS wiki documentation management |
+| `description` | Wiki-client - SigmaOS wiki documentation management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-wiki-client |
 | `engine` | documentation |
 | `category` | Documentation |

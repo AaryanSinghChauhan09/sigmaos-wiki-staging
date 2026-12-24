@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS system diagnostics — checks boot/session, display, network, audio, disk, and update health with plain-language results and safe next steps. |
+| `description` | System diagnostics — checks boot/session, display, network, audio, disk, and update health with plain-language results and safe next steps. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-doctor |
 | `engine` | diagnostics |
 | `category` | System |

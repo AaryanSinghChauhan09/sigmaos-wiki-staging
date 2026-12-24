@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS interrupt handling and IRQ management |
+| `description` | Interrupt handling and IRQ management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-interrupt |
 | `engine` | sysadmin |
 | `category` | System Services |

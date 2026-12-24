@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ffmpegthumbs — Applications component for SigmaOS, inspired by ffmpegthumbs. |
+| `description` | Ffmpegthumbs — Applications component for SigmaOS, inspired by ffmpegthumbs. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ffmpegthumbs |
 | `engine` | app_integration |
 | `category` | Applications |

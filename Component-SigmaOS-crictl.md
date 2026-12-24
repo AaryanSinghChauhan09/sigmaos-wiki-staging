@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-crictl — Virtualization component for SigmaOS, inspired by crictl. Declared scope; repository pending publication. |
+| `description` | Crictl — Virtualization component for SigmaOS, inspired by crictl. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-crictl |
 | `engine` | virtualization |
 | `category` | Virtualization |

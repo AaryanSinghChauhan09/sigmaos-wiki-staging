@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ip — Networking component for SigmaOS, inspired by iproute2. Declared scope; repository pending publication. |
+| `description` | Ip — Networking component for SigmaOS, inspired by iproute2. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ip |
 | `engine` | network_tool |
 | `category` | Networking |

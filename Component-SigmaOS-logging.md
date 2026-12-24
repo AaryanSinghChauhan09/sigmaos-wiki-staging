@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS structured logging and observability framework |
+| `description` | Structured logging and observability framework |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-logging |
 | `engine` | logging |
 | `category` | System Services |

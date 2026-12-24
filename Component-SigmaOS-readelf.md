@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-readelf — Debugging component for SigmaOS, inspired by Debian binutils. Declared scope; repository pending publication. |
+| `description` | Readelf — Debugging component for SigmaOS, inspired by Debian binutils. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-readelf |
 | `engine` | debugging |
 | `category` | Debugging |

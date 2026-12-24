@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for MySQL Workbench: package management, config deployment, and CLI helpers. |
+| `description` | Integration for MySQL Workbench: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-mysql-workbench |
 | `engine` | app_integration |
 | `category` | Applications |

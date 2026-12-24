@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-gnumeric — Office component for SigmaOS, inspired by Debian gnumeric. Declared scope; repository pending publication. |
+| `description` | Gnumeric — Office component for SigmaOS, inspired by Debian gnumeric. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnumeric |
 | `engine` | spreadsheet |
 | `category` | Office |

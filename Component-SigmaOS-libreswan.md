@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-libreswan — Networking component for SigmaOS, inspired by Debian libreswan. Declared scope; repository pending publication. |
+| `description` | Libreswan — Networking component for SigmaOS, inspired by Debian libreswan. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libreswan |
 | `engine` | vpn_daemon |
 | `category` | Networking |

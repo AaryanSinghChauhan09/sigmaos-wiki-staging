@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-adversarial-machine-learning — Science component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Adversarial-machine-learning — Science component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adversarial-machine-learning |
 | `engine` | scientific |
 | `category` | Science |

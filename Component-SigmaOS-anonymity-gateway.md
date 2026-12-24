@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-anonymity-gateway — Web Services component for SigmaOS, inspired by Tor. Declared scope; repository pending publication. |
+| `description` | Anonymity-gateway — Web Services component for SigmaOS, inspired by Tor. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-anonymity-gateway |
 | `engine` | web_server |
 | `category` | Web Services |

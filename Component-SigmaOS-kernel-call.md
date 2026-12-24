@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kernel-call — System Services component for SigmaOS, inspired by Debian strace. |
+| `description` | Kernel-call — System Services component for SigmaOS, inspired by Debian strace. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-call |
 | `engine` | kernel_core |
 | `category` | System Services |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-telegraf — Debugging component for SigmaOS, inspired by Debian Telegraf. Declared scope; repository pending publication. |
+| `description` | Telegraf — Debugging component for SigmaOS, inspired by Debian Telegraf. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-telegraf |
 | `engine` | debugging |
 | `category` | Debugging |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-active-directory — User Management component for SigmaOS, inspired by Samba. |
+| `description` | Active-directory — User Management component for SigmaOS, inspired by Samba. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-active-directory |
 | `engine` | directory_service |
 | `category` | User Management |

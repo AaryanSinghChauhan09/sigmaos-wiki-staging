@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS Tailscale CLI — thin front-end over the `SigmaOS-tailscale` library |
+| `description` | Tailscale CLI — thin front-end over the `SigmaOS-tailscale` library |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-tailscale |
 | `engine` | vpn_manager |
 | `category` | Network |

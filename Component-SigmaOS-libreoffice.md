@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-libreoffice — Office component for SigmaOS, inspired by Debian libreoffice. Declared scope; repository pending publication. |
+| `description` | Libreoffice — Office component for SigmaOS, inspired by Debian libreoffice. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-libreoffice |
 | `engine` | office |
 | `category` | Office |

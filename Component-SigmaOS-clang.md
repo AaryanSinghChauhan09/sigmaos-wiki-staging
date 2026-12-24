@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-clang — Compilers component for SigmaOS, inspired by Debian clang. Declared scope; repository pending publication. |
+| `description` | Clang — Compilers component for SigmaOS, inspired by Debian clang. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-clang |
 | `engine` | compiler_toolchain |
 | `category` | Compilers |

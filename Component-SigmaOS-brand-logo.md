@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS brand logo & identity assets |
+| `description` | Brand logo & identity assets |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-brand-logo |
 | `engine` | brand_logo |
 | `category` | Desktop/UI |

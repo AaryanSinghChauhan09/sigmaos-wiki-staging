@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS declarative configuration system |
+| `description` | Declarative configuration system |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-config-system |
 | `engine` | cloud_provider |
 | `category` | Cloud |

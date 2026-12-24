@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-emacs — Text Editors component for SigmaOS, inspired by Debian emacs. Declared scope; repository pending publication. |
+| `description` | Emacs — Text Editors component for SigmaOS, inspired by Debian emacs. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-emacs |
 | `engine` | text_editor |
 | `category` | Text Editors |

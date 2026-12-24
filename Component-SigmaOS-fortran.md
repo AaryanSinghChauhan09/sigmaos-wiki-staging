@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-fortran — Messaging component for SigmaOS, inspired by GFortran. Declared scope; repository pending publication. |
+| `description` | Fortran — Messaging component for SigmaOS, inspired by GFortran. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-fortran |
 | `engine` | messaging |
 | `category` | Messaging |

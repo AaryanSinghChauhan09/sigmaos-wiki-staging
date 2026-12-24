@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS BSD Star - Astronomy and science BSD with precision timer support |
+| `description` | BSD Star - Astronomy and science BSD with precision timer support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-star |
 | `engine` | distro_reference |
 | `category` | BSD |

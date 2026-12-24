@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS distribution configuration and identity layer |
+| `description` | Distribution configuration and identity layer |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distro |
 | `engine` | common_lib |
 | `category` | Developer Tools |

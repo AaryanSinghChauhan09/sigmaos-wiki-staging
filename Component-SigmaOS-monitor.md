@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS display monitor configuration and management |
+| `description` | Display monitor configuration and management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-monitor |
 | `engine` | monitoring |
 | `category` | System Services |

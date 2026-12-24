@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-spice — Remote Access component for SigmaOS, inspired by SPICE. Declared scope; repository pending publication. |
+| `description` | Spice — Remote Access component for SigmaOS, inspired by SPICE. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-spice |
 | `engine` | remote_display |
 | `category` | Remote Access |

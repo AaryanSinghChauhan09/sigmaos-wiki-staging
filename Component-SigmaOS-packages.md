@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-packages — Package Management component for SigmaOS, inspired by Debian archive / apt. |
+| `description` | Packages — Package Management component for SigmaOS, inspired by Debian archive / apt. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-packages |
 | `engine` | pkg_core |
 | `category` | Package Management |

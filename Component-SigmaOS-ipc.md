@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS inter-process communication primitives |
+| `description` | Inter-process communication primitives |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ipc |
 | `engine` | common_lib |
 | `category` | Developer Tools |

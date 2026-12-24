@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS continuous file synchronization |
+| `description` | Continuous file synchronization |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-syncthing |
 | `engine` | app_integration |
 | `category` | Applications |

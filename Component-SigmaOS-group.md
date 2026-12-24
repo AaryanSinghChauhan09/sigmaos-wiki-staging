@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-group — User Management component for SigmaOS, inspired by shadow. Declared scope; repository pending publication. |
+| `description` | Group — User Management component for SigmaOS, inspired by shadow. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-group |
 | `engine` | user_management |
 | `category` | User Management |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-adaptive-authentication — Security component for SigmaOS, inspired by PAM. Declared scope; repository pending publication. |
+| `description` | Adaptive-authentication — Security component for SigmaOS, inspired by PAM. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-adaptive-authentication |
 | `engine` | security |
 | `category` | Security |

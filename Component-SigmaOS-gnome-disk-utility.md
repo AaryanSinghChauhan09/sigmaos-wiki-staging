@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for GNOME Disks storage manager: default configs and CLI helpers. |
+| `description` | Integration for GNOME Disks storage manager: default configs and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnome-disk-utility |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for Google Cloud Storage FUSE: package management, config deployment, and CLI helpers. |
+| `description` | Integration for Google Cloud Storage FUSE: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gcsfuse |
 | `engine` | app_integration |
 | `category` | Applications |

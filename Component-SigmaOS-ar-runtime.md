@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-ar-runtime — Compilers component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Ar-runtime — Compilers component for SigmaOS. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ar-runtime |
 | `engine` | compiler_toolchain |
 | `category` | Compilers |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS distro inspiration sources and comparisons |
+| `description` | Distro inspiration sources and comparisons |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-distro-inspirations |
 | `engine` | iso_builder |
 | `category` | Utilities |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS generic kernel configuration |
+| `description` | Generic kernel configuration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-generic |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS system state backup/restore — timestamped compressed archives with rotation. |
+| `description` | System state backup/restore — timestamped compressed archives with rotation. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-state-archive |
 | `engine` | storage |
 | `category` | Storage |

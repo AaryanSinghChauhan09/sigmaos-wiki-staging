@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-gdebi — Developer Tools component for SigmaOS, inspired by Debian gdebi. |
+| `description` | Gdebi — Developer Tools component for SigmaOS, inspired by Debian gdebi. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gdebi |
 | `engine` | common_lib |
 | `category` | Developer Tools |

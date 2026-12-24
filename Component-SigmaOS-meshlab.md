@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for MeshLab mesh processing: package management, config deployment, and CLI helpers. |
+| `description` | Integration for MeshLab mesh processing: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-meshlab |
 | `engine` | app_integration |
 | `category` | Applications |

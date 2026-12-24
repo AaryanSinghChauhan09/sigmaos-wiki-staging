@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for WhatsApp Linux app: package management, config deployment, and CLI helpers. |
+| `description` | Integration for WhatsApp Linux app: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-whatsapp-desktop |
 | `engine` | app_integration |
 | `category` | Applications |

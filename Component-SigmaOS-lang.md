@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS language support and locale management |
+| `description` | Language support and locale management |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-lang |
 | `engine` | lan_share |
 | `category` | Network |

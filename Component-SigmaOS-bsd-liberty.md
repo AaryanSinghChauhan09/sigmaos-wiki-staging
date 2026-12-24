@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS BSD Liberty - Freedom-focused BSD with libre software policy enforcement |
+| `description` | BSD Liberty - Freedom-focused BSD with libre software policy enforcement |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bsd-liberty |
 | `engine` | distro_reference |
 | `category` | BSD |

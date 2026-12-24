@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kate — Text Editors component for SigmaOS, inspired by Debian kate. Declared scope; repository pending publication. |
+| `description` | Kate — Text Editors component for SigmaOS, inspired by Debian kate. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kate |
 | `engine` | text_editor |
 | `category` | Text Editors |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS sandbox manager |
+| `description` | Sandbox manager |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-sandbox |
 | `engine` | security |
 | `category` | Security |

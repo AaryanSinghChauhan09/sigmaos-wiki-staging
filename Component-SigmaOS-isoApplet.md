@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS integration for isoApplet driver: package management, config deployment, and CLI helpers. |
+| `description` | Integration for isoApplet driver: package management, config deployment, and CLI helpers. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-isoApplet |
 | `engine` | app_integration |
 | `category` | Applications |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-gnome-system-monitor — Desktop Environment component for SigmaOS, inspired by Debian gnome-system-monitor. Declared scope; repository pending publication. |
+| `description` | Gnome-system-monitor — Desktop Environment component for SigmaOS, inspired by Debian gnome-system-monitor. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gnome-system-monitor |
 | `engine` | desktop_env |
 | `category` | Desktop Environment |

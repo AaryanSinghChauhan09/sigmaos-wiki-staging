@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-nerdctl — Virtualization component for SigmaOS, inspired by nerdctl. Declared scope; repository pending publication. |
+| `description` | Nerdctl — Virtualization component for SigmaOS, inspired by nerdctl. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-nerdctl |
 | `engine` | container_runtime |
 | `category` | Virtualization |

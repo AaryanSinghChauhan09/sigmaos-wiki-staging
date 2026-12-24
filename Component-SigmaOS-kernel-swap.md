@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-kernel-swap — Kernel component for SigmaOS, inspired by Linux kernel. |
+| `description` | Kernel-swap — Kernel component for SigmaOS, inspired by Linux kernel. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-swap |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |

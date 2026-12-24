@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-aide — Security component for SigmaOS, inspired by Debian aide. Declared scope; repository pending publication. |
+| `description` | Aide — Security component for SigmaOS, inspired by Debian aide. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-aide |
 | `engine` | security_tool |
 | `category` | Security |

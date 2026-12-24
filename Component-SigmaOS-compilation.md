@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS-compilation — Messaging component for SigmaOS, inspired by Debian GCC. Declared scope; repository pending publication. |
+| `description` | Compilation — Messaging component for SigmaOS, inspired by Debian GCC. Declared scope; repository pending publication. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-compilation |
 | `engine` | messaging |
 | `category` | Messaging |

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | SigmaOS first-boot provisioning — keyboard, user account, hostname, and timezone setup |
+| `description` | First-boot provisioning — keyboard, user account, hostname, and timezone setup |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-provision-owner |
 | `engine` | installer |
 | `category` | Installer |
