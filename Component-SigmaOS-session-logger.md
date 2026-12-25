@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Session and command audit logger |
+| `description` | Session and command audit logger — login/logout event journal, last(1)-style session queries, audit trail (systemd-logind-inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-session-logger |
-| `engine` | session_logger |
-| `category` | Utilities |
+| `engine` | session-logger |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | scaffold |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian systemd-logind
+- systemd-logind
 
 ## Change and integration guidance
 
