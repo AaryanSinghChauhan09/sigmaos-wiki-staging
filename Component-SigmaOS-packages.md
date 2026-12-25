@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Packages — Package Management component for SigmaOS, inspired by Debian archive / apt. |
+| `description` | Package manager frontend — repo sync, solver-driven install/remove/upgrade transactions, backend delegation (dpkg/pacman/apt), hold/autoremove, journal |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-packages |
 | `engine` | pkg_core |
 | `category` | Package Management |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -29,7 +29,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian archive / apt
+- apt, pacman, Debian archive
 
 ## Change and integration guidance
 
