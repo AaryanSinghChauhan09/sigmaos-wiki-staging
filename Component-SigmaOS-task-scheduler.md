@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Task scheduler (cron/at jobs) |
+| `description` | Task scheduler — cron-style recurring jobs and at-style one-shot jobs with persistent job store (cron/systemd-timer-inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-task-scheduler |
-| `engine` | task_scheduler |
-| `category` | Utilities |
+| `engine` | task-scheduler |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | scaffold |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian cron
+- cron, systemd.timer
 
 ## Change and integration guidance
 
