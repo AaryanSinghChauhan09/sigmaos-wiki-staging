@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 1 shell script(s), ~77 LOC
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(wiki): regen component pages after provides sync (2026-12-23)
+- **Last commit:** wiki: regenerate component pages (incl. SigmaOS-svnpath) (2026-12-24)
 - **Working tree:** clean
 
 ## Connection status
