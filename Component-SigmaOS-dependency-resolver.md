@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Dependency resolution component for SigmaOS |
+| `description` | Dependency resolution component for SigmaOS (consolidated into SigmaOS-pkg-solver) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-dependency-resolver |
 | `engine` | resolver |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

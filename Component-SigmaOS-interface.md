@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Interface component for SigmaOS |
+| `description` | Interface component for SigmaOS (consolidated into SigmaOS-network-interface) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-interface |
 | `engine` | common_lib |
 | `category` | Developer Tools |
 | `language` | unknown |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

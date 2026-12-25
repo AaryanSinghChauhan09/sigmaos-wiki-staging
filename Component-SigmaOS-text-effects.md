@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Text effects component for SigmaOS |
+| `description` | Text effects component for SigmaOS (consolidated into SigmaOS-terminal-text-effects) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-text-effects |
 | `engine` | tte |
 | `category` | Developer Tools |
 | `language` | unknown |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

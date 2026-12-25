@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Creative tools component for SigmaOS |
+| `description` | Creative tools component for SigmaOS (consolidated into SigmaOS-creative-tools-complete) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-creative-tools |
 | `engine` | common_lib |
 | `category` | Developer Tools |
 | `language` | unknown |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

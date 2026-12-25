@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kali distribution compatibility layer for SigmaOS |
+| `description` | Kali distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-kali) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kali |
 | `engine` | component |
 | `category` | Distribution |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

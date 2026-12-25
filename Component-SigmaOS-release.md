@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Release — DevOps component for SigmaOS. |
+| `description` | Release — DevOps component for SigmaOS. (consolidated into SigmaOS-release-promotion) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-release |
 | `engine` | build_ci |
 | `category` | DevOps |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

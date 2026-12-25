@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Component component for SigmaOS |
+| `description` | Component component for SigmaOS (consolidated into SigmaOS-component-core) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-component |
 | `engine` | common_lib |
 | `category` | Developer Tools |
 | `language` | unknown |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

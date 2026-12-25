@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | EndeavourOS distribution compatibility layer for SigmaOS |
+| `description` | EndeavourOS distribution compatibility layer for SigmaOS (consolidated into SigmaOS-linux-endeavouros) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-endeavouros |
 | `engine` | component |
 | `category` | Distribution |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

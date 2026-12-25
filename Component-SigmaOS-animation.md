@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Animation — Graphics component for SigmaOS. Declared scope; repository pending publication. |
+| `description` | Animation — Graphics component for SigmaOS. Declared scope; repository pending publication. (consolidated into SigmaOS-animation-tool) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-animation |
 | `engine` | graphics_lib |
 | `category` | Graphics |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel-version — Kernel component for SigmaOS, inspired by Linux kernel. |
+| `description` | Kernel-version — Kernel component for SigmaOS, inspired by Linux kernel. (consolidated into SigmaOS-kernel-version-selection) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-version |
 | `engine` | kernel_subsystem |
 | `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Input device management (keyboard, mouse, touch) for the SigmaOS project. |
+| `description` | Input device management (keyboard, mouse, touch) for the SigmaOS project. (consolidated into SigmaOS-input-manager) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-input |
 | `engine` | dev_tools |
 | `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 
