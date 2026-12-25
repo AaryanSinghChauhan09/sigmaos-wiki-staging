@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4373 declarations**, **4373 distinct component names**, **0 names with repeated declarations**, and **4373 distinct repository URLs**.
+Registry snapshot: **4374 declarations**, **4374 distinct component names**, **0 names with repeated declarations**, and **4374 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3914,6 +3914,7 @@ Registry snapshot: **4373 declarations**, **4373 distinct component names**, **0
 - [SigmaOS-desktop-portal](Component-SigmaOS-desktop-portal.md)
 - [SigmaOS-display](Component-SigmaOS-display.md)
 - [SigmaOS-dunst](Component-SigmaOS-dunst.md)
+- [SigmaOS-elogind](Component-SigmaOS-elogind.md)
 - [SigmaOS-extension-manager](Component-SigmaOS-extension-manager.md)
 - [SigmaOS-faq-system](Component-SigmaOS-faq-system.md)
 - [SigmaOS-filesystem](Component-SigmaOS-filesystem.md)
