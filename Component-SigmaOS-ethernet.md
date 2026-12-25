@@ -7,25 +7,27 @@ The linked component repository owns implementation details; this page records i
 
 - `https://github.com/AaryanSinghChauhan09/SigmaOS-ethernet` — declared in the registry; **repository pending publication**
 
+> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
 | `description` | Ethernet II frame codec and ARP packet encode/decode for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ethernet |
-| `engine` | common_lib |
+| `engine` | ethernet |
 | `category` | Network |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- ethtool
+- IEEE 802.3, RFC 826
 
 ## Change and integration guidance
 

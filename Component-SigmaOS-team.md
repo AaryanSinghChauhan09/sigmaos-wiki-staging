@@ -11,21 +11,21 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Linux team driver model: runners, ports, link-watch failover for SigmaOS |
+| `description` | Linux team driver model: aggregated ports, TX runners (roundrobin/activebackup/broadcast/lacp/loadbalance), link-watch failover |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-team |
-| `engine` | common_lib |
+| `engine` | team |
 | `category` | Network |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
-- Linux kernel team
+- Linux team driver, netplan bonding
 
 ## Change and integration guidance
 

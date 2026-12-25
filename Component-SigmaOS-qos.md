@@ -7,25 +7,28 @@ The linked component repository owns implementation details; this page records i
 
 - `https://github.com/AaryanSinghChauhan09/SigmaOS-qos` — declared in the registry; **repository pending publication**
 
+> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Token-bucket policer and strict-priority/DRR schedulers for SigmaOS |
+| `description` | Token-bucket policer and strict-priority/DRR schedulers for SigmaOS (tc tbf/prio/drr-inspired)<br>Token-bucket policer and strict-priority/DRR schedulers for SigmaOS |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-qos |
-| `engine` | common_lib |
+| `engine` | qos |
 | `category` | Network |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
 - Debian tc
+- tc, drr
 
 ## Change and integration guidance
 
