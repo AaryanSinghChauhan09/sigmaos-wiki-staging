@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4372 declarations**, **4372 distinct component names**, **0 names with repeated declarations**, and **4372 distinct repository URLs**.
+Registry snapshot: **4373 declarations**, **4373 distinct component names**, **0 names with repeated declarations**, and **4373 distinct repository URLs**.
 
 ## Accessibility
 
@@ -2167,6 +2167,7 @@ Registry snapshot: **4372 declarations**, **4372 distinct component names**, **0
 - [SigmaOS-mac](Component-SigmaOS-mac.md)
 - [SigmaOS-mall](Component-SigmaOS-mall.md)
 - [SigmaOS-man-pages](Component-SigmaOS-man-pages.md)
+- [SigmaOS-mandoc](Component-SigmaOS-mandoc.md)
 - [SigmaOS-meeting](Component-SigmaOS-meeting.md)
 - [SigmaOS-memory](Component-SigmaOS-memory.md)
 - [SigmaOS-metric-collector](Component-SigmaOS-metric-collector.md)

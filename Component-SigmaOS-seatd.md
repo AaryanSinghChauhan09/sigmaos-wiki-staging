@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Seat management daemon — seats, sessions, device tagging, VT activation (seatd/logind-inspired) |
+| `description` | Seat management — seats, sessions, device tagging, VT activation (seatd/logind-inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-seatd |
 | `engine` | seatd |
 | `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
-| `status` | scaffold |
+| `status` | implemented |
 
 ## Dependencies
 
