@@ -17,7 +17,7 @@ The linked component repository owns implementation details; this page records i
 | `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
-| `status` | scaffold |
+| `status` | implemented |
 
 ## Dependencies
 
