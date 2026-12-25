@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4374 declarations**, **4374 distinct component names**, **0 names with repeated declarations**, and **4374 distinct repository URLs**.
+Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0 names with repeated declarations**, and **4375 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3985,6 +3985,7 @@ Registry snapshot: **4374 declarations**, **4374 distinct component names**, **0
 - [SigmaOS-process-monitor](Component-SigmaOS-process-monitor.md)
 - [SigmaOS-procmail](Component-SigmaOS-procmail.md)
 - [SigmaOS-prometheus](Component-SigmaOS-prometheus.md)
+- [SigmaOS-pve-manager](Component-SigmaOS-pve-manager.md)
 - [SigmaOS-refresh](Component-SigmaOS-refresh.md)
 - [SigmaOS-restart](Component-SigmaOS-restart.md)
 - [SigmaOS-runtime-support](Component-SigmaOS-runtime-support.md)
