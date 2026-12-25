@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Disk management component for SigmaOS — block devices, filesystems, partitions, and mount state |
+| `description` | Disk/block-device inspection — lsblk device tree, findmnt mounts, smartctl SMART health |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-disk |
-| `engine` | common_lib |
-| `category` | Developer Tools |
-| `language` | unknown |
+| `engine` | disk |
+| `category` | System |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian udisks2
+- gnome-disk-utility, lsblk, findmnt, smartmontools, udisks2
 
 ## Change and integration guidance
 

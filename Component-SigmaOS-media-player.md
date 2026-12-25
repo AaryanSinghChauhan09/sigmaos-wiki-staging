@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Media player component for SigmaOS — audio/video playback, playlists, and media libraries |
+| `description` | Playlist/queue engine — M3U/PLS parsing, repeat modes, deterministic seeded shuffle, persistent state |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-media-player |
-| `engine` | media_player |
-| `category` | Creative |
-| `language` | unknown |
+| `engine` | media-player |
+| `category` | Multimedia |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian mpv
+- amarok, exaile, vlc playlist model, mpv
 
 ## Change and integration guidance
 

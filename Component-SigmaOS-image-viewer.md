@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Image viewer component for SigmaOS — raster image display, formats, and basic markup |
+| `description` | Image metadata engine — decoder-free format detection + header dimensions (PNG/JPEG/GIF/WebP/BMP/SVG/TIFF/AVIF) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-image-viewer |
-| `engine` | media_player |
-| `category` | Creative |
-| `language` | unknown |
+| `engine` | image-viewer |
+| `category` | Graphics |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian gthumb
+- gwenview, eog, gthumb, file, exiftool
 
 ## Change and integration guidance
 

@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Hybrid GPU and power-profile manager — battery/balanced/performance profiles, integrated/hybrid/NVIDIA GPU mode |
+| `description` | Hybrid GPU and power-profile manager — battery/balanced/performance profiles, integrated/hybrid/NVIDIA GPU mode planning (system76-power-inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-system76-power |
 | `engine` | system |
 | `category` | System |

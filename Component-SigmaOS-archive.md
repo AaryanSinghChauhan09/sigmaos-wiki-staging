@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Archive utilities component for SigmaOS — tar/zip/compression packaging and extraction |
+| `description` | Archive engine — tar/tar.gz/zip create/list/extract with zip-slip-safe extraction |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-archive |
 | `engine` | component |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | scaffold |
+| `status` | implemented |
 
 ## Dependencies
 

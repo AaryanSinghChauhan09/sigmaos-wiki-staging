@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-about` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-about](https://github.com/AaryanSinghChauhan09/SigmaOS-about)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | About/system-information component for SigmaOS — OS identity, component metadata, and system facts display |
+| `description` | System information / about-dialog backend — os-release, kernel, CPU, memory, uptime; text + JSON |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-about |
-| `engine` | component |
-| `category` | Components |
+| `engine` | system-info |
+| `category` | System |
 | `language` | rust |
 | `visibility` | public |
-| `status` | scaffold |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- gnome-control-center about panel, neofetch, fastfetch, inxi
 
 ## Change and integration guidance
 

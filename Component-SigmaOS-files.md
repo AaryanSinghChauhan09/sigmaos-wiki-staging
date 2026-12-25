@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | File management component for SigmaOS — navigation, file operations, previews, bookmarks, and trash |
+| `description` | File manager backend — listing/sort/search, freedesktop Trash, GTK bookmarks, file ops |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-files |
-| `engine` | component |
+| `engine` | files |
 | `category` | Desktop/UI |
 | `language` | rust |
 | `visibility` | public |
-| `status` | scaffold |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- nautilus, thunar, GTK bookmarks, freedesktop Trash spec
 
 ## Change and integration guidance
 

@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Power management component for SigmaOS — battery monitoring, sleep/suspend, and power profiles |
+| `description` | Power management — sysfs battery/AC monitoring, CPU power profiles (power-saver/balanced/performance), logind sleep actions |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-power |
-| `engine` | component |
+| `engine` | power |
 | `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
-| `status` | scaffold |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- power-profiles-daemon, upower, systemd-logind, system76-power
 
 ## Change and integration guidance
 

@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Text editor component for SigmaOS — text editing surface with syntax awareness |
+| `description` | Text editing engine — line buffer, cursor, undo/redo, literal search/replace, language-aware comments, atomic I/O |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor |
-| `engine` | common_lib |
+| `engine` | text-editor |
 | `category` | Developer Tools |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Debian mousepad
+- gedit, mousepad, kate editing cores
 
 ## Wiki pages
 

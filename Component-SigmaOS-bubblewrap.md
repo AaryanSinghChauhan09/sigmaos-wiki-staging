@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Application sandboxing engine — namespace/seccomp/bind-mount sandbox planner and launcher |
+| `description` | Application sandboxing engine — namespace/seccomp/bind-mount sandbox planner and launcher (bubblewrap-inspired) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-bubblewrap |
 | `engine` | sandbox |
 | `category` | Security |

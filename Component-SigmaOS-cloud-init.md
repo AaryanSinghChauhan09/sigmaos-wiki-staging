@@ -11,7 +11,7 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | First-boot provisioning engine — NoCloud datasource, cloud-config modules, per-instance/per-boot semantics |
+| `description` | First-boot cloud provisioning — NoCloud datasource, cloud-config modules, per-instance semantics |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-cloud-init |
 | `engine` | cloud-init |
 | `category` | System Services |

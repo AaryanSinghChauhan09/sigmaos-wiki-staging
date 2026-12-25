@@ -1210,7 +1210,6 @@ Registry snapshot: **4371 declarations**, **4371 distinct component names**, **0
 
 ## Components
 
-- [SigmaOS-about](Component-SigmaOS-about.md)
 - [SigmaOS-absvolume](Component-SigmaOS-absvolume.md)
 - [SigmaOS-acpi-call](Component-SigmaOS-acpi-call.md)
 - [SigmaOS-acpica](Component-SigmaOS-acpica.md)
@@ -1537,11 +1536,9 @@ Registry snapshot: **4371 declarations**, **4371 distinct component names**, **0
 - [SigmaOS-fantasi](Component-SigmaOS-fantasi.md)
 - [SigmaOS-file-writer](Component-SigmaOS-file-writer.md)
 - [SigmaOS-flowtunes](Component-SigmaOS-flowtunes.md)
-- [SigmaOS-image-viewer](Component-SigmaOS-image-viewer.md)
 - [SigmaOS-libreoffice-style-mint](Component-SigmaOS-libreoffice-style-mint.md)
 - [SigmaOS-lightworks](Component-SigmaOS-lightworks.md)
 - [SigmaOS-log-viewer](Component-SigmaOS-log-viewer.md)
-- [SigmaOS-media-player](Component-SigmaOS-media-player.md)
 - [SigmaOS-office](Component-SigmaOS-office.md)
 - [SigmaOS-openshot](Component-SigmaOS-openshot.md)
 - [SigmaOS-photo-viewer](Component-SigmaOS-photo-viewer.md)
@@ -2066,7 +2063,6 @@ Registry snapshot: **4371 declarations**, **4371 distinct component names**, **0
 - [SigmaOS-diagnostic-tools](Component-SigmaOS-diagnostic-tools.md)
 - [SigmaOS-diagnostics](Component-SigmaOS-diagnostics.md)
 - [SigmaOS-diet](Component-SigmaOS-diet.md)
-- [SigmaOS-disk](Component-SigmaOS-disk.md)
 - [SigmaOS-disk-utility](Component-SigmaOS-disk-utility.md)
 - [SigmaOS-distro](Component-SigmaOS-distro.md)
 - [SigmaOS-doc-developer-guide](Component-SigmaOS-doc-developer-guide.md)
@@ -2605,6 +2601,7 @@ Registry snapshot: **4371 declarations**, **4371 distinct component names**, **0
 - [SigmaOS-graphicsmagick](Component-SigmaOS-graphicsmagick.md)
 - [SigmaOS-hdr-display-support](Component-SigmaOS-hdr-display-support.md)
 - [SigmaOS-iloveimg](Component-SigmaOS-iloveimg.md)
+- [SigmaOS-image-viewer](Component-SigmaOS-image-viewer.md)
 - [SigmaOS-imagemagick](Component-SigmaOS-imagemagick.md)
 - [SigmaOS-librecad](Component-SigmaOS-librecad.md)
 - [SigmaOS-lima](Component-SigmaOS-lima.md)
@@ -3045,6 +3042,7 @@ Registry snapshot: **4371 declarations**, **4371 distinct component names**, **0
 - [SigmaOS-hfp-hsp](Component-SigmaOS-hfp-hsp.md)
 - [SigmaOS-hydrogen](Component-SigmaOS-hydrogen.md)
 - [SigmaOS-media-playback-backend](Component-SigmaOS-media-playback-backend.md)
+- [SigmaOS-media-player](Component-SigmaOS-media-player.md)
 - [SigmaOS-media-thumbnail-generation](Component-SigmaOS-media-thumbnail-generation.md)
 - [SigmaOS-microphone](Component-SigmaOS-microphone.md)
 - [SigmaOS-monologue](Component-SigmaOS-monologue.md)
@@ -3676,6 +3674,7 @@ Registry snapshot: **4371 declarations**, **4371 distinct component names**, **0
 
 ## System
 
+- [SigmaOS-about](Component-SigmaOS-about.md)
 - [SigmaOS-annotate-output](Component-SigmaOS-annotate-output.md)
 - [SigmaOS-apt-cacher](Component-SigmaOS-apt-cacher.md)
 - [SigmaOS-apt-cacher-ng](Component-SigmaOS-apt-cacher-ng.md)
@@ -3701,6 +3700,7 @@ Registry snapshot: **4371 declarations**, **4371 distinct component names**, **0
 - [SigmaOS-debtags](Component-SigmaOS-debtags.md)
 - [SigmaOS-dget](Component-SigmaOS-dget.md)
 - [SigmaOS-diff2patches](Component-SigmaOS-diff2patches.md)
+- [SigmaOS-disk](Component-SigmaOS-disk.md)
 - [SigmaOS-disk-manager](Component-SigmaOS-disk-manager.md)
 - [SigmaOS-doctor](Component-SigmaOS-doctor.md)
 - [SigmaOS-dosfstools](Component-SigmaOS-dosfstools.md)

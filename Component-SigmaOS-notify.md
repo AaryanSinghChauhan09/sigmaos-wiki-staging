@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Desktop notification component for SigmaOS — notification daemon, client API, and history |
+| `description` | Desktop notifications — daemon, client spool, dunst-style rules engine, append-only history |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-notify |
-| `engine` | component |
+| `engine` | notify |
 | `category` | Desktop/UI |
 | `language` | rust |
 | `visibility` | public |
-| `status` | scaffold |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -25,7 +25,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- None declared.
+- dunst, mako, freedesktop Desktop Notifications spec
 
 ## Change and integration guidance
 
