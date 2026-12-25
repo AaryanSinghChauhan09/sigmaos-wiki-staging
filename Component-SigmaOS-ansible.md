@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Ansible — Virtualization component for SigmaOS, inspired by Debian ansible. Declared scope; repository pending publication. |
+| `description` | Ansible — Virtualization component for SigmaOS, inspired by Debian ansible. Declared scope; repository pending publication. (consolidated into SigmaOS-ansible-bootstrap) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ansible |
 | `engine` | virtualization |
 | `category` | Virtualization |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

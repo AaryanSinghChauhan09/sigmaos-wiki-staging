@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Icon theme component for SigmaOS |
+| `description` | Icon theme component for SigmaOS (consolidated into SigmaOS-theme-icon) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-icon-theme |
 | `engine` | theme_engine |
 | `category` | Desktop/UI |
 | `language` | unknown |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

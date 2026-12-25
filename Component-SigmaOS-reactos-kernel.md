@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | ReactOS kernel compatibility layer for SigmaOS with kernel abstractions and system calls |
+| `description` | ReactOS kernel compatibility layer for SigmaOS with kernel abstractions and system calls (consolidated into SigmaOS-kernel-reactos) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-reactos-kernel |
 | `engine` | component |
 | `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | XNU kernel compatibility layer for SigmaOS with kernel abstractions and system calls |
+| `description` | XNU kernel compatibility layer for SigmaOS with kernel abstractions and system calls (consolidated into SigmaOS-kernel-xnu) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xnu-kernel |
 | `engine` | component |
 | `category` | Kernel |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

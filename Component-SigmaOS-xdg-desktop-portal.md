@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  xdg desktop portal |
+| `description` |  xdg desktop portal (consolidated into SigmaOS-desktop-portal) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-xdg-desktop-portal |
 | `engine` | desktop |
 | `category` | Desktop |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

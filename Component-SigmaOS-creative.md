@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Part of SigmaOS architecture: SigmaOS-creative |
+| `description` | Part of SigmaOS architecture: SigmaOS-creative (consolidated into SigmaOS-creative-tools-complete) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-creative |
 | `engine` | common_lib |
 | `category` | Developer Tools |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

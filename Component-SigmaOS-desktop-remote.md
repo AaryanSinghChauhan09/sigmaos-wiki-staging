@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` |  desktop remote |
+| `description` |  desktop remote (consolidated into SigmaOS-remote-desktop) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-remote |
 | `engine` | desktop |
 | `category` | Desktop |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 
