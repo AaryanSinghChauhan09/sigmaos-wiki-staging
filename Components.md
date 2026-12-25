@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4370 declarations**, **4370 distinct component names**, **0 names with repeated declarations**, and **4370 distinct repository URLs**.
+Registry snapshot: **4371 declarations**, **4371 distinct component names**, **0 names with repeated declarations**, and **4371 distinct repository URLs**.
 
 ## Accessibility
 
@@ -3886,6 +3886,7 @@ Registry snapshot: **4370 declarations**, **4370 distinct component names**, **0
 - [SigmaOS-cleaner](Component-SigmaOS-cleaner.md)
 - [SigmaOS-clipboard](Component-SigmaOS-clipboard.md)
 - [SigmaOS-clone-manager](Component-SigmaOS-clone-manager.md)
+- [SigmaOS-cloud-init](Component-SigmaOS-cloud-init.md)
 - [SigmaOS-cluster](Component-SigmaOS-cluster.md)
 - [SigmaOS-component-core](Component-SigmaOS-component-core.md)
 - [SigmaOS-configurator](Component-SigmaOS-configurator.md)

@@ -5,7 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-logrotation` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-logrotation](https://github.com/AaryanSinghChauhan09/SigmaOS-logrotation)
 
 ## Registered metadata
 
