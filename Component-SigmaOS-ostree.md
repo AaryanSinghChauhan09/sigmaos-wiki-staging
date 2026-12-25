@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | OSTree |
+| `description` | OSTree (consolidated into SigmaOS-rpm-ostree) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-ostree |
 | `engine` | declarative_config |
 | `category` | Declarative Config |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

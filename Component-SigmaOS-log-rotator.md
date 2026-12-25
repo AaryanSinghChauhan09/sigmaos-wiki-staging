@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Log rotation engine (size/time policies, generations) |
+| `description` | Log rotation engine (size/time policies, generations) (consolidated into SigmaOS-logrotate) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-log-rotator |
 | `engine` | log_rotator |
 | `category` | Utilities |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

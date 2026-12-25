@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | OpenRC init system compatibility layer with service management, runlevels, dependency resolution, and service scripts |
+| `description` | OpenRC init system compatibility layer with service management, runlevels, dependency resolution, and service scripts (consolidated into SigmaOS-init-openrc) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-openrc |
 | `engine` | component |
 | `category` | Init System |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 
