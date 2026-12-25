@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Gvfs-afc — Applications component for SigmaOS, inspired by gvfs AFC backend. |
+| `description` | Gvfs-afc — Applications component for SigmaOS, inspired by gvfs AFC backend. (consolidated into SigmaOS-gvfs) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-gvfs-afc |
 | `engine` | app_integration |
 | `category` | Applications |
 | `language` | shell |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 
