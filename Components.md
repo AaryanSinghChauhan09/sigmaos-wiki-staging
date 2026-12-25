@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4382 declarations**, **4375 distinct component names**, **7 names with repeated declarations**, and **4375 distinct repository URLs**.
+Registry snapshot: **4383 declarations**, **4375 distinct component names**, **8 names with repeated declarations**, and **4375 distinct repository URLs**.
 
 ## Accessibility
 
@@ -2783,7 +2783,6 @@ Registry snapshot: **4382 declarations**, **4375 distinct component names**, **7
 - [SigmaOS-hrtimer](Component-SigmaOS-hrtimer.md)
 - [SigmaOS-hurd-kernel](Component-SigmaOS-hurd-kernel.md)
 - [SigmaOS-illumos-kernel](Component-SigmaOS-illumos-kernel.md)
-- [SigmaOS-io-uring](Component-SigmaOS-io-uring.md)
 - [SigmaOS-ipc-shm](Component-SigmaOS-ipc-shm.md)
 - [SigmaOS-irq-management](Component-SigmaOS-irq-management.md)
 - [SigmaOS-kbuild](Component-SigmaOS-kbuild.md)
@@ -3494,6 +3493,7 @@ Registry snapshot: **4382 declarations**, **4375 distinct component names**, **7
 
 - [SigmaOS-allocators](Component-SigmaOS-allocators.md)
 - [SigmaOS-binutils](Component-SigmaOS-binutils.md)
+- [SigmaOS-io-uring](Component-SigmaOS-io-uring.md)
 - [SigmaOS-load-balancer](Component-SigmaOS-load-balancer.md)
 
 ## Remote Access

@@ -7,25 +7,28 @@ The linked component repository owns implementation details; this page records i
 
 - `https://github.com/AaryanSinghChauhan09/SigmaOS-io-uring` — declared in the registry; **repository pending publication**
 
+> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | io_uring: async I/O submission/completion rings |
+| `description` | io_uring: async I/O submission/completion rings<br>Linux io_uring async I/O — submission/completion rings, registered buffers/files, opcode interface |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-io-uring |
-| `engine` | kernel_subsystem |
-| `category` | Kernel |
+| `engine` | kernel_subsystem<br>io-uring |
+| `category` | Kernel<br>System Services |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | planned<br>scaffold |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
 - Linux kernel io_uring
+- io_uring, Linux AIO
 
 ## Change and integration guidance
 
