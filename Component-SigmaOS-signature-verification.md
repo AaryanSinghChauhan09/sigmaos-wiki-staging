@@ -11,13 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Package signature verification: authenticity checks |
+| `description` | Package signature verification: authenticity checks (consolidated into SigmaOS-package-signing) |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-signature-verification |
 | `engine` | security |
 | `category` | Security |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | archived |
 
 ## Dependencies
 

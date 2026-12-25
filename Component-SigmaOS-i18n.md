@@ -13,15 +13,15 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Internationalization: translations, locale data, keyboard layouts, RTL support |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-i18n |
-| `engine` | internationalization |
+| `engine` | i18n |
 | `category` | i18n |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | scaffold |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-system](Component-SigmaOS-system.md)
 
 ## Inspirations
 
