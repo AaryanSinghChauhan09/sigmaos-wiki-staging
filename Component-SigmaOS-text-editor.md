@@ -5,13 +5,13 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor](https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Text editor component for SigmaOS |
+| `description` | Text editor component for SigmaOS — text editing surface with syntax awareness |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor |
 | `engine` | common_lib |
 | `category` | Developer Tools |

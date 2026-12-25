@@ -11,21 +11,21 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Firmware Manager firmware manager compatibility layer for SigmaOS |
+| `description` | User-facing firmware update manager — guided install/verify/rollback workflows, update policy, and journal over the fwupd mechanism |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-firmware-manager |
-| `engine` | app_integration |
+| `engine` | firmware-manager |
 | `category` | System |
-| `language` | unknown |
+| `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
-- None declared.
+- [SigmaOS-fwupd](Component-SigmaOS-fwupd.md)
 
 ## Inspirations
 
-- fwupd
+- fwupd, firmware-manager
 
 ## Change and integration guidance
 

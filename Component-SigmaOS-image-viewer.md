@@ -5,13 +5,13 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-image-viewer](https://github.com/AaryanSinghChauhan09/SigmaOS-image-viewer)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-image-viewer` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Image viewer component for SigmaOS |
+| `description` | Image viewer component for SigmaOS — raster image display, formats, and basic markup |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-image-viewer |
 | `engine` | media_player |
 | `category` | Creative |

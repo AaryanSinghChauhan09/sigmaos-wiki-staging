@@ -5,13 +5,13 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- [https://github.com/AaryanSinghChauhan09/SigmaOS-media-player](https://github.com/AaryanSinghChauhan09/SigmaOS-media-player)
+- `https://github.com/AaryanSinghChauhan09/SigmaOS-media-player` — declared in the registry; **repository pending publication**
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Media player component for SigmaOS |
+| `description` | Media player component for SigmaOS — audio/video playback, playlists, and media libraries |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-media-player |
 | `engine` | media_player |
 | `category` | Creative |
