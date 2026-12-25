@@ -2854,7 +2854,6 @@ Registry snapshot: **4383 declarations**, **4375 distinct component names**, **8
 - [SigmaOS-softirq](Component-SigmaOS-softirq.md)
 - [SigmaOS-spinlocks](Component-SigmaOS-spinlocks.md)
 - [SigmaOS-sys](Component-SigmaOS-sys.md)
-- [SigmaOS-syscall-dispatcher](Component-SigmaOS-syscall-dispatcher.md)
 - [SigmaOS-sysctl](Component-SigmaOS-sysctl.md)
 - [SigmaOS-sysfs-device-model](Component-SigmaOS-sysfs-device-model.md)
 - [SigmaOS-tasklets](Component-SigmaOS-tasklets.md)
@@ -3493,8 +3492,8 @@ Registry snapshot: **4383 declarations**, **4375 distinct component names**, **8
 
 - [SigmaOS-allocators](Component-SigmaOS-allocators.md)
 - [SigmaOS-binutils](Component-SigmaOS-binutils.md)
-- [SigmaOS-io-uring](Component-SigmaOS-io-uring.md)
 - [SigmaOS-load-balancer](Component-SigmaOS-load-balancer.md)
+- [SigmaOS-syscall-dispatcher](Component-SigmaOS-syscall-dispatcher.md)
 
 ## Remote Access
 
@@ -3943,6 +3942,7 @@ Registry snapshot: **4383 declarations**, **4375 distinct component names**, **8
 - [SigmaOS-init-system](Component-SigmaOS-init-system.md)
 - [SigmaOS-interrupt](Component-SigmaOS-interrupt.md)
 - [SigmaOS-io](Component-SigmaOS-io.md)
+- [SigmaOS-io-uring](Component-SigmaOS-io-uring.md)
 - [SigmaOS-job-manager](Component-SigmaOS-job-manager.md)
 - [SigmaOS-kernel](Component-SigmaOS-kernel.md)
 - [SigmaOS-kernel-apis](Component-SigmaOS-kernel-apis.md)
