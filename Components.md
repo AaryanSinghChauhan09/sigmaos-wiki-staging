@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0 names with repeated declarations**, and **4375 distinct repository URLs**.
+Registry snapshot: **4385 declarations**, **4385 distinct component names**, **0 names with repeated declarations**, and **4385 distinct repository URLs**.
 
 ## Accessibility
 
@@ -1118,6 +1118,10 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-bsd-star](Component-SigmaOS-bsd-star.md)
 - [SigmaOS-hardenedbsd](Component-SigmaOS-hardenedbsd.md)
 
+## Build & ISO
+
+- [SigmaOS-live-build](Component-SigmaOS-live-build.md)
+
 ## Cloud
 
 - [SigmaOS-aks](Component-SigmaOS-aks.md)
@@ -1830,6 +1834,10 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-xdg-desktop-portal](Component-SigmaOS-xdg-desktop-portal.md)
 - [SigmaOS-xdg-desktop-portal-gtk](Component-SigmaOS-xdg-desktop-portal-gtk.md)
 - [SigmaOS-xdg-desktop-portal-kde](Component-SigmaOS-xdg-desktop-portal-kde.md)
+
+## Desktop & Display
+
+- [SigmaOS-hidpi-daemon](Component-SigmaOS-hidpi-daemon.md)
 
 ## Desktop Applications
 
@@ -2668,6 +2676,11 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-touchpad-gesture-management](Component-SigmaOS-touchpad-gesture-management.md)
 - [SigmaOS-touchscreen-support](Component-SigmaOS-touchscreen-support.md)
 
+## Hardware & Drivers
+
+- [SigmaOS-nvidia-settings](Component-SigmaOS-nvidia-settings.md)
+- [SigmaOS-popsicle](Component-SigmaOS-popsicle.md)
+
 ## i18n
 
 - [SigmaOS-craft-font](Component-SigmaOS-craft-font.md)
@@ -2735,7 +2748,9 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 ## Installer
 
 - [SigmaOS-bootloader-installation](Component-SigmaOS-bootloader-installation.md)
+- [SigmaOS-calamares](Component-SigmaOS-calamares.md)
 - [SigmaOS-configuration-migration](Component-SigmaOS-configuration-migration.md)
+- [SigmaOS-debian-installer](Component-SigmaOS-debian-installer.md)
 - [SigmaOS-driver-installation](Component-SigmaOS-driver-installation.md)
 - [SigmaOS-firmware-installation](Component-SigmaOS-firmware-installation.md)
 - [SigmaOS-hostname-configuration](Component-SigmaOS-hostname-configuration.md)
@@ -3313,10 +3328,12 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-deb-to-pkg](Component-SigmaOS-deb-to-pkg.md)
 - [SigmaOS-debtap](Component-SigmaOS-debtap.md)
 - [SigmaOS-dep3changelog](Component-SigmaOS-dep3changelog.md)
+- [SigmaOS-devscripts](Component-SigmaOS-devscripts.md)
 - [SigmaOS-dnf](Component-SigmaOS-dnf.md)
 - [SigmaOS-downgrade](Component-SigmaOS-downgrade.md)
 - [SigmaOS-dpkg](Component-SigmaOS-dpkg.md)
 - [SigmaOS-dpkg-compat](Component-SigmaOS-dpkg-compat.md)
+- [SigmaOS-dpkg-dev](Component-SigmaOS-dpkg-dev.md)
 - [SigmaOS-dselect](Component-SigmaOS-dselect.md)
 - [SigmaOS-emerge](Component-SigmaOS-emerge.md)
 - [SigmaOS-expac](Component-SigmaOS-expac.md)
@@ -3376,6 +3393,7 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-pyalpm](Component-SigmaOS-pyalpm.md)
 - [SigmaOS-pytest-pacman](Component-SigmaOS-pytest-pacman.md)
 - [SigmaOS-reflector](Component-SigmaOS-reflector.md)
+- [SigmaOS-repoman](Component-SigmaOS-repoman.md)
 - [SigmaOS-sbuild](Component-SigmaOS-sbuild.md)
 - [SigmaOS-screensaver-package](Component-SigmaOS-screensaver-package.md)
 - [SigmaOS-snapshot-manager](Component-SigmaOS-snapshot-manager.md)
@@ -4135,6 +4153,7 @@ Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0
 - [SigmaOS-mktemp](Component-SigmaOS-mktemp.md)
 - [SigmaOS-moreutils](Component-SigmaOS-moreutils.md)
 - [SigmaOS-mv](Component-SigmaOS-mv.md)
+- [SigmaOS-mx-tools](Component-SigmaOS-mx-tools.md)
 - [SigmaOS-neoasknot](Component-SigmaOS-neoasknot.md)
 - [SigmaOS-newgrp](Component-SigmaOS-newgrp.md)
 - [SigmaOS-nice](Component-SigmaOS-nice.md)
