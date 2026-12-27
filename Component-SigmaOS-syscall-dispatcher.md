@@ -5,21 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher` — declared in the registry; **repository pending publication**
-
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher](https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | System call dispatcher: table-driven syscall routing<br>Syscall dispatch layer — syscall table routing, user-space request validation, per-call handler dispatch (Linux syscall-inspired) |
+| `description` | Table-driven syscall routing: x86_64 nr table, handler dispatch, ENOSYS semantics, per-call audit hook |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-syscall-dispatcher |
-| `engine` | kernel_subsystem<br>syscall-dispatcher |
-| `category` | Kernel<br>System Services |
+| `engine` | syscall-dispatcher |
+| `category` | System Services |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned<br>scaffold |
+| `status` | implemented |
 
 ## Dependencies
 
@@ -27,7 +25,6 @@ The linked component repository owns implementation details; this page records i
 
 ## Inspirations
 
-- Linux kernel
 - Linux syscall interface
 
 ## Change and integration guidance

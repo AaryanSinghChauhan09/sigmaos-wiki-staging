@@ -3,7 +3,7 @@
 This index and the linked pages are generated from `COMPONENTS.toml` in the SigmaOS umbrella repository.
 Each registered component has a dedicated wiki page. Component implementation and releases remain owned by its linked repository.
 
-Registry snapshot: **4383 declarations**, **4375 distinct component names**, **8 names with repeated declarations**, and **4375 distinct repository URLs**.
+Registry snapshot: **4375 declarations**, **4375 distinct component names**, **0 names with repeated declarations**, and **4375 distinct repository URLs**.
 
 ## Accessibility
 
@@ -1191,6 +1191,7 @@ Registry snapshot: **4383 declarations**, **4375 distinct component names**, **8
 - [SigmaOS-ar-runtime](Component-SigmaOS-ar-runtime.md)
 - [SigmaOS-archlinux-clang](Component-SigmaOS-archlinux-clang.md)
 - [SigmaOS-as](Component-SigmaOS-as.md)
+- [SigmaOS-binutils](Component-SigmaOS-binutils.md)
 - [SigmaOS-clang](Component-SigmaOS-clang.md)
 - [SigmaOS-cmake](Component-SigmaOS-cmake.md)
 - [SigmaOS-crossover](Component-SigmaOS-crossover.md)
@@ -1997,6 +1998,7 @@ Registry snapshot: **4383 declarations**, **4375 distinct component names**, **8
 - [SigmaOS-ai](Component-SigmaOS-ai.md)
 - [SigmaOS-airbnb](Component-SigmaOS-airbnb.md)
 - [SigmaOS-alchemy](Component-SigmaOS-alchemy.md)
+- [SigmaOS-allocators](Component-SigmaOS-allocators.md)
 - [SigmaOS-animation-tool](Component-SigmaOS-animation-tool.md)
 - [SigmaOS-application-apis](Component-SigmaOS-application-apis.md)
 - [SigmaOS-application-apis-2](Component-SigmaOS-application-apis-2.md)
@@ -3488,13 +3490,6 @@ Registry snapshot: **4383 declarations**, **4375 distinct component names**, **8
 - [SigmaOS-serial-port-management](Component-SigmaOS-serial-port-management.md)
 - [SigmaOS-zathura](Component-SigmaOS-zathura.md)
 
-## Registry metadata conflicts
-
-- [SigmaOS-allocators](Component-SigmaOS-allocators.md)
-- [SigmaOS-binutils](Component-SigmaOS-binutils.md)
-- [SigmaOS-load-balancer](Component-SigmaOS-load-balancer.md)
-- [SigmaOS-syscall-dispatcher](Component-SigmaOS-syscall-dispatcher.md)
-
 ## Remote Access
 
 - [SigmaOS-anydesk](Component-SigmaOS-anydesk.md)
@@ -4014,6 +4009,7 @@ Registry snapshot: **4383 declarations**, **4375 distinct component names**, **8
 - [SigmaOS-subsystem](Component-SigmaOS-subsystem.md)
 - [SigmaOS-support](Component-SigmaOS-support.md)
 - [SigmaOS-sys-declare](Component-SigmaOS-sys-declare.md)
+- [SigmaOS-syscall-dispatcher](Component-SigmaOS-syscall-dispatcher.md)
 - [SigmaOS-system](Component-SigmaOS-system.md)
 - [SigmaOS-system-admin](Component-SigmaOS-system-admin.md)
 - [SigmaOS-system-apis](Component-SigmaOS-system-apis.md)
@@ -4504,6 +4500,7 @@ Registry snapshot: **4383 declarations**, **4375 distinct component names**, **8
 - [SigmaOS-keyring-manager](Component-SigmaOS-keyring-manager.md)
 - [SigmaOS-link-manager](Component-SigmaOS-link-manager.md)
 - [SigmaOS-live-installer](Component-SigmaOS-live-installer.md)
+- [SigmaOS-load-balancer](Component-SigmaOS-load-balancer.md)
 - [SigmaOS-loader](Component-SigmaOS-loader.md)
 - [SigmaOS-location](Component-SigmaOS-location.md)
 - [SigmaOS-log-rotator](Component-SigmaOS-log-rotator.md)

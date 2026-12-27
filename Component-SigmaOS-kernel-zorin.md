@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Zorin OS kernel meta‑component for SigmaOS. Installs linux-image-5.15 from the Ubuntu/Zorin archives and applies the Zorin boot‑parameters (quiet splash, vt.global_cursor=0, etc.). |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-zorin |
-| `engine` | kernel_subsystem |
+| `engine` | rust |
 | `category` | Kernel |
-| `language` | markdown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

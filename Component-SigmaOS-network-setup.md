@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-network-setup` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-network-setup](https://github.com/AaryanSinghChauhan09/SigmaOS-network-setup)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Network bring-up orchestrator: link detect, addr/gw/mtu steps for SigmaOS |
+| `description` | Network bring-up orchestrator: ordered iproute2 step plans for link/addr/gateway/MTU/DNS with rollback |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-network-setup |
 | `engine` | common_lib |
 | `category` | Network |
 | `language` | rust |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 

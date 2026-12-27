@@ -11,12 +11,13 @@ The linked component repository owns implementation details; this page records i
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Power profile CLI |
+| `description` | Power profile daemon: power-saver/balanced/performance profiles via platform_profile or cpufreq, turbo boost control, governor management, AC/battery/thermal triggers with dwell hysteresis |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-power-profiles-daemon |
 | `engine` | component |
 | `category` | Components |
 | `language` | rust |
 | `visibility` | public |
+| `status` | implemented |
 
 ## Dependencies
 

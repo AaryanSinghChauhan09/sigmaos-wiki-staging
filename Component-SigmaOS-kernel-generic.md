@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Generic kernel configuration |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-generic |
-| `engine` | kernel_subsystem |
+| `engine` | rust |
 | `category` | Kernel |
-| `language` | markdown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | NixOS kernel meta-component for SigmaOS fallback compatibility. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-nixos |
-| `engine` | kernel_subsystem |
+| `engine` | rust |
 | `category` | Kernel |
-| `language` | markdown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

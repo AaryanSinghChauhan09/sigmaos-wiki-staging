@@ -13,9 +13,9 @@ The linked component repository owns implementation details; this page records i
 | --- | --- |
 | `description` | Fedora kernel meta‑component for SigmaOS. Installs kernel from the Fedora [core] repository and applies the distro‑specific boot‑parameters. |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-fedora |
-| `engine` | kernel_subsystem |
+| `engine` | rust |
 | `category` | Kernel |
-| `language` | markdown |
+| `language` | rust |
 | `visibility` | public |
 
 ## Dependencies

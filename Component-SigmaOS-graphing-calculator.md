@@ -5,9 +5,7 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-graphing-calculator` — declared in the registry; **repository pending publication**
-
-> The registry contains 2 declarations for this name. Distinct metadata values are listed below so conflicts remain visible.
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-graphing-calculator](https://github.com/AaryanSinghChauhan09/SigmaOS-graphing-calculator)
 
 ## Registered metadata
 

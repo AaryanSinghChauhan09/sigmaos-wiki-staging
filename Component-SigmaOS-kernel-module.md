@@ -5,19 +5,19 @@ The linked component repository owns implementation details; this page records i
 
 ## Repository
 
-- `https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-module` — declared in the registry; **repository pending publication**
+- [https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-module](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-module)
 
 ## Registered metadata
 
 | Field | Registry value(s) |
 | --- | --- |
-| `description` | Kernel-module — System Services component for SigmaOS, inspired by Debian kmod. |
+| `description` | kmod-style kernel module database tooling: modules.dep/alias/builtin parsing, dependency load ordering, modalias resolution |
 | `repo` | https://github.com/AaryanSinghChauhan09/SigmaOS-kernel-module |
 | `engine` | kernel_core |
 | `category` | System Services |
 | `language` | unknown |
 | `visibility` | public |
-| `status` | planned |
+| `status` | implemented |
 
 ## Dependencies
 
