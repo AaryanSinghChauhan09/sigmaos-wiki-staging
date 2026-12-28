@@ -192,11 +192,10 @@ scan — all share the same tell-tale: hardcoded `Usage:` help,
 | `SigmaOS-sort` | sort.c ~5k lines | largest remaining; needs `keycompare`, `fillbuf`, temp files |
 | `SigmaOS-tail` | tail.c ~2.7k lines | `-f` follow + `--pid` + inotify-free polling semantics |
 | `SigmaOS-pr` | pr.c ~2k lines | page formatting, columns, headers |
-| `SigmaOS-df` | df.c ~1.4k + mountlist.c | `/proc/self/mountinfo` decode, `-P`/`-T`/human-readable |
 | ~~`SigmaOS-du`~~ | du.c ~1.6k + fts | **DONE** `fbdb4cc` — full fts.c-class walker, exclude.c, mountlist, human.c, argv-iter, nstrftime subset; 324-case matrix byte-identical vs GNU 9.4 |
 | `SigmaOS-date` | date.c ~3k lines | `parse_datetime` is gnulib `parse-datetime.y` — biggest single lift |
 | `SigmaOS-touch` | touch.c ~700 lines | naive stub; `-d`/`--date` needs gnulib parse-datetime subset |
-| `SigmaOS-df` | df.c ~1.4k + mountlist.c | partial port (lib 39KB) — needs getopt/fidelity pass |
+| ~~`SigmaOS-df`~~ | df.c ~1.4k + mountlist.c | **DONE** `e2a9cde` — glibc getopt_long port, humblock/xstrtoumax base-0 + SI suffixes, --output FIELD_LIST, select/exclude, EACCES placeholders, GNU help/version; 400-case fuzz byte-identical vs GNU 9.4 |
 
 **Done since audit:** `SigmaOS-timeout` (pushed `3f8538f`),
 `SigmaOS-dircolors` (pushed `b73f8f5`), `SigmaOS-env` + `SigmaOS-stty`
@@ -213,10 +212,19 @@ tight/loose cycles, XDEV, >10000-entry inode sort incl. the
 FTS_LOGICAL CWDFD quirk, exclude.c, mountlist, human.c, argv-iter,
 nstrftime subset for --time, glibc getopt emulation, xstrtol base-0
 for -d/-t; 324-case option matrix + env/files0-from/xdev/cycle suites
-byte-identical vs GNU du 9.4).
+byte-identical vs GNU du 9.4), and `SigmaOS-df` (fidelity pass pushed
+`e2a9cde` — real df.c main(): glibc getopt_long permutation +
+abbreviations + optional --output arg, humblock with DF_BLOCK_SIZE/
+BLOCK_SIZE/BLOCKSIZE env chain and POSIXLY_CORRECT 512, xstrtoumax
+base-0 with K/M/G/T/P/E/Z/Y/R/Q + iB/B/D second suffixes,
+mutual-exclusion + select/exclude-conflict diagnostics, GNU
+help/version incl. UTF-8/ASCII author variants, locale quote(),
+argv[0]-verbatim diagnostics; fixed human_readable non-autoscale
+exponent-from-to_block_size (-BM suffix) and statvfs errno mapping
+for EACCES/ENOENT "-" placeholders; 400-case argv fuzz + env/option
+matrix byte-identical vs GNU df 9.4 modulo live-fs counter drift).
 
-Pick order suggestion (smallest blast radius first): `df` fidelity
-pass, `touch` (needs gnulib parse-datetime port — shared with `date`),
+Pick order suggestion (smallest blast radius first): `touch` (needs gnulib parse-datetime port — shared with `date`),
 `pr`, `tail`, `cp`+`mv` (shared copy.c), `sort`, `date` last.
 
 ## P2 — Fleet breadth
